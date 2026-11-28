@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Bảy 28/11/2026 — bản tin chiều",
+  capNhat: "Chủ Nhật 29/11/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Đài Loan: KMT thắng 11/22 địa phương, Tưởng Vạn An tái đắc cử thị trưởng Đài Bắc — trưng cầu dân ý bãi bỏ chính sách 'không hạt nhân' cũng thông qua",
+          baiViet: [
+            "Kết quả kiểm phiếu cuối cùng của cuộc bầu cử địa phương Đài Loan ngày 28/11 đã ngã ngũ: Quốc Dân Đảng (KMT) thắng 11 trong 22 thành phố và huyện, Dân Tiến Đảng (DPP) thắng 10, còn lại 1 ghế thuộc về ứng viên độc lập ở thành phố Tân Trúc. Tâm điểm là Đài Bắc, nơi Thị trưởng đương nhiệm Tưởng Vạn An của KMT tái đắc cử với 781.312 phiếu (53,72%), hơn ứng viên DPP Thẩm Bá Dương 116.726 phiếu — Thẩm Bá Dương, người được coi là ứng viên yếu thế lúc đầu chiến dịch nhưng đã rút ngắn cách biệt mạnh trong những tuần cuối, nhận thua chưa đầy bốn giờ sau khi các điểm bỏ phiếu đóng cửa. KMT giữ vững cả ba thành phố lớn phía bắc là Đài Bắc, Tân Bắc — nơi Lý Tứ Xuyên thắng với 51,21% số phiếu — và Đào Viên, trong khi DPP giữ được Đài Nam và Cao Hùng.",
+            "Bước ngoặt lớn nhất của đêm bầu cử nằm ở Đài Trung, thành phố đông dân thứ hai của đảo, nơi ứng viên DPP Hà Hân Thuần lật đổ KMT với 776.310 phiếu (50,68%), thắng hơn 35.000 phiếu — đòn giáng mạnh vào KMT bởi thị trưởng mãn nhiệm Lư Tú Yến được nhắc tới như ứng viên tổng thống tiềm năng hàng đầu của đảng này cho năm 2028. DPP còn lật thêm Chương Hóa, Nghi Lan, huyện Tân Trúc, thành phố Gia Nghĩa và huyện Vân Lâm — nơi chiến thắng chỉ cách biệt đúng 173 phiếu. Tính chung sáu thành phố trực thuộc trung ương, hai đảng chia đều mỗi bên ba ghế, còn DPP mở rộng số địa phương kiểm soát từ 5 lên 10 so với kỳ bầu cử 2022. Theo số liệu sơ bộ, DPP thậm chí dẫn trước KMT về tổng số phiếu toàn đảo, khoảng 48% so với 47% — lần đầu tiên đảng cầm quyền thắng phiếu phổ thông trong một kỳ bầu cử địa phương kể từ năm 2014. Giới phân tích coi đây là thắng lợi khiêm tốn nhưng có ý nghĩa cho DPP và là phép thử giữa nhiệm kỳ đối với chính quyền của Tổng thống Lai Thanh Đức, đồng thời là màn khởi động cho cuộc đua tổng thống và quốc hội đầu năm 2028.",
+            "Cùng ngày, cử tri Đài Loan còn thông qua cuộc trưng cầu dân ý toàn đảo về điện hạt nhân: 7.434.677 phiếu thuận so với 4.557.768 phiếu chống — khoảng 62% số phiếu hợp lệ — vượt xa ngưỡng 5.000.959 phiếu thuận, tương đương một phần tư tổng số cử tri đủ điều kiện, theo quy định của luật trưng cầu dân ý. Đề xuất do KMT đề xướng và được cơ quan lập pháp thông qua hồi tháng 8, kêu gọi bãi bỏ chính sách 'quê hương không hạt nhân' mà DPP theo đuổi từ năm 2016 và đã hoàn tất khi lò phản ứng cuối cùng ở nhà máy Mã An Sơn đóng cửa tháng 5/2025. Tuy nhiên kết quả không tự động hủy bỏ các quy định pháp luật hiện hành, cũng không cho phép khởi động lại bất kỳ lò phản ứng nào — việc đó vẫn cần đánh giá an toàn, giải pháp xử lý chất thải hạt nhân và đồng thuận xã hội. Nội các cho biết tôn trọng kết quả và sẽ tiếp tục phát triển năng lượng tái tạo, trong khi Ủy ban Bầu cử Trung ương dự kiến xác nhận chính thức kết quả vào ngày 4/12."
+          ],
+          nguon: [
+            { ten: "Focus Taiwan (CNA)", link: "https://focustaiwan.tw/politics/202611280030" },
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471" },
+            { ten: "Moneycontrol", link: "https://www.moneycontrol.com/world/taipei-mayor-re-elected-in-tight-race-article-14090961.html" }
+          ],
+          gio: "Sáng, Nov 29"
+        },
         {
           tieuDe: "Đài Loan bầu cử địa phương: đang kiểm phiếu, KMT dẫn trước ở Đài Bắc — cử tri đồng thời bỏ phiếu về điện hạt nhân",
           baiViet: [
@@ -40,20 +54,6 @@ window.TIN_TUC = {
           gio: "Sáng, Nov 28"
         },
 
-        {
-          tieuDe: "Drone tấn công cơ sở quân sự Kuwait, 2 kỹ thuật viên Ý thiệt mạng — Kuwait và Ý đổ lỗi cho Iran, Tehran phủ nhận và gọi là 'cái bẫy chiến tranh'",
-          baiViet: [
-            "Một vụ tấn công bằng drone vào một cơ sở quân sự ở Kuwait ngày 26/11 đã khiến hai kỹ thuật viên người Ý thiệt mạng, làm dấy lên một vòng cáo buộc mới trong cuộc chiến đang diễn ra giữa Mỹ và Iran. Theo Ngoại trưởng Ý Antonio Tajani, hai nạn nhân làm việc cho Rheinmetall Italia, chi nhánh Ý của tập đoàn quốc phòng Đức Rheinmetall, tại một trạm giám sát phòng không thì cơ sở bị drone tấn công và phát nổ. Bộ Quốc phòng Kuwait xác nhận hai người Ý đã tử vong vì vết thương, sau khi ban đầu báo cáo bốn người bị thương do mảnh vỡ rơi xuống khi một 'cơ sở trọng yếu' bị nhắm tới. Ngoài hai nạn nhân, một công dân Kuwait và một công dân Pakistan cũng bị thương. Kuwait và Ý cùng cho rằng vụ tấn công do Iran thực hiện, trong khi Tehran phủ nhận hoàn toàn.",
-            "Phản ứng của Iran vừa phủ nhận vừa cáo buộc ngược. Ngoại trưởng Abbas Araghchi gọi vụ việc là 'đáng ngờ' và 'giống như một công thức nấu sẵn cho chiến tranh', còn một cựu cố vấn đàm phán của Iran, Mohammad Marandi, cáo buộc Ukraine dàn dựng một vụ 'cờ giả' để đổ lỗi cho Tehran. Các nước vùng Vịnh phản ứng nhanh: Các Tiểu vương quốc Ả Rập Thống nhất lên án mạnh mẽ vụ tấn công, khẳng định đoàn kết với Kuwait. Trong khi đó, Tổng thống Mỹ Donald Trump nói với binh sĩ Mỹ đồn trú tại vùng Vịnh rằng 'chiến thắng đã trong tầm tay' trong cuộc chiến với Iran, đồng thời cho Tehran một cơ hội đàm phán. Ông cũng hạ thấp vai trò hỗ trợ tình báo của Nga và Trung Quốc cho Iran, và nói Mỹ không cần dầu Trung Đông.",
-            "Vụ Kuwait xảy ra trong bối cảnh chiến sự Mỹ–Iran đã bước sang một giai đoạn khốc liệt, với Washington phong tỏa xuất khẩu dầu của Iran bằng đường biển và doanh thu dầu mỏ của Tehran có nguy cơ về gần bằng 0 vào giữa tháng 12. Iran gắn việc mở lại eo biển Hormuz với việc Mỹ chấp nhận bảy điều kiện do Tehran đưa ra, trong khi các vụ tấn công vào tàu chở dầu và hạ tầng năng lượng quanh Hormuz vẫn tiếp diễn, đẩy giá dầu thế giới lên gần 97 USD/thùng. Song song, Tổng thống Ukraine Volodymyr Zelenskyy cảnh báo Nga đang chuẩn bị một đợt tấn công quy mô lớn mới vào lưới điện Ukraine, sau khi tên lửa đạn đạo Nga đánh vào Kyiv làm bảy người bị thương trong đêm. Trump cho biết ông đã yêu cầu Tổng thống Vladimir Putin kiềm chế leo thang quân sự ở châu Âu, với hy vọng mở đường cho một thỏa thuận nhanh chóng — nhưng trên thực địa, cả hai cuộc chiến đều chưa có dấu hiệu hạ nhiệt."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/two-italians-killed-iranian-drone-attack-kuwait-italy-says-2026-11-26/" },
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/two-italian-workers-killed-iranian-strike-kuwait-source-says-2026-11-26/" },
-            { ten: "WION", link: "https://www.wionews.com/world/iran-marandi-zelensky-ukraine-false-flag-kuwait-drone-attack-1795757627756" }
-          ],
-          gio: "Chiều, Nov 27"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Nhật Bản: nội các Takaichi phê duyệt gói kích thích 21,3 nghìn tỉ yên — lớn nhất từ sau COVID, thị trường lo nợ công và đồng yên",
+          baiViet: [
+            "Nội các của Thủ tướng Sanae Takaichi đã phê duyệt gói kích thích kinh tế trị giá 21,3 nghìn tỉ yên (khoảng 135 tỉ USD) vào ngày 21/11 — gói chi tiêu lớn nhất của Nhật Bản kể từ đại dịch COVID-19 và là sáng kiến kinh tế lớn đầu tiên của bà Takaichi kể từ khi trở thành nữ thủ tướng đầu tiên của Nhật Bản vào ngày 21/10. Gói bao gồm 17,7 nghìn tỉ yên chi ngân sách chung — cao hơn gần 4 nghìn tỉ yên so với gói 13,9 nghìn tỉ yên của năm trước — cùng 2,7 nghìn tỉ yên giảm thuế, trong đó có việc bãi bỏ phụ phí thuế xăng và nâng ngưỡng thuế thu nhập. Phân bổ chi tiêu gồm 8,9 nghìn tỉ yên cho đời sống và giá cả leo thang, 6,4 nghìn tỉ yên cho quản lý khủng hoảng và tăng trưởng kinh tế, cùng 1,7 nghìn tỉ yên cho quốc phòng và ngoại giao. Các hộ gia đình sẽ nhận 20.000 yên cho mỗi trẻ em, trợ cấp tiền điện và gas khoảng 7.000 yên mỗi hộ trong ba tháng đầu năm sau, cùng phiếu gạo và voucher mua sắm trị giá khoảng 3.000 yên mỗi người.",
+            "Cách tài trợ cho gói chi tiêu đang khiến thị trường lo ngại. Ngân sách bổ sung tài trợ cho gói này dự kiến được nội các phê duyệt cuối tháng 11 và trình Quốc hội thông qua trước cuối năm, trong đó khoảng 11,7 nghìn tỉ yên — gần hai phần ba ngân sách bổ sung — sẽ đến từ phát hành trái phiếu chính phủ mới, phần còn lại dựa vào nguồn thu thuế vượt dự kiến và thặng dư ngân sách. Chính phủ kỳ vọng gói kích thích sẽ đẩy GDP tăng thêm 24 nghìn tỉ yên, tương đương tốc độ tăng trưởng hàng năm khoảng 1,4%. Nhưng đồng yên đã trượt xuống quanh mức 160 yên đổi một USD vào giữa tháng 11, lợi suất trái phiếu chính phủ Nhật tăng lên mức cao nhất trong nhiều năm, và nợ công của nước này đã gấp khoảng ba lần GDP — khiến giới đầu tư đặt câu hỏi liệu chính sách 'tài khóa chủ động có trách nhiệm' mà bà Takaichi cam kết có giữ được niềm tin của thị trường trái phiếu hay không.",
+            "Song song với gói kích thích, chính phủ còn chuẩn bị một dự luật riêng cắt thuế tiêu dùng đối với thực phẩm và đồ uống không cồn từ mức ưu đãi hiện nay là 8% xuống chỉ còn 1% trong hai năm, từ tháng 4/2027 tới tháng 3/2029, kèm khoản trợ cấp tới khoảng 25.000 yên mỗi năm cho người lao động thu nhập thấp và trung bình. Ở chiều ngược lại, Ngân hàng Trung ương Nhật Bản vẫn giữ lãi suất chính sách ở mức 1,25% nhưng phát tín hiệu có thể nâng lên 1,5% vào tháng 12 — tạo ra thế giằng co hiếm thấy giữa một chính phủ nới lỏng tài khóa mạnh tay và một ngân hàng trung ương đang hướng tới thắt chặt tiền tệ, trong bối cảnh lạm phát và giá cả sinh hoạt vẫn là mối lo hàng đầu của cử tri."
+          ],
+          nguon: [
+            { ten: "The Asahi Shimbun", link: "https://ajw-origin.potaufeu.asahi.com/ajw/articles/16173733" },
+            { ten: "Reuters", link: "https://trends.glance.com/story/articles/News/US/en/reuter/s-659d895289-5058238e-100f-5cea-93ee-b413186a7ce1?utm_source=g&summary=false&utm_medium=v&sr=Glance&gpid=%24GPID&sdkv=%24BUILD_VERSION&gl_imp_id=%24IMP_ID&media_version=6200002&wpid=glc_287828&country_code=IN" },
+            { ten: "The Head News", link: "https://theheadnews.mixeder.com/16tm0-g3u" }
+          ],
+          gio: "Sáng, Nov 29"
+        },
         {
           tieuDe: "Black Friday Mỹ: mua sắm online tăng 12,8% lên 9,7 tỉ USD, nhưng người dân chê giảm giá chưa đủ sâu trước lạm phát 3,8%",
           baiViet: [
@@ -95,20 +109,6 @@ window.TIN_TUC = {
           gio: "Sáng, Nov 28"
         },
 
-        {
-          tieuDe: "ECB có 'bộ ba' lãnh đạo mới: cựu Thống đốc Tây Ban Nha Hernández de Cos kế nhiệm Lagarde từ tháng 2/2027, Pháp và Đức chia hai ghế còn lại",
-          baiViet: [
-            "Các nhà lãnh đạo khu vực đồng euro ngày 26/11 đã chính thức chọn ông Pablo Hernández de Cos, cựu Thống đốc Ngân hàng Trung ương Tây Ban Nha và hiện là Tổng giám đốc Ngân hàng Thanh toán Quốc tế (BIS), làm Chủ tịch tiếp theo của Ngân hàng Trung ương châu Âu (ECB). Ông De Cos, 55 tuổi, sẽ kế nhiệm bà Christine Lagarde khi bà rời ghế sớm vào ngày 7/2/2027, trước gần chín tháng so với thời điểm mãn nhiệm kỳ vào tháng 10/2027. Đây là lần đầu tiên một người Tây Ban Nha lãnh đạo một trong những ngân hàng trung ương quyền lực nhất thế giới. Chủ tịch Hội đồng châu Âu António Costa công bố quyết định sau hội nghị thượng đỉnh ở Brussels, và ông De Cos dự kiến chủ trì cuộc họp chính sách đầu tiên vào ngày 18/3/2027.",
-            "Cùng với ghế chủ tịch, hai vị trí còn lại trong Ban điều hành ECB cũng được phân chia theo một 'thỏa thuận lớn' giữa Pháp và Đức. Bà Laurence Boone, người Pháp, sẽ phụ trách mảng thị trường của ECB từ ngày 4/1/2027, thay bà Isabel Schnabel của Đức; nhà kinh tế học người Đức Markus Brunnermeier sẽ trở thành kinh tế trưởng từ ngày 1/6/2027, thay ông Philip Lane của Ireland. Ông De Cos đã vượt qua đối thủ duy nhất là ông Klaas Knot, cựu Thống đốc Ngân hàng Trung ương Hà Lan, sau khi Hà Lan quyết định ủng hộ một quyết định đồng thuận thay vì tiếp tục tranh cử. Việc bổ nhiệm vẫn cần được Nghị viện châu Âu và Hội đồng điều hành ECB thông qua, nhưng các bước này được coi là thủ tục, và các nhà lãnh đạo EU dự kiến phê chuẩn cuối cùng tại hội nghị tháng 12.",
-            "Bộ ba mới tiếp quản ECB trong một thời điểm khó khăn: lạm phát khu vực đồng euro đang chịu sức ép từ cuộc chiến Mỹ–Iran và giá năng lượng tăng, thị trường trái phiếu châu Âu căng thẳng vì nợ công cao — đặc biệt ở Pháp, nơi sẽ bầu tổng thống mới chỉ hai tháng sau khi ông De Cos nhậm chức — và tăng trưởng khu vực vẫn ì ạch. Giới phân tích nhận định ông De Cos là một nhà kỹ trị theo đường lối continuity: một cựu thống đốc ngân hàng trung ương với nền tảng kinh tế học vững, từng điều hành Ngân hàng Tây Ban Nha giai đoạn 2018–2024 và BIS từ tháng 7/2025. Thách thức lớn nhất của ông sẽ là giữ lạm phát trong tầm kiểm soát mà không bóp nghẹt tăng trưởng, trong lúc các chính phủ châu Âu đối mặt với áp lực chi tiêu quốc phòng ngày càng lớn và một năm bầu cử dày đặc ở các nước lớn."
-          ],
-          nguon: [
-            { ten: "Le Monde", link: "https://www.lemonde.fr/en/economy/article/2026/11/26/ecb-the-new-trio-tasked-with-protecting-europe-from-inflation_6789598_19.html" },
-            { ten: "CNN", link: "https://www.cnn.com/2026/11/26/business/ecb-president-pablo-hernandez-de-cos-intl?cid=external-feeds_iluminar_meta" },
-            { ten: "South China Morning Post", link: "https://www.scmp.com/news/world/europe/article/3375963/spains-pablo-hernandez-de-cos-succeed-lagarde-european-central-bank-chief" }
-          ],
-          gio: "Chiều, Nov 27"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Hàn Quốc: xuất khẩu 20 ngày đầu tháng 11 tăng hơn gấp đôi lên 77,4 tỉ USD — chip chiếm gần một nửa, cả năm vượt 1 nghìn tỉ USD lần đầu tiên",
+          baiViet: [
+            "Xuất khẩu của Hàn Quốc trong 20 ngày đầu tháng 11 đã tăng hơn gấp đôi so với cùng kỳ năm ngoái, lên 77,4 tỉ USD — mức cao nhất từng ghi nhận cho giai đoạn 20 ngày đầu tháng — nhờ cơn sốt chip bán dẫn phục vụ trí tuệ nhân tạo, theo số liệu hải quan công bố ngày 23/11. Xuất khẩu chip đạt 38,5 tỉ USD, tăng 294,4%, gần gấp bốn lần cùng kỳ, chiếm 49,7% tổng kim ngạch xuất khẩu của cả nước, tăng 24,3 điểm phần trăm so với một năm trước. Thặng dư thương mại trong cùng giai đoạn cũng lập kỷ lục 27,1 tỉ USD. Động lực chính là nhu cầu chip nhớ băng thông cao (HBM) cho các trung tâm dữ liệu AI, khi Samsung Electronics và SK hynix là hai nhà cung cấp chủ lực toàn cầu — xuất khẩu sang Trung Quốc tăng 145,6%, sang Mỹ tăng 142,7%, sang Đài Loan tăng 149,7% và sang Việt Nam tăng 85,8%.",
+            "Cột mốc lớn hơn đã tới trước đó: tính tới ngày 20/11, xuất khẩu lũy kế cả năm của Hàn Quốc đạt 1.007,6 tỉ USD, tăng 63,2% so với cùng kỳ, đưa nước này trở thành quốc gia thứ tư trên thế giới — sau Đức, Mỹ và Trung Quốc — cán mốc 1 nghìn tỉ USD xuất khẩu trong một năm. Khảo sát của Reuters với tám chuyên gia kinh tế dự báo xuất khẩu cả tháng 11 có thể tăng 96,8% so với cùng kỳ, tốc độ nhanh nhất kể từ tháng 1/1974 và là tháng tăng trưởng thứ 18 liên tiếp. Cùng khảo sát dự báo nhập khẩu tăng 38,9% và thặng dư thương mại cả tháng khoảng 48 tỉ USD, cao hơn mức 42,65 tỉ USD của tháng 10. Số liệu chính thức cho cả tháng 11 sẽ được công bố vào ngày 1/12.",
+            "Bức tranh rực rỡ này cũng phơi bày một điểm yếu cấu trúc: gần một nửa mọi thứ Hàn Quốc bán ra thế giới giờ là chip bán dẫn, nghĩa là toàn bộ cán cân thương mại của nền kinh tế lớn thứ tư châu Á đang gắn chặt với chu kỳ giá chip nhớ. Trong 20 ngày đầu tháng, cứ 100 USD xuất khẩu tăng thêm thì chip đóng góp tới khoảng 74 USD — và số liệu hải quan không cho biết bao nhiêu phần của mức tăng đến từ giá chip cao hơn, bao nhiêu đến từ số lượng bán ra nhiều hơn. Nếu cơn sốt đầu tư trung tâm dữ liệu AI chững lại hoặc giá chip nhớ đảo chiều, đà xuất khẩu kỷ lục này có thể quay đầu nhanh không kém lúc nó bùng lên — đó là rủi ro mà cả chính phủ Seoul lẫn giới đầu tư đều đang theo dõi sát trong những tuần cuối năm."
+          ],
+          nguon: [
+            { ten: "Korea JoongAng Daily", link: "https://www.koreajoongangdaily.com/business/exports-more-than-double-in-first-20-days-of-november/12985450" },
+            { ten: "The Korea Herald", link: "https://biz.heraldcorp.com/article/10945643" },
+            { ten: "Reuters", link: "https://947thebeast.com/2026/11/26/south-korea-november-exports-seen-posting-fastest-growth-in-over-50-years-on-ai-chip-surge-reuters-poll/" }
+          ],
+          gio: "Sáng, Nov 29"
+        },
         {
           tieuDe: "Ấn Độ sắp công bố GDP quý II: SBI dự báo tăng 7,8%, vượt xa dự báo 7,2% của ngân hàng trung ương",
           baiViet: [
@@ -150,20 +164,6 @@ window.TIN_TUC = {
           gio: "Sáng, Nov 28"
         },
 
-        {
-          tieuDe: "Goldman Sachs: Mỹ Latinh tăng trưởng ảm đạm 1,6% năm 2027 — Brazil chững lại còn 0,6%, Argentina bật lại 2,5%, Mexico giữ 2%",
-          baiViet: [
-            "Bảy nền kinh tế lớn nhất Mỹ Latinh sẽ tăng trưởng trung bình chỉ 1,6% trong năm 2027, năm thứ hai liên tiếp ở mức 'đáng thất vọng', theo dự báo mới của Goldman Sachs do ông Alberto Ramos, kinh tế trưởng khu vực Mỹ Latinh của ngân hàng, công bố ngày 26/11. Con số này bằng đúng mức tăng trưởng của năm nay, nhưng cơ cấu bên trong đã thay đổi rõ rệt. Brazil, nền kinh tế lớn nhất khu vực, được dự báo giảm tốc mạnh còn 0,6% trong năm 2027, từ mức 1,6% của năm nay, khi lãi suất cao bóp nghẹt hoạt động kinh tế. Ngược lại, Argentina được kỳ vọng bật lại 2,5% sau một năm 2026 ảm đạm, còn Mexico tăng 2% nhờ liên kết chặt với kinh tế Mỹ và làn sóng đầu tư vào trí tuệ nhân tạo. Peru và Chile được dự báo là hai nền kinh tế tăng nhanh nhất khu vực, khoảng 3% mỗi nước.",
-            "Bức tranh ảm đạm của Brazil được chính số liệu chính thức củng cố. Bộ Tài chính Brazil vừa hạ dự báo tăng trưởng GDP năm 2027 từ 2,3% xuống còn 1,8%, đồng thời nâng dự báo lạm phát từ 3,8% lên 4,5% — vượt xa mục tiêu chính thức 3%. Goldman Sachs còn bi quan hơn, cho rằng lạm phát Brazil sẽ tăng tốc lên 5,1% trong năm tới, trong khi lãi suất chuẩn Selic có thể giữ ở mức 13,75% trong thời gian dài, sau khi ngân hàng trung ương giữ nguyên lãi suất tại cuộc họp tháng này. Lạm phát toàn phần của Brazil đã lên 4,64% trong 12 tháng tới giữa tháng 11, dù chỉ số IPCA-15 giữa tháng chỉ tăng 0,22%, thấp hơn kỳ vọng 0,34% của các nhà kinh tế. Với lãi suất thực cao ngất và niềm tin tài khóa lung lay, các ngân hàng lớn gồm Goldman Sachs, Morgan Stanley, Itaú BBA, UBS và BTG Pactual đều đã giảm tỉ trọng Brazil trong danh mục đầu tư để chuyển sang Mexico.",
-            "Ở chiều ngược lại, Argentina là điểm sáng hiếm hoi của khu vực. Sau khi tăng trưởng 4,5% năm ngoái, kinh tế Argentina được Goldman Sachs dự báo chỉ tăng 0,8% trong năm 2026 rồi bật lại 2,5% vào năm 2027 — năm bầu cử — nhờ chính phủ đã 'dọn dẹp xong nhà cửa về mặt vĩ mô'. Mexico, nền kinh tế lớn thứ hai khu vực, được đánh giá có vị thế tốt hơn hẳn với 'lạm phát thấp hơn, lãi suất thấp hơn và tăng trưởng vững', hưởng lợi trực tiếp từ cơn bùng nổ chi tiêu cho AI của Mỹ. Nhìn chung, dự báo của Goldman Sachs cho thấy Mỹ Latinh đang bước vào một năm 2027 phân hóa sâu: những nước gắn với chuỗi cung ứng Mỹ và đầu tư công nghệ sẽ đi lên, trong khi Brazil — nền kinh tế lớn nhất khu vực — có nguy cơ rơi vào trạng thái gần như đình lạm, với tăng trưởng dưới 1% và lạm phát trên 5%."
-          ],
-          nguon: [
-            { ten: "LatinFinance", link: "https://latinfinance.com/daily-brief/2026/11/26/goldman-sachs-sees-more-lackluster-latam-growth-ahead/" },
-            { ten: "Reuters", link: "https://www.reuters.com/world/americas/brazil-mid-november-inflation-eases-comes-below-expectations-2026-11-26/" },
-            { ten: "Goldman Sachs", link: "https://www.instagram.com/p/Dfu4J__Fd7-/" }
-          ],
-          gio: "Chiều, Nov 27"
-        },
 
 
 
