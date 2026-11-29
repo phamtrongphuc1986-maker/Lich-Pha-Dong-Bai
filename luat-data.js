@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "28/11/2026",
+  capNhat: "29/11/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -926,6 +926,144 @@ window.LUAT_QUOC_TE = {
         { ten: "Gulf News — UAE: Stricter fines, potential jail time for crossing the road from non-designated areas", link: "https://gulfnews.com/living-in-uae/transport/uae-stricter-fines-potential-jail-time-for-crossing-the-road-from-non-designated-areas-1.1730381813582" },
         { ten: "Gulf Driving Prep — UAE Traffic Law 2025: Changes and Court Penalties", link: "https://gulfdrivingprep.com/en/uae/guides/new-traffic-law-2025/" },
         { ten: "Bộ Nội vụ UAE — New Traffic Regulations in the UAE to Take Effect on January 1, 2027", link: "https://moi.gov.ae/en/media-center/news/110926n01" }
+      ]
+    },
+    {
+      id: "sa-ma-tuy-tu-hinh-2025",
+      nuoc: "sa",
+      tieuDe: "Luật ma túy Ả Rập Xê Út: buôn ma túy có thể tử hình, 2025 là năm hành quyết kỷ lục",
+      tomTat: "Ả Rập Xê Út không có bộ luật hình sự thành văn: tội ma túy do thẩm phán quyết định theo quyền tự quyết (ta'zir), và án tử hình có thể áp cho cả buôn bán, tàng trữ, phân phối lẫn sử dụng. Sau 33 tháng tạm dừng, các vụ hành quyết ma túy bùng nổ trở lại: 345 người bị hành quyết năm 2024 và 356 người năm 2025 — kỷ lục mới, khoảng hai phần ba là tội ma túy, phần lớn là người nước ngoài.",
+      ngay: "29/11/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+      muc: [
+        {
+          h: "Không có bộ luật hình sự thành văn: thẩm phán quyết định bằng quyền tự quyết",
+          p: [
+            "Khác với hầu hết các nước, Ả Rập Xê Út không có một bộ luật hình sự thành văn quy định tội danh và khung hình phạt cụ thể cho từng hành vi. Các tội ma túy được xét xử theo nguyên tắc ta'zir — thẩm phán có quyền tự quyết rộng trong việc lựa chọn hình phạt, từ tù giam, phạt roi cho tới tử hình. Theo tổng hợp của Tổ chức Ân xá Quốc tế, án tử hình ở nước này không chỉ áp cho buôn bán ma túy mà còn có thể áp cho tàng trữ, phân phối, thậm chí cả sử dụng.",
+            "Luật chống ma túy chính của nước này là Luật Phòng chống Ma túy và Chất hướng thần (ban hành theo Sắc lệnh Hoàng gia số M/39 năm 2005), nhưng luật này không ấn định ngưỡng khối lượng cụ thể như ở Singapore — không có con số \"cầm bao nhiêu gam thì tử hình\". Mọi thứ phụ thuộc vào đánh giá của thẩm phán đối với từng vụ việc, nên người nước ngoài gần như không thể tự tính trước mức án của mình. Tháng 2/2021, chính quyền công bố dự thảo Bộ luật Hình sự về các hình phạt tự quyết nhằm hệ thống hóa các tội ta'zir, nhưng tới nay dự thảo này vẫn chưa được ban hành thành luật."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Riyadh_Skyline_%28Kingdom_Center%29.jpg/960px-Riyadh_Skyline_%28Kingdom_Center%29.jpg"
+        },
+        {
+          h: "33 tháng tạm dừng rồi bùng nổ: 345 người (2024) lên 356 người (2025)",
+          p: [
+            "Từ tháng 2/2020, Ả Rập Xê Út áp dụng lệnh tạm dừng hành quyết đối với các tội ma túy trong 33 tháng. Lệnh này kết thúc vào tháng 11/2022, và số vụ hành quyết lập tức tăng vọt: năm 2024 có 345 người bị hành quyết — con số cao nhất trong hơn 30 năm; năm 2025 con số này lên tới 356 người, phá kỷ lục vừa lập năm trước. Trong 6 tháng đầu năm 2026, Tổ chức Nhân quyền Ả Rập Xê Út tại châu Âu (ESOHR) đã ghi nhận ít nhất 108 vụ hành quyết.",
+            "Đợt tăng này trái ngược với cam kết công khai của Thái tử Mohammed bin Salman năm 2018 rằng nước này sẽ giảm mạnh án tử hình. Năm 2020 — năm lệnh tạm dừng có hiệu lực — chỉ có 27 người bị hành quyết. Chính quyền Riyadh biện minh rằng buôn lậu ma túy tương đương \"một cuộc tấn công bạo lực vào xã hội\", và khẳng định án tử chỉ áp dụng \"trong những trường hợp cực kỳ hạn chế, với các tội nghiêm trọng nhất\"."
+          ]
+        },
+        {
+          h: "Hai phần ba án tử là ma túy: captagon, cần sa — và người nước ngoài chiếm đa số",
+          p: [
+            "Theo số liệu của tổ chức Reprieve (Anh), khoảng hai phần ba số vụ hành quyết năm 2025 liên quan tới ma túy — chủ yếu là amphetamine (đặc biệt là captagon, loại ma túy tổng hợp buôn lậu nhiều từ Syria) và cần sa (hashish). Tính tới ngày 09/10/2025, trong 292 người đã bị hành quyết trong năm, có 195 người vì tội ma túy, trong đó 151 người là công dân nước ngoài — gồm người Somalia (38), Ethiopia (30), Pakistan (23), Ai Cập (16) và Afghanistan (12).",
+            "Các tổ chức nhân quyền cho rằng phần lớn người bị hành quyết là những kẻ vận chuyển cấp thấp — \"mắt xích yếu nhất trong đường dây buôn ma túy\" — thường không có luật sư, không có phiên dịch và không được xét xử công bằng, trong khi các ông trùm đứng sau ít khi bị bắt. Năm 2025 cũng là năm đầu tiên kể từ 2021 nước này hành quyết trở lại người phạm tội khi còn là trẻ vị thành niên, bất chấp cam kết trước đó."
+          ]
+        },
+        {
+          h: "Người Việt sang Ả Rập Xê Út làm việc cần nhớ gì?",
+          p: [
+            "Thứ nhất, ở Ả Rập Xê Út không có \"ngưỡng an toàn\": không có mức gam cụ thể để phân biệt tàng trữ để dùng với buôn bán, và án tử có thể áp cho cả hành vi sử dụng — nên tuyệt đối không nhận \"mang hộ\" vali, gói hàng, bưu kiện qua cửa khẩu để lấy tiền công, dù người nhờ là người quen. Thứ hai, captagon và cần sa là hai loại ma túy bị truy quét mạnh nhất; chỉ cần dính líu tới đường dây vận chuyển là có thể đối mặt án tử, kể cả khi chỉ là người mang hàng thuê. Thứ ba, người lao động nước ngoài khi bị bắt thường gặp bất lợi lớn về ngôn ngữ và luật sư — hãy liên hệ ngay Đại sứ quán Việt Nam tại Riyadh khi gặp rắc rối pháp lý, và ghi nhớ: ở nước này, một vụ ma túy nhỏ cũng có thể kết thúc bằng án tử hình."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Amnesty International — NGOs condemn escalating use of the death penalty in Saudi Arabia (10/10/2025)", link: "https://www.amnesty.org/ar/wp-content/uploads/2025/10/MDE2303822025ENGLISH.pdf" },
+        { ten: "Human Rights Watch — Joint NGO Statement: Saudi Arabia Must Halt All Executions (11/11/2025)", link: "https://www.hrw.org/news/2025/11/11/joint-ngo-statement-saudi-arabia-must-halt-all-executions-and-uphold-commitments-on" },
+        { ten: "Prothom Alo — Death penalty in Saudi Arabia: What does the law say, and what happens in court? (26/10/2026)", link: "https://en.prothomalo.com/amp/story/bangladesh/blnsdk71oj" }
+      ]
+    },
+    {
+      id: "qa-luat-ma-tuy-1987",
+      nuoc: "qa",
+      tieuDe: "Luật ma túy Qatar: dùng ma túy 6 tháng–3 năm tù, buôn bán tái phạm có thể tử hình",
+      tomTat: "Luật số 9/1987 của Qatar quy định: dùng ma túy hoặc tàng trữ để dùng bị 6 tháng–3 năm tù và phạt 10.000–20.000 riyal; buôn bán bị 10–20 năm tù; tái phạm buôn bán có thể bị tử hình hoặc chung thân. Người nghiện được điều trị thay tù, người tự nguyện xin điều trị thì không bị truy tố; người nước ngoài sau khi chấp hành án có thể bị trục xuất và chỉ được quay lại khi có quyết định của Bộ trưởng Nội vụ.",
+      ngay: "29/11/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Doha_Skyline_10.jpg/960px-Doha_Skyline_10.jpg",
+      muc: [
+        {
+          h: "Luật số 9/1987: khung pháp lý chính về ma túy ở Qatar",
+          p: [
+            "Ma túy ở Qatar được điều chỉnh bởi Luật số 9 năm 1987 về Kiểm soát và Quản lý Ma túy và các Chất hướng thần nguy hiểm — đạo luật quy định mọi tội danh liên quan tới ma túy, từ sử dụng, tàng trữ tới buôn bán và trồng cây chứa chất ma túy. Luật này đã được sửa đổi bởi Luật số 16/2023, và Phụ lục số 2 kèm theo luật vừa được cập nhật bằng Quyết định Bộ trưởng số 8/2026. Toàn văn luật được công bố trên cổng pháp lý Al Meezan của Bộ Tư pháp Qatar.",
+            "Qatar áp dụng chính sách \"không khoan nhượng\" tuyệt đối với ma túy: mọi hình thức cần sa — kể cả cần sa y tế, CBD hay sản phẩm chứa THC — đều bị cấm, không có bất kỳ ngoại lệ nào. Ngay cả kết quả xét nghiệm ma túy dương tính (dù đã dùng từ trước khi nhập cảnh) cũng có thể trở thành căn cứ truy tố."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Doha_Skyline_01.jpg/960px-Doha_Skyline_01.jpg"
+        },
+        {
+          h: "Dùng ma túy hoặc tàng trữ để dùng: 6 tháng–3 năm tù, phạt 10.000–20.000 riyal",
+          p: [
+            "Theo Điều 37 Luật số 9/1987, người sử dụng ma túy, hoặc nhập khẩu, tàng trữ, mua, nhận, vận chuyển, sản xuất hay trồng cây chứa chất ma túy để dùng cho bản thân, sẽ bị phạt tù từ 6 tháng đến 3 năm và phạt tiền từ 10.000 đến 20.000 riyal Qatar (QAR). Mức này áp dụng như nhau dù vụ việc bắt đầu từ kết quả xét nghiệm dương tính hay từ một lượng nhỏ ma túy bị thu giữ — pháp luật Qatar không quy định tội riêng cho người dùng lần đầu.",
+            "Điều 37 cũng mở một lối thoát nhân đạo: nếu chứng minh được người phạm tội đã nghiện, tòa án có thể ra lệnh đưa đi điều trị tại cơ sở cai nghiện thay cho hình phạt tù, thời gian điều trị từ 3 tháng đến 1 năm. Còn theo Điều 38, người nghiện tự nguyện đến xin điều trị sẽ không bị khởi tố hình sự — họ được theo dõi tối đa 2 tuần, và nếu xác nhận nghiện thì được điều trị theo quy trình của điều luật này."
+          ]
+        },
+        {
+          h: "Buôn bán: 10–20 năm; tái phạm có thể tử hình hoặc chung thân",
+          p: [
+            "Khung hình phạt tăng vọt khi hành vi mang tính thương mại. Theo Điều 34, người nhập khẩu hoặc xuất khẩu ma túy nhằm buôn bán, sản xuất hoặc trồng cây chứa chất ma túy để buôn bán sẽ bị phạt tù từ 10 đến 20 năm và phạt tiền từ 100.000 đến 300.000 riyal. Theo Điều 35, hành vi tàng trữ để bán, giao, vận chuyển hoặc cung cấp ma túy để lấy tiền bị phạt tù từ 7 đến 15 năm và phạt tiền từ 100.000 đến 200.000 riyal.",
+            "Nặng nhất là trường hợp tái phạm buôn bán: theo Điều 34, người đã từng bị kết án buôn bán mà phạm tội buôn bán lần nữa có thể bị tuyên án tử hình hoặc tù chung thân, kèm phạt tiền từ 300.000 đến 500.000 riyal. Qatar chưa áp dụng án tử cho các vụ ma túy trong những năm gần đây, nhưng quy định này vẫn là luật đang có hiệu lực — và Qatar đã từ chối các khuyến nghị của Liên Hợp Quốc về việc bãi bỏ án tử hình."
+          ]
+        },
+        {
+          h: "Người nước ngoài: trục xuất sau khi chấp hành án, muốn quay lại phải có quyết định của Bộ trưởng",
+          p: [
+            "Với lao động nước ngoài — trong đó có hàng chục nghìn người Việt đang làm việc tại Qatar — hậu quả sau bản án còn nặng hơn bản án: theo Điều 77 Bộ luật Hình sự số 11/2004, tòa án có thể ra lệnh trục xuất người nước ngoài bị kết án tù sau khi họ chấp hành xong hình phạt. Khi đã bị trục xuất theo bản án của tòa, người đó chỉ được quay lại Qatar khi có quyết định của Bộ trưởng Nội vụ (Điều 26 Luật số 21/2015) — việc quay lại không tự động xảy ra sau một thời gian.",
+            "Ranh giới giữa \"dùng\" và \"buôn\" là điểm quyết định trong hầu hết các vụ án: số lượng lớn, bao bì chia nhỏ, dụng cụ phân phối, tiền mặt liên quan hay tin nhắn mua bán đều có thể khiến vụ việc bị nâng từ tội sử dụng lên tội buôn bán — và mức án nhảy từ tối đa 3 năm lên tối thiểu 10 năm. Vì vậy, người Việt ở Qatar cần tuyệt đối tránh xa mọi chất cấm, kể cả thuốc lá điện tử chứa THC hay thực phẩm chức năng có CBD mang từ nước ngoài vào."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Luật sư Fatima Thani Al-Maadeed — Drug Use Penalty in Qatar (đối chiếu Al Meezan ngày 27/11/2026)", link: "https://lawyerinqatar.com/en/blog/drug-use-penalty-in-qatar/" },
+        { ten: "Texas A&M University at Qatar — Drug and Alcohol Abuse Prevention Program (cập nhật 10/2026)", link: "https://orec.tamu.edu/wp-content/uploads/DAAPP-Students-Qatar.pdf" },
+        { ten: "The Cannigma — Is Weed Legal in Qatar? Cannabis Laws and Penalties 2026", link: "https://cannigma.com/regulation/cannabis-laws-in-qatar/" }
+      ]
+    },
+    {
+      id: "cz-can-sa-hop-phap-2026",
+      nuoc: "cz",
+      tieuDe: "Séc hợp pháp hóa cần sa cá nhân từ 1/1/2026: được trồng 3 cây, mang 25g — nhưng vẫn cấm bán",
+      tomTat: "Từ ngày 01/01/2026, Luật số 270/2025 của Séc cho phép người từ 21 tuổi trở lên trồng tối đa 3 cây cần sa để dùng cá nhân, tàng trữ tới 100g ở nhà và mang tối đa 25g ngoài đường. Vượt giới hạn thì bị phạt hành chính (tối đa 50.000 koruna) hoặc truy cứu hình sự; bán cần sa giải trí vẫn là tội hình sự và Séc chưa có cửa hàng bán lẻ hợp pháp nào.",
+      ngay: "29/11/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Prague_07-2016_View_from_Old_Town_Hall_Tower_img3.jpg/960px-Prague_07-2016_View_from_Old_Town_Hall_Tower_img3.jpg",
+      muc: [
+        {
+          h: "Luật số 270/2025: từ phi hình sự hóa sang hợp pháp hóa cá nhân",
+          p: [
+            "Ngày 01/01/2026, Séc bước sang một giai đoạn mới trong chính sách cần sa: Luật số 270/2025 (sửa đổi Bộ luật Hình sự và các luật liên quan) chính thức có hiệu lực, chuyển từ mô hình \"phi hình sự hóa\" sang hợp pháp hóa việc trồng và tàng trữ cần sa để dùng cá nhân đối với người từ 21 tuổi trở lên. Séc trở thành một trong số ít quốc gia châu Âu — cùng Đức, Malta và Luxembourg — cho phép người trưởng thành tự trồng và sở hữu cần sa.",
+            "Trước đó, từ ngày 01/01/2010, Séc đã phi hình sự hóa việc tàng trữ dưới 15g cần sa: hành vi này chỉ bị xử phạt hành chính chứ không phải tội hình sự. Luật mới đi xa hơn một bước: trong giới hạn quy định, việc trồng và tàng trữ nay là hợp pháp hoàn toàn, không còn là \"vi phạm hành chính được bỏ qua\". Đề xuất ban đầu về cửa hàng bán lẻ được cấp phép và câu lạc bộ cần sa đã không được thông qua — cải cách cuối cùng chỉ giữ lại phần trồng và tàng trữ cá nhân, phần mà Quốc hội đạt được đồng thuận cao nhất."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Prague_Old_Town_Square%2C_Czech_Republic_-_Oct_2010.jpg/960px-Prague_Old_Town_Square%2C_Czech_Republic_-_Oct_2010.jpg"
+        },
+        {
+          h: "Giới hạn cụ thể: 3 cây, 100g ở nhà, 25g ngoài đường",
+          p: [
+            "Luật mới áp dụng cho cần sa có hàm lượng THC trên 1%, với ba giới hạn rõ ràng cho người từ 21 tuổi trở lên: được trồng tối đa 3 cây cần sa tại nơi mình cư trú hợp pháp để dùng cá nhân; được tàng trữ tối đa 100g cần sa khô trong nhà; và được mang tối đa 25g cần sa khô khi ra ngoài. Các giới hạn này áp dụng cho mọi người trưởng thành từ 21 tuổi, không phân biệt quốc tịch — nhưng vì không có thị trường bán lẻ hợp pháp nên du khách thực tế rất khó tiếp cận cần sa một cách hợp pháp.",
+            "Vượt giới hạn sẽ rơi vào hai bậc xử lý: trồng 4–5 cây, tàng trữ trên 100g nhưng không quá 200g ở nhà, hoặc mang trên 25g nhưng không quá 50g ngoài đường là vi phạm hành chính, với mức phạt hành chính tối đa lên tới 50.000 koruna Séc (CZK). Nặng hơn — trồng trên 5 cây, tàng trữ trên 200g ở nhà hoặc mang trên 50g ngoài đường — sẽ bị truy cứu trách nhiệm hình sự. Lưu ý một điểm bất cập mà chính Điều phối viên Chính sách Ma túy Quốc gia Pavel Bém đã chỉ ra tháng 1/2026: 3 cây trưởng thành có thể cho thu hoạch vượt xa 100g, nên dù trồng đúng 3 cây hợp pháp, lượng cần sa thu được vẫn có thể vượt giới hạn tàng trữ."
+          ]
+        },
+        {
+          h: "Vẫn cấm bán: không có cửa hàng, không có câu lạc bộ cần sa",
+          p: [
+            "Điểm người Việt hay hiểu lầm nhất: hợp pháp hóa cá nhân không đồng nghĩa với được mua bán. Sản xuất hoặc bán cần sa có THC trên 1% vẫn là tội hình sự ở Séc; nước này không có cửa hàng bán lẻ, quán cà phê cần sa hay câu lạc bộ cần sa được cấp phép nào, và việc tặng cần sa cho người khác cũng vẫn bị cấm. Ai tới Praha với ý định \"mua cần sa hợp pháp như ở Hà Lan\" sẽ thất vọng — ở Séc, cách hợp pháp duy nhất để có cần sa là tự trồng.",
+            "Chính phủ mới của Thủ tướng Andrej Babiš (lên nắm quyền năm 2026) đã tuyên bố rõ: \"Chúng tôi không phải và sẽ không là chính phủ hợp pháp hóa ma túy\" — nhưng chính phủ cũng không đề xuất bãi bỏ luật 2026, nên các giới hạn trồng và tàng trữ cá nhân vẫn đang có hiệu lực."
+          ]
+        },
+        {
+          h: "Cần sa y tế và các chất khác: HHC, kratom",
+          p: [
+            "Song song với cần sa giải trí, Séc đã hợp pháp hóa cần sa y tế từ năm 2013: bệnh nhân có đơn thuốc của bác sĩ được mua cần sa y tế theo hệ thống quản lý nhà nước, và Séc hiện là một trong những nước xuất khẩu cần sa y tế lớn ở châu Âu. Các sản phẩm cần sa có THC dưới 1% được bán tự do cho người từ 18 tuổi trở lên mà không cần đơn thuốc.",
+            "Các chất gây tác động tâm thần mới được quản lý riêng theo Luật về Chất điều biến tâm thần số 85/2024 (có hiệu lực từ 2024), bao trùm HHC, kratom và nhiều cannabinoid khác. Tháng 4/2026, Quy định số 50/2026 đã chuyển HHC từ danh sách chất tác động tâm thần sang danh sách chất hướng thần bị kiểm soát chặt hơn. Tháng 8/2026, sau đợt kiểm tra KORUND đối với các sản phẩm cần sa và kratom, chính phủ đã công bố các biện pháp siết chặt thực thi và trình dự luật mới lên Hạ viện (dự luật số 321, vẫn đang chờ xử lý)."
+          ]
+        },
+        {
+          h: "Người Việt du lịch hoặc làm việc ở Séc cần nhớ gì?",
+          p: [
+            "Thứ nhất, chỉ người từ 21 tuổi trở lên mới được hưởng các giới hạn mới — người dưới 21 tuổi tàng trữ cần sa vẫn bị xử lý như trước. Thứ hai, tuyệt đối không mua bán hay tặng cần sa cho người khác, dù chỉ một lượng nhỏ: đó vẫn là tội hình sự. Thứ ba, đừng mang cần sa từ Séc sang nước khác: nhiều nước láng giềng như Ba Lan, Áo hay Slovakia vẫn cấm hoàn toàn, và việc mang cần sa qua biên giới có thể bị truy tố tội buôn lậu. Cuối cùng, cần sa không phải là \"được tự do hoàn toàn\" ở Séc — vượt 25g ngoài đường là đã có thể bị phạt hành chính, và vượt 50g là thành án hình sự."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Wikipedia — Legality of cannabis (bảng các nước, cập nhật 2026)", link: "https://en.wikipedia.org/wiki/Legality_of_cannabis" },
+        { ten: "Business of Cannabis — Czech Republic to decriminalise cannabis from 2026", link: "https://businessofcannabis.com/czech-republic-to-decriminalise-cannabis-from-2026-but-medical-exports-already-booming/" },
+        { ten: "MyCannabis.com — Is Weed Legal in Czechia? Understanding Czechia Cannabis and Marijuana Laws (2026)", link: "https://www.mycannabis.com/is-weed-legal-in-czechia/" },
+        { ten: "Herb — Is Weed Legal in Czech Republic? Home Grow Laws & What Visitors Should Know", link: "https://herb.co/city-guides/is-weed-legal-czech-republic" }
       ]
     }
   ]
