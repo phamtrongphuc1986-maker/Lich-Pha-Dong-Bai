@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Chủ Nhật 29/11/2026 — bản tin chiều",
+  capNhat: "Thứ Hai 30/11/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Tây Ban Nha: PP thắng bầu cử sớm với 134 ghế, Vox tăng vọt lên 53 ghế — Sánchez nhận thua, cánh hữu đủ đa số tuyệt đối",
+          baiViet: [
+            "Đảng Nhân dân (PP) bảo thủ của ông Alberto Núñez Feijóo đã giành chiến thắng trong cuộc tổng tuyển cử sớm của Tây Ban Nha hôm Chủ nhật 29/11, và Thủ tướng Pedro Sánchez đã thừa nhận thất bại sau khi kết quả kiểm phiếu cho thấy phe cánh hữu đủ ghế để lập chính phủ. Với khoảng 92% số phiếu đã kiểm, PP giành 134 ghế trong Hạ viện 350 ghế, Đảng Xã hội (PSOE) của ông Sánchez đứng thứ hai với 115 ghế, còn đảng cực hữu Vox của ông Santiago Abascal về thứ ba với 53 ghế — tăng 20 ghế so với 33 ghế năm 2023. Cộng thêm 2 ghế của đồng minh UPN ở Navarre, khối cánh hữu đạt 187 ghế, vượt xa ngưỡng 176 ghế cần cho đa số tuyệt đối.",
+            "Kết quả này đảo ngược cục diện chính trị Tây Ban Nha sau 8 năm ông Sánchez cầm quyền và mở đường cho ông Feijóo trở thành thủ tướng — đồng thời đưa Vox tới ngưỡng cửa chính phủ quốc gia lần đầu tiên kể từ khi chế độ độc tài Francisco Franco kết thúc năm 1975. Ông Feijóo đã tuyên bố chiến thắng ngay trong đêm bầu cử, trong khi ông Sánchez thừa nhận kết quả qua hãng thông tấn nhà nước EFE. Đáng chú ý, con số thực tế thấp hơn đôi chút so với các thăm dò trước bầu cử — vốn dự báo PP khoảng 130 ghế và Vox 62–68 ghế — nhưng vẫn đủ để khối hữu nắm đa số. Số ghế vẫn có thể xê dịch nhẹ khi kiểm nốt số phiếu còn lại, và phiếu của cử tri ở nước ngoài sẽ được kiểm tra xác minh từ ngày 4 đến 7/12.",
+            "Ông Sánchez triệu tập cuộc bầu cử sớm hồi tháng 10, sau khi quốc hội bác hai sắc lệnh khẩn cấp về nhà ở của ông — vấn đề nóng nhất của chiến dịch, cùng với nhập cư, trong bối cảnh giá thuê tăng cao. Vox vận động với khẩu hiệu ưu tiên người Tây Ban Nha trong tiếp cận phúc lợi xã hội và phản đối hợp thức hóa nhập cư hàng loạt, thu hút mạnh cử tri trẻ và nam giới; tỉ lệ phiếu của đảng này tăng từ 12,4% năm 2023 lên 16%. Ông Feijóo từng nói ông muốn PP cầm quyền một mình với sự ủng hộ của Vox tại quốc hội hơn là lập liên minh chính thức, nhưng dù theo hình thức nào, Vox cũng sẽ lần đầu tiên có vai trò trong chính phủ trung ương. Hạ viện mới sẽ họp phiên đầu tiên vào ngày 23/12 để bầu chủ tịch, và ông Sánchez vẫn giữ vai trò thủ tướng lâm thời cho tới khi quốc hội xác nhận người kế nhiệm."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/" },
+            { ten: "The Times of Israel", link: "https://www.timesofisrael.com/liveblog_entry/spanish-pm-sanchez-harsh-critic-of-israel-concedes-election-defeat-state-news-agency-reports/" },
+            { ten: "3News", link: "https://3news.com/news/world/spain-election-results" }
+          ],
+          gio: "Sáng, Nov 30"
+        },
         {
           tieuDe: "Tây Ban Nha bầu cử sớm hôm nay: PP dẫn đầu, cánh hữu có thể đưa Vox vào chính phủ lần đầu kể từ thời Franco",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Nov 29"
         },
-        {
-          tieuDe: "Đài Loan bầu cử địa phương: đang kiểm phiếu, KMT dẫn trước ở Đài Bắc — cử tri đồng thời bỏ phiếu về điện hạt nhân",
-          baiViet: [
-            "Hơn 19,5 triệu cử tri Đài Loan ngày 28/11 đã đi bỏ phiếu bầu hơn 11.000 chức danh chính quyền địa phương, trong cuộc bầu cử được coi là phép thử lớn nhất cho chính quyền của Tổng thống Lai Thanh Đức kể từ khi ông nhậm chức. Các điểm bỏ phiếu mở cửa từ 8 giờ sáng và đóng cửa lúc 16 giờ; việc kiểm phiếu diễn ra ngay tại từng điểm và kết quả đầy đủ dự kiến có trước nửa đêm. Tâm điểm là hai cuộc đua thị trưởng ở khu vực thủ đô: tại Đài Bắc, Thị trưởng đương nhiệm Tưởng Vạn An của Quốc Dân Đảng (KMT) đang dẫn trước ứng viên Dân Tiến Đảng (DPP) Thẩm Bá Dương khoảng 36.000–44.000 phiếu theo số liệu kiểm phiếu sơ bộ của các đài truyền hình; tại Tân Bắc — thành phố đông dân nhất đảo — số liệu của hai đài lớn thậm chí trái ngược nhau, một bên cho ứng viên KMT Lý Tứ Xuyên dẫn trước, bên kia cho ứng viên DPP Tô Xảo Tuệ nhỉnh hơn. Ở Đài Trung, ứng viên DPP Hà Hân Thuần đang dẫn trước ứng viên KMT Giang Khải Thần. Hai ứng viên KMT ở các huyện đảo xa đã tuyên bố chiến thắng: Trần Ngọc Trân ở Kim Môn — có thể trở thành nữ huyện trưởng đầu tiên của huyện này — và Vương Trung Minh tái đắc cử ở Liên Giang.",
-            "Cuộc bầu cử diễn ra trong bối cảnh Bắc Kinh gia tăng sức ép quân sự và chính trị. Truyền thông nhà nước Trung Quốc liên tục công kích Thẩm Bá Dương — một nghị sĩ chuyển sang làm học giả, chuyên gia về chiến tranh thông tin của Trung Quốc — trong khi máy bay quân sự Trung Quốc bay quanh đảo ngay trong ngày bầu cử. Dù kết quả địa phương không trực tiếp quyết định chính sách với Bắc Kinh, giới phân tích cho rằng nó sẽ ảnh hưởng tới việc triển khai các sáng kiến quốc phòng của Tổng thống Lai, vốn cần sự phối hợp của chính quyền địa phương. Lần bầu cử địa phương trước, năm 2022, KMT thắng 14 trên 22 cuộc đua thị trưởng và huyện trưởng, DPP thắng 5, Đảng Dân chúng Đài Loan thắng 1, còn lại thuộc về ứng viên độc lập. Phe đối lập đang kiểm soát cơ quan lập pháp thông qua liên minh, và hai bên đã nhiều lần xung đột về ngân sách quốc phòng cũng như cách ứng phó với sức ép từ Trung Quốc.",
-            "Cùng ngày, cử tri Đài Loan còn bỏ phiếu trong cuộc trưng cầu dân ý toàn đảo về việc bãi bỏ chính sách 'quê hương không hạt nhân' — cuộc trưng cầu dân ý thứ tư về điện hạt nhân kể từ năm 2018, diễn ra sau khi Đài Loan hoàn tất lộ trình loại bỏ điện hạt nhân vào tháng 5/2025. Đề xuất chỉ được thông qua khi số phiếu ủng hộ không chỉ vượt số phiếu chống mà còn đạt ít nhất một phần tư tổng số cử tri đủ điều kiện — tức khoảng 5 triệu phiếu trên tổng số khoảng 20 triệu người được bỏ phiếu trưng cầu dân ý, độ tuổi từ 18 trở lên. Dù kết quả địa phương thường không dự báo chính xác kết quả bầu cử tổng thống, giới quan sát đều coi cuộc bỏ phiếu hôm nay là màn khởi động cho cuộc đua tổng thống và quốc hội đầu năm 2028: Tổng thống Lai gần như chắc chắn sẽ tái tranh cử, trong khi KMT vẫn chưa xác nhận ứng viên, với Thị trưởng Đài Trung Lư Tú Yến được nhắc tới như một ứng viên tiềm năng hàng đầu."
-          ],
-          nguon: [
-            { ten: "Focus Taiwan (CNA)", link: "https://focustaiwan.tw/politics/202611285002" },
-            { ten: "Nikkei Asia", link: "https://asia.nikkei.com/politics/taiwan-counts-votes-with-all-eyes-on-taipei-mayor-races" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss" }
-          ],
-          gio: "Chiều, Nov 28"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Anh: Bộ Lao động xác nhận bị tấn công mạng, cổng phúc lợi và lương hưu tê liệt hơn 48 giờ — tiền trợ cấp vẫn chi trả bình thường",
+          baiViet: [
+            "Bộ Lao động và Hưu trí Anh (DWP) đã xác nhận hôm thứ Bảy 28/11 rằng sự cố khiến gần như toàn bộ dịch vụ trực tuyến của bộ phải ngừng hoạt động là một vụ tấn công mạng có chủ đích — một nỗ lực truy cập trái phép vào hệ thống của bộ. Hoạt động đáng ngờ được phát hiện vào tối thứ Năm 26/11, và bộ đã chủ động ngắt các cổng trực tuyến từ sáng thứ Sáu 27/11 để phòng ngừa. Hơn 48 giờ sau, nhiều cổng vẫn chưa hoạt động trở lại, trong đó có đăng nhập và nộp hồ sơ Universal Credit, đơn xin lương hưu nhà nước, trợ cấp khuyết tật PIP, công cụ kiểm tra Pension Credit và dịch vụ Tell Us Once dùng để báo tử.",
+            "Quy mô ảnh hưởng rất lớn: khoảng 24,3 triệu người ở Anh đang nhận ít nhất một trong 16 loại trợ cấp do DWP chi trả, trong đó 13,2 triệu người nhận lương hưu nhà nước. Bộ khẳng định các khoản trợ cấp và lương hưu định kỳ vẫn được chi trả bình thường, và tới nay chưa có bằng chứng dữ liệu cá nhân bị rò rỉ. Bộ trưởng Lao động Pat McFadden gọi đây là một sự cố mạng nghiêm trọng và cho biết các dịch vụ sẽ chỉ mở lại khi chắc chắn an toàn, song không đưa ra thời hạn cụ thể. Một số người nhận Universal Credit nói với BBC rằng khoản tiền họ chờ đợi hôm thứ Sáu đã không đến đúng hạn, nhưng DWP cho rằng những chậm trễ đó không liên quan tới vụ tấn công; người tự kinh doanh cũng không thể nộp số liệu thu nhập hằng tháng trực tuyến — dữ liệu quyết định mức trợ cấp của họ.",
+            "DWP đang phối hợp với Trung tâm An ninh mạng Quốc gia (NCSC) thuộc cơ quan tình báo GCHQ và Trung tâm Điều phối An ninh mạng của Chính phủ để điều tra nguyên nhân, trong khi Văn phòng Ủy viên Thông tin cũng đã liên hệ với bộ. Người dân được dặn gọi đường dây nóng quen thuộc khi cần hỗ trợ, và những ai không thể cập nhật hoàn cảnh đúng hạn sẽ không bị cắt trợ cấp. Đây là vụ tấn công mới nhất trong chuỗi sự cố an ninh mạng nhằm vào các cơ quan và doanh nghiệp Anh thời gian gần đây, và nó đặt ra câu hỏi về khả năng chống chịu của các hệ thống công phục vụ hàng chục triệu người."
+          ],
+          nguon: [
+            { ten: "Glasgow Times", link: "https://www.glasgowtimes.co.uk/news/national/26772090.dwp-services-remain-offline-cyber-attack/" },
+            { ten: "Geo TV", link: "https://www.geo.tv/latest/692897-dwp-universal-credit-cyber-attack-everything-we-know-about-benefits-outage" },
+            { ten: "The Tech Bag", link: "https://www.thetechbag.com/blog/dwp-cyber-attack-online-services-down-payments-continue" }
+          ],
+          gio: "Sáng, Nov 30"
+        },
         {
           tieuDe: "Pháp chính thức rơi vào suy thoái kỹ thuật: GDP giảm 3 quý liên tiếp, thâm hụt lên 5,6% — Bộ trưởng Tài chính cảnh báo nền kinh tế 'đang lao vào tường'",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Nov 29"
         },
-        {
-          tieuDe: "Black Friday Mỹ: mua sắm online tăng 12,8% lên 9,7 tỉ USD, nhưng người dân chê giảm giá chưa đủ sâu trước lạm phát 3,8%",
-          baiViet: [
-            "Người tiêu dùng Mỹ đã đổ ra các trung tâm thương mại và lên mạng trong ngày Black Friday 27/11 — ngày mở màn truyền thống của mùa mua sắm lễ cuối năm — nhưng nhiều người cho biết họ khó tìm được mức giảm giá đủ mạnh để bù lại giá xăng và thực phẩm đang cao. Theo số liệu sơ bộ của Adobe Analytics tính đến 18 giờ 30 phút miền Đông, chi tiêu online trong chính ngày Black Friday đạt 9,7 tỉ USD, tăng 12,8% so với cùng kỳ năm ngoái, đưa ngày này đi đúng hướng vượt dự báo 12,9 tỉ USD cả ngày của Adobe, tương ứng mức tăng 9,2%. Riêng nửa đầu ngày đã ghi 5,9 tỉ USD theo dữ liệu của Salesforce. Một ngày trước đó, Lễ Tạ ơn cũng ghi nhận 7,1 tỉ USD chi tiêu online, tăng 10,4%, nhờ các đợt giảm giá mạnh cho đồ điện tử, đồ chơi và quần áo. Liên đoàn Bán lẻ Quốc gia Mỹ (NRF) dự báo doanh số bán lẻ tháng 11–12 sẽ tăng 4,2% so với cùng kỳ, lần đầu tiên vượt mốc 1.000 tỉ USD.",
-            "Bức tranh tại các cửa hàng vật lý thì trái chiều hơn. Lượng khách đến cửa hàng trên toàn nước Mỹ tính đến tối thứ Sáu thấp hơn 2,4% so với năm ngoái, với khoảng 760 triệu lượt ghé thăm được ghi nhận, theo công ty phân tích lưu lượng Passby. Một số chuỗi vẫn đông khách — lượng khách tới Best Buy tăng 3,2% và tới các cửa hàng Lego tăng hơn 5% so với Black Friday năm ngoái — trong khi nhiều người mua sắm cho biết các đợt giảm giá trong cửa hàng không sâu hơn trên mạng như họ kỳ vọng. Khảo sát tháng 11 của NRF cho thấy 82% người tiêu dùng đang tìm cách kiểm soát chi phí dịp lễ, chẳng hạn mua quà rẻ hơn. Phần lớn mức tăng chi tiêu năm nay đến từ lạm phát: chỉ số giá tiêu dùng Mỹ đang ở mức 3,8%, cao hơn khoảng một điểm phần trăm so với hai năm trước, và tâm lý người tiêu dùng vẫn mong manh. Giá đồ chơi — mặt hàng chịu nhiều chi phí đầu vào từ dầu mỏ như nhựa — đã tăng 13,2% từ đầu năm, khiến hãng Mattel phải hạ dự báo cả năm trong tháng này.",
-            "Giới bán lẻ cũng đang phải thích ứng với một yếu tố mới: trí tuệ nhân tạo. Người tiêu dùng ngày càng dùng AI để săn giá rẻ, thậm chí để AI mua hộ, trong khi các nhà bán lẻ cũng dùng công nghệ này để điều chỉnh giá linh hoạt — điều đó có thể khiến những đợt giảm giá sâu nhất năm nay rơi vào gần Giáng sinh hơn là Black Friday. Adobe dự báo Cyber Monday ngày 30/11 sẽ đạt 15,1 tỉ USD, và toàn bộ mùa lễ từ 1/11 đến 31/12 đạt 275,1 tỉ USD, tăng 6,7%. Trong khi đó, chi phí sinh hoạt đã trở thành vấn đề chính trị lớn tại Mỹ sau cuộc bầu cử giữa kỳ đầu tháng, và các dự báo chi tiêu hiện tại phần lớn được đưa ra trước đợt điều chỉnh gần đây của thị trường chứng khoán — yếu tố có thể làm giảm hiệu ứng tài sản từng thúc đẩy nhóm khách hàng thu nhập cao chi tiêu mạnh. Với người mua sắm, câu hỏi lúc này không còn là có mua hay không, mà là chờ đến khi nào giá mới thực sự rẻ."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.telegraphindia.com/amp/world/us-shoppers-face-steep-prices-fewer-bargains-in-black-friday-sales/cid/2191732" },
-            { ten: "Admiral Markets (số liệu Adobe Analytics)", link: "https://admiralmarkets.com/analytics/traders-blog/black-friday-2026-sales-cyber-monday-retail-stocks" },
-            { ten: "TBS News (Reuters)", link: "https://www.tbsnews.net/worldbiz/usa/us-shoppers-confront-uphill-battle-black-friday-discount-quest-1616146" }
-          ],
-          gio: "Chiều, Nov 28"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Brazil: Lula chọn chủ tịch ngân hàng Bradesco làm bộ trưởng tài chính — đồng real tăng 4%, thị trường thở phào sau cú sốc bầu cử",
+          baiViet: [
+            "Tổng thống Brazil Luiz Inácio Lula da Silva đã chọn ông Luiz Carlos Trabuco, chủ tịch hội đồng quản trị ngân hàng tư nhân lớn Bradesco, làm bộ trưởng tài chính từ năm 2027 — một quyết định được thị trường đón nhận như tín hiệu cam kết kỷ luật tài khóa của chính phủ nhiệm kỳ mới. Thông báo được đưa ra tối thứ Năm 26/11, sau giờ đóng cửa thị trường. Ngay hôm sau, đồng real tăng khoảng 4% so với đô la Mỹ, từ 5,88 xuống còn khoảng 5,51–5,54 real đổi một đô la, còn chỉ số chứng khoán Ibovespa tăng 6,07% trong phiên thứ Năm lên 176.800 điểm.",
+            "Ông Trabuco, 75 tuổi, gắn bó với Bradesco từ năm 1969, từng làm tổng giám đốc ngân hàng giai đoạn 2009–2018 và hiện là chủ tịch hội đồng quản trị. Ông sẽ tiếp quản bộ tài chính khi nhiệm kỳ thứ tư của ông Lula bắt đầu từ ngày 5/1/2027. Thị trường Brazil đã lao dốc mạnh sau chiến thắng bất ngờ của ông Lula trước ông Flávio Bolsonaro trong vòng hai cuộc bầu cử tổng thống ngày 25/10, khi nhà đầu tư lo ngại chính phủ mới sẽ nới lỏng chi tiêu. Đồng real đã bắt đầu hồi phục từ đầu tuần, sau khi Hạ viện thông qua gói biện pháp kiểm soát chi tiêu và tăng thu của chính phủ.",
+            "Gói tài khóa này siết trần tăng trưởng chi tiêu thực tế xuống 2% mỗi năm từ 2027, thay vì 2,5% như trước, và đặt mục tiêu thặng dư ngân sách cơ bản — chưa tính trả lãi — ở mức 0,5% GDP năm 2027, tiến tới 1,5% vào năm 2030; chính phủ ước tính các biện pháp sẽ cải thiện cán cân ngân sách khoảng 50–60 tỉ real (tương đương 10,8 tỉ đô la) trong năm 2027. Ông Lula khẳng định việc siết chi tiêu sẽ không động tới các chương trình xã hội, y tế, giáo dục hay lương tối thiểu, đồng thời cam kết tăng cường kiểm tra gian lận trong các chương trình trợ cấp. Một số đồng minh cánh tả của ông chỉ trích gói biện pháp là nhượng bộ trước áp lực thị trường, nhưng giới đầu tư coi việc bổ nhiệm một nhân vật ngân hàng kỳ cựu là bảo chứng cho cam kết này. Các mốc tiếp theo thị trường chờ đợi là số liệu GDP quý III công bố ngày 2/12 và quyết định lãi suất của ngân hàng trung ương trong cuộc họp ngày 8–9/12, khi lãi suất cơ bản Selic đang ở mức 13,75%."
+          ],
+          nguon: [
+            { ten: "AP via Bastille Post", link: "https://www.bastillepost.com/global/article/6402858-lulas-choice-of-bradesco-banker-as-brazils-finance-minister-lifts-markets" },
+            { ten: "Bloomberg via Daily Advent", link: "https://lite.dailyadvent.com/detail/62963eee261112en_ng?uid=434372f5fdf04ccf8474414584cd9ea2en_ng&country=ng&language=en&category=main&page=1" },
+            { ten: "IndexBox", link: "https://www.indexbox.io/blog/brazilian-markets-rebound-after-lula-names-veteran-banker-luiz-carlos-trabuco-to-lead-finance-ministry/" }
+          ],
+          gio: "Sáng, Nov 30"
+        },
         {
           tieuDe: "Houthi dọa tấn công cảng Jeddah và mọi cảng Biển Đỏ của Saudi sau khi liên quân yêu cầu sơ tán cảng Ras Isa ở Yemen",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Reuters", link: "https://947thebeast.com/2026/11/26/south-korea-november-exports-seen-posting-fastest-growth-in-over-50-years-on-ai-chip-surge-reuters-poll/" }
           ],
           gio: "Sáng, Nov 29"
-        },
-        {
-          tieuDe: "Ấn Độ sắp công bố GDP quý II: SBI dự báo tăng 7,8%, vượt xa dự báo 7,2% của ngân hàng trung ương",
-          baiViet: [
-            "Ấn Độ sẽ công bố số liệu GDP quý II của tài khóa 2026–27 vào ngày 30/11, và các dự báo đang cho thấy nền kinh tế lớn nhất Nam Á vẫn giữ tốc độ tăng trưởng thuộc hàng nhanh nhất thế giới. SBI Research dự báo GDP thực tế quý II (tháng 7–9/2026) tăng khoảng 7,8%, ngang với quý trước và cao hơn hẳn mức 7,2% mà Ngân hàng Dự trữ Ấn Độ (RBI) đưa ra. Giá trị gia tăng gộp (GVA) được dự báo tăng 8–8,2%, trong khi GDP danh nghĩa — tính theo giá hiện hành — có thể tăng 11–11,5%, nhanh hơn mức 10,3% của quý I, do mặt bằng giá tăng nhanh hơn. Hãng xếp hạng ICRA thận trọng hơn một chút với mức 7,5%, nhưng vẫn giữ Ấn Độ ở nhóm đầu các nền kinh tế lớn về tốc độ tăng trưởng. Cả hai dự báo đều dựa trên các chỉ số tần suất cao: sản lượng xi măng tăng 29,5% trong tháng 9, doanh số xe thương mại tăng 35,7%, xuất khẩu phi dầu mỏ tăng 21,5% và hàng hóa qua cảng tăng 12,7%.",
-            "Bức tranh theo ngành cho thấy tăng trưởng vẫn dựa vào dịch vụ và sản xuất, trong khi nông nghiệp chững lại. SBI dự báo dịch vụ tăng 9,7%, chỉ nhỉnh hơn mức 10% của quý trước; sản xuất thực tế tăng 8,7% nhờ hệ số giảm phát sản xuất âm 1,1%, dù giá đầu vào vẫn cao hơn giá đầu ra ở nhiều phân ngành, cho thấy doanh nghiệp chỉ chuyển được một phần áp lực chi phí sang giá bán. Nông nghiệp được dự báo chỉ tăng 2,8%, giảm từ 3,6%, do ảnh hưởng của El Niño chuyển từ vụ Kharif sang vụ Rabi và giá nông sản tăng trung bình khoảng 7,8% trong quý. Hai điểm yếu rõ nhất là doanh số máy kéo — tăng 11,9% trong tháng 6 nhưng rơi 18,1% trong tháng 9 — và sản lượng khai khoáng chuyển sang giảm 6,2% sau khi tăng 1% trước đó. Dù vậy, tổng thể nền kinh tế vẫn được đánh giá là có sức chống chịu tốt trước những thách thức từ bên ngoài, với lợi nhuận doanh nghiệp niêm yết tăng mạnh trong quý.",
-            "Triển vọng nửa cuối tài khóa thì kém rực rỡ hơn. SBI Research dự báo tăng trưởng GDP thực tế sẽ hạ xuống khoảng 6,9% trong mỗi quý còn lại của tài khóa 2026–27, do lượng mưa thiếu hụt làm giảm nhu cầu nông thôn, lạm phát tăng, chi phí đầu vào cao và hiệu ứng cơ số bất lợi từ đợt hợp lý hóa thuế hàng hóa — dịch vụ (GST) năm ngoái. ICRA cũng hạ dự báo cả năm xuống 7,1%. Con số 7,8% của quý II, nếu được xác nhận vào ngày 30/11, sẽ củng cố vị thế của Ấn Độ là nền kinh tế lớn tăng trưởng nhanh nhất thế giới — nhanh gấp hơn hai lần mức tăng trưởng của nhiều nền kinh tế G20 khác — nhưng cũng đặt ra câu hỏi về tính bền vững khi động lực đang dần chuyển từ cú hích xuất khẩu và đầu tư sang sức mua nội địa vốn nhạy cảm với giá cả và thời tiết."
-          ],
-          nguon: [
-            { ten: "Moneycontrol", link: "https://www.moneycontrol.com/news/business/economy/india-s-q2-gdp-growth-likely-at-7-8-above-rbi-estimate-of-7-2-sbi-research-14077393.html" },
-            { ten: "SBI Research", link: "https://sbi.bank.in/documents/13958/14472/Pre-GDP+Q2+FY27_SBI+Research.pdf/fdb66d4c-54c2-155e-ad4b-da3a13e114ae?t=1794387761607" },
-            { ten: "The Hindu BusinessLine (ICRA)", link: "https://www.thehindubusinessline.com/economy/indias-gdp-growth-seen-at-75-in-q2-fy27-full-year-outlook-trimmed-to-71-icra/article71710982.ece?utm_source=non-amp&utm_medium=quickdiscovery&utm_campaign=article" }
-          ],
-          gio: "Chiều, Nov 28"
         },
 
 
