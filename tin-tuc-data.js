@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Chủ Nhật 29/11/2026 — bản tin sáng",
+  capNhat: "Chủ Nhật 29/11/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Tây Ban Nha bầu cử sớm hôm nay: PP dẫn đầu, cánh hữu có thể đưa Vox vào chính phủ lần đầu kể từ thời Franco",
+          baiViet: [
+            "Cử tri Tây Ban Nha hôm nay, Chủ nhật 29/11, đi bỏ phiếu trong cuộc tổng tuyển cử sớm — cuộc bầu cử quốc hội thứ sáu của nước này trong 11 năm — mà kết quả có thể đưa đảng cực hữu Vox vào chính phủ quốc gia lần đầu tiên kể từ khi chế độ độc tài Francisco Franco kết thúc cách đây nửa thế kỷ. Các điểm bỏ phiếu mở cửa lúc 9 giờ sáng giờ địa phương và đóng cửa lúc 20 giờ; kết quả thăm dò sau bỏ phiếu được công bố ngay sau đó và bức tranh tổng thể dự kiến rõ ràng trước nửa đêm. Toàn bộ 350 ghế Hạ viện được bầu lại, trong đó cần 176 ghế để nắm đa số tuyệt đối.",
+            "Hầu như mọi cuộc thăm dò đều cho thấy Đảng Nhân dân (PP) bảo thủ của ông Alberto Núñez Feijóo sẽ về nhất với khoảng 31% số phiếu, tương đương chừng 130 ghế, còn Đảng Xã hội (PSOE) của Thủ tướng Pedro Sánchez bám sát ở vị trí thứ hai với khoảng 28–30%, tương đương 110–119 ghế. Vox, đảng cực hữu do ông Santiago Abascal lãnh đạo, được dự báo về thứ ba với khoảng 18% số phiếu — gấp rưỡi so với 12,4% và 33 ghế của năm 2023 — tương đương 62–68 ghế. Cộng lại, PP và Vox được dự báo đạt 190–199 ghế, vượt xa ngưỡng 176, và đây là liên minh duy nhất được các thăm dò cho là có thể nắm đa số tuyệt đối. Ông Feijóo từng nói ông muốn PP cầm quyền một mình với sự ủng hộ của Vox tại quốc hội hơn là lập liên minh chính thức, nhưng dù theo hình thức nào, Vox cũng sẽ lần đầu tiên có vai trò trong chính phủ trung ương kể từ năm 1975.",
+            "Ông Sánchez triệu tập cuộc bầu cử sớm hồi tháng 10, sau khi quốc hội bác hai sắc lệnh khẩn cấp về nhà ở của ông — vấn đề nóng nhất của chiến dịch, cùng với nhập cư, trong bối cảnh giá thuê tăng cao và các vụ trục xuất gây phẫn nộ. Vox vận động với khẩu hiệu ưu tiên quốc gia — người Tây Ban Nha được tiếp cận phúc lợi xã hội tốt hơn người nhập cư — và phản đối việc hợp thức hóa nhập cư hàng loạt, thu hút mạnh cử tri trẻ và nam giới. Ông Sánchez, người đã lãnh đạo chính phủ thiểu số suốt 8 năm và từng lật ngược thế cờ vào năm 2023 khi các thăm dò cũng dự báo phe hữu thắng, bày tỏ hy vọng cử tri cánh tả sẽ đi bỏ phiếu đông đảo để ngăn làn sóng cực hữu. Dù kết quả ra sao, Hạ viện mới sẽ họp phiên đầu tiên vào ngày 23/12 để bầu chủ tịch, và ông Sánchez vẫn giữ vai trò thủ tướng lâm thời cho tới khi quốc hội xác nhận người kế nhiệm."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/amp/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/explainer-spains-snap-election-why-it-matters-and-who-might-win?ref=latest" }
+          ],
+          gio: "Chiều, Nov 29"
+        },
         {
           tieuDe: "Đài Loan: KMT thắng 11/22 địa phương, Tưởng Vạn An tái đắc cử thị trưởng Đài Bắc — trưng cầu dân ý bãi bỏ chính sách 'không hạt nhân' cũng thông qua",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Nov 28"
         },
-        {
-          tieuDe: "Hormuz nóng trở lại: IRGC nổ súng cảnh cáo chiến đấu cơ F-16 Mỹ, tàu dầu trúng mìn — Tehran tuyên bố thu hồi 2 tàu bị Mỹ bắt, Israel sẵn sàng đánh đơn phương",
-          baiViet: [
-            "Căng thẳng quanh eo biển Hormuz leo thêm một nấc trong ngày 27/11, khi Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) tuyên bố đã nổ súng cảnh cáo buộc một chiến đấu cơ F-16 của Mỹ phải đổi hướng rời khỏi không phận Iran gần đảo Hengam. Theo hãng thông tấn nhà nước Iran Press TV, chiếc F-16 đang bay ở phía đông nam đảo Hengam để yểm trợ trên không cho các tàu mà Tehran cáo buộc vi phạm quy định hàng hải của Iran qua eo biển thì gặp hỏa lực cảnh cáo từ một hệ thống phòng không mới của lực lượng Hàng không Vũ trụ IRGC, sau đó cơ động tránh và rút khỏi khu vực. IRGC cảnh báo mọi nỗ lực lách quy định vận chuyển qua Hormuz sẽ bị coi là vi phạm và có thể vấp phải phản ứng quân sự mạnh hơn, đồng thời nhấn mạnh không phận Iran là 'lằn ranh đỏ tuyệt đối'. Phía Mỹ chưa đưa ra bình luận về vụ việc.",
-            "Cùng ngày, IRGC cho biết một tàu chở dầu đã trúng mìn hải quân và phát nổ khi cố đi qua eo biển bằng một tuyến đường mà Tehran gọi là 'không được phép', phía bắc đảo Ghannam; tàu đi cùng buộc phải quay đầu. Trước đó một ngày, IRGC cũng thông báo hai tàu chở dầu khác đã trúng mìn và bốc cháy gần cảng Khasab của Oman, trong đó có một siêu tàu chở hơn 2 triệu thùng dầu thô. Theo thống kê của CNN dựa trên dữ liệu của Trung tâm Thương mại Hàng hải Anh (UKMTO), khoảng 24 vụ tấn công nhằm vào tàu thuyền qua Hormuz đã được ghi nhận chỉ trong tháng 11, tiến gần kỷ lục 30 vụ của tháng 10. Dữ liệu sơ bộ của hãng Kpler cho thấy lượng dầu qua eo biển trong tuần tính đến 25/11 chỉ còn 55% mức trước chiến tranh — dấu hiệu cho thấy các vụ tấn công đang thực sự làm nghẽn dòng chảy năng lượng toàn cầu.",
-            "Song song, Tư lệnh Hải quân Iran, Chuẩn đô đốc Shahram Irani, tuyên bố lực lượng đặc nhiệm hải quân Iran đã thu hồi hai tàu chở dầu mà ông nói là bị quân đội Mỹ 'đánh cắp', dù không nêu tên tàu hay thời điểm, và Washington chưa bình luận. Cơ quan quản lý eo biển của Iran cũng bổ sung 26 tàu kéo và tàu hỗ trợ ngoài khơi vào danh sách 'không tuân thủ', nâng tổng số lên 266 tàu. Ở chiều còn lại, Tổng thống Donald Trump nói với binh sĩ Mỹ đồn trú tại vùng Vịnh trong dịp Lễ Tạ ơn rằng 'chiến thắng đã trong tầm tay' và sẽ đến 'bất cứ khi nào tôi muốn', đồng thời vẫn để ngỏ một cơ hội đàm phán cho Tehran. Người phát ngôn quân đội Israel tuyên bố Israel sẵn sàng tấn công Iran 'bất cứ lúc nào', kể cả không có lực lượng Mỹ. Giá dầu Brent giao ngay tháng 1 dao động quanh 96 USD/thùng trong phiên thứ Sáu, trên đà ghi tuần tăng đầu tiên trong tháng 11 — và mọi diễn biến ở Hormuz giờ đây đều được thị trường đọc như một chỉ báo cho khả năng xung đột lan rộng."
-          ],
-          nguon: [
-            { ten: "Moneycontrol", link: "https://www.moneycontrol.com/world/iran-claims-us-f-16-retreated-after-irgc-warning-fire-near-strait-of-hormuz-warns-washington-against-airspace-violations-article-14090449.html" },
-            { ten: "The Jerusalem Post", link: "https://www.jpost.com/middle-east/iran-news/article-916328" },
-            { ten: "CNN", link: "https://www.cnn.com/2026/11/27/business/oil-prices-rising-intl?cid=external-feeds_iluminar_meta" }
-          ],
-          gio: "Sáng, Nov 28"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Pháp chính thức rơi vào suy thoái kỹ thuật: GDP giảm 3 quý liên tiếp, thâm hụt lên 5,6% — Bộ trưởng Tài chính cảnh báo nền kinh tế 'đang lao vào tường'",
+          baiViet: [
+            "Nền kinh tế Pháp đã chính thức rơi vào suy thoái kỹ thuật, sau khi Viện Thống kê Quốc gia (INSEE) công bố số liệu điều chỉnh hôm thứ Sáu 27/11: GDP quý III giảm 0,2% so với quý trước, sâu hơn mức -0,1% ước tính ban đầu, trong khi quý II — vốn được báo cáo là đi ngang 0,0% — thực ra cũng giảm nhẹ khoảng 0,02% theo số liệu chưa làm tròn. Cộng với mức giảm 0,2% của quý I, kinh tế Pháp đã suy giảm ba quý liên tiếp, và theo định nghĩa kinh điển — hai quý giảm liên tiếp — nước này đã ở trong suy thoái từ đầu năm. So với cùng kỳ năm trước, GDP cũng giảm 0,2%.",
+            "Nguyên nhân chính nằm ở xuất khẩu và đầu tư. Xuất khẩu của Pháp lao dốc 1,6% trong quý III, đảo ngược hoàn toàn mức tăng 2,9% của quý II — tờ Wall Street Journal cho rằng một phần do các đợt nắng nóng mùa hè làm chậm nhà máy của Airbus — trong khi đầu tư doanh nghiệp giảm 0,9%, sâu hơn mức -0,8% quý I và -0,5% quý II, chủ yếu do đầu tư xây dựng tiếp tục co lại. Tiêu dùng hộ gia đình chỉ nhích lên 0,3%, không đủ bù đắp. Hệ quả tài khóa cũng xấu đi: thâm hụt ngân sách nới rộng lên 5,6% GDP trong quý III, từ mức 5,3% quý II, cách xa mục tiêu 5,4% của chính phủ. Với đà hiện tại, INSEE tính rằng tăng trưởng cả năm 2026 của Pháp chỉ còn 0,1% nếu quý IV đi ngang — muốn đạt mục tiêu 0,5% của chính phủ, kinh tế quý IV phải bật tăng tới 1,4%, điều mà giới phân tích cho là gần như không thể.",
+            "Áp lực chính trị vì thế đang dồn lên ngân sách 2027. Bộ trưởng Tài chính Roland Lescure đã cảnh báo từ cuối tháng 10 rằng nền kinh tế có thể lao vào tường nếu chính phủ không cắt giảm hàng tỉ euro chi tiêu để kiềm chế thâm hụt, trong khi lợi suất trái phiếu chính phủ Pháp tăng vọt những tuần gần đây do lo ngại về nợ công và thâm hụt vượt xa giới hạn của EU. Hãng nghiên cứu ING nhận định triển vọng càng ảm đạm khi nhu cầu trong nước không có dấu hiệu phục hồi và thị trường lao động suy yếu, đồng thời hạ dự báo tăng trưởng của Pháp xuống chỉ 0,1% năm 2026 và 0,4% năm 2027. Với tư cách nền kinh tế lớn thứ hai khu vực đồng euro, việc Pháp suy thoái ba quý liên tiếp cũng đặt thêm câu hỏi về sức khỏe chung của cả khối trong lúc các nước thành viên đang vật lộn với nợ công và chi phí năng lượng cao."
+          ],
+          nguon: [
+            { ten: "Le Monde", link: "https://www.lemonde.fr/en/economy/article/2026/11/27/france-enters-recession-after-two-consecutive-quarters-of-gdp-decline_6789838_19.html" },
+            { ten: "The Wall Street Journal", link: "https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5" },
+            { ten: "ING Think", link: "https://think.ing.com/downloads/pdf/article/french-economy-sinks-deeper-into-gloom" }
+          ],
+          gio: "Chiều, Nov 29"
+        },
         {
           tieuDe: "Nhật Bản: nội các Takaichi phê duyệt gói kích thích 21,3 nghìn tỉ yên — lớn nhất từ sau COVID, thị trường lo nợ công và đồng yên",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Nov 28"
         },
-        {
-          tieuDe: "Fed gần như chắc chắn tăng lãi suất ngày 9/12: thị trường định giá 98% — nhưng trái phiếu và tín dụng đang cảnh báo chính sách quá chặt",
-          baiViet: [
-            "Cục Dự trữ Liên bang Mỹ (Fed) gần như chắc chắn sẽ tăng lãi suất tại cuộc họp ngày 8–9/12, khi thị trường định giá xác suất một đợt tăng 25 điểm cơ bản lên tới khoảng 98% theo công cụ FedWatch của CME Group. Đợt tăng này sẽ đưa lãi suất quỹ liên bang lên 4,00–4,25%, từ mức 3,75–4,00% hiện tại. Đây mới là lần tăng thứ hai của Fed trong năm 2026 — lần đầu vào tháng 9 — sau khi ngân hàng trung ương giữ nguyên lãi suất tại cuộc họp ngày 28/10. Động lực đến từ dữ liệu kinh tế công bố ngày 25/11: GDP quý III tăng trưởng 4,3%/năm, điều chỉnh mạnh từ mức 3,4% ban đầu, trong khi lạm phát PCE tháng 10 tăng 3,8% so với cùng kỳ và PCE lõi — thước đo Fed theo dõi sát nhất — tăng 3,3%, cao hơn mức 3,1% của tháng 9 và là mức cao nhất kể từ tháng 11/2023. Với lạm phát lõi cao hơn mục tiêu 2% tới 1,3 điểm phần trăm và thị trường lao động vẫn tạo thêm việc làm, giới phân tích cho rằng câu hỏi không còn là Fed có tăng hay không, mà là tăng xong rồi đi tiếp ra sao.",
-            "Điểm đáng chú ý nằm ở chỗ chính Fed cũng đang chia rẽ về hướng đi sau tháng 12. Chủ tịch Fed Kevin Warsh từng đặt cược rằng trí tuệ nhân tạo sẽ là lực lượng giảm phát, giúp lạm phát hạ nhiệt mà không cần thắt chặt thêm — nhưng ủy ban của ông đã bác bỏ đặt cược đó. Thống đốc Christopher Waller thậm chí nói Fed có thể cần 'gây sốc' thị trường bằng một đợt tăng 50 điểm cơ bản để chặn đà tăng giá. Thị trường hiện định giá thêm một đợt tăng nữa vào tháng 1/2027 với xác suất khoảng 58%, và tới tháng 3/2027 là khoảng 82% — cao hơn nhiều so với dự báo tháng 9 của chính Fed, vốn chỉ tính thêm một đợt tăng trong cả năm 2027. Cuộc họp tháng 12 sẽ kèm theo biểu đồ dot plot cập nhật, nhưng điểm dự báo của chính Chủ tịch sẽ vắng mặt — một chi tiết bất thường khiến thị trường biết rõ bước đi sắp tới nhưng mù mờ về bước sau đó.",
-            "Trong khi đó, thị trường trái phiếu và tín dụng đang phát tín hiệu trái ngược với Fed. Lợi suất trái phiếu kho bạc Mỹ kỳ hạn 10 năm đã giảm khoảng 45 điểm cơ bản kể từ đầu tháng 10, trong khi chênh lệch lợi suất trái phiếu rác so với trái phiếu chính phủ nới rộng 110 điểm cơ bản kể từ cuối tháng 9 — thị trường trái phiếu về cơ bản đang nói rằng triển vọng chính sách hiện tại là quá chặt. Nhà kinh tế Robin Brooks, thành viên cấp cao tại Viện Brookings, cảnh báo tài sản rủi ro có thể đối mặt với một đợt 'sụp đổ toàn diện' trong hai tuần tới nếu Fed duy trì lập trường diều hâu, vì tăng lãi suất trong lúc giá dầu rơi là một sai lầm chính sách làm lãi suất thực tăng vọt và đẩy đồng đô la lên cao: WTI đã rơi xuống 79,25 USD/thùng — thấp nhất kể từ ngày 10/8 — còn chỉ số đô la DXY chạm đỉnh 9 tháng ở 104,5. Giai đoạn 'blackout' — khi các quan chức Fed không được phát biểu trước công chúng — bắt đầu từ ngày 28/11, nên Fed không còn cơ hội trấn an thị trường trước cuộc họp. Đáng chú ý, báo cáo CPI tháng 11 sẽ chỉ công bố ngày 10/12, tức sau khi Fed bỏ phiếu — quyết định tháng 12 vì vậy được đưa ra mà không có số liệu lạm phát mới nhất trong tay."
-          ],
-          nguon: [
-            { ten: "Investor's Business Daily", link: "https://www.investors.com/news/pce-inflation-oct-federal-reserve-sp-500-ai-nvidia-liquidity-crunch/" },
-            { ten: "Seeking Alpha", link: "https://seekingalpha.com/article/4971839-bond-credit-markets-signal-fed-hawkish-tilt-too-tight-as-oil-retreats" },
-            { ten: "AInvest", link: "https://www.ainvest.com/news/fed-chair-bet-ai-beat-inflation-committee-stopped-believing-2611/" }
-          ],
-          gio: "Sáng, Nov 28"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Houthi dọa tấn công cảng Jeddah và mọi cảng Biển Đỏ của Saudi sau khi liên quân yêu cầu sơ tán cảng Ras Isa ở Yemen",
+          baiViet: [
+            "Lực lượng Houthi ở Yemen hôm nay, Chủ nhật 29/11, tuyên bố sẽ tấn công cảng Jeddah và toàn bộ các cảng của Saudi Arabia trên bờ Biển Đỏ, sau khi liên quân do Saudi Arabia dẫn đầu yêu cầu dân thường sơ tán khỏi cảng Ras Isa — cảng nhập khẩu nhiên liệu chính của khu vực do Houthi kiểm soát ở tỉnh Hodeidah, miền tây Yemen. Người phát ngôn quân sự của Houthi, ông Yahya Saree, kêu gọi công nhân và người dân quanh các cảng Biển Đỏ của Saudi sơ tán ngay lập tức, đồng thời thúc giục mọi công ty vận tải biển rút tàu khỏi các cảng này không chậm trễ. Đài truyền hình Al Masirah do Houthi điều hành cho biết Saudi Arabia đã tấn công Ras Isa, trong khi liên quân nói họ chỉ yêu cầu sơ tán vì sự an toàn của dân thường, kèm theo bản đồ khu vực cần di tản.",
+            "Người phát ngôn liên quân, Thiếu tướng Turki al-Malki, cho biết lực lượng liên quân hôm thứ Bảy đã tiến hành chiến dịch phá hủy các cơ sở mà Houthi dùng để tấn công dân thường và đe dọa hàng hải ở Biển Đỏ, trong đó có các cơ sở hỗ trợ phóng tên lửa đạn đạo và máy bay không người lái. Đây là lần thứ hai trong tuần liên quân ra lệnh sơ tán một cảng chiến lược của Yemen — trước đó là cảng Hodeidah — và Houthi cũng đã đưa ra lời đe dọa tương tự với Jeddah sau lệnh sơ tán Hodeidah. Ngoài đe dọa cảng biển, Houthi còn cảnh báo các hãng hàng không tránh không phận Saudi Arabia vì sẽ là khu vực tác chiến trong những giờ tới — trừ không phận gần hai thánh địa Mecca và Medina — và dọa tấn công nhà máy điện Shuqaiq ở miền nam Saudi Arabia.",
+            "Vòng leo thang mới diễn ra song song với cuộc chiến do Mỹ dẫn đầu chống Iran và chỉ vài ngày sau khi Houthi tuyên bố tấn công tòa nhà chọc trời cao nhất ở Riyadh, làm dấy lên lo ngại về an ninh của các cơ sở năng lượng và hàng hải trên khắp vùng Vịnh. Saudi Arabia là thành viên G20 và là nước xuất khẩu dầu lớn nhất thế giới, nên bất kỳ gián đoạn nào ở các cảng Biển Đỏ của nước này — cửa ngõ nối Biển Đỏ với vịnh Aden qua eo biển Bab al-Mandeb — cũng có thể đẩy chi phí bảo hiểm vận tải tăng cao và làm trầm trọng thêm tình trạng gián đoạn chuỗi cung ứng năng lượng vốn đã căng thẳng vì chiến sự quanh eo biển Hormuz. Cho tới chiều nay, chưa có xác nhận độc lập nào về thiệt hại tại Ras Isa, và cả hai phía đều chưa cho thấy dấu hiệu xuống thang."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/" },
+            { ten: "Arab News", link: "https://www.arabnews.com/saudi-arabia/coalition-urges-civilians-to-evacuate-ras-isa-port-amid-operations-against-houthi-facilities-3014428" },
+            { ten: "Roya News", link: "https://en.royanews.tv/news/76630/Saudi-urges-evacuation-of-Yemen%E2%80%99s-Ras-Isa-port%3B-Houthis-threaten-Jeddah-in-retaliation" }
+          ],
+          gio: "Chiều, Nov 29"
+        },
         {
           tieuDe: "Hàn Quốc: xuất khẩu 20 ngày đầu tháng 11 tăng hơn gấp đôi lên 77,4 tỉ USD — chip chiếm gần một nửa, cả năm vượt 1 nghìn tỉ USD lần đầu tiên",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "The Hindu BusinessLine (ICRA)", link: "https://www.thehindubusinessline.com/economy/indias-gdp-growth-seen-at-75-in-q2-fy27-full-year-outlook-trimmed-to-71-icra/article71710982.ece?utm_source=non-amp&utm_medium=quickdiscovery&utm_campaign=article" }
           ],
           gio: "Chiều, Nov 28"
-        },
-        {
-          tieuDe: "Trump: Putin 'muốn tới thì cứ tới' G20 Miami — Điện Kremlin chưa quyết, 17 nghị sĩ Mỹ đòi thu hồi lời mời",
-          baiViet: [
-            "Tổng thống Donald Trump ngày 26/11, trong lúc đón Lễ Tạ ơn tại câu lạc bộ Mar-a-Lago ở Palm Beach, Florida, nói với các phóng viên rằng ông không biết liệu Tổng thống Nga Vladimir Putin có dự hội nghị thượng đỉnh G20 ở Miami vào tháng tới hay không — nhưng nếu Putin muốn tới thì 'chắc chắn có thể tới'. 'Nếu là tôi quyết, tôi muốn ông ấy tới', Trump nói, đồng thời thừa nhận một số người sẽ không thích điều đó và ông nghi ngờ nhà lãnh đạo Nga cuối cùng sẽ quyết định bay sang Mỹ. Đây là lần khẳng định mới nhất của Trump về lời mời mà Ngoại trưởng Marco Rubio đã chính thức chuyển tới Moskva từ ngày 23/9. Phía Điện Kremlin cùng ngày cho biết chưa có quyết định cuối cùng nào về việc Putin có tham dự hay không. Nếu tới Miami, đây sẽ là lần đầu tiên Putin dự trực tiếp một hội nghị G20 kể từ Osaka 2019.",
-            "Lời mời dành cho Putin đang vấp phải sự phản đối từ cả hai đảng tại Quốc hội Mỹ. Trong một bức thư đề ngày 19/11, nhóm 17 nghị sĩ Hạ viện lưỡng đảng do các dân biểu Pat Ryan, Gil Cisneros và Don Bacon dẫn đầu đã kêu gọi Nhà Trắng thu hồi lời mời. Các đồng minh châu Âu cũng bày tỏ lo ngại, trong bối cảnh hội nghị năm nay đã có nhiều điểm bất thường: Nam Phi — thành viên đầy đủ của G20 — không được mời dự kỳ này, và Ba Lan sẽ tham gia thay thế với tư cách khách mời. Giới quan sát lưu ý Trump từng gọi Putin là 'người bạn của tôi' khi hai người gặp nhau bên lề hội nghị APEC ở Thâm Quyến ngày 19/11, nhưng chỉ một tuần sau, ngày 26/11, ông lại đăng thông điệp kêu gọi nhà lãnh đạo Nga chấm dứt hành động quân sự ở châu Âu để mở đường cho một thỏa thuận hòa bình Ukraine — một sự dao động khiến các đồng minh khó đoán định lập trường thực sự của Washington.",
-            "Hội nghị thượng đỉnh G20 sẽ diễn ra ngày 14–15/12 tại khu nghỉ dưỡng Trump National Doral ở Miami — lần đầu tiên Mỹ đăng cai G20 kể từ năm 2009. Với chỉ còn hơn hai tuần, câu hỏi Putin có tới hay không vẫn treo lơ lửng, và nó đang vượt khỏi khuôn khổ một quyết định ngoại giao thông thường. Nếu Putin xuất hiện tại Doral, đó sẽ là hình ảnh mang tính biểu tượng lớn nhất của kỳ thượng đỉnh — một nhà lãnh đạo đang bị phương Tây cô lập ngồi chung bàn với 19 nguyên thủ còn lại, ngay tại khu nghỉ dưỡng của chính tổng thống chủ nhà. Nếu ông vắng mặt, kỳ G20 này sẽ lại là một hội nghị mà vấn đề Nga chia rẽ các thành viên ngay từ khâu chụp ảnh tập thể — như đã xảy ra tại cuộc họp các ngoại trưởng G20 ở Atlanta ngày 30/10, khi Mỹ phải hủy bức ảnh truyền thống vì nhiều nước từ chối chụp chung với Ngoại trưởng Nga Sergey Lavrov. Cả hai lộ trình bộ trưởng — tài chính và ngoại giao — đều không ra được tuyên bố chung trong năm nay, và tuyên bố chung của các lãnh đạo tại Miami vì vậy cũng được dự báo là rất khó đạt được."
-          ],
-          nguon: [
-            { ten: "Khaleej Times", link: "https://www.khaleejtimes.com/world/americas/trump-putin-is-welcome-to-attend-g20-summit-december-2026" },
-            { ten: "Brussels Signal", link: "https://brusselssignal.eu/2026/11/trump-says-putin-is-welcome-at-miami-g20-despite-pushback/" },
-            { ten: "The News", link: "https://www.thenews.com.pk/latest/1425366-trumps-g20-invitation-to-putin-comes-with-call-to-pull-back-in-europe" }
-          ],
-          gio: "Sáng, Nov 28"
         },
 
 
