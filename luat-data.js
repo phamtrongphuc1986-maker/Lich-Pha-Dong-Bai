@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "29/11/2026",
+  capNhat: "30/11/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -1064,6 +1064,161 @@ window.LUAT_QUOC_TE = {
         { ten: "Business of Cannabis — Czech Republic to decriminalise cannabis from 2026", link: "https://businessofcannabis.com/czech-republic-to-decriminalise-cannabis-from-2026-but-medical-exports-already-booming/" },
         { ten: "MyCannabis.com — Is Weed Legal in Czechia? Understanding Czechia Cannabis and Marijuana Laws (2026)", link: "https://www.mycannabis.com/is-weed-legal-in-czechia/" },
         { ten: "Herb — Is Weed Legal in Czech Republic? Home Grow Laws & What Visitors Should Know", link: "https://herb.co/city-guides/is-weed-legal-czech-republic" }
+      ]
+    },
+    {
+      id: "pl-lai-xe-uong-ruou-2024",
+      nuoc: "pl",
+      tieuDe: "Lái xe uống rượu ở Ba Lan: chỉ 0,2‰ đã bị phạt, trên 1,5‰ có thể bị tịch thu xe",
+      tomTat: "Ba Lan có giới hạn nồng độ cồn khi lái xe thuộc nhóm thấp nhất châu Âu: chỉ 0,2‰ trong máu đã bị xử phạt, trên 0,5‰ là tội hình sự với án tù tới 3 năm. Từ ngày 14/3/2024, lái xe với nồng độ cồn từ 1,5‰ trở lên, tái phạm hoặc gây tai nạn khi say rượu sẽ bị tòa tịch thu xe — kể cả xe đi thuê, xe công ty.",
+      ngay: "30/11/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Old_Town_Market_Square%2C_..2026%2C_Warsaw%2C_Poland.jpg/960px-Old_Town_Market_Square%2C_..2026%2C_Warsaw%2C_Poland.jpg",
+      muc: [
+        {
+          h: "Hai ngưỡng, hai loại trách nhiệm: 0,2‰ và 0,5‰",
+          p: [
+            "Luật Ba Lan chia nồng độ cồn khi lái xe thành hai trạng thái hoàn toàn khác nhau. \"Trạng thái sau khi uống rượu\" là khi nồng độ cồn trong máu từ 0,2 đến 0,5 phần nghìn (‰), tương đương 0,1–0,25 mg trong 1 dm³ khí thở ra. \"Trạng thái say rượu\" là khi vượt 0,5‰ trong máu (trên 0,25 mg/dm³ khí thở). Hai ngưỡng này được định nghĩa thống nhất trong Điều 46 Luật Giáo dục về tỉnh táo và chống nghiện rượu và Điều 115 khoản 16 Bộ luật Hình sự Ba Lan.",
+            "Để dễ hình dung độ chặt: giới hạn 0,2‰ của Ba Lan thấp hơn nhiều so với mức 0,5‰ phổ biến ở phần lớn châu Âu và chỉ bằng một phần tư mức 0,8‰ của Anh hay Mỹ. Một cốc bia cũng có thể đẩy người nhẹ cân qua ngưỡng này. Với tài xế đang trong thời gian tập sự (probation), giới hạn là 0,0‰ — tuyệt đối không được uống rượu rồi lái xe."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Warsaw_07-13_img08_Old_town.jpg/960px-Warsaw_07-13_img08_Old_town.jpg"
+        },
+        {
+          h: "Mức 0,2–0,5‰: vi phạm hành chính, phạt tối thiểu 2.500 zloty",
+          p: [
+            "Lái xe trong trạng thái sau khi uống rượu (0,2–0,5‰) là vi phạm hành chính theo Điều 87 khoản 1 Bộ luật Vi phạm hành chính (Kodeks wykroczeń): bị giam giữ hoặc phạt tiền tối thiểu 2.500 zloty (tối đa 30.000 zloty), đồng thời tòa bắt buộc tước quyền lái xe từ 6 tháng đến 3 năm và cộng 15 điểm phạt — mức điểm tối đa cho một lần vi phạm.",
+            "Đây vẫn là mức xử lý \"nhẹ\" nhất trong hệ thống Ba Lan, nhưng hậu quả đã rất nặng với người nước ngoài: bằng lái do nước khác cấp vẫn bị cấm lái trên lãnh thổ Ba Lan trong thời gian bị tước, và 15 điểm phạt gần như chạm ngưỡng bị thu hồi bằng lái của người cư trú tại Ba Lan."
+          ]
+        },
+        {
+          h: "Trên 0,5‰: tội hình sự, tù tới 3 năm, cấm lái tối thiểu 3 năm",
+          p: [
+            "Vượt 0,5‰, vụ việc rời khỏi phạm vi hành chính và trở thành tội hình sự theo Điều 178a khoản 1 Bộ luật Hình sự: phạt tù tới 3 năm (mức tối đa được nâng từ 2 lên 3 năm từ ngày 1/10/2023), cấm lái xe bắt buộc từ 3 đến 15 năm, nộp tối thiểu 5.000 zloty (tối đa 60.000 zloty) vào Quỹ Hỗ trợ Nạn nhân và Hỗ trợ sau thi hành án, cộng 15 điểm phạt.",
+            "Tái phạm còn nặng hơn: Điều 178a khoản 4 quy định tù từ 3 tháng đến 5 năm, nộp tối thiểu 10.000 zloty và về nguyên tắc bị cấm lái xe suốt đời. Lái xe khi đang chịu ảnh hưởng của ma túy cũng là tội hình sự theo cùng Điều 178a khoản 1. Gây tai nạn khi say rượu bị xử nặng theo hậu quả: tai nạn không có người chết có thể tới 3 năm tù; tai nạn gây chết người hoặc thương tích nặng từ 3 đến 16 năm tù."
+          ]
+        },
+        {
+          h: "Tịch thu xe từ 14/3/2024: từ 1,5‰, tái phạm hoặc gây tai nạn",
+          p: [
+            "Điểm mới khiến nhiều tài xế bất ngờ nhất là quy định tịch thu xe có hiệu lực từ ngày 14/3/2024 (Điều 44b Bộ luật Hình sự): khi nồng độ cồn từ 1,5‰ trở lên, tòa án về nguyên tắc ra lệnh tịch thu chiếc xe người đó đang lái. Quy định này cũng áp dụng cho mọi trường hợp tái phạm (không phụ thuộc nồng độ cồn) và cho tài xế gây tai nạn khi say rượu hoặc bỏ chạy khỏi hiện trường.",
+            "Xe không cần là xe của tài xế mới bị tịch thu giá trị: nếu xe là xe thuê, xe công ty hoặc xe mượn, tòa sẽ ra lệnh nộp khoản tiền tương đương giá trị xe, từ 5.000 đến 500.000 zloty. Nói cách khác, uống rượu rồi lái xe thuê ở Ba Lan có thể khiến bạn mất trắng cả chiếc xe — hoặc một khoản tiền tương đương.",
+            "Song song đó, Ba Lan cũng đẩy mạnh thiết bị khóa liên động cồn (alcolock): từ tháng 7/2024, mọi xe mới sản xuất đều phải có sẵn khả năng lắp đặt thiết bị này — thiết bị ngăn động cơ khởi động nếu nồng độ cồn trong hơi thở vượt khoảng 0,1 mg/l (tương đương 0,2‰ trong máu). Từ ngày 3/3/2026, Ba Lan còn áp dụng thời gian tập sự chính thức cho tài xế trẻ, cho phép lấy bằng hạng B từ 17 tuổi nhưng phải lái dưới sự giám sát của tài xế có kinh nghiệm."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Ba Lan cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng so sánh với mức 0,5‰ quen thuộc ở nhiều nước châu Âu: ở Ba Lan, 0,2‰ đã là vi phạm, và một bữa ăn có rượu vang cũng đủ vượt ngưỡng. Thứ hai, bằng lái quốc tế hay bằng Việt Nam được công nhận không giúp bạn thoát án: lệnh cấm lái của tòa Ba Lan áp dụng trên lãnh thổ Ba Lan bất kể bằng do nước nào cấp. Thứ ba, tuyệt đối không lái xe thuê sau khi uống rượu — xe thuê vẫn bị tịch thu giá trị như xe của chính bạn. Cuối cùng, nếu bị cảnh sát yêu cầu thổi nồng độ cồn, hãy hợp tác: từ chối kiểm tra ở Ba Lan cũng bị xử lý như trường hợp say rượu nặng."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Latweprawko.pl — Drink-driving limits in Poland: limits and penalties (kiểm chứng 12/9/2026)", link: "https://latweprawko.pl/en/knowledge-base/after-the-exam/drink-driving-limits-and-penalties-in-poland" },
+        { ten: "Kancelaria Łakomiak — Drink Driving in Poland for Foreigners | Limits & Penalties", link: "https://kancelarialakomiak.pl/en/blog/drink-driving-poland-foreigners" },
+        { ten: "European Transport Safety Council — Polish regulations on preventing driving under the influence of alcohol and the use of alcohol interlocks", link: "https://etsc.eu/wp-content/uploads/Jacek-Charon-Ministry-of-Intrastructure-Poland.pdf" },
+        { ten: "Expats Poland — Drink driving in Poland: 0.2 and 0.5 per mille, fines and bans", link: "https://www.expatspoland.eu/a/drink-driving-poland-0-2-0-5-per-mille-fines-ban-car-forfeiture" }
+      ]
+    },
+    {
+      id: "ru-ma-tuy-dieu-228",
+      nuoc: "ru",
+      tieuDe: "Luật ma túy Nga: chỉ 0,5g heroin đã thành án hình sự, 6g cần sa đã có thể đi tù",
+      tomTat: "Điều 228 Bộ luật Hình sự Nga — mệnh danh \"điều luật của nhân dân\" vì số người bị xử theo điều này quá lớn — lượng hóa hình phạt theo đúng số gam thu giữ: cần sa trên 6g, heroin trên 0,5g là đã thành tội hình sự; lượng lớn có thể tới 10 năm tù, lượng đặc biệt lớn tới 15 năm, còn bán ma túy có thể lĩnh án chung thân. Lượng ma túy được tính theo tổng khối lượng hỗn hợp, không tính theo chất tinh khiết.",
+      ngay: "30/11/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Moscow_July_2011-4a.jpg/960px-Moscow_July_2011-4a.jpg",
+      muc: [
+        {
+          h: "Điều 228: \"điều luật của nhân dân\" và ba bậc khối lượng",
+          p: [
+            "Điều 228 Bộ luật Hình sự Liên bang Nga xử lý hành vi tàng trữ, vận chuyển, mua, sản xuất hoặc chế biến trái phép ma túy và chất hướng thần mà không nhằm mục đích bán. Đây là điều luật ma túy được áp dụng nhiều nhất ở Nga — khoảng 95% số vụ án ma túy đăng ký trong giai đoạn 2013–2014 bị truy tố theo Điều 228 và Điều 228.1 — nên giới luật sư Nga gọi nó là \"điều luật của nhân dân\".",
+            "Mức độ xử lý hoàn toàn phụ thuộc vào khối lượng thu giữ, chia thành ba bậc: \"đáng kể\" (significant), \"lớn\" (large) và \"đặc biệt lớn\" (especially large). Các ngưỡng cụ thể cho từng chất do Nghị định số 1002 của Chính phủ Nga (ngày 1/10/2012, vẫn được cập nhật định kỳ) quy định. Điểm quan trọng nhất: khối lượng được tính theo tổng trọng lượng của toàn bộ hỗn hợp thu giữ, không phải theo lượng chất tinh khiết — 1g heroin trộn với 2g đường sẽ được tính là 3g heroin."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/St._Basil_Cathedral%2C_Moscow_%283%29.jpg/960px-St._Basil_Cathedral%2C_Moscow_%283%29.jpg"
+        },
+        {
+          h: "Ngưỡng cụ thể: cần sa 6g, heroin 0,5g đã là tội hình sự",
+          p: [
+            "Với cần sa (marijuana): từ 6g là \"đáng kể\", từ 100g là \"lớn\", từ 100.000g (100 kg) là \"đặc biệt lớn\". Với nhựa cần sa (hashish): 2g / 25g / 10.000g. Với heroin: chỉ 0,5g đã là \"đáng kể\", 2,5g là \"lớn\", 1.000g là \"đặc biệt lớn\". Với cocaine: 0,5g / 5g / 1.500g. Với ma túy đá (methamphetamine): 0,3g / 2,5g / 500g. Với thuốc lắc (MDMA): 0,6g / 3g / 600g. Với LSD: chỉ 0,0001g (0,1 mg) đã là \"đáng kể\", 0,005g là \"lớn\", 0,1g là \"đặc biệt lớn\". Với morphine: 0,1g / 0,5g / 100g; với thuốc phiện: 1g / 25g / 5.000g; với dầu cần sa: 0,4g / 5g / 1.000g.",
+            "Nói cách khác, ở Nga, ranh giới giữa vi phạm hành chính và tội hình sự có thể chỉ là nửa gam heroin — một lượng nhỏ hơn cả một viên thuốc cảm."
+          ]
+        },
+        {
+          h: "Khung hình phạt theo từng bậc",
+          p: [
+            "Dưới ngưỡng \"đáng kể\" (ví dụ dưới 6g cần sa hoặc dưới 0,5g heroin), hành vi chỉ bị xử lý hành chính theo Bộ luật Vi phạm hành chính: phạt tiền 4.000–5.000 rúp hoặc giam giữ hành chính tối đa 15 ngày. Với người nước ngoài, vi phạm hành chính về ma túy còn kèm theo trục xuất khỏi Nga.",
+            "Lượng \"đáng kể\" (Điều 228 khoản 1): phạt tiền tối đa 40.000 rúp hoặc bằng thu nhập tối đa 3 tháng, lao động bắt buộc tối đa 480 giờ, lao động cải tạo tối đa 2 năm, hoặc hạn chế tự do / tù tối đa 3 năm. Lượng \"lớn\" (khoản 2): tù từ 3 đến 10 năm kèm phạt tiền tối đa 500.000 rúp. Lượng \"đặc biệt lớn\" (khoản 3): tù từ 10 đến 15 năm kèm phạt tiền tối đa 500.000 rúp.",
+            "Bán ma túy (Điều 228.1) nặng hơn hẳn: bán dưới ngưỡng \"đáng kể\" đã bị tù 4–8 năm; lượng \"đáng kể\" là 8–15 năm; lượng \"lớn\" là 10–20 năm; lượng \"đặc biệt lớn\" là 15–20 năm hoặc tù chung thân. Bán cho người dưới 18 tuổi, bán ở nơi công cộng hoặc bán theo nhóm có tổ chức đều là tình tiết tăng nặng."
+          ]
+        },
+        {
+          h: "Lối thoát duy nhất: tự nguyện giao nộp và hợp tác phá án",
+          p: [
+            "Điều 228 có một ghi chú quan trọng: người tự nguyện giao nộp ma túy cho cảnh sát và tích cực hỗ trợ điều tra sẽ được miễn trách nhiệm hình sự. Đây là lối thoát duy nhất được luật quy định — và nó chỉ áp dụng khi người đó chủ động giao nộp trước khi bị phát hiện, đồng thời hợp tác thực chất với cơ quan điều tra.",
+            "Cần lưu ý thêm: ở Nga, cần sa bị cấm hoàn toàn — không có cần sa y tế, không có phi hình sự hóa, và việc sử dụng ma túy (không chỉ tàng trữ) cũng là vi phạm hành chính. Người nước ngoài cần đặc biệt cẩn thận: ngoài án phạt, vi phạm ma túy còn dẫn tới trục xuất và cấm nhập cảnh trở lại. Một điểm khác biệt lớn so với nhiều nước: Nga tính khối lượng theo hỗn hợp, nên một gói bột pha loãng vẫn có thể vượt ngưỡng hình sự dù lượng chất tinh khiết rất nhỏ."
+          ]
+        },
+        {
+          h: "Người Việt tới Nga cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng mang theo bất kỳ chất nào nằm trong danh sách kiểm soát của Nga — kể cả thuốc kê đơn có chứa chất hướng thần nếu không có giấy tờ y tế đầy đủ và bản dịch tiếng Nga. Thứ hai, tuyệt đối không nhận \"mang hộ\" gói hàng, vali qua cửa khẩu Nga: chỉ 0,5g heroin lẫn trong hành lý cũng đủ thành án hình sự. Thứ ba, đừng nghĩ \"chỉ một điếu cần sa\" là chuyện nhỏ: 6g cần sa — tương đương vài điếu — đã vượt ngưỡng hình sự. Cuối cùng, nếu chẳng may bị bắt giữ, hãy nhớ quyền được tự nguyện giao nộp và hợp tác — đó là con đường duy nhất luật Nga mở ra để được miễn trách nhiệm hình sự."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Drug Policy Facts — Punishment for Drug Offenses in Russia (dẫn nghiên cứu Journal of Economic Behavior & Organization, 2023)", link: "https://www.drugpolicyfacts.org/node/4370" },
+        { ten: "UT News — What is a significant amount of drugs: Article 228 of the Criminal Code of the Russian Federation (bảng Nghị định 1002)", link: "https://utnews.ru/en/bezopasnost/tablica-narkotikov.html" },
+        { ten: "Government of the Russian Federation — Docs (Nghị định 1002, danh sách chất kiểm soát)", link: "http://government.ru/en/docs/3009/?ajax=reader" },
+        { ten: "CourtDocket — Is Marijuana Legal in Russia? Penalties, Possession, and Foreigners", link: "https://courtdocket.org/is-marijuana-legal-in-russia-penalties-possession-and-foreigners/" }
+      ]
+    },
+    {
+      id: "it-luat-giao-thong-moi-2024",
+      nuoc: "it",
+      tieuDe: "Luật Giao thông mới của Ý (có hiệu lực 14/12/2024): uống rượu lái xe có thể bị bắt lắp khóa cồn, dùng ma túy bị cấm lái 3 năm",
+      tomTat: "Luật số 177/2024 của Ý siết mạnh tay lái xe say rượu và dùng ma túy: nồng độ cồn trên 0,8 g/l là tội hình sự và sau khi mãn hạn tước bằng, tài xế bắt buộc lắp thiết bị khóa cồn (alcolock) mới được lái tiếp; xét nghiệm nước bọt dương tính với ma túy thì bị tước bằng và cấm lái 3 năm. Dùng điện thoại khi lái xe phạt 250–1.000 euro kèm tước bằng tới 2 tháng.",
+      ngay: "30/11/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg",
+      muc: [
+        {
+          h: "Luật số 177/2024: cải cách lớn nhất của Luật Giao thông Ý trong nhiều năm",
+          p: [
+            "Ngày 25/11/2024, Quốc hội Ý thông qua Luật số 177/2024 sửa đổi Bộ luật Giao thông đường bộ (Codice della Strada); luật có hiệu lực từ ngày 14/12/2024. Đây là đợt siết mạnh nhất trong nhiều năm đối với lái xe uống rượu, dùng ma túy, dùng điện thoại khi lái xe và tài xế mới có bằng — những nhóm gây tai nạn nhiều nhất trên đường phố Ý.",
+            "Điểm cần nhớ trước tiên: giới hạn nồng độ cồn chung của Ý vẫn giữ ở mức 0,5 g/l trong máu — không thay đổi. Điều luật mới thay đổi là mức phạt và hậu quả kèm theo. Với ba nhóm tài xế đặc biệt — người dưới 21 tuổi, người mới có bằng B dưới 3 năm và tài xế chuyên nghiệp chở người hoặc hàng hóa — giới hạn là 0,0 g/l tuyệt đối theo Điều 186-bis."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Trajan%27s_Forum_traffic%2C_Rome%2C_Italy_%289611407992%29.jpg/960px-Trajan%27s_Forum_traffic%2C_Rome%2C_Italy_%289611407992%29.jpg"
+        },
+        {
+          h: "Ba bậc nồng độ cồn: từ phạt hành chính tới tù giam",
+          p: [
+            "Điều 186 Bộ luật Giao thông chia vi phạm thành ba bậc. Bậc 1 — nồng độ cồn trên 0,5 và không quá 0,8 g/l: chỉ là vi phạm hành chính, phạt tiền từ 543 đến 2.170 euro, tước bằng lái 3–6 tháng và trừ 10 điểm. Đây là bậc duy nhất không để lại án tích.",
+            "Bậc 2 — trên 0,8 và không quá 1,5 g/l: trở thành tội hình sự, phạt tiền 800–3.200 euro, giam giữ tới 6 tháng, tước bằng 6 tháng đến 1 năm. Bậc 3 — trên 1,5 g/l: tội hình sự nặng, phạt tiền 1.500–6.000 euro, giam giữ từ 6 tháng đến 1 năm, tước bằng 1–2 năm; nếu xe thuộc sở hữu của người vi phạm thì bị tịch thu xe. Tái phạm trong vòng 2 năm ở bậc 3 sẽ bị thu hồi bằng lái vĩnh viễn. Ngoài ra, vi phạm vào ban đêm (22:00–07:00) bị tăng tiền phạt thêm từ một phần ba đến một nửa, và từ chối thổi nồng độ cồn cũng bị xử như bậc nặng nhất."
+          ]
+        },
+        {
+          h: "Khóa cồn (alcolock) bắt buộc: điểm mới gây chú ý nhất",
+          p: [
+            "Điểm mới gây chú ý nhất của Luật 177/2024 là thiết bị khóa liên động cồn (alcolock): bất kỳ ai bị kết tội lái xe với nồng độ cồn trên 0,8 g/l, sau khi mãn hạn tước bằng, muốn lái xe trở lại đều bắt buộc phải lắp alcolock trên xe của mình — thiết bị ngăn động cơ khởi động nếu hơi thở có cồn. Thời gian bắt buộc lắp là 2 năm đối với bậc 0,8–1,5 g/l và 3 năm đối với bậc trên 1,5 g/l, theo quy định thi hành có hiệu lực từ tháng 2/2026.",
+            "Song song đó, luật mới xử lý ma túy theo hướng \"không khoan nhượng\": chỉ cần xét nghiệm nước bọt cho kết quả dương tính với ma túy là đủ để bị tước bằng lái ngay lập tức, thu hồi bằng và cấm lái xe 3 năm — không cần chứng minh người đó đang \"phê\" hay lái xe nguy hiểm tại thời điểm kiểm tra. Tài xế thuộc nhóm 0,0 g/l (dưới 21 tuổi, mới có bằng dưới 3 năm, tài xế chuyên nghiệp) nếu bị phát hiện có cồn từ 0 đến 0,5 g/l sẽ bị phạt hành chính 168–678 euro; trên 0,5 g/l thì rơi vào ba bậc nêu trên với tình tiết tăng nặng."
+          ]
+        },
+        {
+          h: "Dùng điện thoại và tài xế mới: phạt nặng hơn, tập sự dài hơn",
+          p: [
+            "Luật mới cũng siết việc dùng điện thoại khi lái xe: cầm điện thoại khi đang lái bị phạt 250–1.000 euro kèm tước bằng lái tự động từ 15 ngày đến 2 tháng; tái phạm có thể bị tước bằng tới 3 tháng. Đây là mức phạt cao hơn hẳn trước đây và được cảnh sát Ý thực thi rất tích cực trên các tuyến đường du lịch.",
+            "Với tài xế mới (neopatentati), thời gian tập sự kéo dài từ 1 năm lên 3 năm: trong 36 tháng đầu sau khi có bằng, tài xế mới không được lái xe vượt quá tỷ lệ công suất/trọng lượng 75 kW/tấn (tối đa 105 kW) và phải tuân thủ giới hạn cồn 0,0 g/l trong suốt thời gian này. Giới hạn tốc độ trên cao tốc vẫn giữ ở mức 130 km/h; vượt tốc độ 10–40 km/h bị phạt 173–694 euro, vượt trên 40 km/h thì bị tước bằng."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Ý cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng chủ quan với mức 0,5 g/l: chỉ một ly rượu vang trong bữa tối cũng có thể đẩy bạn qua ngưỡng, và từ 0,8 g/l trở lên đã là tội hình sự có án tích — ảnh hưởng trực tiếp tới thị thực và giấy phép cư trú. Thứ hai, tuyệt đối không dùng điện thoại khi lái xe ở Ý: mức phạt 250–1.000 euro kèm tước bằng được áp dụng ngay tại chỗ. Thứ ba, nếu thuê xe tự lái ở Ý, hãy nhớ rằng xe thuê vẫn có thể bị tịch thu nếu bạn lái với nồng độ cồn trên 1,5 g/l. Cuối cùng, du khách lái xe ở Ý cần có bằng lái quốc tế kèm bằng Việt Nam, và phải tuyệt đối tránh mọi chất ma túy — xét nghiệm nước bọt dương tính là đủ để mất bằng lái 3 năm, không cần thêm bằng chứng nào khác."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Studio Cuomo — Driving under the influence (Điều 186, Luật 177/2024)", link: "https://www.studiocuomo.it/en/guida-in-stato-di-ebbrezza-3/" },
+        { ten: "Studio Legale Francesco Iaccarino — Driving Under the Influence (Luật Giao thông Ý 2024)", link: "https://studiolegalefrancescoiaccarino.com/en/penale/guida-ebbrezza" },
+        { ten: "Strada dei Parchi — New Highway Code: what changes on roads and highways (22/11/2024)", link: "https://www.stradadeiparchi.it/en/new-highway-code-what-changes-on-roads-and-highways/" },
+        { ten: "CourtDocket — Italy Drink Driving Laws: BAC Limits, Penalties, and Interlocks", link: "https://courtdocket.org/italy-drink-driving-laws-bac-limits-penalties-and-interlocks/" }
       ]
     }
   ]
