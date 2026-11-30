@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Hai 30/11/2026 — bản tin chiều",
+  capNhat: "Thứ Ba 01/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Động đất 7,4 độ ngoài khơi Alaska, cảnh báo sóng thần rồi gỡ bỏ sau chưa đầy 2 giờ — không ghi nhận thiệt hại",
+          baiViet: [
+            "Một trận động đất mạnh 7,4 độ richter đã xảy ra ngoài khơi quần đảo Aleutian, bang Alaska, vào tối Chủ nhật 29/11 theo giờ địa phương (sáng thứ Hai 30/11 theo giờ Việt Nam), khiến nhà chức trách Mỹ phải phát cảnh báo sóng thần cho toàn bộ chuỗi đảo. Theo Cơ quan Khảo sát Địa chất Mỹ (USGS), tâm chấn nằm cách trạm Attu khoảng 294 km về phía đông–đông nam, gần quần đảo Rat ở phía tây Aleutian, ở độ sâu nông chỉ khoảng 10 km. Ban đầu trận động đất được đo ở mức 7,5 độ rồi hiệu chỉnh xuống 7,4 độ. Trung tâm Cảnh báo Sóng thần Quốc gia lập tức phát cảnh báo cho vùng ven biển từ đèo Samalga tới đảo Attu, bao gồm cả quần đảo Pribilof, yêu cầu người dân di chuyển lên vùng đất cao.",
+            "Cảnh báo được hạ xuống mức khuyến cáo lúc 19h15 giờ Alaska và hủy bỏ hoàn toàn vào khoảng 20h00 cùng ngày, sau khi các trạm quan trắc xác nhận không ghi nhận sóng thần phá hoại nào. USGS phát cảnh báo xanh — mức thấp nhất — cho thấy khả năng thương vong và thiệt hại là rất thấp, và tới sáng thứ Hai chưa có báo cáo nào về người bị thương hay hư hại đáng kể, một phần nhờ tâm chấn nằm ở vùng biển xa, cách xa các khu dân cư. Trung tâm cảnh báo cho biết không có nguy cơ sóng thần đối với bờ biển Thái Bình Dương của Mỹ và Canada ngoài quần đảo Aleutian, trong khi Hawaii vẫn được theo dõi thêm. Các dư chấn từ 4,5 tới 6,2 độ tiếp tục được ghi nhận sau trận động đất chính, và mực nước biển gần đảo Adak được ghi nhận hạ xuống khoảng 18 cm chỉ trong 18 phút sau chấn động.",
+            "Sự việc cũng bộc lộ một sơ suất trong hệ thống cảnh báo: còi báo sóng thần ở bang Washington đã vang lên dù khu vực này không nằm trong diện nguy hiểm, và giới chức cho biết sẽ điều tra nguyên nhân kích hoạt nhầm. Trận động đất ở Alaska xảy ra chỉ một ngày sau trận động đất 5,0 độ ở miền nam California kèm hơn 100 dư chấn, khiến giới địa chấn nhắc lại rằng vành đai lửa Thái Bình Dương đang bước vào giai đoạn hoạt động mạnh vào cuối năm. Với các hãng vận tải biển và hàng không hoạt động qua Bắc Thái Bình Dương, bài học từ lần này là hệ thống cảnh báo đã phản ứng nhanh và chính xác trong việc khoanh vùng nguy hiểm, nhưng việc truyền đạt tới người dân — tránh báo động nhầm gây hoang mang — vẫn là khâu cần hoàn thiện."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.threads.com/@reuters/post/DgWfyFBDvTA" },
+            { ten: "WION", link: "https://www.wionews.com/world/alaska-hit-by-7-4-magnitude-earthquake-aleutian-islands-under-tsunami-warning-1796012296251" },
+            { ten: "Al Jazeera", link: "https://www.instagram.com/p/DgWkRwukvFL/" }
+          ],
+          gio: "Sáng, Dec 1"
+        },
         {
           tieuDe: "Kim Jong Un sắp thăm Trung Quốc theo lời mời của ông Tập Cận Bình — chuyến đi thứ hai chỉ trong hơn một tháng",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Nov 30"
         },
-        {
-          tieuDe: "Tây Ban Nha bầu cử sớm hôm nay: PP dẫn đầu, cánh hữu có thể đưa Vox vào chính phủ lần đầu kể từ thời Franco",
-          baiViet: [
-            "Cử tri Tây Ban Nha hôm nay, Chủ nhật 29/11, đi bỏ phiếu trong cuộc tổng tuyển cử sớm — cuộc bầu cử quốc hội thứ sáu của nước này trong 11 năm — mà kết quả có thể đưa đảng cực hữu Vox vào chính phủ quốc gia lần đầu tiên kể từ khi chế độ độc tài Francisco Franco kết thúc cách đây nửa thế kỷ. Các điểm bỏ phiếu mở cửa lúc 9 giờ sáng giờ địa phương và đóng cửa lúc 20 giờ; kết quả thăm dò sau bỏ phiếu được công bố ngay sau đó và bức tranh tổng thể dự kiến rõ ràng trước nửa đêm. Toàn bộ 350 ghế Hạ viện được bầu lại, trong đó cần 176 ghế để nắm đa số tuyệt đối.",
-            "Hầu như mọi cuộc thăm dò đều cho thấy Đảng Nhân dân (PP) bảo thủ của ông Alberto Núñez Feijóo sẽ về nhất với khoảng 31% số phiếu, tương đương chừng 130 ghế, còn Đảng Xã hội (PSOE) của Thủ tướng Pedro Sánchez bám sát ở vị trí thứ hai với khoảng 28–30%, tương đương 110–119 ghế. Vox, đảng cực hữu do ông Santiago Abascal lãnh đạo, được dự báo về thứ ba với khoảng 18% số phiếu — gấp rưỡi so với 12,4% và 33 ghế của năm 2023 — tương đương 62–68 ghế. Cộng lại, PP và Vox được dự báo đạt 190–199 ghế, vượt xa ngưỡng 176, và đây là liên minh duy nhất được các thăm dò cho là có thể nắm đa số tuyệt đối. Ông Feijóo từng nói ông muốn PP cầm quyền một mình với sự ủng hộ của Vox tại quốc hội hơn là lập liên minh chính thức, nhưng dù theo hình thức nào, Vox cũng sẽ lần đầu tiên có vai trò trong chính phủ trung ương kể từ năm 1975.",
-            "Ông Sánchez triệu tập cuộc bầu cử sớm hồi tháng 10, sau khi quốc hội bác hai sắc lệnh khẩn cấp về nhà ở của ông — vấn đề nóng nhất của chiến dịch, cùng với nhập cư, trong bối cảnh giá thuê tăng cao và các vụ trục xuất gây phẫn nộ. Vox vận động với khẩu hiệu ưu tiên quốc gia — người Tây Ban Nha được tiếp cận phúc lợi xã hội tốt hơn người nhập cư — và phản đối việc hợp thức hóa nhập cư hàng loạt, thu hút mạnh cử tri trẻ và nam giới. Ông Sánchez, người đã lãnh đạo chính phủ thiểu số suốt 8 năm và từng lật ngược thế cờ vào năm 2023 khi các thăm dò cũng dự báo phe hữu thắng, bày tỏ hy vọng cử tri cánh tả sẽ đi bỏ phiếu đông đảo để ngăn làn sóng cực hữu. Dù kết quả ra sao, Hạ viện mới sẽ họp phiên đầu tiên vào ngày 23/12 để bầu chủ tịch, và ông Sánchez vẫn giữ vai trò thủ tướng lâm thời cho tới khi quốc hội xác nhận người kế nhiệm."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/amp/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/explainer-spains-snap-election-why-it-matters-and-who-might-win?ref=latest" }
-          ],
-          gio: "Chiều, Nov 29"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Nhật Bản: Thống đốc BOJ phát tín hiệu mạnh về đợt tăng lãi suất tháng 12 — lên 1,5% khi lạm phát lõi đã chạm mục tiêu 2%",
+          baiViet: [
+            "Thống đốc Ngân hàng Trung ương Nhật Bản (BOJ) Kazuo Ueda hôm thứ Hai 30/11 đã phát đi tín hiệu rõ ràng nhất từ trước tới nay về một đợt tăng lãi suất vào tháng 12, khiến thị trường gần như chắc chắn về quyết định này tại cuộc họp ngày 17–18/12. Phát biểu trước giới doanh nghiệp ở Nagoya — trung tâm công nghiệp, quê hương của Toyota — ông Ueda nói BOJ sẽ phân tích kỹ diễn biến kinh tế, giá cả và điều kiện tài chính để đưa ra quyết định chính sách phù hợp tại từng cuộc họp, kể cả cuộc họp tới. Giới phân tích nhận xét đây chính là cách nói mà ông Ueda từng dùng ngay trước các đợt tăng lãi suất trước đây, và một nhà phân tích gọi thẳng phát biểu này là lời báo trước cho đợt tăng lãi suất tháng 12.",
+            "Nếu quyết định được thông qua, lãi suất chính sách của Nhật Bản sẽ tăng từ 1,25% lên 1,5% — chỉ ba tháng sau đợt tăng hồi tháng 9, nhịp tăng nhanh hơn hẳn chu kỳ tăng khoảng hai lần một năm trong giai đoạn 2024–2025. Lý do là lạm phát lõi của Nhật Bản về cơ bản đã đạt mục tiêu 2%, và nhiệm vụ của BOJ giờ chuyển sang ngăn lạm phát vượt quá mục tiêu đó. Cú sốc năng lượng từ cuộc chiến Mỹ–Israel với Iran cùng đồng yên yếu đang tiếp tục đẩy giá lên, trong khi BOJ vẫn đánh giá điều kiện tài chính còn nới lỏng ngay cả sau đợt bán tháo cổ phiếu gần đây do lo ngại về triển vọng trí tuệ nhân tạo. Sau phát biểu của ông Ueda, lợi suất trái phiếu chính phủ Nhật Bản kỳ hạn 10 năm tăng vọt và đồng yên mạnh lên so với đô la.",
+            "Đa số các nhà phân tích được Reuters khảo sát dự báo BOJ sẽ nâng lãi suất lên 1,5% trong tháng 12 và lên 1,75% vào cuối tháng 3, với mức lãi suất cuối chu kỳ khoảng 1,75–2,0%. Với các nền kinh tế G7, động thái của Nhật Bản có ý nghĩa vượt ra ngoài biên giới nước này: trong khi Cục Dự trữ Liên bang Mỹ và Ngân hàng Trung ương châu Âu cũng bước vào các cuộc họp quyết định lãi suất trong tháng 12, việc BOJ tiếp tục thắt chặt sẽ thu hẹp chênh lệch lãi suất với phần còn lại của thế giới, qua đó tác động tới dòng vốn toàn cầu và tỷ giá yên — đồng tiền vốn được các nhà đầu tư toàn cầu dùng làm kênh vay rẻ suốt nhiều năm qua."
+          ],
+          nguon: [
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike" },
+            { ten: "The Wall Street Journal", link: "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d" }
+          ],
+          gio: "Sáng, Dec 1"
+        },
         {
           tieuDe: "Đức: lạm phát các bang lớn đều hạ nhiệt trong tháng 11 — Bavaria còn 2,6%, dự báo toàn quốc về 2,7%",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Nov 30"
         },
-        {
-          tieuDe: "Pháp chính thức rơi vào suy thoái kỹ thuật: GDP giảm 3 quý liên tiếp, thâm hụt lên 5,6% — Bộ trưởng Tài chính cảnh báo nền kinh tế 'đang lao vào tường'",
-          baiViet: [
-            "Nền kinh tế Pháp đã chính thức rơi vào suy thoái kỹ thuật, sau khi Viện Thống kê Quốc gia (INSEE) công bố số liệu điều chỉnh hôm thứ Sáu 27/11: GDP quý III giảm 0,2% so với quý trước, sâu hơn mức -0,1% ước tính ban đầu, trong khi quý II — vốn được báo cáo là đi ngang 0,0% — thực ra cũng giảm nhẹ khoảng 0,02% theo số liệu chưa làm tròn. Cộng với mức giảm 0,2% của quý I, kinh tế Pháp đã suy giảm ba quý liên tiếp, và theo định nghĩa kinh điển — hai quý giảm liên tiếp — nước này đã ở trong suy thoái từ đầu năm. So với cùng kỳ năm trước, GDP cũng giảm 0,2%.",
-            "Nguyên nhân chính nằm ở xuất khẩu và đầu tư. Xuất khẩu của Pháp lao dốc 1,6% trong quý III, đảo ngược hoàn toàn mức tăng 2,9% của quý II — tờ Wall Street Journal cho rằng một phần do các đợt nắng nóng mùa hè làm chậm nhà máy của Airbus — trong khi đầu tư doanh nghiệp giảm 0,9%, sâu hơn mức -0,8% quý I và -0,5% quý II, chủ yếu do đầu tư xây dựng tiếp tục co lại. Tiêu dùng hộ gia đình chỉ nhích lên 0,3%, không đủ bù đắp. Hệ quả tài khóa cũng xấu đi: thâm hụt ngân sách nới rộng lên 5,6% GDP trong quý III, từ mức 5,3% quý II, cách xa mục tiêu 5,4% của chính phủ. Với đà hiện tại, INSEE tính rằng tăng trưởng cả năm 2026 của Pháp chỉ còn 0,1% nếu quý IV đi ngang — muốn đạt mục tiêu 0,5% của chính phủ, kinh tế quý IV phải bật tăng tới 1,4%, điều mà giới phân tích cho là gần như không thể.",
-            "Áp lực chính trị vì thế đang dồn lên ngân sách 2027. Bộ trưởng Tài chính Roland Lescure đã cảnh báo từ cuối tháng 10 rằng nền kinh tế có thể lao vào tường nếu chính phủ không cắt giảm hàng tỉ euro chi tiêu để kiềm chế thâm hụt, trong khi lợi suất trái phiếu chính phủ Pháp tăng vọt những tuần gần đây do lo ngại về nợ công và thâm hụt vượt xa giới hạn của EU. Hãng nghiên cứu ING nhận định triển vọng càng ảm đạm khi nhu cầu trong nước không có dấu hiệu phục hồi và thị trường lao động suy yếu, đồng thời hạ dự báo tăng trưởng của Pháp xuống chỉ 0,1% năm 2026 và 0,4% năm 2027. Với tư cách nền kinh tế lớn thứ hai khu vực đồng euro, việc Pháp suy thoái ba quý liên tiếp cũng đặt thêm câu hỏi về sức khỏe chung của cả khối trong lúc các nước thành viên đang vật lộn với nợ công và chi phí năng lượng cao."
-          ],
-          nguon: [
-            { ten: "Le Monde", link: "https://www.lemonde.fr/en/economy/article/2026/11/27/france-enters-recession-after-two-consecutive-quarters-of-gdp-decline_6789838_19.html" },
-            { ten: "The Wall Street Journal", link: "https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5" },
-            { ten: "ING Think", link: "https://think.ing.com/downloads/pdf/article/french-economy-sinks-deeper-into-gloom" }
-          ],
-          gio: "Chiều, Nov 29"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Ấn Độ: GDP quý III tăng 7,9%, vượt mọi dự báo — đầu tư và xuất khẩu dẫn dắt, lạm phát lại gây sức ép tăng lãi suất",
+          baiViet: [
+            "Kinh tế Ấn Độ tăng trưởng 7,9% trong quý III/2026 (quý II của năm tài khóa 2026–27), vượt xa dự báo của giới phân tích lẫn Ngân hàng Dự trữ Ấn Độ (RBI), theo số liệu chính thức công bố hôm thứ Hai 30/11. Hầu hết các nhà kinh tế chỉ dự báo mức tăng khoảng 7,6%, còn RBI dự báo 7,2%, trong khi quý trước đó tăng trưởng đạt 7,8%. Tính chung nửa đầu năm tài khóa, GDP thực tế của Ấn Độ tăng 7,9%, cao hơn mức 7,5% cùng kỳ năm trước; GDP danh nghĩa tăng tới 12,5%, và giá trị gia tăng gộp (GVA) tăng 7,8%. Thủ tướng Narendra Modi gọi con số này là một cột mốc quan trọng, khẳng định Ấn Độ vẫn là điểm sáng toàn cầu.",
+            "Động lực tăng trưởng đến từ cả ba trụ cột: nông nghiệp, sản xuất và xây dựng đều vượt kỳ vọng, trong khi xuất khẩu tăng mạnh và đầu tư ngày càng đóng vai trò dẫn dắt thay cho tiêu dùng. Các nhà kinh tế nhận định nền kinh tế Ấn Độ đang bước vào nửa sau của năm tài khóa với đà tăng trưởng đáng kể, được thúc đẩy bởi đầu tư hơn là tiêu dùng — một cơ cấu tăng trưởng bền vững hơn so với các quý trước. Tuy nhiên, giới phân tích cũng lưu ý tốc độ này khó duy trì nguyên vẹn: hãng xếp hạng ICRA dự báo tăng trưởng nửa cuối năm tài khóa sẽ chậm lại còn 6,5–7,0%, kéo tăng trưởng cả năm về khoảng 7,2–7,3%.",
+            "Nghịch lý của con số đẹp là nó lại làm tăng khả năng RBI phải thắt chặt tiền tệ: lạm phát của Ấn Độ được dự báo sẽ vượt trần 6% trong biên mục tiêu 2–6% ít nhất trong quý hiện tại, và kết hợp với số liệu GDP mạnh hơn kỳ vọng, xác suất RBI tăng lãi suất 0,5 điểm phần trăm tại cuộc họp chính sách cuối tuần này đã tăng lên đáng kể, theo ICRA. Với vị thế nền kinh tế lớn tăng trưởng nhanh nhất trong nhóm G20, diễn biến ở Ấn Độ đang được các thị trường mới nổi khác theo dõi sát: một mặt, nhu cầu nội địa mạnh của Ấn Độ là điểm tựa cho thương mại khu vực; mặt khác, nếu RBI buộc phải tăng lãi suất mạnh tay, dòng vốn đầu tư vào các thị trường mới nổi có thể bị hút về các tài sản an toàn hơn."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/india/indias-gdp-grows-79-july-september-2026-11-30/" },
+            { ten: "Business Standard", link: "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html" },
+            { ten: "Forbes India", link: "https://www.forbesindia.com/business/economy/indias-gdp-grows-7-9-percent-in-q2-as-inflation-risks-build-article/3001166" }
+          ],
+          gio: "Sáng, Dec 1"
+        },
         {
           tieuDe: "Indonesia: Tổng thống Prabowo tố cựu cảnh sát trưởng âm mưu phản quốc, muốn 'giết' ông — 6 người đã bị bắt",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "IndexBox", link: "https://www.indexbox.io/blog/brazilian-markets-rebound-after-lula-names-veteran-banker-luiz-carlos-trabuco-to-lead-finance-ministry/" }
           ],
           gio: "Sáng, Nov 30"
-        },
-        {
-          tieuDe: "Houthi dọa tấn công cảng Jeddah và mọi cảng Biển Đỏ của Saudi sau khi liên quân yêu cầu sơ tán cảng Ras Isa ở Yemen",
-          baiViet: [
-            "Lực lượng Houthi ở Yemen hôm nay, Chủ nhật 29/11, tuyên bố sẽ tấn công cảng Jeddah và toàn bộ các cảng của Saudi Arabia trên bờ Biển Đỏ, sau khi liên quân do Saudi Arabia dẫn đầu yêu cầu dân thường sơ tán khỏi cảng Ras Isa — cảng nhập khẩu nhiên liệu chính của khu vực do Houthi kiểm soát ở tỉnh Hodeidah, miền tây Yemen. Người phát ngôn quân sự của Houthi, ông Yahya Saree, kêu gọi công nhân và người dân quanh các cảng Biển Đỏ của Saudi sơ tán ngay lập tức, đồng thời thúc giục mọi công ty vận tải biển rút tàu khỏi các cảng này không chậm trễ. Đài truyền hình Al Masirah do Houthi điều hành cho biết Saudi Arabia đã tấn công Ras Isa, trong khi liên quân nói họ chỉ yêu cầu sơ tán vì sự an toàn của dân thường, kèm theo bản đồ khu vực cần di tản.",
-            "Người phát ngôn liên quân, Thiếu tướng Turki al-Malki, cho biết lực lượng liên quân hôm thứ Bảy đã tiến hành chiến dịch phá hủy các cơ sở mà Houthi dùng để tấn công dân thường và đe dọa hàng hải ở Biển Đỏ, trong đó có các cơ sở hỗ trợ phóng tên lửa đạn đạo và máy bay không người lái. Đây là lần thứ hai trong tuần liên quân ra lệnh sơ tán một cảng chiến lược của Yemen — trước đó là cảng Hodeidah — và Houthi cũng đã đưa ra lời đe dọa tương tự với Jeddah sau lệnh sơ tán Hodeidah. Ngoài đe dọa cảng biển, Houthi còn cảnh báo các hãng hàng không tránh không phận Saudi Arabia vì sẽ là khu vực tác chiến trong những giờ tới — trừ không phận gần hai thánh địa Mecca và Medina — và dọa tấn công nhà máy điện Shuqaiq ở miền nam Saudi Arabia.",
-            "Vòng leo thang mới diễn ra song song với cuộc chiến do Mỹ dẫn đầu chống Iran và chỉ vài ngày sau khi Houthi tuyên bố tấn công tòa nhà chọc trời cao nhất ở Riyadh, làm dấy lên lo ngại về an ninh của các cơ sở năng lượng và hàng hải trên khắp vùng Vịnh. Saudi Arabia là thành viên G20 và là nước xuất khẩu dầu lớn nhất thế giới, nên bất kỳ gián đoạn nào ở các cảng Biển Đỏ của nước này — cửa ngõ nối Biển Đỏ với vịnh Aden qua eo biển Bab al-Mandeb — cũng có thể đẩy chi phí bảo hiểm vận tải tăng cao và làm trầm trọng thêm tình trạng gián đoạn chuỗi cung ứng năng lượng vốn đã căng thẳng vì chiến sự quanh eo biển Hormuz. Cho tới chiều nay, chưa có xác nhận độc lập nào về thiệt hại tại Ras Isa, và cả hai phía đều chưa cho thấy dấu hiệu xuống thang."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/" },
-            { ten: "Arab News", link: "https://www.arabnews.com/saudi-arabia/coalition-urges-civilians-to-evacuate-ras-isa-port-amid-operations-against-houthi-facilities-3014428" },
-            { ten: "Roya News", link: "https://en.royanews.tv/news/76630/Saudi-urges-evacuation-of-Yemen%E2%80%99s-Ras-Isa-port%3B-Houthis-threaten-Jeddah-in-retaliation" }
-          ],
-          gio: "Chiều, Nov 29"
         },
 
 
