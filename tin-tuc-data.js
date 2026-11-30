@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Hai 30/11/2026 — bản tin sáng",
+  capNhat: "Thứ Hai 30/11/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Kim Jong Un sắp thăm Trung Quốc theo lời mời của ông Tập Cận Bình — chuyến đi thứ hai chỉ trong hơn một tháng",
+          baiViet: [
+            "Hãng thông tấn nhà nước Triều Tiên KCNA và Tân Hoa Xã của Trung Quốc cùng xác nhận trong ngày thứ Hai 30/11 rằng nhà lãnh đạo Triều Tiên Kim Jong Un sẽ sớm thăm cấp nhà nước tới Trung Quốc theo lời mời của Chủ tịch Tập Cận Bình. Cả hai bên đều không công bố ngày cụ thể hay lịch trình chi tiết, nhưng cơ quan tình báo Hàn Quốc cho biết ông Kim dự kiến rời Bình Nhưỡng bằng tàu hỏa vào chiều thứ Hai, đi qua thành phố biên giới Đan Đông vào sáng thứ Ba và trở về vào thứ Năm 4/12. Đây sẽ là chuyến thăm Trung Quốc thứ hai của ông Kim chỉ trong hơn một tháng, sau chuyến đi bất ngờ một ngày tới Đan Đông hôm 24/10.",
+            "Theo thông báo của Bắc Kinh, ông Tập sẽ tổ chức lễ đón chính thức và quốc yến cho ông Kim, hai nhà lãnh đạo sẽ trao đổi về các vấn đề hai bên cùng quan tâm. Chuyến đi diễn ra trong bối cảnh Bình Nhưỡng đang tìm cách củng cố quan hệ với Bắc Kinh sau nhiều năm ưu tiên hợp tác với Nga, bao gồm hợp tác quân sự trong chiến tranh Ukraine. Giới phân tích cho rằng ông Tập có thể muốn cập nhật cho ông Kim về hội nghị thượng đỉnh ba bên chưa từng có tiền lệ mà ông chủ trì hồi đầu tháng này với Tổng thống Nga Vladimir Putin và Tổng thống Mỹ Donald Trump, đồng thời phối hợp thông điệp gửi tới Washington trước thềm hội nghị thượng đỉnh G20 ở Miami vào giữa tháng 12 — hội nghị mà ông Tập dự kiến tham dự.",
+            "Chuyến thăm cũng diễn ra ngay sau khi ông Trump không gặp được ông Kim trong chuyến công du châu Á tháng này, dù Nhà Trắng từng để ngỏ khả năng hai người gặp nhau. Cơ quan tình báo Hàn Quốc nhận định ông Kim có thể sẽ thống nhất với Bắc Kinh một thông điệp chung gửi tới Mỹ trong chuyến đi này. Với Bình Nhưỡng, việc nối lại nhịp điệu ngoại giao dày đặc với Bắc Kinh — hai chuyến thăm trong vòng chưa đầy sáu tuần — cho thấy cán cân đối ngoại của Triều Tiên đang dịch chuyển trở lại về phía Trung Quốc, sau giai đoạn quan hệ song phương nguội lạnh vì Bình Nhưỡng xích gần Moskva."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/" },
+            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261130003755315" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation?ref=top-stories" }
+          ],
+          gio: "Chiều, Nov 30"
+        },
         {
           tieuDe: "Tây Ban Nha: PP thắng bầu cử sớm với 134 ghế, Vox tăng vọt lên 53 ghế — Sánchez nhận thua, cánh hữu đủ đa số tuyệt đối",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Nov 29"
         },
-        {
-          tieuDe: "Đài Loan: KMT thắng 11/22 địa phương, Tưởng Vạn An tái đắc cử thị trưởng Đài Bắc — trưng cầu dân ý bãi bỏ chính sách 'không hạt nhân' cũng thông qua",
-          baiViet: [
-            "Kết quả kiểm phiếu cuối cùng của cuộc bầu cử địa phương Đài Loan ngày 28/11 đã ngã ngũ: Quốc Dân Đảng (KMT) thắng 11 trong 22 thành phố và huyện, Dân Tiến Đảng (DPP) thắng 10, còn lại 1 ghế thuộc về ứng viên độc lập ở thành phố Tân Trúc. Tâm điểm là Đài Bắc, nơi Thị trưởng đương nhiệm Tưởng Vạn An của KMT tái đắc cử với 781.312 phiếu (53,72%), hơn ứng viên DPP Thẩm Bá Dương 116.726 phiếu — Thẩm Bá Dương, người được coi là ứng viên yếu thế lúc đầu chiến dịch nhưng đã rút ngắn cách biệt mạnh trong những tuần cuối, nhận thua chưa đầy bốn giờ sau khi các điểm bỏ phiếu đóng cửa. KMT giữ vững cả ba thành phố lớn phía bắc là Đài Bắc, Tân Bắc — nơi Lý Tứ Xuyên thắng với 51,21% số phiếu — và Đào Viên, trong khi DPP giữ được Đài Nam và Cao Hùng.",
-            "Bước ngoặt lớn nhất của đêm bầu cử nằm ở Đài Trung, thành phố đông dân thứ hai của đảo, nơi ứng viên DPP Hà Hân Thuần lật đổ KMT với 776.310 phiếu (50,68%), thắng hơn 35.000 phiếu — đòn giáng mạnh vào KMT bởi thị trưởng mãn nhiệm Lư Tú Yến được nhắc tới như ứng viên tổng thống tiềm năng hàng đầu của đảng này cho năm 2028. DPP còn lật thêm Chương Hóa, Nghi Lan, huyện Tân Trúc, thành phố Gia Nghĩa và huyện Vân Lâm — nơi chiến thắng chỉ cách biệt đúng 173 phiếu. Tính chung sáu thành phố trực thuộc trung ương, hai đảng chia đều mỗi bên ba ghế, còn DPP mở rộng số địa phương kiểm soát từ 5 lên 10 so với kỳ bầu cử 2022. Theo số liệu sơ bộ, DPP thậm chí dẫn trước KMT về tổng số phiếu toàn đảo, khoảng 48% so với 47% — lần đầu tiên đảng cầm quyền thắng phiếu phổ thông trong một kỳ bầu cử địa phương kể từ năm 2014. Giới phân tích coi đây là thắng lợi khiêm tốn nhưng có ý nghĩa cho DPP và là phép thử giữa nhiệm kỳ đối với chính quyền của Tổng thống Lai Thanh Đức, đồng thời là màn khởi động cho cuộc đua tổng thống và quốc hội đầu năm 2028.",
-            "Cùng ngày, cử tri Đài Loan còn thông qua cuộc trưng cầu dân ý toàn đảo về điện hạt nhân: 7.434.677 phiếu thuận so với 4.557.768 phiếu chống — khoảng 62% số phiếu hợp lệ — vượt xa ngưỡng 5.000.959 phiếu thuận, tương đương một phần tư tổng số cử tri đủ điều kiện, theo quy định của luật trưng cầu dân ý. Đề xuất do KMT đề xướng và được cơ quan lập pháp thông qua hồi tháng 8, kêu gọi bãi bỏ chính sách 'quê hương không hạt nhân' mà DPP theo đuổi từ năm 2016 và đã hoàn tất khi lò phản ứng cuối cùng ở nhà máy Mã An Sơn đóng cửa tháng 5/2025. Tuy nhiên kết quả không tự động hủy bỏ các quy định pháp luật hiện hành, cũng không cho phép khởi động lại bất kỳ lò phản ứng nào — việc đó vẫn cần đánh giá an toàn, giải pháp xử lý chất thải hạt nhân và đồng thuận xã hội. Nội các cho biết tôn trọng kết quả và sẽ tiếp tục phát triển năng lượng tái tạo, trong khi Ủy ban Bầu cử Trung ương dự kiến xác nhận chính thức kết quả vào ngày 4/12."
-          ],
-          nguon: [
-            { ten: "Focus Taiwan (CNA)", link: "https://focustaiwan.tw/politics/202611280030" },
-            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471" },
-            { ten: "Moneycontrol", link: "https://www.moneycontrol.com/world/taipei-mayor-re-elected-in-tight-race-article-14090961.html" }
-          ],
-          gio: "Sáng, Nov 29"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Đức: lạm phát các bang lớn đều hạ nhiệt trong tháng 11 — Bavaria còn 2,6%, dự báo toàn quốc về 2,7%",
+          baiViet: [
+            "Lạm phát tại các bang lớn của Đức đều giảm trong tháng 11, theo số liệu sơ bộ công bố sáng thứ Hai 30/11, báo hiệu tỉ lệ lạm phát toàn quốc cũng có thể hạ nhiệt. Tại Bavaria, lạm phát giảm còn 2,6% so với 2,8% trong tháng 10; North Rhine-Westphalia giảm còn 2,5% từ 2,7%; Lower Saxony còn 2,8% từ 2,9%; và Baden-Wuerttemberg còn 2,5% từ 2,7%. Đây là tín hiệu tốt cho nền kinh tế lớn nhất khu vực đồng euro, sau khi lạm phát tháng 10 chốt ở 2,8% — giảm mạnh từ mức đỉnh gần ba năm 3,3% hồi tháng 9.",
+            "Các nhà kinh tế tham gia khảo sát của Reuters dự báo tỉ lệ lạm phát hài hòa (HICP) toàn quốc của Đức sẽ về 2,7% trong tháng 11, từ 2,8% tháng trước; trong khi dự báo cho chỉ số giá tiêu dùng CPI là đi ngang ở 2,8%. Số liệu sơ bộ toàn quốc của cơ quan thống kê liên bang Destatis được công bố lúc 14h00 giờ Berlin (20h00 giờ Việt Nam). Dù vậy, lạm phát vẫn cao hơn mục tiêu 2% của Ngân hàng Trung ương châu Âu (ECB), và giá năng lượng tiếp tục là lực đẩy chính — chiến tranh với Iran đã đẩy giá xăng và khí đốt lên cao trong những tháng gần đây. Lạm phát lõi, không tính thực phẩm và năng lượng, đã hạ xuống 2,1% trong tháng 10.",
+            "Số liệu của Đức được công bố ngay trước khi Eurostat công bố lạm phát sơ bộ toàn khu vực đồng euro vào thứ Ba, với dự báo giảm còn 3,9% từ 4,0% trong tháng 10. Đây cũng là số liệu lạm phát chớp nhoáng cuối cùng của Đức trước cuộc họp của ECB vào ngày 17/12, khi ngân hàng trung ương sẽ quyết định có tiếp tục lộ trình lãi suất hay không. Nếu con số toàn quốc xác nhận xu hướng hạ nhiệt của các bang, ECB sẽ có thêm dư địa để nới lỏng chính sách mà không lo lạm phát bùng trở lại."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/" },
+            { ten: "Admiral Markets", link: "https://admiralmarkets.com/analytics/traders-blog/germany-inflation-november-2026-preview" },
+            { ten: "1Trader", link: "https://1trader.com/en/de-cpi-2026-11-30/" }
+          ],
+          gio: "Chiều, Nov 30"
+        },
         {
           tieuDe: "Anh: Bộ Lao động xác nhận bị tấn công mạng, cổng phúc lợi và lương hưu tê liệt hơn 48 giờ — tiền trợ cấp vẫn chi trả bình thường",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Nov 29"
         },
-        {
-          tieuDe: "Nhật Bản: nội các Takaichi phê duyệt gói kích thích 21,3 nghìn tỉ yên — lớn nhất từ sau COVID, thị trường lo nợ công và đồng yên",
-          baiViet: [
-            "Nội các của Thủ tướng Sanae Takaichi đã phê duyệt gói kích thích kinh tế trị giá 21,3 nghìn tỉ yên (khoảng 135 tỉ USD) vào ngày 21/11 — gói chi tiêu lớn nhất của Nhật Bản kể từ đại dịch COVID-19 và là sáng kiến kinh tế lớn đầu tiên của bà Takaichi kể từ khi trở thành nữ thủ tướng đầu tiên của Nhật Bản vào ngày 21/10. Gói bao gồm 17,7 nghìn tỉ yên chi ngân sách chung — cao hơn gần 4 nghìn tỉ yên so với gói 13,9 nghìn tỉ yên của năm trước — cùng 2,7 nghìn tỉ yên giảm thuế, trong đó có việc bãi bỏ phụ phí thuế xăng và nâng ngưỡng thuế thu nhập. Phân bổ chi tiêu gồm 8,9 nghìn tỉ yên cho đời sống và giá cả leo thang, 6,4 nghìn tỉ yên cho quản lý khủng hoảng và tăng trưởng kinh tế, cùng 1,7 nghìn tỉ yên cho quốc phòng và ngoại giao. Các hộ gia đình sẽ nhận 20.000 yên cho mỗi trẻ em, trợ cấp tiền điện và gas khoảng 7.000 yên mỗi hộ trong ba tháng đầu năm sau, cùng phiếu gạo và voucher mua sắm trị giá khoảng 3.000 yên mỗi người.",
-            "Cách tài trợ cho gói chi tiêu đang khiến thị trường lo ngại. Ngân sách bổ sung tài trợ cho gói này dự kiến được nội các phê duyệt cuối tháng 11 và trình Quốc hội thông qua trước cuối năm, trong đó khoảng 11,7 nghìn tỉ yên — gần hai phần ba ngân sách bổ sung — sẽ đến từ phát hành trái phiếu chính phủ mới, phần còn lại dựa vào nguồn thu thuế vượt dự kiến và thặng dư ngân sách. Chính phủ kỳ vọng gói kích thích sẽ đẩy GDP tăng thêm 24 nghìn tỉ yên, tương đương tốc độ tăng trưởng hàng năm khoảng 1,4%. Nhưng đồng yên đã trượt xuống quanh mức 160 yên đổi một USD vào giữa tháng 11, lợi suất trái phiếu chính phủ Nhật tăng lên mức cao nhất trong nhiều năm, và nợ công của nước này đã gấp khoảng ba lần GDP — khiến giới đầu tư đặt câu hỏi liệu chính sách 'tài khóa chủ động có trách nhiệm' mà bà Takaichi cam kết có giữ được niềm tin của thị trường trái phiếu hay không.",
-            "Song song với gói kích thích, chính phủ còn chuẩn bị một dự luật riêng cắt thuế tiêu dùng đối với thực phẩm và đồ uống không cồn từ mức ưu đãi hiện nay là 8% xuống chỉ còn 1% trong hai năm, từ tháng 4/2027 tới tháng 3/2029, kèm khoản trợ cấp tới khoảng 25.000 yên mỗi năm cho người lao động thu nhập thấp và trung bình. Ở chiều ngược lại, Ngân hàng Trung ương Nhật Bản vẫn giữ lãi suất chính sách ở mức 1,25% nhưng phát tín hiệu có thể nâng lên 1,5% vào tháng 12 — tạo ra thế giằng co hiếm thấy giữa một chính phủ nới lỏng tài khóa mạnh tay và một ngân hàng trung ương đang hướng tới thắt chặt tiền tệ, trong bối cảnh lạm phát và giá cả sinh hoạt vẫn là mối lo hàng đầu của cử tri."
-          ],
-          nguon: [
-            { ten: "The Asahi Shimbun", link: "https://ajw-origin.potaufeu.asahi.com/ajw/articles/16173733" },
-            { ten: "Reuters", link: "https://trends.glance.com/story/articles/News/US/en/reuter/s-659d895289-5058238e-100f-5cea-93ee-b413186a7ce1?utm_source=g&summary=false&utm_medium=v&sr=Glance&gpid=%24GPID&sdkv=%24BUILD_VERSION&gl_imp_id=%24IMP_ID&media_version=6200002&wpid=glc_287828&country_code=IN" },
-            { ten: "The Head News", link: "https://theheadnews.mixeder.com/16tm0-g3u" }
-          ],
-          gio: "Sáng, Nov 29"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Indonesia: Tổng thống Prabowo tố cựu cảnh sát trưởng âm mưu phản quốc, muốn 'giết' ông — 6 người đã bị bắt",
+          baiViet: [
+            "Tổng thống Indonesia Prabowo Subianto hôm Chủ nhật 29/11 lần đầu tiên nói chi tiết về vụ bắt giữ 6 nghi phạm với cáo buộc phản quốc, khi tố cựu cảnh sát trưởng Listyo Sigit Prabowo đứng sau âm mưu lật đổ chính phủ, phế truất ông và 'giết' ông. Phát biểu tại sự kiện kỷ niệm của đảng Golkar bên ngoài Jakarta, ông Prabowo cho rằng nhóm này đã kích động các cuộc biểu tình chống chính phủ và tìm cách lật đổ ông ngay trước khi ông tuyên thệ nhậm chức tổng thống vào tháng 10/2024. Ông cũng cáo buộc nhóm này muốn bảo vệ các hoạt động khai thác mỏ trái phép, cờ bạc trực tuyến, buôn lậu và buôn bán ma túy. Ông Prabowo không đưa ra bằng chứng cụ thể cho các cáo buộc.",
+            "Ông Listyo, người không có quan hệ họ hàng với Tổng thống, đã bị truy tố tội phản quốc sau khi bị cáo buộc nghe lén Tổng thống và các chính trị gia cấp cao. Hôm thứ Hai, ông Listyo không tham dự phiên điều trần đạo đức nội bộ của lực lượng cảnh sát — nơi ông dự kiến bị khai trừ khỏi ngành. Ngoài ông Listyo, cảnh sát cho biết còn 5 nghi phạm hình sự khác cũng đã bị truy tố tội phản quốc. Vụ việc đang làm rung chuyển chính trường Indonesia, khi chính quyền của ông Prabowo phải đối mặt với nhiều tháng chỉ trích về cách điều hành nền kinh tế 1,5 nghìn tỉ USD và các chính sách tốn kém hàng đầu của mình.",
+            "Bối cảnh kinh tế càng khiến tình hình thêm căng thẳng: tỉ lệ ủng hộ dành cho ông Prabowo đã sụt giảm, đồng rupiah rơi xuống mức thấp kỷ lục 18.395 rupiah đổi 1 USD trong tuần trước và tiếp tục giảm còn 18.320 rupiah vào sáng thứ Hai. Nền kinh tế lớn nhất Đông Nam Á đang chịu áp lực lớn từ lo ngại về tài khóa và tính minh bạch của thị trường chứng khoán. Các nhà quan sát cho rằng vụ án phản quốc — nếu được đưa ra xét xử công khai với đầy đủ bằng chứng — sẽ là phép thử lớn đối với uy tín của chính quyền Prabowo, trong khi phe đối lập có thể sẽ yêu cầu làm rõ liệu cáo buộc có bị chính trị hóa hay không."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/indonesias-prabowo-alleges-former-police-chief-tried-remove-him-office-kill-him-2026-11-30/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him" },
+            { ten: "The Japan Times", link: "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/" }
+          ],
+          gio: "Chiều, Nov 30"
+        },
         {
           tieuDe: "Brazil: Lula chọn chủ tịch ngân hàng Bradesco làm bộ trưởng tài chính — đồng real tăng 4%, thị trường thở phào sau cú sốc bầu cử",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Roya News", link: "https://en.royanews.tv/news/76630/Saudi-urges-evacuation-of-Yemen%E2%80%99s-Ras-Isa-port%3B-Houthis-threaten-Jeddah-in-retaliation" }
           ],
           gio: "Chiều, Nov 29"
-        },
-        {
-          tieuDe: "Hàn Quốc: xuất khẩu 20 ngày đầu tháng 11 tăng hơn gấp đôi lên 77,4 tỉ USD — chip chiếm gần một nửa, cả năm vượt 1 nghìn tỉ USD lần đầu tiên",
-          baiViet: [
-            "Xuất khẩu của Hàn Quốc trong 20 ngày đầu tháng 11 đã tăng hơn gấp đôi so với cùng kỳ năm ngoái, lên 77,4 tỉ USD — mức cao nhất từng ghi nhận cho giai đoạn 20 ngày đầu tháng — nhờ cơn sốt chip bán dẫn phục vụ trí tuệ nhân tạo, theo số liệu hải quan công bố ngày 23/11. Xuất khẩu chip đạt 38,5 tỉ USD, tăng 294,4%, gần gấp bốn lần cùng kỳ, chiếm 49,7% tổng kim ngạch xuất khẩu của cả nước, tăng 24,3 điểm phần trăm so với một năm trước. Thặng dư thương mại trong cùng giai đoạn cũng lập kỷ lục 27,1 tỉ USD. Động lực chính là nhu cầu chip nhớ băng thông cao (HBM) cho các trung tâm dữ liệu AI, khi Samsung Electronics và SK hynix là hai nhà cung cấp chủ lực toàn cầu — xuất khẩu sang Trung Quốc tăng 145,6%, sang Mỹ tăng 142,7%, sang Đài Loan tăng 149,7% và sang Việt Nam tăng 85,8%.",
-            "Cột mốc lớn hơn đã tới trước đó: tính tới ngày 20/11, xuất khẩu lũy kế cả năm của Hàn Quốc đạt 1.007,6 tỉ USD, tăng 63,2% so với cùng kỳ, đưa nước này trở thành quốc gia thứ tư trên thế giới — sau Đức, Mỹ và Trung Quốc — cán mốc 1 nghìn tỉ USD xuất khẩu trong một năm. Khảo sát của Reuters với tám chuyên gia kinh tế dự báo xuất khẩu cả tháng 11 có thể tăng 96,8% so với cùng kỳ, tốc độ nhanh nhất kể từ tháng 1/1974 và là tháng tăng trưởng thứ 18 liên tiếp. Cùng khảo sát dự báo nhập khẩu tăng 38,9% và thặng dư thương mại cả tháng khoảng 48 tỉ USD, cao hơn mức 42,65 tỉ USD của tháng 10. Số liệu chính thức cho cả tháng 11 sẽ được công bố vào ngày 1/12.",
-            "Bức tranh rực rỡ này cũng phơi bày một điểm yếu cấu trúc: gần một nửa mọi thứ Hàn Quốc bán ra thế giới giờ là chip bán dẫn, nghĩa là toàn bộ cán cân thương mại của nền kinh tế lớn thứ tư châu Á đang gắn chặt với chu kỳ giá chip nhớ. Trong 20 ngày đầu tháng, cứ 100 USD xuất khẩu tăng thêm thì chip đóng góp tới khoảng 74 USD — và số liệu hải quan không cho biết bao nhiêu phần của mức tăng đến từ giá chip cao hơn, bao nhiêu đến từ số lượng bán ra nhiều hơn. Nếu cơn sốt đầu tư trung tâm dữ liệu AI chững lại hoặc giá chip nhớ đảo chiều, đà xuất khẩu kỷ lục này có thể quay đầu nhanh không kém lúc nó bùng lên — đó là rủi ro mà cả chính phủ Seoul lẫn giới đầu tư đều đang theo dõi sát trong những tuần cuối năm."
-          ],
-          nguon: [
-            { ten: "Korea JoongAng Daily", link: "https://www.koreajoongangdaily.com/business/exports-more-than-double-in-first-20-days-of-november/12985450" },
-            { ten: "The Korea Herald", link: "https://biz.heraldcorp.com/article/10945643" },
-            { ten: "Reuters", link: "https://947thebeast.com/2026/11/26/south-korea-november-exports-seen-posting-fastest-growth-in-over-50-years-on-ai-chip-surge-reuters-poll/" }
-          ],
-          gio: "Sáng, Nov 29"
         },
 
 
