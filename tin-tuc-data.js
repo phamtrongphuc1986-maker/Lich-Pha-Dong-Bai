@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Ba 01/12/2026 — bản tin sáng",
+  capNhat: "Thứ Ba 01/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Duterte không nhận tội trước tòa ICC ở La Hay: công tố viên gọi chiến dịch chống ma túy là 'cuộc tàn sát dân thường'",
+          baiViet: [
+            "Cựu Tổng thống Philippines Rodrigo Duterte, 81 tuổi, đã phủ nhận toàn bộ cáo buộc trong phiên khai mạc phiên tòa tại Tòa án Hình sự Quốc tế (ICC) ở La Hay hôm thứ Hai 30/11, đối mặt với ba tội danh chống lại loài người liên quan tới hàng nghìn vụ giết người trong chiến dịch chống ma túy của ông. Đứng dậy trước chánh án Joanna Korner, ông Duterte nói bằng tiếng Anh: 'Tôi không nhận tội đối với cả ba cáo buộc.' Ông là nguyên thủ hoặc cựu nguyên thủ thứ hai trong lịch sử phải ra tòa tại ICC, và sẽ là người đầu tiên bị kết tội nếu tòa tuyên có tội. Các cáo buộc bao quát giai đoạn từ năm 2011 tới 2019, khi ông làm thị trưởng thành phố Davao rồi tổng thống Philippines, và phiên tòa dự kiến kéo dài nhiều tháng, thậm chí nhiều năm.",
+            "Công tố viên mở đầu bằng cáo buộc gay gắt: những vụ giết người dưới thời Duterte không phải là một cuộc chiến chống ma túy, mà là 'cuộc tàn sát dân thường bởi các đội tử thần'. Phó công tố viên Nazhat Khan nói trước tòa rằng ông Duterte 'rõ ràng và không hề hối hận về mục tiêu vô hiệu hóa, kể cả bằng cách giết hại, những người bị cáo buộc là tội phạm'. Viện kiểm sát đã chọn 84 vụ giết người bị cáo buộc để minh họa cho điều mà họ gọi là 'cuộc tấn công có hệ thống và trên diện rộng' cướp đi sinh mạng của hàng nghìn người, chủ yếu là người nghèo. Ba tội danh cụ thể gồm ít nhất 19 vụ giết người ở Davao trong giai đoạn 2013 tới tháng 6/2016, ít nhất 14 vụ nhắm vào các mục tiêu ma túy giá trị cao từ tháng 7/2016 tới tháng 7/2017, và 43 vụ giết người cùng 2 vụ giết người bất thành trong các chiến dịch 'làm sạch' cấp phường từ tháng 7/2016 tới tháng 9/2018. Hơn 500 nạn nhân được đại diện tại tòa, và nếu bị kết tội, ông Duterte có thể lĩnh án tù chung thân. Phán quyết khó có trước năm 2028.",
+            "Phiên tòa diễn ra trong bối cảnh ICC đang chịu sức ép chưa từng có: chính quyền Tổng thống Mỹ Donald Trump đã áp đặt trừng phạt lên tòa án và các nhân sự chủ chốt, trong điều mà Washington gọi là nỗ lực tháo dỡ tòa án 'từng viên gạch một', trong khi một số quốc gia đã rời khỏi thể chế này. Luật sư bào chữa người Anh Peter Haynes dự kiến trình bày lập luận vào thứ Ba rằng các vụ giết người nên được xét xử tại tòa án trong nước và chưa đạt ngưỡng tội ác chống lại loài người để ICC thụ lý. Ông Duterte, người luôn khẳng định chiến dịch trấn áp là biện pháp chính đáng trước một vấn đề quốc gia, dự kiến sẽ không tự ra làm chứng. Ông bị bắt vào tháng 3/2025, bị bàn giao cho ICC ngày 12/3/2025, và các cáo buộc được tòa sơ thẩm xác nhận ngày 23/4/2026. Đây được coi là phép thử lớn nhất từ trước tới nay đối với khả năng của ICC trong việc đưa các nhà lãnh đạo chính trị ra xét xử — cùng lúc tòa vẫn đang có lệnh bắt đối với Tổng thống Nga Vladimir Putin và Thủ tướng Israel Benjamin Netanyahu."
+          ],
+          nguon: [
+            { ten: "CNN", link: "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk?cid=external-feeds_iluminar_meta" },
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/asia/rodrigo-duterte-pleads-not-guilty-icc-trial-6592476" },
+            { ten: "The Wall Street Journal", link: "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302" }
+          ],
+          gio: "Chiều, Dec 1"
+        },
         {
           tieuDe: "Động đất 7,4 độ ngoài khơi Alaska, cảnh báo sóng thần rồi gỡ bỏ sau chưa đầy 2 giờ — không ghi nhận thiệt hại",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Nov 30"
         },
-        {
-          tieuDe: "Tây Ban Nha: PP thắng bầu cử sớm với 134 ghế, Vox tăng vọt lên 53 ghế — Sánchez nhận thua, cánh hữu đủ đa số tuyệt đối",
-          baiViet: [
-            "Đảng Nhân dân (PP) bảo thủ của ông Alberto Núñez Feijóo đã giành chiến thắng trong cuộc tổng tuyển cử sớm của Tây Ban Nha hôm Chủ nhật 29/11, và Thủ tướng Pedro Sánchez đã thừa nhận thất bại sau khi kết quả kiểm phiếu cho thấy phe cánh hữu đủ ghế để lập chính phủ. Với khoảng 92% số phiếu đã kiểm, PP giành 134 ghế trong Hạ viện 350 ghế, Đảng Xã hội (PSOE) của ông Sánchez đứng thứ hai với 115 ghế, còn đảng cực hữu Vox của ông Santiago Abascal về thứ ba với 53 ghế — tăng 20 ghế so với 33 ghế năm 2023. Cộng thêm 2 ghế của đồng minh UPN ở Navarre, khối cánh hữu đạt 187 ghế, vượt xa ngưỡng 176 ghế cần cho đa số tuyệt đối.",
-            "Kết quả này đảo ngược cục diện chính trị Tây Ban Nha sau 8 năm ông Sánchez cầm quyền và mở đường cho ông Feijóo trở thành thủ tướng — đồng thời đưa Vox tới ngưỡng cửa chính phủ quốc gia lần đầu tiên kể từ khi chế độ độc tài Francisco Franco kết thúc năm 1975. Ông Feijóo đã tuyên bố chiến thắng ngay trong đêm bầu cử, trong khi ông Sánchez thừa nhận kết quả qua hãng thông tấn nhà nước EFE. Đáng chú ý, con số thực tế thấp hơn đôi chút so với các thăm dò trước bầu cử — vốn dự báo PP khoảng 130 ghế và Vox 62–68 ghế — nhưng vẫn đủ để khối hữu nắm đa số. Số ghế vẫn có thể xê dịch nhẹ khi kiểm nốt số phiếu còn lại, và phiếu của cử tri ở nước ngoài sẽ được kiểm tra xác minh từ ngày 4 đến 7/12.",
-            "Ông Sánchez triệu tập cuộc bầu cử sớm hồi tháng 10, sau khi quốc hội bác hai sắc lệnh khẩn cấp về nhà ở của ông — vấn đề nóng nhất của chiến dịch, cùng với nhập cư, trong bối cảnh giá thuê tăng cao. Vox vận động với khẩu hiệu ưu tiên người Tây Ban Nha trong tiếp cận phúc lợi xã hội và phản đối hợp thức hóa nhập cư hàng loạt, thu hút mạnh cử tri trẻ và nam giới; tỉ lệ phiếu của đảng này tăng từ 12,4% năm 2023 lên 16%. Ông Feijóo từng nói ông muốn PP cầm quyền một mình với sự ủng hộ của Vox tại quốc hội hơn là lập liên minh chính thức, nhưng dù theo hình thức nào, Vox cũng sẽ lần đầu tiên có vai trò trong chính phủ trung ương. Hạ viện mới sẽ họp phiên đầu tiên vào ngày 23/12 để bầu chủ tịch, và ông Sánchez vẫn giữ vai trò thủ tướng lâm thời cho tới khi quốc hội xác nhận người kế nhiệm."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/" },
-            { ten: "The Times of Israel", link: "https://www.timesofisrael.com/liveblog_entry/spanish-pm-sanchez-harsh-critic-of-israel-concedes-election-defeat-state-news-agency-reports/" },
-            { ten: "3News", link: "https://3news.com/news/world/spain-election-results" }
-          ],
-          gio: "Sáng, Nov 30"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Pháp: Tòa phúc thẩm giữ nguyên án 5 năm tù của cựu Tổng thống Sarkozy trong vụ tiền tài trợ tranh cử từ Libya",
+          baiViet: [
+            "Tòa phúc thẩm Paris hôm thứ Hai 30/11 đã bác đơn kháng cáo của cựu Tổng thống Pháp Nicolas Sarkozy, giữ nguyên bản án 5 năm tù về tội âm mưu hình sự liên quan tới việc tìm kiếm nguồn tài trợ tranh cử bất hợp pháp từ chính quyền của nhà lãnh đạo Libya Muammar Gaddafi cho chiến dịch tranh cử tổng thống năm 2007. Ông Sarkozy, 71 tuổi, là cựu nguyên thủ đầu tiên của một nước thành viên Liên minh châu Âu từng phải ngồi tù. Ông đã thụ án 20 ngày tại nhà tù La Santé ở Paris từ ngày 21/10/2025 sau bản án sơ thẩm ngày 25/9/2025. Tòa phúc thẩm nhận định ông 'đóng vai trò chủ chốt, đảm bảo các trợ lý của mình tới Libya để tìm kiếm hỗ trợ tài chính'. Ngoài án tù, tòa còn phạt ông 100.000 euro, cấm bầu cử và cấm giữ chức vụ công trong 5 năm — đồng nghĩa ông không được bỏ phiếu bầu người kế nhiệm Tổng thống Emmanuel Macron trong cuộc bầu cử năm tới — và buộc ông cùng hai đồng phạm Claude Guéant và Brice Hortefeux bồi thường tổng cộng khoảng 5,1 triệu euro cho Libya.",
+            "Vụ án bắt nguồn từ năm 2005, khi ông Sarkozy còn là bộ trưởng nội vụ và đang chuẩn bị tranh cử tổng thống. Viện kiểm sát cáo buộc phe của ông đã đề nghị giúp gỡ lệnh bắt quốc tế đối với Abdullah al-Senoussi, thủ lĩnh tình báo và là anh rể của Gaddafi, để đổi lấy tiền tài trợ tranh cử, và cho rằng các cuộc đàm phán bí mật với chính quyền Libya đã được tổ chức trong lúc đảng của ông gặp khó khăn tài chính. Trong phiên phúc thẩm, viện kiểm sát đề nghị mức án 7 năm tù. Tòa giữ nguyên tội âm mưu hình sự nhưng tuyên trắng án đối với các tội tài trợ tranh cử bất hợp pháp, tham nhũng và nhận tiền biển thủ của Libya — các thẩm phán cho biết đã tìm thấy dấu hiệu tham nhũng thụ động nhưng không thể kết tội vì ông Sarkozy được hưởng quyền miễn trừ tổng thống vào thời điểm xảy ra sự việc. Tòa cũng không kết luận tiền của Libya thực sự đã chảy vào chiến dịch tranh cử; bản án tập trung vào âm mưu tìm kiếm hỗ trợ tài chính.",
+            "Luật sư của ông Sarkozy cho biết sẽ kháng cáo lên Tòa phá án (Cour de Cassation), cơ quan tư pháp cao nhất của Pháp về hình sự, và ông sẽ không phải trở lại nhà tù trước khi cơ quan này ra phán quyết — quá trình có thể kéo dài một năm hoặc hơn. Các thẩm phán viện dẫn tuổi tác và địa vị xã hội của các bị cáo cùng quyền được kháng cáo tiếp để giải thích việc không ra lệnh giam giữ ngay. Ông Sarkozy, người lãnh đạo nước Pháp từ 2007 tới 2012, luôn phủ nhận mọi sai phạm trong vụ án này. Đây chỉ là một trong chuỗi vụ án tư pháp đeo bám ông từ khi rời nhiệm sở; cũng trong tháng 11, tòa phúc thẩm đã bác các đơn kháng cáo của vợ ông, bà Carla Bruni, và các bị cáo khác, với phiên xét xử dự kiến diễn ra vào năm 2027."
+          ],
+          nguon: [
+            { ten: "AP", link: "https://www.lapost.com/content/french-ex-president-sarkozy-faces-return-to-prison-over-alleged-deal-with-then-libyan-leader-gadhafi" },
+            { ten: "Le Monde", link: "https://www.lemonde.fr/en/les-decodeurs/article/2026/11/30/where-all-of-nicolas-sarkozy-s-judicial-cases-stand_6792109_8.html" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss" }
+          ],
+          gio: "Chiều, Dec 1"
+        },
         {
           tieuDe: "Nhật Bản: Thống đốc BOJ phát tín hiệu mạnh về đợt tăng lãi suất tháng 12 — lên 1,5% khi lạm phát lõi đã chạm mục tiêu 2%",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Nov 30"
         },
-        {
-          tieuDe: "Anh: Bộ Lao động xác nhận bị tấn công mạng, cổng phúc lợi và lương hưu tê liệt hơn 48 giờ — tiền trợ cấp vẫn chi trả bình thường",
-          baiViet: [
-            "Bộ Lao động và Hưu trí Anh (DWP) đã xác nhận hôm thứ Bảy 28/11 rằng sự cố khiến gần như toàn bộ dịch vụ trực tuyến của bộ phải ngừng hoạt động là một vụ tấn công mạng có chủ đích — một nỗ lực truy cập trái phép vào hệ thống của bộ. Hoạt động đáng ngờ được phát hiện vào tối thứ Năm 26/11, và bộ đã chủ động ngắt các cổng trực tuyến từ sáng thứ Sáu 27/11 để phòng ngừa. Hơn 48 giờ sau, nhiều cổng vẫn chưa hoạt động trở lại, trong đó có đăng nhập và nộp hồ sơ Universal Credit, đơn xin lương hưu nhà nước, trợ cấp khuyết tật PIP, công cụ kiểm tra Pension Credit và dịch vụ Tell Us Once dùng để báo tử.",
-            "Quy mô ảnh hưởng rất lớn: khoảng 24,3 triệu người ở Anh đang nhận ít nhất một trong 16 loại trợ cấp do DWP chi trả, trong đó 13,2 triệu người nhận lương hưu nhà nước. Bộ khẳng định các khoản trợ cấp và lương hưu định kỳ vẫn được chi trả bình thường, và tới nay chưa có bằng chứng dữ liệu cá nhân bị rò rỉ. Bộ trưởng Lao động Pat McFadden gọi đây là một sự cố mạng nghiêm trọng và cho biết các dịch vụ sẽ chỉ mở lại khi chắc chắn an toàn, song không đưa ra thời hạn cụ thể. Một số người nhận Universal Credit nói với BBC rằng khoản tiền họ chờ đợi hôm thứ Sáu đã không đến đúng hạn, nhưng DWP cho rằng những chậm trễ đó không liên quan tới vụ tấn công; người tự kinh doanh cũng không thể nộp số liệu thu nhập hằng tháng trực tuyến — dữ liệu quyết định mức trợ cấp của họ.",
-            "DWP đang phối hợp với Trung tâm An ninh mạng Quốc gia (NCSC) thuộc cơ quan tình báo GCHQ và Trung tâm Điều phối An ninh mạng của Chính phủ để điều tra nguyên nhân, trong khi Văn phòng Ủy viên Thông tin cũng đã liên hệ với bộ. Người dân được dặn gọi đường dây nóng quen thuộc khi cần hỗ trợ, và những ai không thể cập nhật hoàn cảnh đúng hạn sẽ không bị cắt trợ cấp. Đây là vụ tấn công mới nhất trong chuỗi sự cố an ninh mạng nhằm vào các cơ quan và doanh nghiệp Anh thời gian gần đây, và nó đặt ra câu hỏi về khả năng chống chịu của các hệ thống công phục vụ hàng chục triệu người."
-          ],
-          nguon: [
-            { ten: "Glasgow Times", link: "https://www.glasgowtimes.co.uk/news/national/26772090.dwp-services-remain-offline-cyber-attack/" },
-            { ten: "Geo TV", link: "https://www.geo.tv/latest/692897-dwp-universal-credit-cyber-attack-everything-we-know-about-benefits-outage" },
-            { ten: "The Tech Bag", link: "https://www.thetechbag.com/blog/dwp-cyber-attack-online-services-down-payments-continue" }
-          ],
-          gio: "Sáng, Nov 30"
-        },
 
 
 
@@ -121,6 +121,19 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Trung Quốc: sản xuất chính thức co lại tháng thứ hai liên tiếp, PMI tư nhân tăng chậm nhất 3 tháng — châu Á phân hóa vì nhu cầu chip",
+          baiViet: [
+            "Hoạt động sản xuất của Trung Quốc vẫn mắc kẹt trong vùng co lại trong tháng 11, với chỉ số nhà quản trị mua hàng (PMI) chính thức đạt 49,4 điểm, nhích nhẹ từ 49,3 điểm của tháng 10 nhưng vẫn dưới ngưỡng 50 phân biệt tăng trưởng và co lại — tháng thứ hai liên tiếp suy giảm. Số liệu của Cục Thống kê Quốc gia công bố hôm thứ Hai 30/11 cho thấy bức tranh chia đôi: sản xuất đã quay lại vùng tăng trưởng ở mức 50,5 điểm, nhưng đơn hàng mới vẫn ở 49,4 điểm và đơn hàng xuất khẩu mới ở 48,9 điểm, cho thấy nhu cầu trong nước yếu và chi phí sản xuất cao tiếp tục đè nặng lên các nhà máy. Các doanh nghiệp nhỏ tụt lại phía sau ở mức 47,8 điểm, trong khi sản xuất công nghệ cao đạt 50,9 điểm và sản xuất thiết bị đạt 50,3 điểm. PMI phi sản xuất ở mức 49,7 điểm, còn PMI tổng hợp vừa chạm mốc 50,0 điểm.",
+            "Khảo sát tư nhân RatingDog do S&P Global thực hiện, công bố hôm thứ Ba 1/12, lại vẽ một bức tranh khác: PMI sản xuất đạt 51,6 điểm trong tháng 11, giảm từ 52,0 điểm của tháng 10 và là tốc độ tăng chậm nhất trong ba tháng, dù vẫn nhỉnh hơn mức 51,5 điểm mà các nhà kinh tế tham gia khảo sát của Reuters dự báo. Đơn hàng mới tăng chậm nhất trong ba tháng, đơn hàng xuất khẩu mới tăng chậm nhất trong bốn tháng, và việc làm giảm lần đầu tiên kể từ tháng 5 khi tăng trưởng đơn hàng chậm lại khiến doanh nghiệp cắt giảm nhân sự. Sự chênh lệch giữa hai chỉ số — khảo sát chính thức bao phủ nhiều doanh nghiệp nhà nước lớn đang co lại, khảo sát tư nhân nghiêng về các doanh nghiệp nhỏ hơn, hướng xuất khẩu vẫn tăng trưởng — cho thấy ngành sản xuất Trung Quốc đang vận hành với hai tốc độ khác nhau khi bước vào cuối năm.",
+            "Bức tranh khu vực cũng phân hóa rõ rệt. PMI sản xuất của Nhật Bản tăng lên 53,6 điểm trong tháng 11 từ 53,3 điểm của tháng 10 nhờ nhu cầu xuất khẩu tăng mạnh, Hàn Quốc tăng lên 52,4 điểm và kéo dài chuỗi tăng trưởng sang tháng thứ 12 liên tiếp, còn Đài Loan tăng lên 55,7 điểm nhờ nhu cầu chip vững chắc. Phần lớn các nước châu Á khác cũng ghi nhận hoạt động sản xuất tăng trong tháng 11, trong đó có Indonesia và Việt Nam. Tuy nhiên, giới phân tích cảnh báo triển vọng năm 2027 đang bị bao phủ bởi nỗi lo về lợi nhuận của trí tuệ nhân tạo: đợt bán tháo cổ phiếu gần đây vì lo ngại định giá AI vẫn chưa làm suy giảm nhu cầu xuất khẩu hàng công nghệ, nhưng nếu niềm tin vào AI suy yếu, kinh tế châu Á sẽ cảm nhận rõ hơn trong năm tới. Quỹ Tiền tệ Quốc tế dự báo kinh tế châu Á tăng trưởng 4,8% trong năm 2026 và 4,4% trong năm 2027, cao hơn dự báo đưa ra hồi tháng 4 nhưng vẫn chậm lại so với mức tăng 5,0% của năm 2025."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/" },
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/global-economy-asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty-2026-12-01/" }
+          ],
+          gio: "Chiều, Dec 1"
+        },
         {
           tieuDe: "Ấn Độ: GDP quý III tăng 7,9%, vượt mọi dự báo — đầu tư và xuất khẩu dẫn dắt, lạm phát lại gây sức ép tăng lãi suất",
           baiViet: [
@@ -148,20 +161,6 @@ window.TIN_TUC = {
             { ten: "The Japan Times", link: "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/" }
           ],
           gio: "Chiều, Nov 30"
-        },
-        {
-          tieuDe: "Brazil: Lula chọn chủ tịch ngân hàng Bradesco làm bộ trưởng tài chính — đồng real tăng 4%, thị trường thở phào sau cú sốc bầu cử",
-          baiViet: [
-            "Tổng thống Brazil Luiz Inácio Lula da Silva đã chọn ông Luiz Carlos Trabuco, chủ tịch hội đồng quản trị ngân hàng tư nhân lớn Bradesco, làm bộ trưởng tài chính từ năm 2027 — một quyết định được thị trường đón nhận như tín hiệu cam kết kỷ luật tài khóa của chính phủ nhiệm kỳ mới. Thông báo được đưa ra tối thứ Năm 26/11, sau giờ đóng cửa thị trường. Ngay hôm sau, đồng real tăng khoảng 4% so với đô la Mỹ, từ 5,88 xuống còn khoảng 5,51–5,54 real đổi một đô la, còn chỉ số chứng khoán Ibovespa tăng 6,07% trong phiên thứ Năm lên 176.800 điểm.",
-            "Ông Trabuco, 75 tuổi, gắn bó với Bradesco từ năm 1969, từng làm tổng giám đốc ngân hàng giai đoạn 2009–2018 và hiện là chủ tịch hội đồng quản trị. Ông sẽ tiếp quản bộ tài chính khi nhiệm kỳ thứ tư của ông Lula bắt đầu từ ngày 5/1/2027. Thị trường Brazil đã lao dốc mạnh sau chiến thắng bất ngờ của ông Lula trước ông Flávio Bolsonaro trong vòng hai cuộc bầu cử tổng thống ngày 25/10, khi nhà đầu tư lo ngại chính phủ mới sẽ nới lỏng chi tiêu. Đồng real đã bắt đầu hồi phục từ đầu tuần, sau khi Hạ viện thông qua gói biện pháp kiểm soát chi tiêu và tăng thu của chính phủ.",
-            "Gói tài khóa này siết trần tăng trưởng chi tiêu thực tế xuống 2% mỗi năm từ 2027, thay vì 2,5% như trước, và đặt mục tiêu thặng dư ngân sách cơ bản — chưa tính trả lãi — ở mức 0,5% GDP năm 2027, tiến tới 1,5% vào năm 2030; chính phủ ước tính các biện pháp sẽ cải thiện cán cân ngân sách khoảng 50–60 tỉ real (tương đương 10,8 tỉ đô la) trong năm 2027. Ông Lula khẳng định việc siết chi tiêu sẽ không động tới các chương trình xã hội, y tế, giáo dục hay lương tối thiểu, đồng thời cam kết tăng cường kiểm tra gian lận trong các chương trình trợ cấp. Một số đồng minh cánh tả của ông chỉ trích gói biện pháp là nhượng bộ trước áp lực thị trường, nhưng giới đầu tư coi việc bổ nhiệm một nhân vật ngân hàng kỳ cựu là bảo chứng cho cam kết này. Các mốc tiếp theo thị trường chờ đợi là số liệu GDP quý III công bố ngày 2/12 và quyết định lãi suất của ngân hàng trung ương trong cuộc họp ngày 8–9/12, khi lãi suất cơ bản Selic đang ở mức 13,75%."
-          ],
-          nguon: [
-            { ten: "AP via Bastille Post", link: "https://www.bastillepost.com/global/article/6402858-lulas-choice-of-bradesco-banker-as-brazils-finance-minister-lifts-markets" },
-            { ten: "Bloomberg via Daily Advent", link: "https://lite.dailyadvent.com/detail/62963eee261112en_ng?uid=434372f5fdf04ccf8474414584cd9ea2en_ng&country=ng&language=en&category=main&page=1" },
-            { ten: "IndexBox", link: "https://www.indexbox.io/blog/brazilian-markets-rebound-after-lula-names-veteran-banker-luiz-carlos-trabuco-to-lead-finance-ministry/" }
-          ],
-          gio: "Sáng, Nov 30"
         },
 
 
