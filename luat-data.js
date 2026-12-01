@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "30/11/2026",
+  capNhat: "01/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -1219,6 +1219,174 @@ window.LUAT_QUOC_TE = {
         { ten: "Studio Legale Francesco Iaccarino — Driving Under the Influence (Luật Giao thông Ý 2024)", link: "https://studiolegalefrancescoiaccarino.com/en/penale/guida-ebbrezza" },
         { ten: "Strada dei Parchi — New Highway Code: what changes on roads and highways (22/11/2024)", link: "https://www.stradadeiparchi.it/en/new-highway-code-what-changes-on-roads-and-highways/" },
         { ten: "CourtDocket — Italy Drink Driving Laws: BAC Limits, Penalties, and Interlocks", link: "https://courtdocket.org/italy-drink-driving-laws-bac-limits-penalties-and-interlocks/" }
+      ]
+    },
+    {
+      id: "es-luat-giao-thong-moi-2026",
+      nuoc: "es",
+      tieuDe: "Tây Ban Nha đổi luật giao thông từ 1/10/2026: làn khẩn cấp bắt buộc, xe máy phải đeo găng tay, xe điện tối thiểu 15 tuổi",
+      tomTat: "Nghị định Hoàng gia 518/2026 sửa đổi Quy chế Giao thông Chung của Tây Ban Nha, có hiệu lực từ 1/10/2026: tài xế phải nhường làn khẩn cấp khi tắc đường trên cao tốc, cấm vượt khi tuyết rơi, người đi xe máy phải đeo găng tay ngoài đô thị và giày kín, xe điện cá nhân chỉ dành cho người từ 15 tuổi trở lên và bắt buộc đội mũ bảo hiểm. Giới hạn nồng độ cồn vẫn giữ 0,5 g/l — đề xuất hạ xuống 0,2 g/l đã bị Quốc hội bác tháng 3/2026.",
+      ngay: "01/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Abre_la_nueva_Gran_V%C3%ADa%2C_el_coraz%C3%B3n_m%C3%A1s_grande_de_Madrid_04.jpg/960px-Abre_la_nueva_Gran_V%C3%ADa%2C_el_coraz%C3%B3n_m%C3%A1s_grande_de_Madrid_04.jpg",
+      muc: [
+        {
+          h: "Nghị định 518/2026: cải cách lớn nhất của Quy chế Giao thông sau hơn 20 năm",
+          p: [
+            "Nghị định Hoàng gia 518/2026, ban hành ngày 24/6/2026, sửa đổi Quy chế Giao thông Chung (Reglamento General de Circulación, ban hành theo Nghị định 1428/2003) và chính thức có hiệu lực từ 1/10/2026. Trọng tâm của cải cách là bảo vệ người tham gia giao thông dễ bị tổn thương — người đi bộ, xe đạp, xe máy, xe điện cá nhân — phù hợp với Chiến lược An toàn Đường bộ 2030 của Tây Ban Nha và khung chính sách an toàn đường bộ của Liên minh châu Âu giai đoạn 2021–2030. Các quy tắc mới áp dụng như nhau cho cư dân và du khách.",
+            "Song song với trục an toàn, nghị định còn mở ra một chương mới về giao thông đô thị: lần đầu tiên quy định ở cấp nhà nước về khu vực ưu tiên dân cư, xe đạp đi hai chiều trên đường một chiều giới hạn 30 km/h, khoảng cách an toàn tối thiểu 5 m khi ô tô đi sau xe đạp, và việc đỗ xe của xe caravan (autocaravana) — loại hình du lịch bằng xe nhà lưu động đã tăng từ 3.000 xe đăng ký mới mỗi năm lên 9.000 xe trong một thập kỷ."
+          ]
+        },
+        {
+          h: "Làn khẩn cấp và cấm vượt khi tuyết: hai quy tắc mới trên cao tốc",
+          p: [
+            "Khi giao thông trên đường cao tốc (autopista) hoặc đường hai chiều tách riêng (autovía) dừng hẳn hoặc chậm tới mức đi bộ, tài xế phải dạt sang hai bên để mở làn khẩn cấp (carril de emergencia) cho xe cứu thương, cứu hỏa và cảnh sát. Đường có 2 làn theo hướng đi: khoảng trống mở ra giữa 2 làn; đường từ 3 làn trở lên: khoảng trống mở giữa làn trái nhất và làn kề nó — xe ở làn trái dạt hết sang trái, các xe còn lại dạt sang phải.",
+            "Khi tuyết khiến việc lái xe trở nên khó khăn trên cao tốc, việc vượt bị cấm: mọi xe phải giữ làn phải (hoặc 2 làn phải nếu đường có từ 3 làn trở lên) để làn trái trống cho xe ủi tuyết và xe cứu hộ. Quy tắc này chỉ áp dụng với tuyết, không áp dụng với mưa, sương mù hay băng.",
+            "Xe cứu hộ được chạy trên làn dừng khẩn cấp (arcén) với tốc độ tối đa 30 km/h và bật đèn cảnh báo để tới hiện trường. Khi đi qua một xe bị hỏng đang dừng trong làn đường, tài xế phải giữ khoảng cách ngang tối thiểu 1,5 m và giảm tốc ít nhất 20 km/h so với giới hạn tốc độ của đoạn đường."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Gran_V%C3%ADa_%28Madrid%29_16.jpg"
+        },
+        {
+          h: "Xe máy và xe đạp: găng tay, giày kín, mũ bảo hiểm bắt buộc",
+          p: [
+            "Từ 1/10/2026, người lái và người ngồi sau xe máy, xe gắn máy phải đeo găng tay bảo hộ khi chạy trên đường ngoài đô thị và mang giày kín che toàn bộ bàn chân trên mọi tuyến đường. Mũ bảo hiểm phải đạt chuẩn và được cài quai đúng cách; người đi xe gắn máy được tiếp tục dùng mũ mới đạt chứng nhận (chưa đạt chuẩn phê duyệt loại) tới 1/10/2027. Xe máy còn phải mang theo áo phản quang để mặc khi phải xuống xe ngoài đô thị.",
+            "Xe máy được chạy trên làn dừng khẩn cấp chỉ ở những đoạn đường có biển báo cho phép, chỉ khi giao thông trong các làn đang dừng hẳn vì tắc đường, với tốc độ tối đa 30 km/h, đi một hàng, và không được gây nguy hiểm cho xe đạp hay xe chậm vốn phải dùng làn này. Đây không phải quyền chạy làn khẩn cấp nói chung khi tắc đường.",
+            "Người đạp xe làm việc chuyên nghiệp (giao hàng, vận chuyển bằng xe đạp) phải đội mũ bảo hiểm trong giờ làm việc. Khi vượt xe đạp ngoài đô thị, ô tô phải giảm tốc ít nhất 20 km/h so với giới hạn tốc độ của đoạn đường, giữ khoảng cách ngang tối thiểu 1,5 m và chuyển hẳn làn khi cần thiết."
+          ]
+        },
+        {
+          h: "Xe điện cá nhân: từ 15 tuổi, đội mũ bảo hiểm, đăng ký và bảo hiểm bắt buộc",
+          p: [
+            "Người đi xe điện và các phương tiện di chuyển cá nhân (VMP) phải từ 15 tuổi trở lên và đội mũ bảo hiểm. Xe điện bị cấm chạy trên vỉa hè, cao tốc, đường liên đô thị và hầm trong đô thị; ban đêm hoặc khi tầm nhìn kém, người đi xe phải mang đèn hoặc vật phản quang nhìn thấy được từ khoảng cách 150 m. Từ 30/1/2026, xe điện phải được đăng ký vào sổ của Tổng cục Giao thông (DGT) và dán nhãn nhận dạng; từ 2/1/2026, hầu hết xe điện phải có bảo hiểm trách nhiệm dân sự — thiếu bảo hiểm có thể bị phạt tới 1.000 euro.",
+            "Không đội mũ bảo hiểm hoặc thiếu đồ bảo hộ bắt buộc là vi phạm nghiêm trọng: phạt 200 euro và trừ 4 điểm trên bằng lái. Các vi phạm mới này được xử theo thang phạt chung của luật giao thông: vi phạm nhẹ tối đa 100 euro, vi phạm nghiêm trọng 200 euro, vi phạm rất nghiêm trọng 500 euro — và được giảm một nửa nếu nộp phạt trong vòng 20 ngày kể từ ngày nhận thông báo."
+          ]
+        },
+        {
+          h: "Nồng độ cồn: vẫn 0,5 g/l — đề xuất hạ xuống 0,2 g/l đã bị bác",
+          p: [
+            "Giới hạn nồng độ cồn không thay đổi: 0,5 g/l trong máu (0,25 mg/l trong hơi thở) với đa số tài xế; 0,3 g/l (0,15 mg/l hơi thở) với tài xế trong 2 năm đầu có bằng và tài xế chuyên nghiệp; người dưới 18 tuổi tuyệt đối không được có cồn. Đề xuất hạ giới hạn chung xuống 0,2 g/l (0,10 mg/l hơi thở) đã bị Ủy ban Nội vụ của Quốc hội bác vào tháng 3/2026 với tỉ số 19–18, dù nhóm nghị sĩ đảng Xã hội (PSOE) đã trình lại dự luật vào ngày 11/9/2026.",
+            "Vượt giới hạn hiện tại bị phạt 500 euro; tái phạm trong vòng 1 năm hoặc vượt gấp đôi giới hạn thì phạt 1.000 euro; đồng thời bị trừ 4 điểm (mức vừa vượt) hoặc 6 điểm (mức cao). Từ 1,2 g/l trở lên là tội hình sự: phạt tiền hoặc tù 3–6 tháng, lao động công ích hoặc cấm lái xe tới 4 năm. Với ma túy, Tây Ban Nha áp dụng 0 tuyệt đối: chỉ cần phát hiện có ma túy trong cơ thể là phạt 1.000 euro và trừ 6 điểm.",
+            "Theo số liệu của DGT, năm 2024 lực lượng Cảnh sát Dân sự (Guardia Civil) đã thực hiện 7.378.103 lượt kiểm tra nồng độ cồn trên đường — tăng 10% so với năm 2023 — cho thấy mức độ kiểm tra rất dày đặc, đặc biệt quanh các điểm du lịch như Mallorca hay Ibiza."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Tây Ban Nha cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng tin các tin đồn 'Tây Ban Nha đã hạ giới hạn cồn xuống 0,2': tới nay giới hạn vẫn là 0,5 g/l, nhưng từ 0,5 g/l trở lên đã bị phạt nặng và từ 1,2 g/l là tội hình sự có án tích — ảnh hưởng trực tiếp tới thị thực và giấy phép cư trú. Thứ hai, cầm điện thoại khi lái xe bị phạt 200 euro và trừ 6 điểm; không thắt dây an toàn phạt 200 euro và trừ 4 điểm.",
+            "Thứ ba, các thành phố trên 50.000 dân phải có Vùng phát thải thấp (Zona de Bajas Emisiones): vào vùng cấm không phép là vi phạm nghiêm trọng, phạt 200 euro. Xe mang biển số nước ngoài không được cấp nhãn môi trường của DGT, nên phải đăng ký trước với thành phố — ví dụ Barcelona yêu cầu đăng ký trước khi vào vùng này.",
+            "Thứ tư, du khách được lái xe bằng bằng lái của nước mình (một số nước cần thêm bằng lái quốc tế). Người không chứng minh được nơi cư trú tại Tây Ban Nha sẽ bị lập biên bản phạt ngay tại chỗ và nộp phạt bằng thẻ hoặc tiền mặt (đã giảm 50%); nếu không nộp, xe có thể bị giữ lại. Cuối cùng, thuê xe điện ở Tây Ban Nha nhớ kiểm tra xe đã đăng ký và có bảo hiểm hay chưa — và tuyệt đối đội mũ bảo hiểm."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "BOE — Real Decreto 518/2026 (văn bản gốc, có hiệu lực 1/10/2026)", link: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889" },
+        { ten: "HealthPlan Spain — New Driving Rules in Spain: What Changed on 1 October", link: "https://www.healthplanspain.com/blog/expat-tips/2147-new-traffic-rules-spain-summer-2025.html" },
+        { ten: "South of Granada — Drink driving in Spain: controversial 0.2g/L limit returns", link: "https://southofgranada.es/drink-driving-in-spain-near-zero-proposed-again/" },
+        { ten: "MobilPilot — Spain traffic rules: alcohol, fines, low-emission zones", link: "https://mobilpilot.com/en/guides/spain-traffic-rules" }
+      ]
+    },
+    {
+      id: "nl-can-sa-thi-diem-chuoi-cung-ung-khep-kin-2025",
+      nuoc: "nl",
+      tieuDe: "Hà Lan thí điểm cần sa 'chuỗi kín' từ 7/4/2025: 10 thành phố, khoảng 70 quán cà phê chỉ bán hàng trồng hợp pháp",
+      tomTat: "Cần sa chưa bao giờ hợp pháp ở Hà Lan — chỉ được 'dung thứ' bán ở quán cà phê tối đa 5g/người. Từ 7/4/2025, thí điểm chuỗi cung ứng khép kín (wietexperiment) bắt đầu ở 10 thành phố: khoảng 70 quán cà phê chỉ được bán cần sa do 10 nhà trồng được cấp phép trồng trong nước. Báo cáo theo dõi đầu tiên: hàng hóa đa dạng hơn, giá hoa cần sa giảm, nhưng chưa thấy thay đổi rõ rệt về mức tiêu thụ hay an toàn công cộng.",
+      ngay: "01/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Coffeeshop_Green_Place_fa%C3%A7ade_covered_with_stickers_in_Amsterdam.jpg/960px-Coffeeshop_Green_Place_fa%C3%A7ade_covered_with_stickers_in_Amsterdam.jpg",
+      muc: [
+        {
+          h: "Cần sa ở Hà Lan: chưa bao giờ hợp pháp, chỉ 'được dung thứ'",
+          p: [
+            "Theo Đạo luật Thuốc phiện (Opiumwet), tàng trữ, bán hay trồng cần sa đều là hành vi phạm pháp ở Hà Lan. Nhưng từ những năm 1970, nước này áp dụng chính sách dung thứ (gedoogbeleid): Viện Kiểm sát không truy tố việc bán lẻ cần sa ở quán cà phê (coffeeshop) tuân thủ đúng quy định, và không truy tố người dân tàng trữ lượng nhỏ — tối đa 5g cần sa (cần sa khô hoặc hash) hoặc tối đa 5 cây cần sa.",
+            "Quán cà phê chỉ được dung thứ khi tuân thủ 5 tiêu chí AHOJ-G: không quảng cáo, không bán ma túy mạnh, không gây phiền hà cho khu dân cư, không bán cho người dưới 18 tuổi, không bán quá 5g trong một giao dịch và không tồn kho quá 500g. Quán cũng không được bán rượu. Mỗi thành phố tự quyết có cho mở quán cà phê hay không và mở bao nhiêu; cả nước hiện có khoảng 570 quán."
+          ]
+        },
+        {
+          h: "'Vấn đề cửa sau': bán thì được dung thứ, trồng thì vẫn phạm pháp",
+          p: [
+            "Mâu thuẫn cốt lõi của hệ thống Hà Lan là quán cà phê được bán cần sa qua 'cửa trước' một cách công khai, nhưng không có bất kỳ nguồn cung hợp pháp nào qua 'cửa sau': trồng, nhập khẩu hay cung cấp cần sa cho quán đều là phạm pháp. Hệ quả là toàn bộ nguồn hàng của các quán cà phê suốt nhiều thập kỷ đến từ thị trường chợ đen — nơi nhà nước không kiểm soát được chất lượng sản phẩm, đồng thời nuôi dưỡng tội phạm có tổ chức.",
+            "Từ 1/1/2013, chính phủ còn bổ sung quy tắc chỉ 'cư dân Hà Lan' — người đăng ký cư trú tại một thành phố Hà Lan — mới được vào quán cà phê và mua cần sa. Tuy nhiên mức độ thực thi khác nhau tùy thành phố: nhiều nơi, kể cả Amsterdam, không áp dụng chặt quy tắc này, nên du khách vẫn mua được ở nhiều quán."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Amsterdam_%28NL%29%2C_Herengracht_--_2015_--_7174.jpg/960px-Amsterdam_%28NL%29%2C_Herengracht_--_2015_--_7174.jpg"
+        },
+        {
+          h: "Thí điểm chuỗi kín (wietexperiment): 10 thành phố, 10 nhà trồng được cấp phép",
+          p: [
+            "Đạo luật Thí điểm chuỗi cung ứng khép kín (Wet experiment gesloten coffeeshopketen) được Thượng viện thông qua tháng 11/2019. Tháng 12/2020, chính phủ chọn 10 nhà trồng qua bốc thăm và kiểm tra liêm chính trong số 149 đơn đăng ký. Giai đoạn thí điểm chính thức bắt đầu ngày 7/4/2025: tại 10 thành phố Almere, Arnhem, Breda, Groningen, Heerlen, Maastricht, Nijmegen, Tilburg, Zaanstad và Voorne aan Zee, khoảng 70 quán cà phê bắt buộc chỉ bán cần sa do các nhà trồng được cấp phép sản xuất trong nước. Amsterdam — nơi tập trung phần lớn quán cà phê của cả nước — không nằm trong danh sách.",
+            "Mọi gram cần sa trong chuỗi kín đều được đăng ký, kiểm nghiệm, dán nhãn và truy xuất nguồn gốc; cơ quan An toàn thực phẩm và sản phẩm tiêu dùng (NVWA) kiểm tra chất lượng, Thanh tra Tư pháp và An ninh giám sát để không có hàng lọt ra ngoài hệ thống. Nhập khẩu và xuất khẩu đều bị cấm. Thí điểm dự kiến kéo dài tới năm 2029 để đánh giá trước khi quyết định có nhân rộng ra toàn quốc hay không."
+          ]
+        },
+        {
+          h: "Kết quả theo dõi đầu tiên: hàng đa dạng hơn, giá hoa giảm, chưa thấy tăng tiêu thụ",
+          p: [
+            "Báo cáo theo dõi đầu tiên — do Breuer&Intraval, RAND Europe và Viện Trimbos thực hiện theo yêu cầu của Trung tâm Nghiên cứu và Tài liệu (WODC), công bố tháng 9/2026 — cho thấy kệ hàng ở các quán thí điểm đa dạng hơn rõ rệt so với trước: nhiều giống hoa, hash và điếu cuốn sẵn hơn; gần như mọi quán đều có thực phẩm chứa cần sa (edibles), khoảng 6/10 quán bán vape. Giá hoa cần sa giảm mạnh hơn ở các thành phố thí điểm, trong khi giá hash lại tăng.",
+            "Giai đoạn đầu gặp tình trạng thiếu hàng — nhất là hash — và ít lựa chọn, nhưng tình hình cải thiện dần khi các nhà trồng tăng sản lượng. Quan trọng nhất: báo cáo chưa thấy thay đổi rõ rệt nào về số lượt khách hay tần suất ghé quán, sức khỏe tự báo cáo của người dùng, mức độ an toàn hay chất lượng sống quanh quán cà phê. Các bên tham gia đánh giá tích cực về tính minh bạch của chuỗi cung ứng, dù hệ thống truy xuất ban đầu bị cho là nặng về thủ tục hành chính và kỹ thuật."
+          ]
+        },
+        {
+          h: "Người Việt du lịch Hà Lan cần nhớ gì?",
+          p: [
+            "Thứ nhất, cần sa không hợp pháp — chỉ được dung thứ trong giới hạn hẹp: mua tối đa 5g/lần ở quán cà phê, không mua của người bán rong (vừa phạm pháp vừa có nguy cơ hàng bị pha trộn). Thứ hai, tàng trữ trên 5g hoặc trên 5 cây sẽ bị truy tố; tàng trữ tới 30g là vi phạm nhẹ theo Điều 11 Đạo luật Thuốc phiện, trên 30g là tội nặng hơn. Thứ ba, ở nhiều thành phố chỉ cư dân Hà Lan mới được mua — du khách có thể bị từ chối phục vụ, hãy mang theo giấy tờ tùy thân.",
+            "Thứ tư, tuyệt đối không mang cần sa ra khỏi Hà Lan: các nước láng giềng cấm hoàn toàn và hành vi này có thể bị truy tố tội buôn lậu. Thứ năm, ma túy mạnh (cocaine, heroin, thuốc lắc) bị cấm tuyệt đối ở mọi số lượng, không có chính sách dung thứ nào. Cuối cùng, đừng nhầm lẫn: Amsterdam không tham gia thí điểm chuỗi kín, nên cần sa bán ở Amsterdam vẫn đến từ nguồn cung không được kiểm soát như trước."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Government of the Netherlands — Toleration policy regarding soft drugs and coffee shops", link: "https://www.government.nl/themes/family-health-and-care/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops?ref=drugsbad.com" },
+        { ten: "RAND Europe — Onderzoek Experiment gesloten coffeeshopketen: Rapportage eerste vervolgmeting 2025", link: "https://www.rand.org/pubs/research_reports/RRA2735-3" },
+        { ten: "High Times — Cheaper Flower, More Choice, No Surge in Use: The Netherlands' Cannabis Pilot Delivers Its First Results", link: "https://hightimes.com/news/world/cheaper-flower-more-choice-no-surge-in-use-the-netherlands-cannabis-pilot-delivers-its-first-results/" },
+        { ten: "Silent Seeds — Netherlands: Eighteen months after its launch, the legal cannabis pilot program is yielding its first results", link: "https://www.silent-seeds.com/blog/news-silent-seeds/pays-bas-dix-huit-mois-apres-son-lancement-lexperience-du-cannabis-legal-livre-ses-premiers-resultats/" }
+      ]
+    },
+    {
+      id: "se-lai-xe-uong-ruou-02",
+      nuoc: "se",
+      tieuDe: "Lái xe uống rượu ở Thụy Điển: chỉ 0,2‰ đã phạm tội, ma túy là 0 tuyệt đối, bằng lái nước ngoài cũng bị thu",
+      tomTat: "Thụy Điển có giới hạn nồng độ cồn khi lái xe thấp bậc nhất châu Âu: chỉ 0,2 phần nghìn trong máu (0,10 mg/l hơi thở) đã là tội lái xe khi say rượu (rattfylleri), phạt tiền theo ngày hoặc tù tới 6 tháng; từ 1,0 phần nghìn là tội nặng, tù tới 2 năm. Với ma túy, luật áp dụng 0 tuyệt đối — chỉ cần còn dấu vết trong máu là phạm tội, kể cả cần sa hút hợp pháp ở nước khác nhiều ngày trước.",
+      ngay: "01/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Corner_between_S%C3%B6dra_Benickebrinken_and_%C3%96sterl%C3%A5nggatan_in_Gamla_Stan%2C_Stockholm%2C_Sweden%2C_2022_December.jpg/960px-Corner_between_S%C3%B6dra_Benickebrinken_and_%C3%96sterl%C3%A5nggatan_in_Gamla_Stan%2C_Stockholm%2C_Sweden%2C_2022_December.jpg",
+      muc: [
+        {
+          h: "0,2 phần nghìn: giới hạn thấp bậc nhất châu Âu",
+          p: [
+            "Theo Đạo luật về Hình phạt đối với một số tội giao thông (lag 1951:649), lái xe cơ giới khi nồng độ cồn trong máu từ 0,2 phần nghìn (‰) trở lên — tương đương 0,10 mg cồn trong 1 lít khí thở, tức 0,02% BAC — đã cấu thành tội lái xe khi say rượu (rattfylleri), bị phạt tiền theo ngày (dagsböter) hoặc tù tới 6 tháng. Mức này chỉ bằng 2/5 giới hạn 0,5‰ phổ biến ở phần lớn châu Âu; một ly rượu cũng đủ đẩy người nhẹ cân qua ngưỡng.",
+            "Luật còn tính cả nồng độ cồn đạt được 'trong hoặc sau khi lái xe' — uống thêm sau khi dừng xe để đối phó kiểm tra không giúp tránh tội. Cảnh sát Thụy Điển được phép kiểm tra hơi thở sàng lọc (sållningsprov) mà không cần nghi ngờ phạm tội; nếu vượt ngưỡng, tài xế phải thổi 2 lần kiểm tra chứng cứ cách nhau 6–8 phút, thường tại đồn cảnh sát hoặc xe buýt của cảnh sát, và lấy trung bình làm căn cứ xử lý."
+          ]
+        },
+        {
+          h: "Ba con đường thành tội: cồn, ma túy và suy giảm khả năng lái",
+          p: [
+            "Cùng một điều luật quy định 3 cách phạm tội: (1) cồn — từ 0,2‰ trở lên; (2) ma túy — bất kỳ chất ma túy nào còn trong máu, không có ngưỡng tối thiểu; (3) suy giảm khả năng — quá ảnh hưởng bởi cồn hay chất khác tới mức không lái xe an toàn, dù không cần con số cụ thể.",
+            "Quy tắc ma túy 0 tuyệt đối đặc biệt nguy hiểm với du khách: THC trong cần sa có thể tồn tại trong máu nhiều ngày sau khi tác dụng đã hết, nên một điếu cần sa hút hợp pháp ở quê nhà trước chuyến đi vẫn có thể khiến bạn phạm tội lái xe khi dùng ma túy (drograttfylleri) ở Thụy Điển. Ngoại lệ duy nhất là ma túy dùng theo đơn bác sĩ — nhưng nếu thuốc khiến bạn không đủ khả năng lái xe an toàn thì vẫn phạm tội theo quy tắc chung. Hãy mang theo đơn thuốc khi lái xe.",
+            "Mệt mỏi cũng nằm trong cùng một điều của Quy chế Giao thông (trafikförordningen 1998:1276): không được lái xe khi ốm, mệt mỏi, uống rượu hay dùng chất kích thích tới mức không lái xe an toàn — kể cả khi nồng độ cồn dưới giới hạn cho phép."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Slussen_Stan_May_2015.jpg/960px-Slussen_Stan_May_2015.jpg"
+        },
+        {
+          h: "Tội nặng (grovt rattfylleri): từ 1,0 phần nghìn, tù tới 2 năm",
+          p: [
+            "Từ 1,0‰ trong máu (0,50 mg/l hơi thở) trở lên — hoặc khi tài xế suy giảm rõ rệt, chạy quá tốc độ nghiêm trọng hay gây tai nạn — tội được nâng thành grovt rattfylleri (lái xe khi say rượu ở mức nặng), với án tù tới 2 năm; người phạm tội lần đầu thường nhận án tù 1–2 tháng kèm giám sát hoặc lao động công ích. Xe có thể bị tịch thu nếu cần để ngăn tái phạm, và tiền án trước đó được cân nhắc nặng.",
+            "Tiền phạt theo ngày của Thụy Điển tính theo thu nhập: 30–150 ngày phạt, mỗi ngày 50–1.000 krona, tổng cộng từ 1.500 tới 150.000 krona. Từ chối cung cấp mẫu kiểm tra cũng là tội hình sự và có thể bị thu hồi bằng lái."
+          ]
+        },
+        {
+          h: "Bằng lái: bị thu ngay tại chỗ, kể cả bằng nước ngoài",
+          p: [
+            "Nếu tài xế có dấu hiệu ảnh hưởng rõ rệt hoặc khả năng bị thu hồi bằng là cao, cảnh sát thu bằng ngay tại chỗ — từ lúc đó không được lái xe ở Thụy Điển, lái tiếp là một tội riêng. Bằng lái nước ngoài cũng bị xử lý như bằng Thụy Điển: có thể bị tạm giữ và bị Cơ quan Giao thông Thụy Điển (Transportstyrelsen) tuyên bố vô hiệu tại Thụy Điển trong một thời hạn nhất định.",
+            "Thời gian cấm lái (spärrtid) — khoảng thời gian trước khi được cấp bằng mới — từ 1 tháng tới 3 năm: thường khoảng 12 tháng với rattfylleri và khoảng 24 tháng với grovt rattfylleri. Nhiều trường hợp có thể xin bằng kèm điều kiện gắn khóa cồn (alkolås) thay cho thu hồi dài hạn: khóa cồn ngăn xe khởi động nếu phát hiện cồn, điều kiện kéo dài 1 năm, hoặc 2 năm với tội nặng hay tái phạm trong 5 năm."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Thụy Điển cần nhớ gì?",
+          p: [
+            "Thứ nhất, nguyên tắc vàng: đã uống rượu thì đừng lái — kể cả một ly, kể cả sáng hôm sau (cồn còn sót sau một đêm nhậu vẫn đủ vượt 0,2‰). Thứ hai, đừng mang thói quen 'uống một chút vẫn lái được' từ Việt Nam sang: ở Thụy Điển, 0,2‰ đã là tội hình sự có án tích, ảnh hưởng trực tiếp tới thị thực và giấy phép cư trú. Thứ ba, cần sa — kể cả dùng hợp pháp ở nước khác — vẫn là 0 tuyệt đối khi lái xe ở Thụy Điển, vì THC tồn tại trong máu nhiều ngày.",
+            "Thứ tư, thuốc theo đơn có thể gây buồn ngủ cũng khiến bạn phạm tội nếu làm suy giảm khả năng lái — hãy mang theo đơn thuốc và hỏi bác sĩ trước chuyến đi. Thứ năm, Thụy Điển theo đuổi chiến lược 'Vision Zero' (Tầm nhìn 0) của Cục Đường bộ (Trafikverket) và Cơ quan Giao thông (Transportstyrelsen): mục tiêu 0 người chết và 0 người bị thương nặng vì tai nạn giao thông — và luật được thực thi đúng tinh thần đó, với các đợt kiểm tra tăng cường, ví dụ đợt kiểm tra trước lễ Midsummer (8–14/6/2026)."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Explore Sweden Now — Sweden's Drink-Driving Limit: 0.2 Per Mille, Explained", link: "https://exploreswedennow.com/drink-driving-limit-sweden/" },
+        { ten: "Nordic Theory Labs — Alcohol, Drugs and Fatigue in Swedish Traffic", link: "https://nordictheorylabs.com/blog/alcohol-drugs-fatigue-driving-sweden" },
+        { ten: "RoadMentor — Effects of Alcohol, Drugs, and Medicines on Driving", link: "https://www.roadmentor.se/en/theory/people/effects-of-alcohol-drugs-medicines-on-driving/" },
+        { ten: "LearnDrivingTheory — Sweden's Drink-Driving Laws: Understanding Promille Limits and Consequences", link: "https://www.learndrivingtheory.com/en/sweden/article/sweden-drink-driving-laws-promille-limits-consequences" }
       ]
     }
   ]
