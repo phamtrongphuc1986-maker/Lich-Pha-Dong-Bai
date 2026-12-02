@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "01/12/2026",
+  capNhat: "02/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -1387,6 +1387,159 @@ window.LUAT_QUOC_TE = {
         { ten: "Nordic Theory Labs — Alcohol, Drugs and Fatigue in Swedish Traffic", link: "https://nordictheorylabs.com/blog/alcohol-drugs-fatigue-driving-sweden" },
         { ten: "RoadMentor — Effects of Alcohol, Drugs, and Medicines on Driving", link: "https://www.roadmentor.se/en/theory/people/effects-of-alcohol-drugs-medicines-on-driving/" },
         { ten: "LearnDrivingTheory — Sweden's Drink-Driving Laws: Understanding Promille Limits and Consequences", link: "https://www.learndrivingtheory.com/en/sweden/article/sweden-drink-driving-laws-promille-limits-consequences" }
+      ]
+    },
+    {
+      id: "no-lai-xe-uong-ruou-02",
+      nuoc: "no",
+      tieuDe: "Lái xe uống rượu ở Na Uy: giới hạn 0,2‰, phạt tới 1,5 tháng lương, mất bằng ít nhất 1 năm",
+      tomTat: "Na Uy áp giới hạn nồng độ cồn khi lái xe 0,2 phần nghìn theo Điều 22 Luật Giao thông đường bộ (vegtrafikkloven) — một trong những mức thấp nhất thế giới. Vượt 0,5‰ là tù treo, vượt 1,2‰ là tù giam thực sự; tiền phạt thường bằng 1,5 tháng lương gộp và bằng lái bị thu ít nhất 1 năm, tái phạm trong 5 năm có thể mất bằng vĩnh viễn. Ma túy cũng có ngưỡng riêng trong máu cho 28 chất, trong đó THC là 1,3 ng/ml.",
+      ngay: "02/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/View_from_Oslo_Opera_House_over_Oslo_Fjord_with_seagull.jpg/960px-View_from_Oslo_Opera_House_over_Oslo_Fjord_with_seagull.jpg",
+      muc: [
+        {
+          h: "Điều 22: 0,2 phần nghìn là đã phạm tội",
+          p: [
+            "Luật Giao thông đường bộ Na Uy (vegtrafikkloven, Luật ngày 18/06/1965 số 4), Điều 22, bắt đầu bằng một nguyên tắc chung: không ai được lái xe cơ giới khi đang chịu ảnh hưởng của rượu hoặc chất gây say, gây mê khác. Tiếp đó luật ấn định ngưỡng cứng: nồng độ cồn trong máu trên 0,2 phần nghìn (‰), hoặc trên 0,1 mg cồn trong 1 lít khí thở, thì trong mọi trường hợp đều bị coi là đang chịu ảnh hưởng của rượu — bất kể tài xế có cảm thấy mình tỉnh táo hay không.",
+            "Luật còn quy định rõ: hiểu lầm về mức nồng độ cồn của mình không miễn trách nhiệm hình sự. Và ngay cả khi nồng độ dưới 0,2‰, tài xế vẫn có thể bị xử lý nếu rượu đã làm suy giảm khả năng lái xe an toàn. Một điểm ít người biết: Điều 22 cấm tài xế uống rượu hoặc dùng chất gây say trong 6 giờ đầu sau khi lái xe xong, khi họ hiểu rằng có thể có điều tra của cảnh sát liên quan tới chuyến lái đó — uống thêm sau khi gây tai nạn để 'làm loãng' kết quả đo không giúp tránh tội.",
+            "Cảnh sát Na Uy được phép kiểm tra hơi thở sơ bộ khi dừng xe kiểm tra giao thông, ngay cả khi không có nghi ngờ phạm tội, và khi tài xế liên quan tới tai nạn giao thông (Điều 22a). Nói cách khác, ở Na Uy, chuyện bị thổi nồng độ cồn là chuyện thường ngày, không cần lý do."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oslo_Opera_House_-_2025.jpg/960px-Oslo_Opera_House_-_2025.jpg"
+        },
+        {
+          h: "Ba bậc phạt theo nồng độ cồn (Điều 31)",
+          p: [
+            "Điều 31 của Luật Giao thông đường bộ gắn khung phạt thông thường với mức nồng độ cồn đo được. Từ trên 0,2‰ tới 0,5‰: chỉ phạt tiền. Từ trên 0,5‰ tới 1,2‰: phạt tiền kèm tù treo hoặc tù giam. Trên 1,2‰: phạt tiền kèm tù giam không cho hưởng án treo.",
+            "Tiền phạt ở các mức cao thường được ấn định bằng 1,5 lần lương gộp tháng của người phạm tội — tức phạt theo thu nhập — và hiếm khi dưới 10.000 kroner Na Uy. Gây thương tích hoặc chết người khi lái xe say rượu còn có thể bị truy tố thêm theo Bộ luật Hình sự, với án tù tới 3 năm."
+          ]
+        },
+        {
+          h: "Mất bằng lái: ít nhất 1 năm, tái phạm có thể vĩnh viễn",
+          p: [
+            "Khi nồng độ cồn trên 0,5‰, tài xế mất quyền lái xe ít nhất 1 năm (Điều 33); trên 1,2‰, thời gian mất bằng ít nhất là 2 năm. Tái phạm trong vòng 5 năm có thể dẫn tới mất bằng lái vĩnh viễn. Cảnh sát có thể tạm giữ bằng lái ngay tại chỗ khi nồng độ cồn cao.",
+            "Lưu ý: lái xe khi say rượu ở Na Uy không bị tính điểm phạt — hệ thống điểm chỉ áp dụng cho các lỗi nhẹ hơn không dẫn tới mất quyền lái xe. Riêng hệ thống điểm: nhận đủ 8 điểm trong 3 năm sẽ mất quyền lái xe 6 tháng. Để tham khảo mức phạt giao thông chung ở Na Uy: từ 15/02/2026, dùng điện thoại di động khi lái xe bị phạt 10.750 kroner kèm 3 điểm phạt."
+          ]
+        },
+        {
+          h: "Ma túy khi lái xe: có ngưỡng riêng cho 28 chất",
+          p: [
+            "Từ tháng 02/2012 (sửa đổi năm 2016), Na Uy áp dụng ngưỡng nồng độ trong máu cho 28 loại ma túy không phải rượu, tương đương mức 0,2‰ của cồn — trong đó có cần sa (THC). Ngưỡng THC là 1,3 ng/ml máu, tương đương 0,2‰; ngưỡng xử phạt nặng hơn là 3 ng/ml (tương đương 0,5‰) và 9 ng/ml (tương đương 1,2‰). Trong 28 chất này, 22 chất có cả ngưỡng xử phạt theo bậc như cồn.",
+            "Khác với cồn, THC tồn tại trong máu nhiều ngày sau khi tác dụng đã hết, nên cần sa hút hợp pháp ở nước khác trước chuyến đi vẫn có thể khiến tài xế vượt ngưỡng ở Na Uy. Ngoại lệ duy nhất là dùng thuốc theo đơn bác sĩ hợp lệ; khả năng dung nạp (tolerance) của cơ thể không được tính tới khi áp ngưỡng."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Na Uy cần nhớ gì?",
+          p: [
+            "Thứ nhất, nguyên tắc vàng: đã uống rượu thì đừng lái — kể cả một ly, kể cả sáng hôm sau, vì 0,2‰ là mức rất thấp và một ly cũng đủ vượt ngưỡng với người nhẹ cân. Thứ hai, đừng mang thói quen 'uống một chút vẫn lái được' từ Việt Nam sang: ở Na Uy, 0,2‰ đã là tội hình sự, phạt tiền theo thu nhập và mất bằng ít nhất 1 năm nếu trên 0,5‰.",
+            "Thứ ba, cần sa — kể cả dùng hợp pháp ở nước khác — vẫn bị xử lý theo ngưỡng THC trong máu, vì THC tồn tại nhiều ngày. Thứ tư, tốc độ mặc định ở Na Uy là 50 km/h trong khu dân cư và 80 km/h ngoài khu dân cư, và mức phạt chạy quá tốc độ cũng rất cao: chỉ quá 5 km/h đã phạt 1.250 kroner (bảng phạt từ 15/02/2026). Thứ năm, cảnh sát có thể kiểm tra hơi thở bất cứ lúc nào mà không cần nghi ngờ — hãy coi đó là chuyện bình thường và hợp tác."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Teoriprøve — Blood alcohol limit and driving under the influence (Na Uy)", link: "https://teoriprove.com/en/bil/promillegrense-og-rus/" },
+        { ten: "Teorix — Alcohol & Promille Limit in Norway (0.2) — vegtrafikkloven § 22", link: "https://www.teorix.no/en/alcohol-promille-limits-norway" },
+        { ten: "ffcheck.eu — Can I drive with alcohol in my blood? Norway 2026", link: "https://ffcheck.eu/far-jeg/drink-driving/en/" },
+        { ten: "European Union Drugs Agency — Legislative limits for non-alcohol drugs (Na Uy)", link: "https://www.euda.europa.eu/system/files/media/attachments/documents/7823/Session%201%20Vidgis%20Vindenes.pdf" }
+      ]
+    },
+    {
+      id: "dk-lai-xe-uong-ruou-005",
+      nuoc: "dk",
+      tieuDe: "Lái xe uống rượu ở Đan Mạch: 0,5‰ cho tài xế thường, chỉ 0,2‰ cho tài xế mới từ 01/07/2025",
+      tomTat: "Đan Mạch giữ giới hạn nồng độ cồn khi lái xe 0,5 phần nghìn theo Điều 53 Luật Giao thông đường bộ (Færdselsloven), nhưng từ 01/07/2025 tài xế mới có bằng hạng B trong 3 năm đầu chỉ được 0,2‰. Tiền phạt tính bằng lương tháng ròng nhân với nồng độ cồn; vượt 1,2‰ mất bằng vô điều kiện ít nhất 3 năm, vượt 2,0‰ có thể bị tù và tịch thu xe.",
+      ngay: "02/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2018_-_Nyhavn_on_sunset.jpg/960px-2018_-_Nyhavn_on_sunset.jpg",
+      muc: [
+        {
+          h: "Giới hạn 0,5‰ — và 0,2‰ cho tài xế mới từ 01/07/2025",
+          p: [
+            "Điều 53 Luật Giao thông đường bộ Đan Mạch (Færdselsloven) cấm lái xe cơ giới khi chịu ảnh hưởng của rượu: giới hạn là 0,5 phần nghìn (‰) cồn trong máu, tương đương 0,25 mg cồn trong 1 lít khí thở. Mức 0,5‰ này được áp dụng từ năm 1998 và không phân biệt nhóm tài xế — cho tới đợt thay đổi mới nhất.",
+            "Từ 01/07/2025, tài xế mới có bằng lái hạng B trong 3 năm đầu chỉ được phép 0,2‰ trong máu. Quy định này áp dụng cho mọi tài xế mới bất kể tuổi, và bất kể bằng được cấp trước hay sau 01/07/2025. Mức 0,5‰ vẫn áp dụng chung cho xe máy, xe mô-tô, xe đạp điện tốc độ cao (speed pedelec) và xe scooter điện. Cần nhớ: ngay cả dưới giới hạn, tài xế vẫn có thể bị xử phạt nếu rượu làm suy giảm khả năng lái xe an toàn."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Police_car_in_Copenhagen_Denmark_02.jpg/960px-Police_car_in_Copenhagen_Denmark_02.jpg"
+        },
+        {
+          h: "0,5–1,2‰: phạt theo lương, phải thi lại bằng",
+          p: [
+            "Lần đầu phạm tội ở mức 0,5–1,2‰, không gây tai nạn, tài xế bị tước bằng có điều kiện (betinget frakendelse): phải vượt qua kỳ thi kiểm tra lại cả lý thuyết và thực hành trong vòng 6 tháng mới giữ được bằng; trượt thi là mất bằng cho tới khi thi đỗ cả hai phần. Trước khi thi, tài xế bắt buộc phải hoàn thành khóa học về rượu, ma túy và giao thông (khóa ANT — Alkohol, Narko og Trafik), kéo dài 12 giờ với chi phí 3.200 kroner Đan Mạch.",
+            "Tiền phạt ở mức này thường được tính bằng lương tháng ròng của tài xế nhân với nồng độ cồn đo được — ví dụ 0,8‰ thì phạt khoảng 0,8 tháng lương ròng. Phạm tội lần thứ hai trong khoảng này sẽ bị tước bằng vô điều kiện trong 3 năm."
+          ]
+        },
+        {
+          h: "1,2‰ trở lên: mất bằng vô điều kiện, có thể tịch thu xe",
+          p: [
+            "Từ 1,2‰ tới 2,0‰, tài xế bị tước bằng vô điều kiện (ubetinget frakendelse) ít nhất 3 năm, kèm phạt tiền nặng và bắt buộc hoàn thành khóa ANT. Trên 2,0‰, mức phạt nặng nhất được áp dụng: tước bằng vô điều kiện dài hạn, phạt tiền rất cao, có thể bị tù, và luật cho phép tịch thu phương tiện đã dùng để phạm tội. Gây tai nạn hoặc tái phạm khi say rượu sẽ bị xử nặng hơn nữa.",
+            "Đan Mạch còn có chương trình khóa cồn (alcohol interlock) cho người phạm tội từ năm 2015: tài xế vi phạm lần đầu trên 2,0‰ hoặc tái phạm trên 1,2‰ có thể tham gia chương trình tự nguyện, còn tái phạm trên 1,2‰ hoặc vi phạm lần đầu trên 2,0‰ thì chương trình là bắt buộc — thay cho một phần thời gian bị tước bằng, xe chỉ khởi động được khi tài xế thổi hơi thở không có cồn."
+          ]
+        },
+        {
+          h: "Ma túy: 0 tuyệt đối, có ngưỡng cho từng chất",
+          p: [
+            "Với các chất gây suy giảm bất hợp pháp, Đan Mạch áp dụng 0 tuyệt đối: chỉ cần có dấu vết trong máu là phạm tội. Theo bảng giới hạn của Ủy ban châu Âu (Your Europe), ngưỡng tối đa trong máu là: THC (cần sa) 0,001 mg/kg máu, methamphetamine 0,01 mg/kg, MDMA (thuốc lắc) 0,02 mg/kg. Tổng cộng 54 loại ma túy (gồm thuốc phiện, các dẫn xuất và cocaine) cùng một số loại thuốc được xếp loại nguy hiểm cho an toàn giao thông theo luật Đan Mạch.",
+            "Như vậy, cần sa hút hợp pháp ở nước khác nhiều ngày trước chuyến đi vẫn có thể khiến tài xế phạm tội ở Đan Mạch, vì THC tồn tại trong máu lâu sau khi tác dụng đã hết."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Đan Mạch cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng so sánh với Việt Nam: 0,5‰ nghe có vẻ 'dễ thở' hơn 0,2‰ của Na Uy hay Thụy Điển, nhưng tiền phạt tính theo lương tháng nhân với nồng độ cồn nên một lần vi phạm có thể tốn cả tháng lương, chưa kể khóa ANT 3.200 kroner và chi phí thi lại bằng. Thứ hai, nếu bạn mới lấy bằng hạng B trong 3 năm đầu, giới hạn của bạn là 0,2‰ — thực tế là không được uống gì trước khi lái.",
+            "Thứ ba, cảnh sát Đan Mạch có thể dừng xe kiểm tra bất cứ lúc nào và từ chối kiểm tra bị coi như nồng độ cồn rất cao. Thứ tư, đừng nghĩ tới chuyện 'uống một chút rồi lái xe đạp điện về': mức 0,5‰ áp dụng cả cho xe đạp điện tốc độ cao và xe scooter điện. Thứ năm, nếu đã vi phạm, hãy tham gia khóa ANT và thi lại đúng hạn — chậm trễ chỉ làm mất bằng lâu hơn."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "DenmarkGuide — 0.5–1.2 per mille in Denmark: fine, ANT course and a new test", link: "https://denmarkguide.dk/en/faq/driving-and-car-rental/what-happens-if-you-drive-with-0-5-to-1-2-per-mille-in-denmark/" },
+        { ten: "DenmarkGuide — Drink-drive limit in Denmark: 0.5 per mille, 0.2 for new drivers", link: "https://denmarkguide.dk/en/faq/driving-and-car-rental/what-is-the-drink-drive-limit-for-car-drivers-in-denmark/" },
+        { ten: "e-teori.dk — Alcohol, drugs and medical conditions (Đan Mạch)", link: "https://e-teori.dk/en/rules/alcohol" },
+        { ten: "ETSC — Drink-Driving in Denmark", link: "https://etsc.eu/issues/drink-driving/drink-driving-in-denmark/" },
+        { ten: "Your Europe (Ủy ban châu Âu) — Road rules and safety: Denmark", link: "https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/denmark/index_en.htm?display=alcohol_limits" }
+      ]
+    },
+    {
+      id: "fi-luat-ruou-moi-2024-2026",
+      nuoc: "fi",
+      tieuDe: "Luật rượu mới của Phần Lan: siêu thị được bán đồ uống tới 8%, Alko mở cửa cả Chủ nhật từ 2026",
+      tomTat: "Từ 10/06/2024, siêu thị Phần Lan được bán đồ uống lên men tới 8% độ cồn (trước đó 5,5%), theo sửa đổi Luật Rượu (Alkoholilaki 1102/2017) được Quốc hội thông qua ngày 05/06/2024 với 102 phiếu thuận, 80 phiếu chống. Đợt cải cách tiếp theo (thông qua 23/06/2026, có hiệu lực từ 03/07/2026) cho phép Alko mở cửa Chủ nhật và giao rượu tới nhà từ 03/01/2027. Đồ uống trên 22% vẫn chỉ bán cho người từ 20 tuổi trở lên.",
+      ngay: "02/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Lutheran_Cathedral_Helsinki.jpg/960px-Lutheran_Cathedral_Helsinki.jpg",
+      muc: [
+        {
+          h: "Sửa đổi 2024: siêu thị bán tới 8% — nhưng chỉ đồ lên men",
+          p: [
+            "Ngày 05/06/2024, Quốc hội Phần Lan thông qua sửa đổi Luật Rượu (Alkoholilaki 1102/2017) với 102 phiếu thuận, 80 phiếu chống; luật được Tổng thống xác nhận ngày 07/06/2024 và có hiệu lực từ 10/06/2024. Điểm thay đổi duy nhất nhưng rất lớn: các cửa hàng bán lẻ có giấy phép được bán đồ uống sản xuất bằng phương pháp lên men có nồng độ cồn tới 8,0% (trước đó là 5,5%).",
+            "Giới hạn 8% chỉ áp dụng cho đồ uống lên men — bia mạnh, rượu táo (cider), rượu vang lên men và long drink lên men. Đồ uống sản xuất bằng phương pháp khác (pha từ rượu mạnh, như nhiều loại long drink đóng lon) vẫn giữ giới hạn 5,5% ngoài hệ thống Alko, và mọi đồ uống trên 8% vẫn thuộc độc quyền của Alko. Các cửa hàng đã có giấy phép bán tới 5,5% được bán tới 8% mà không cần xin thêm giấy phép mới.",
+            "Thay đổi này mở rộng đáng kể nơi mua: đồ uống tới 8% giờ có mặt tại hơn 6.300 cửa hàng tạp hóa, trạm xăng và ki-ốt trên cả nước, thay vì chỉ khoảng 370 cửa hàng Alko. Đổi lại, sửa đổi gây tranh cãi vì phân biệt đồ lên men với đồ không lên men: Hiệp hội các nhà cung cấp đồ uống có cồn Phần Lan (SAJK) và Spirits Europe đã khiếu nại lên Ủy ban châu Âu, cho rằng quy định thiên vị đồ lên men và hạn chế tiếp cận thị trường của đồ uống chưng cất."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Alko_Kaakkuri_Oulu_20250724.jpg/960px-Alko_Kaakkuri_Oulu_20250724.jpg"
+        },
+        {
+          h: "Cải cách 2026: Alko mở Chủ nhật, giao rượu tới nhà",
+          p: [
+            "Ngày 23/06/2026, Quốc hội Phần Lan thông qua đợt cải cách Luật Rượu tiếp theo, các điều khoản đầu tiên có hiệu lực từ 03/07/2026. Đợt này tạo ra hệ thống giấy phép giao hàng mới, làm rõ quy định bán hàng từ xa xuyên biên giới trong EU/EEA, cho phép các cửa hàng Alko mở cửa cả Chủ nhật và ngày lễ, đồng thời cho phép nhà sản xuất trong nước quảng cáo trực tuyến có giới hạn đối với đồ uống có cồn mạnh.",
+            "Phần giao hàng được triển khai theo lộ trình: đơn xin giấy phép giao hàng bắt đầu nhận từ 03/11/2026, và việc giao hàng có giấy phép được phép bắt đầu từ 03/01/2027. Các cửa hàng tạp hóa, ki-ốt, trạm xăng và nhà hàng chỉ được giao những sản phẩm đã nằm trong quyền bán lẻ hiện có của mình — tức vẫn giới hạn ở đồ lên men tới 8% và đồ khác tới 5,5%.",
+            "Về giờ mở cửa Chủ nhật: từ cuối tuần đầu tiên của tháng 07/2026, 35 trong tổng số 359 cửa hàng Alko bắt đầu mở cửa Chủ nhật từ 12h00 tới 18h00, và Alko đã thông báo mở rộng lên tổng cộng 55 cửa hàng trong mùa thu 2026. Phần lớn cửa hàng Alko vẫn đóng cửa Chủ nhật, nên du khách cần kiểm tra từng cửa hàng trên alko.fi thay vì mặc định theo ngày."
+          ]
+        },
+        {
+          h: "Hai mốc tuổi và khung giờ bán: 18/20 tuổi, 9h–21h",
+          p: [
+            "Phần Lan áp dụng hai mốc tuổi mua rượu, phân theo độ cồn chứ không theo loại đồ uống: đủ 18 tuổi được mua đồ uống tới 22% độ cồn; đủ 20 tuổi mới được mua đồ uống trên 22% (chủ yếu là rượu mạnh). Dưới 18 tuổi không được mua bất kỳ đồ uống có cồn nào, kể cả trong cửa hàng, qua giao hàng hay tại nhà hàng. Nhân viên bán hàng được quyền — và thường xuyên — yêu cầu xuất trình giấy tờ tùy thân, kể cả với khách đã quá tuổi quy định khá nhiều.",
+            "Khung giờ bán lẻ: đồ uống trên 2,8% độ cồn chỉ được bán từ 09h00 tới 21h00 mỗi ngày, áp dụng cho cả siêu thị và Alko; quá 21h00, quầy thu ngân sẽ từ chối tính tiền bia rượu dù cửa hàng vẫn mở. Đồ uống từ 2,8% trở xuống không chịu giới hạn giờ này. Tại nhà hàng, đồ uống được phục vụ từ 09h00 tới 01h30, muộn hơn nhiều so với giờ bán lẻ."
+          ]
+        },
+        {
+          h: "Người Việt du lịch Phần Lan cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng mặc định siêu thị Phần Lan bán mọi loại rượu như ở Việt Nam: rượu vang thường và rượu mạnh chỉ có ở Alko, và Alko đóng cửa sớm (thường tới 20h00–21h00 ngày thường, 18h00 thứ Bảy) nên cần mua trước. Thứ hai, mua rượu trước 21h00 — sau giờ đó siêu thị không bán nữa, kể cả bia.",
+            "Thứ ba, Chủ nhật đừng trông chờ vào Alko: chỉ một số ít cửa hàng mở 12h00–18h00, phần lớn vẫn đóng cửa. Thứ tư, mang theo hộ chiếu hoặc giấy tờ tùy thân khi mua rượu — người bán có thể hỏi ID bất kể bạn bao nhiêu tuổi. Thứ năm, nếu muốn uống rượu vang hay rượu mạnh vào bữa tối, hãy đặt bàn ở nhà hàng: nhà hàng được phục vụ tới 01h30, không chịu khung giờ bán lẻ 21h00."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Bird & Bird — The Finnish Retail Alcohol Market is Being Liberalised", link: "https://www.twobirds.com/en/insights/2024/finland/the-finnish-retail-alcohol-market-is-being-liberalised" },
+        { ten: "Quốc hội Phần Lan (Istuntosali) — Raising grocery store alcohol limit to 8 per cent (HE 7/2024)", link: "https://istuntosali.fi/en/laki/he-7-2024" },
+        { ten: "Nordic Alcohol and Drug Policy Network — Finland", link: "https://www.nordicalcohol.org/finland" },
+        { ten: "Helsinki Planner — Buying Alcohol in Finland: Supermarket or Alko", link: "https://helsinkiplanner.com/alcohol-in-finland/" }
       ]
     }
   ]
