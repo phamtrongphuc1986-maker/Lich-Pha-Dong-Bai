@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "02/12/2026",
+  capNhat: "03/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -1540,6 +1540,164 @@ window.LUAT_QUOC_TE = {
         { ten: "Quốc hội Phần Lan (Istuntosali) — Raising grocery store alcohol limit to 8 per cent (HE 7/2024)", link: "https://istuntosali.fi/en/laki/he-7-2024" },
         { ten: "Nordic Alcohol and Drug Policy Network — Finland", link: "https://www.nordicalcohol.org/finland" },
         { ten: "Helsinki Planner — Buying Alcohol in Finland: Supermarket or Alko", link: "https://helsinkiplanner.com/alcohol-in-finland/" }
+      ]
+    },
+    {
+      id: "ch-can-sa-thi-diem-ban-hop-phap-2023",
+      nuoc: "ch",
+      tieuDe: "Thụy Sĩ bán cần sa hợp pháp trong thử nghiệm: 7 thành phố, hơn 10.000 người tham gia",
+      tomTat: "Thụy Sĩ chưa hợp pháp hóa cần sa trên toàn quốc, nhưng từ tháng 01/2023 đã bán cần sa hợp pháp cho người trưởng thành trong các thử nghiệm khoa học được liên bang cấp phép theo Điều 8a Luật Ma túy. Tính đến giữa 2025 có khoảng 10.400 người tham gia tại 7 thử nghiệm ở Basel, Zurich, Bern, Lausanne, Geneva và các thành phố khác, và thử nghiệm thứ 8 ở bang St. Gallen đã được duyệt. Ngoài thử nghiệm, cầm tới 10g không bị phạt hình sự, nhưng hút thì bị phạt cố định 100 franc, và lái xe sau khi dùng cần sa gần như là 0 tuyệt đối.",
+      ngay: "03/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Panorama_of_Zurich_from_Lindenhof_hill.jpg/960px-Panorama_of_Zurich_from_Lindenhof_hill.jpg",
+      muc: [
+        {
+          h: "Điều 8a: bán hợp pháp chỉ trong thử nghiệm khoa học",
+          p: [
+            "Tháng 09/2020, Quốc hội Thụy Sĩ thông qua sửa đổi Luật Liên bang về Ma túy và Chất hướng thần (Betäubungsmittelgesetz, gọi tắt là NarcA), bổ sung Điều 8a; điều khoản này có hiệu lực từ 15/05/2021 và mở ra một giai đoạn nghiên cứu kéo dài 10 năm: các thử nghiệm khoa học về việc bán cần sa phi y tế có kiểm soát, giới hạn về thời gian, địa điểm và quy mô, nhằm tạo cơ sở cho quy định pháp luật trong tương lai.",
+            "Mỗi thử nghiệm tối đa 5 năm (có thể gia hạn thêm 2 năm) và tối đa 5.000 người tham gia, phải được Văn phòng Y tế Công cộng Liên bang (FOPH, tên tiếng Đức là BAG) phê duyệt sau khi thẩm định khái niệm bảo vệ thanh thiếu niên và sức khỏe, tham vấn ủy ban đạo đức cùng bang và xã liên quan. Sản phẩm phải trồng tại Thụy Sĩ theo tiêu chuẩn hữu cơ, hàm lượng THC tối đa 20%, không được quảng cáo, số lượng mua bị giới hạn, và người tham gia phải là người trưởng thành đã sử dụng cần sa từ trước, không được dùng ở nơi công cộng."
+          ]
+        },
+        {
+          h: "7 thử nghiệm đang chạy — và thử nghiệm thứ 8 ở St. Gallen",
+          p: [
+            "Thử nghiệm đầu tiên, WeedCare ở Basel-Stadt, bắt đầu bán tại các nhà thuốc từ cuối tháng 01/2023 với 374 người tham gia (đợt bán đầu bị hoãn 4 tháng vì một mẻ hàng không đạt chuẩn chất lượng). Tiếp theo là ZüriCan ở Zurich (tháng 03/2023, khoảng 2.100 người, bán qua nhà thuốc, câu lạc bộ xã hội và trung tâm thông tin về ma túy), La Cannabinothèque ở Vernier, bang Geneva (tháng 06/2023, cửa hàng phi lợi nhuận), Cann-L ở Lausanne (tháng 07/2023, cửa hàng chuyên biệt phi lợi nhuận), SCRIPT ở Bern, Biel và Lucerne (bán qua nhà thuốc), Grashaus Projects ở Liestal và Allschwil, bang Basel-Landschaft (tháng 11/2023), cùng dự án nghiên cứu cần sa của bang Zurich.",
+            "Theo báo cáo tổng hợp của FOPH, tính đến tháng 06/2024 có khoảng 7.000 người trưởng thành tham gia 7 thử nghiệm — chỉ hơn 3% trong số khoảng 220.000 người Thụy Sĩ cho biết đã dùng cần sa trong tháng trước đó (số liệu Cục Thống kê Liên bang 2022). Đến tháng 06/2025, con số này tăng lên khoảng 10.400 người. Ngày 16/06/2026, Hiệp hội Nghiên cứu Cần sa Thụy Sĩ công bố CanLeg — thử nghiệm thứ 8, triển khai toàn bang St. Gallen từ tháng 05/2026 tới tháng 05/2031, bán qua cửa hàng chuyên biệt, nhà thuốc và đặt hàng trực tuyến giao tới nhà, dự kiến là thử nghiệm lớn nhất tính theo số người tham gia.",
+            "Kết quả ban đầu được ghi nhận là tích cực: ở Lausanne, thị trường chợ đen được cho là đã mất khoảng 2 triệu franc doanh thu kể từ khi cửa hàng Cann-L mở cửa năm 2023, bao phủ khoảng 20% lượng tiêu thụ ước tính của thành phố; người tham gia ZüriCan báo cáo ít dùng cần sa có vấn đề hơn, ngủ tốt hơn và ít lo âu hơn."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cannabis_sativa_plant_%284%29.JPG/960px-Cannabis_sativa_plant_%284%29.JPG"
+        },
+        {
+          h: "Ngoài thử nghiệm: cầm tới 10g không bị phạt, hút bị phạt 100 franc",
+          p: [
+            "Bên ngoài các thử nghiệm, cần sa có hàm lượng THC từ 1% trở lên vẫn bị cấm. Nhưng từ 01/10/2013, Điều 19b của NarcA quy định: người trưởng thành cầm tới 10g cần sa để dùng cho bản thân không phạm tội hình sự và không bị phạt; chỉ hành vi sử dụng (hút) mới bị phạt cố định 100 franc Thụy Sĩ, không ghi vào lý lịch tư pháp. Cần sa y tế được kê đơn đã không còn cần giấy phép đặc biệt từ 01/08/2022, còn sản phẩm CBD có hàm lượng THC dưới 1% nằm ngoài Luật Ma túy và được bán hợp pháp.",
+            "Ngược lại, trồng, bán, vận chuyển, nhập khẩu hoặc tàng trữ cần sa THC cao mà không được phép vẫn là tội hình sự, với mức tối đa 3 năm tù hoặc phạt tiền; các tội nghiêm trọng có tổ chức chịu mức tối thiểu bắt buộc 1 năm tù. Người tham gia thử nghiệm cũng phải nhớ: cần sa mua hợp pháp trong thử nghiệm không được mang ra khỏi Thụy Sĩ, và cần sa gai dầu hợp pháp ở Thụy Sĩ (dưới 1% THC) có thể là bất hợp pháp ở nước láng giềng."
+          ]
+        },
+        {
+          h: "Lái xe: gần như 0 tuyệt đối với THC trong máu",
+          p: [
+            "Thụy Sĩ áp dụng gần như 0 tuyệt đối với THC khi lái xe từ năm 2005: chỉ cần xét nghiệm máu phát hiện THC từ 1,5 microgam/lít trở lên là coi như đã chứng minh không đủ khả năng lái xe — dù không có dấu hiệu say rõ ràng. Đây là giới hạn định lượng của thiết bị đo (Tòa án Tối cao Liên bang khẳng định trong phán quyết BGE 147 IV 439 năm 2021), và với sai số đo ±30% thì thực tế mức đo từ khoảng 2,2 microgam/lít trở lên mới bị kết luận.",
+            "Lái xe với THC từ ngưỡng trên là vi phạm nghiêm trọng theo Điều 16c Luật Giao thông đường bộ: bằng lái bị thu tối thiểu 3 tháng, đồng thời có thể bị phạt tù tới 3 năm hoặc phạt tiền (Điều 91). Quy định này áp dụng cả với xe đạp — người đi xe đạp không đủ khả năng lái xe cũng bị phạt tiền. Vì THC tồn tại trong máu nhiều giờ, thậm chí nhiều ngày sau khi dùng đối với người dùng thường xuyên, nên cách an toàn duy nhất là không lái xe sau khi dùng cần sa."
+          ]
+        },
+        {
+          h: "Người Việt ở Thụy Sĩ cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng nhầm 'Thụy Sĩ bán cần sa hợp pháp' với 'ai cũng mua được': chỉ người trưởng thành đã đăng ký tham gia thử nghiệm tại thành phố của mình mới được mua, du khách không thể mua hợp pháp. Thứ hai, mang theo tới 10g để dùng cá nhân thì không bị truy tố hình sự, nhưng nếu bị bắt quả tang đang hút thì vẫn mất 100 franc — và cảnh sát vẫn có thể tịch thu.",
+            "Thứ ba, tuyệt đối không lái xe sau khi dùng cần sa, kể cả xe đạp: ngưỡng 1,5 microgam/lít cực thấp, bằng lái bị thu ít nhất 3 tháng. Thứ tư, đừng mang cần sa mua trong thử nghiệm qua biên giới — các nước láng giềng như Đức, Pháp, Ý, Áo đều có quy định khác và chặt hơn. Thứ năm, lộ trình hợp pháp hóa toàn quốc vẫn còn xa: dự luật Đạo luật Sản phẩm Cần sa (CanPG) được đưa ra tham vấn từ 29/08 tới 01/12/2025, nhưng tháng 05/2026 ủy ban Quốc hội đã gửi trả để sửa lại; giới chuyên môn cho rằng sớm nhất cũng phải tới 2029 mới có luật mới."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Văn phòng Y tế Công cộng Liên bang Thụy Sĩ (FOPH/BAG) — Authorisation of pilot trials under Art. 8a NarcA", link: "https://www.bag.admin.ch/en/authorisation-of-pilot-trials-under-art-8a-narca" },
+        { ten: "FOPH — Analysis of Results from Cannabis Pilot Trials in Swiss Cities, Part I (2023 to mid-2024)", link: "https://www.bag.admin.ch/dam/en/sd-web/qg5XpX325tv9/summary-bericht-ergebnisse-pilotversuche-2024.pdf" },
+        { ten: "Spectra (tạp chí của FOPH) — Cannabis pilot trials: designed to gain insights for future regulation", link: "https://www.spectra-online.ch/en/spectra/news/cannabis-pilot-trials-designed-to-gain-insights-for-future-regulation-1141-29.html" },
+        { ten: "The Reefer — Cannabis laws in Switzerland (kiểm chứng 19/11/2026, dẫn FOPH và ch.ch)", link: "https://the-reefer.com/world-switzerland.html" }
+      ]
+    },
+    {
+      id: "at-can-sa-suchtmittelgesetz-2026",
+      nuoc: "at",
+      tieuDe: "Luật cần sa Áo: cầm bao nhiêu thì 'chỉ đi khám sức khỏe', bao nhiêu thì đi tù?",
+      tomTat: "Cần sa giải trí vẫn là bất hợp pháp ở Áo theo Luật Chất gây nghiện (Suchtmittelgesetz, SMG), nhưng luật phân biệt rõ người dùng với kẻ buôn bán: lượng nhỏ dùng cho bản thân thường được công tố viên tạm đình chỉ vụ án và chuyển sang cơ quan y tế theo Điều 35, thay vì ra tòa. Ranh giới quyết định là ngưỡng Grenzmenge — 20g THC tinh khiết (tương đương 40g THCA); vượt ngưỡng này, tội danh chuyển sang buôn bán với mức tới 5 năm tù. CBD dưới 0,3% THC là hợp pháp.",
+      ngay: "03/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG",
+      muc: [
+        {
+          h: "Khung pháp lý: SMG và nguyên tắc 'trị liệu thay vì trừng phạt'",
+          p: [
+            "Cần sa ở Áo chịu sự điều chỉnh của Luật Liên bang về Chất gây nghiện (Suchtmittelgesetz, SMG) từ năm 1997. Mua, tàng trữ, sản xuất, vận chuyển hoặc cung cấp cần sa có hàm lượng THC trên 0,3% đều là tội hình sự theo Điều 27. Điểm khác biệt lớn so với nhiều nước là triết lý của luật: mục tiêu tuyên bố không phải là trừng phạt người dùng mà là phòng ngừa nghiện và điều trị người nghiện — nguyên tắc 'trị liệu thay vì trừng phạt' (Therapie statt Strafe).",
+            "Từ năm 2016, bản thân hành vi sử dụng cần sa không còn được liệt kê là tội hình sự riêng — điều mà nhiều người hiểu nhầm thành 'Áo đã phi hình sự hóa cần sa'. Thực tế, tàng trữ vẫn là tội hình sự; điều thay đổi năm 2016 là việc siết chặt xử lý buôn bán ở nơi công cộng, còn cơ chế khoan dung với người dùng đã tồn tại từ trước qua Điều 35 của SMG."
+          ]
+        },
+        {
+          h: "Ngưỡng Grenzmenge: 20g THC tinh khiết — ranh giới giữa dùng và buôn",
+          p: [
+            "Mức phạt ở Áo xoay quanh một con số then chốt gọi là Grenzmenge (ngưỡng lượng), do Nghị định về Ngưỡng lượng (Suchtgift-Grenzmengenverordnung) quy định riêng cho từng chất. Với cần sa, ngưỡng là 20g delta-9-THC tinh khiết hoặc 40g THCA tinh khiết — tính theo hàm lượng chất tinh khiết trong tang vật (phải qua giám định phòng thí nghiệm), không tính theo trọng lượng thô. Với cần sa thương phẩm thông thường, 20g THC tinh khiết tương đương khoảng 80–300g hoa khô tùy độ mạnh.",
+            "Dưới ngưỡng này, hành vi chỉ dùng cho bản thân (Điều 27 khoản 2 SMG) chịu mức tối đa 6 tháng tù; hành vi xử lý bất hợp pháp nói chung (Điều 27 khoản 1) tối đa 1 năm tù hoặc phạt tiền tới 360 ngày lương (Tagessätze). Buôn bán để có thu nhập thường xuyên hoặc trong tổ chức (Điều 27 khoản 3–4) tới 3 năm tù. Vượt ngưỡng Grenzmenge thì vụ việc chuyển sang tội buôn bán theo Điều 28a, với mức tới 5 năm tù; quy mô lớn, có tổ chức thì khung còn cao hơn nhiều."
+          ]
+        },
+        {
+          h: "Cơ chế chuyển hướng Điều 35: bị bắt lần đầu thường không ra tòa",
+          p: [
+            "Điểm khoan dung nhất của luật Áo nằm ở Điều 35 SMG: khi người bị bắt cầm lượng ma túy dưới ngưỡng Grenzmenge và chỉ dùng cho bản thân (hoặc cho người khác dùng mà không thu lợi), công tố viên BẮT BUỘC phải tạm đình chỉ vụ án với thời gian thử thách 1–2 năm, đồng thời chuyển người đó sang cơ quan y tế để đánh giá xem có cần tư vấn hay điều trị hay không. Nếu trong thời gian thử thách không tái phạm, vụ án được hủy bỏ hoàn toàn và không để lại tiền án.",
+            "Trên thực tế, người vi phạm lần đầu với lượng nhỏ gần như luôn được chuyển hướng theo cơ chế này thay vì phải ra tòa — đó là lý do Áo thường được mô tả là 'tương đối khoan dung' với người dùng cần sa. Nhưng cơ chế này không phải là quyền được mang cần sa: cảnh sát vẫn có thể tạm giữ, tịch thu tang vật và lập biên bản với bất kỳ lượng nào, và tái phạm hoặc không hợp tác với cơ quan y tế sẽ khiến vụ án được khởi động lại."
+          ]
+        },
+        {
+          h: "CBD, cây gai dầu và thuốc lá: ranh giới 0,3% THC",
+          p: [
+            "Cần sa và sản phẩm từ cây gai dầu có hàm lượng THC dưới 0,3% là hợp pháp ở Áo và được bán rộng rãi. Trồng cây gai dầu cũng hợp pháp nếu cây chứa dưới 0,3% THC; cây vượt ngưỡng này bị coi là trồng cần sa bất hợp pháp, có thể bị phạt tiền tới 2 năm tù tùy quy mô.",
+            "Một diễn biến mới: ngày 21/11/2024, Tòa án Hành chính Tối cao Áo làm rõ rằng hoa gai dầu dùng để hút thuộc diện chịu thuế thuốc lá. Luật sau đó tạo ra lộ trình cấp phép tạm thời cho các cửa hàng gai dầu đã hoạt động chủ yếu bán hoa gai dầu hợp pháp tính đến 10/01/2025 — các cửa hàng đủ điều kiện có thể tiếp tục bán hoa gai dầu dùng để hút tới 31/12/2028 nếu có giấy phép của cơ quan độc quyền thuốc lá (MVG). Cần sa y tế theo đơn vẫn chỉ được tiếp cận qua khuôn khổ dược phẩm, không có quyền sở hữu hay trồng chung."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Parlament_Wien-DSC_0238w.jpg/960px-Parlament_Wien-DSC_0238w.jpg"
+        },
+        {
+          h: "Lái xe sau khi dùng cần sa và lưu ý cho người Việt",
+          p: [
+            "Lái xe sau khi dùng cần sa là bất hợp pháp và bị xử nặng ở Áo: phạt tiền, thu hồi bằng lái, bắt buộc đánh giá sức khỏe, và có thể bị truy tố hình sự. Hút cần sa ở nơi công cộng — đường phố, quảng trường du lịch, ga tàu, nhà hàng, quán bar, gần trường học — cũng có thể dẫn tới bị cảnh sát tịch thu, phạt tiền hoặc chuyển cơ quan y tế.",
+            "Người Việt sang Áo cần nhớ: thứ nhất, 'Áo khoan dung' không có nghĩa là được mang cần sa — tàng trữ vẫn là tội hình sự, chỉ là lần đầu với lượng nhỏ thường được chuyển hướng. Thứ hai, ngưỡng 20g THC tinh khiết không phải là 'được phép mang 20g': đó là ngưỡng phân loại tội danh, cảnh sát vẫn xử lý mọi lượng. Thứ ba, đừng mang cần sa từ Đức (đã hợp pháp hóa một phần từ 2024) sang Áo — luật hai nước khác nhau hoàn toàn và biên giới vẫn bị kiểm tra. Thứ tư, CBD mua ở Áo phải dưới 0,3% THC, và sản phẩm này sang nước khác có thể lại thành bất hợp pháp."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Legalink — Austria: Cannabis Regulation and Cannabis Derived Products (phân tích SMG §27, §28a, §35)", link: "https://www.legalink.ch/xms/files/PUBLICATIONS/Cannabis_Regulation_and_Cannabis_Derived_Products/Austria_Cannabis_Regulation_and_Cannabis_Derived_Products_Legalink.pdf" },
+        { ten: "Hanf-Magazin — Cannabis Laws in Austria: What's Legal & Penalties (tình hình tới 08/2026)", link: "https://www.hanf-magazin.com/en/marihuana-in-oesterreich-rechtslage-strafen-und-medizinische-nutzung/" },
+        { ten: "MyCannabis — Is Weed Legal in Austria? Understanding Austria Cannabis Laws (2026)", link: "https://www.mycannabis.com/is-weed-legal-in-austria/" },
+        { ten: "LegalClarity — Is Weed Legal in Vienna? Possession and Penalties", link: "https://legalclarity.org/is-weed-legal-in-vienna-a-review-of-austrias-laws/" }
+      ]
+    },
+    {
+      id: "be-luat-giao-thong-moi-2027",
+      nuoc: "be",
+      tieuDe: "Bỉ thay toàn bộ Luật Giao thông từ 01/06/2027: những điểm tài xế Việt cần biết",
+      tomTat: "Bộ luật Giao thông Bỉ từ năm 1975 — đã sửa hơn 100 lần — sẽ bị thay thế hoàn toàn từ 01/06/2027 bằng Bộ luật Đường công cộng Liên bang cùng 3 bộ luật vùng Flanders, Brussels và Wallonia (lùi từ mốc 01/09/2026 theo Nghị định Hoàng gia 30/06/2026). Thay đổi lớn: giữ khoảng cách tối thiểu 1m trong đô thị và 1,5m ngoài đô thị khi vượt người đi bộ/xe đạp, hành khách trưởng thành không thắt dây an toàn bị phạt trực tiếp, bỏ đỗ xe luân phiên nửa tháng. Từ 01/09/2026 đã có hiệu lực: bắt buộc đội mũ bảo hiểm với xe scooter điện chạy trên 20 km/h, đăng kiểm ô tô 2 năm/lần ở Flanders, và tội ngộ sát giao thông mới tới 5 năm tù.",
+      ngay: "03/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Edificios_en_la_Grand-Place%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_184-186_HDR.jpg/960px-Edificios_en_la_Grand-Place%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_184-186_HDR.jpg",
+      muc: [
+        {
+          h: "Bộ luật 1975 sắp hết hạn: 4 bộ luật mới thay thế",
+          p: [
+            "Luật Giao thông Bỉ hiện hành là Nghị định Hoàng gia ngày 01/12/1975, đã gần 50 năm tuổi và bị sửa đổi hơn 100 lần tới mức ngay cả luật sư cũng khó nắm toàn bộ. Từ 01/06/2027, văn bản này sẽ bị thay thế hoàn toàn bằng Bộ luật Đường công cộng Liên bang (Code fédéral de la voie publique) cùng 3 bộ luật vùng: Bộ luật Đường công cộng Brussels, Bộ luật Đường bộ Flanders (Vlaamse wegcode) và Bộ luật Đường công cộng Wallonia.",
+            "Bộ luật Liên bang được ban hành bằng Nghị định Hoàng gia ngày 03/06/2024 và công bố trên Công báo Bỉ ngày 20/09/2024; các vùng ban hành bộ luật riêng trong 2024–2025 (Flanders 19/07/2024, Brussels 29/08/2024, Wallonia 17/07/2025). Mốc áp dụng ban đầu là 01/09/2026, nhưng đã bị lùi sang 01/06/2027 bằng Nghị định Hoàng gia ngày 30/06/2026 — nghị định này đồng thời sửa đổi một số nội dung thực chất — để các vùng, cảnh sát và tòa án có thêm thời gian chuẩn bị. Cho tới 31/05/2027, Nghị định Hoàng gia 1975 vẫn áp dụng, và các vi phạm trước 01/06/2027 vẫn xử theo luật cũ."
+          ]
+        },
+        {
+          h: "Người đi bộ, xe đạp, xe máy: khoảng cách an toàn và quyền mới",
+          p: [
+            "Mục tiêu lớn của cải cách là chia sẻ đường công cộng công bằng hơn giữa ô tô và người tham gia giao thông dễ bị tổn thương. Quy tắc nổi bật nhất: khi vượt người đi bộ, người đi xe đạp hoặc người cưỡi ngựa, xe cơ giới phải giữ khoảng cách bên tối thiểu 1m trong khu vực đông dân cư và 1,5m ngoài khu vực đông dân cư; nếu không đủ chỗ thì phải chờ tới khi vượt an toàn. Nơi xe hai bánh được đỗ trên vỉa hè, phải chừa lối đi tối thiểu 1,5m.",
+            "Người đi bộ được phép băng qua đường theo đường chéo khi tất cả đèn cho người đi bộ đều xanh cùng lúc. Buổi tối, một nhóm người đi bộ có thể dùng áo phản quang cho từng người thay cho đèn trước/sau. Xe máy (mô-pê-đ) hạng B phải đi trên lòng đường nơi giới hạn tốc độ từ 50 km/h trở xuống. Lệnh cấm vượt xe nay cũng áp dụng khi vượt xe máy, và cấm vượt một xe đang vượt khi xe bị vượt đầu tiên là xe máy, xe đạp hoặc mô-pê-đ. Hơn 45 biển báo mới sẽ xuất hiện (cảnh báo sương mù, kẹt xe, tai nạn, xe đạp chở hàng, phương tiện di chuyển dùng chung...), biển cũ giữ nguyên hiệu lực trong giai đoạn chuyển tiếp tới 01/01/2045."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Atomium%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_148-150_HDR.jpg/960px-Atomium%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_148-150_HDR.jpg"
+        },
+        {
+          h: "Với tài xế ô tô: đỗ xe, dây an toàn, đèn cảnh báo",
+          p: [
+            "Với tài xế ô tô, thay đổi đáng chú ý nhất là bãi bỏ hẳn quy định đỗ xe luân phiên theo nửa tháng (alternate-side parking) — quy định từng gây nhầm lẫn cho cả người Bỉ. Hành khách trưởng thành không thắt dây an toàn sẽ bị phạt trực tiếp (tài xế vẫn chịu trách nhiệm với hành khách dưới 18 tuổi). Khi xe hỏng hoặc gặp tai nạn, bắt buộc phải bật đèn cảnh báo nguy hiểm; nếu đèn không hoạt động thì phải đặt tam giác cảnh báo. Áo phản quang khi xe hỏng cũng trở thành bắt buộc trên cả đường cao tốc nhỏ (routes pour automobiles) và trong hầm, không chỉ trên xa lộ.",
+            "Lệnh cấm dừng xe được mở rộng thêm nhiều vị trí: giao cắt đường tàu điện, chỗ đỗ xe người khuyết tật, làn xe buýt, phần đường dành cho người đi bộ/xe đạp/người cưỡi ngựa, vòng xuyến và vạch xúc giác cho người khiếm thị — những nơi trước đây chỉ cấm đỗ thì nay cấm cả dừng. Nghị định Hoàng gia 30/06/2026 đồng thời bãi bỏ tốc độ tối thiểu 70 km/h trên xa lộ và cấm sửa xe trên xa lộ. Lệnh cấm dùng điện thoại khi lái xe không có giá đỡ được giữ nguyên và nay áp dụng cả với người ngồi kèm tài xế đang học lái."
+          ]
+        },
+        {
+          h: "Đã có hiệu lực từ 01/09/2026: mũ bảo hiểm xe scooter, đăng kiểm 2 năm, tội ngộ sát giao thông",
+          p: [
+            "Trong khi chờ bộ luật mới, một loạt thay đổi khác đã có hiệu lực từ 01/09/2026. Thứ nhất, bắt buộc đội mũ bảo hiểm khi đi xe scooter điện có tốc độ tối đa trên 20 km/h (xe scooter điện ở Bỉ chỉ được phép tối đa 25 km/h) — mũ xe đạp hoặc mũ mô-pê-đ đều được chấp nhận. Trên thực tế quy định này chủ yếu ảnh hưởng tới người dùng xe riêng, vì xe chia sẻ thường bị nhà điều hành giới hạn ở 20 km/h. Brussels đang loại bỏ dần hệ thống xe scooter điện chia sẻ từ 01/01/2027.",
+            "Thứ hai, ở Flanders, ô tô con trên 4 năm tuổi nay chỉ cần đăng kiểm 2 năm/lần thay vì hằng năm; giấy chứng nhận bảo hiểm không còn được kiểm tra tại đăng kiểm (đã kiểm tra qua camera ANPR toàn liên bang), hạn sửa chữa lỗi nghiêm trọng kéo dài từ 15 ngày lên 2 tháng, và không còn cần đăng kiểm riêng cho móc kéo. Xe tải nhẹ cũng dần chuyển sang 2 năm/lần, taxi và xe buýt chỉ cần đăng kiểm 2 năm/lần. Tổ chức Touring cảnh báo về 'du lịch đăng kiểm' vì giấy chứng nhận có giá trị toàn Bỉ, trong khi liên đoàn ngành GOCA và công đoàn cho rằng cải cách làm suy yếu an toàn giao thông.",
+            "Thứ ba, Bộ luật Hình sự mới có hiệu lực với 8 mức hình phạt và tội danh mới: ngộ sát trong giao thông (traffic manslaughter). Gây tai nạn chết người 'thông thường' chịu mức 3: tới 5 năm tù và phạt tiền tối đa 10.000 euro; nếu có tình tiết tăng nặng như say rượu nặng, vượt đèn đỏ hoặc lái xe không bằng, mức tối đa là 10 năm tù và 16.000 euro. Lưu ý: vượt giới hạn nồng độ cồn cho phép (say xỉn nhẹ) không được liệt kê là tình tiết tăng nặng trong luật mới, khác với trạng thái say hoàn toàn mất kiểm soát."
+          ]
+        },
+        {
+          h: "Người Việt lái xe ở Bỉ cần nhớ gì?",
+          p: [
+            "Thứ nhất, đừng nhầm mốc thời gian: bộ luật mới áp dụng từ 01/06/2027, không phải 01/09/2026 như nhiều bài viết cũ; tới hết 31/05/2027 vẫn xử theo luật 1975. Thứ hai, nếu lái xe ở Bỉ, hãy tập thói quen giữ khoảng cách 1m/1,5m khi vượt xe đạp và người đi bộ — đây là quy tắc sẽ được cảnh sát kiểm tra nhiều nhất sau 01/06/2027.",
+            "Thứ ba, đi xe scooter điện trên 20 km/h thì phải đội mũ bảo hiểm (quy định đã có hiệu lực từ 01/09/2026); xe đạp điện tốc độ cao và xe scooter vẫn chịu giới hạn cồn 0,5‰ như ô tô. Thứ tư, đăng kiểm xe ở Flanders nay 2 năm/lần cho xe trên 4 năm tuổi, nhưng giấy đăng kiểm có giá trị toàn Bỉ nên có thể chọn nơi đăng kiểm. Thứ năm, nếu thi bằng lái ở Bỉ: từ 01/01/2027, thi thực hành ở Flanders yêu cầu phải đỗ lý thuyết tại trung tâm thi của Flanders (không có biện pháp chuyển tiếp); ở Wallonia, từ 01/01/2026 phải đỗ cả lý thuyết và kiểm tra nhận thức rủi ro tại Wallonia mới được thi thực hành tại đây."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Avocat Roulage (Maître De Wachter) — New Belgian road code: what changes for drivers? (luật tới 30/09/2026)", link: "https://avocatroulage.be/en/blog/new-belgian-road-code/" },
+        { ten: "New Mobility News — Reminder: Belgium's road rules change from September 1 (31/08/2026)", link: "https://newmobility.news/en/2026/08/31/reminder-belgiums-road-rules-change-from-september-1/" },
+        { ten: "RAPP — New highway code 2027: what changes in Belgium", link: "https://www.rapp-app.com/en/blog/new-highway-code-2027" },
+        { ten: "Learn Driving Theory — Major Changes to the Belgian Road Code (2026)", link: "https://www.learndrivingtheory.com/en/belgium/article/belgian-road-code-changes-2026" }
       ]
     }
   ]
