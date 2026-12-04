@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Sáu 04/12/2026 — bản tin sáng",
+  capNhat: "Thứ Sáu 04/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Thượng viện Mỹ nhất trí thông qua dự luật Epstein thứ hai — quả bóng giờ sang tay Tổng thống Trump",
+          baiViet: [
+            "Thượng viện Mỹ hôm thứ Tư 2/12 đã nhất trí thông qua dự luật buộc Bộ Tư pháp công bố thêm hồ sơ liên quan tới Jeffrey Epstein, đưa văn bản lên bàn Tổng thống Donald Trump để ông quyết định ký hay phủ quyết. Không một thượng nghị sĩ nào phản đối khi dự luật được đưa ra theo thủ tục đồng thuận nhất trí — một ngày sau khi Hạ viện thông qua với tỉ lệ áp đảo 419 phiếu thuận, 4 phiếu chống. Đây là đạo luật thứ hai về hồ sơ Epstein trong vòng một năm, sau khi Quốc hội năm ngoái thông qua đạo luật đầu tiên mà chính ông Trump đã ký, dù miễn cưỡng. Nhà Trắng cho biết sẽ xem xét dự luật khi nhận được, nhưng không nói rõ tổng thống có ký hay không.",
+            "Điểm mới của dự luật lần này, mang tên Epstein Files Transparency Act II, là nó trao thêm 'răng' cho việc thực thi: các tổng chưởng lý bang, nạn nhân của Epstein và cả nghị sĩ Quốc hội sẽ được quyền kiện Bộ Tư pháp nếu cho rằng bộ này giữ lại hồ sơ trái luật. Dự luật do hạ nghị sĩ Cộng hòa Thomas Massie đề xuất, đồng bảo trợ bởi hạ nghị sĩ Dân chủ Ro Khanna cùng một số nghị sĩ khác, ra đời sau khi các nạn nhân và nghị sĩ cho rằng Bộ Tư pháp vẫn giữ lại nhiều tài liệu dù đạo luật đầu tiên yêu cầu công bố toàn bộ. Bộ Tư pháp cho biết đã công bố hàng triệu trang tài liệu, nhưng phía nạn nhân khẳng định vẫn còn nhiều hồ sơ bị giữ lại. Theo Hiến pháp, tổng thống có 10 ngày, không kể Chủ nhật, kể từ khi dự luật được trình chính thức để ký, phủ quyết, hoặc để nó tự thành luật nếu Quốc hội còn họp.",
+            "Cuộc bỏ phiếu diễn ra trong bối cảnh chính trị đặc biệt nhạy cảm: một tháng sau khi đảng Cộng hòa thua lớn trong cuộc bầu cử giữa kỳ, đảng Dân chủ sẽ nắm quyền kiểm soát cả hai viện Quốc hội từ ngày 3/1/2027, còn ông Massie — tác giả dự luật — sẽ rời Quốc hội. Nếu ông Trump không ký và Quốc hội mãn nhiệm, dự luật có thể chết theo thủ tục 'phủ quyết bỏ túi'. Với các nạn nhân theo dõi phiên bỏ phiếu từ khán đài Thượng viện, đây là bước tiến mới nhất trong cuộc đấu kéo dài nhiều năm đòi minh bạch toàn bộ hồ sơ vụ án đã ám ảnh chính trường Mỹ — và quyết định cuối cùng giờ nằm trong tay tổng thống."
+          ],
+          nguon: [
+            { ten: "CNN", link: "https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump?cid=external-feeds_iluminar_meta" },
+            { ten: "The Hindu", link: "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece" },
+            { ten: "Anadolu Agency", link: "https://www.aa.com.tr/en/world/us-senate-unanimously-passes-bill-pressing-for-release-of-more-epstein-files/4145886" }
+          ],
+          gio: "Chiều, Dec 4"
+        },
         {
           tieuDe: "Lực lượng quốc tế Gaza chuẩn bị triển khai 500 quân tới Rafah trong 60 ngày — nhiệm vụ giải giáp Hamas vẫn chưa có lộ trình",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 3"
         },
-        {
-          tieuDe: "Warren Buffett qua đời ở tuổi 96 — 'nhà tiên tri xứ Omaha' khép lại huyền thoại đầu tư kéo dài 6 thập kỷ",
-          baiViet: [
-            "Tập đoàn Berkshire Hathaway ngày 1/12 thông báo Chủ tịch danh dự Warren E. Buffett đã qua đời trong yên bình ở tuổi 96, khép lại sự nghiệp của nhà đầu tư được coi là vĩ đại nhất trong lịch sử hiện đại. Thông báo không nêu nguyên nhân qua đời. Ông Buffett đã rút khỏi vị trí giám đốc điều hành cuối năm 2025 sau 56 năm cầm lái, trao quyền cho người kế nhiệm được lựa chọn từ lâu là Greg Abel — người chính thức đảm nhận ghế CEO từ 1/1/2026. Tới tháng 9/2026, ông rời luôn ghế chủ tịch hội đồng quản trị, nhường vị trí cho con trai Howard Buffett và giữ danh hiệu chủ tịch danh dự.",
-            "Từ một công ty dệt may suy yếu ở New England mà ông nắm quyền kiểm soát năm 1965 với giá trị chỉ khoảng 20 triệu USD, ông Buffett đã biến Berkshire thành một trong những tập đoàn lớn nhất thế giới, vốn hóa khoảng 1.200 tỷ USD. Giá cổ phiếu Berkshire đã tăng khoảng 5.500.000% từ năm 1964 tới khi ông nghỉ hưu cuối năm 2025, trong khi danh mục đầu tư của tập đoàn đạt khoảng 304,2 tỷ USD vào cuối quý III/2026 và lượng tiền mặt lên tới 356,9 tỷ USD. Đế chế của ông bao gồm hãng bảo hiểm Geico, đường sắt Burlington Northern Santa Fe, hãng pin Duracell, chuỗi kem Dairy Queen và hãng kẹo See's Candies — thương vụ mua See's năm xưa được coi là bước ngoặt định hình triết lý đầu tư giá trị của ông. Theo Bloomberg Billionaires Index, tài sản của ông vào thời điểm qua đời ước tính khoảng 160 tỷ USD, xếp thứ tám thế giới.",
-            "Cái chết của ông đặt dấu chấm hết cho một kỷ nguyên tại Berkshire: lần đầu tiên sau 48 năm, tập đoàn không còn cả hai người sáng lập — người cộng sự lâu năm Charlie Munger đã qua đời năm 2023 ở tuổi 99. Ông Abel, 64 tuổi, nay phải tự chèo lái mà không còn 'nhà tiên tri xứ Omaha' làm cố vấn. Dù vậy, quá trình chuyển giao đã được chuẩn bị kỹ trong nhiều năm: cổ phiếu Berkshire vẫn vượt chỉ số S&P 500 hơn 6 điểm phần trăm trong năm 2026 tính tới ngày ông qua đời, cho thấy giới đầu tư tin tưởng vào bộ máy mà ông để lại. Berkshire cho biết sẽ vinh danh ông tại đại hội cổ đông thường niên tới, đồng thời mời công chúng gửi lại kỷ niệm về ông. Di sản lớn nhất của ông có lẽ không nằm ở con số tài sản, mà ở triết lý đầu tư kỷ luật — mua doanh nghiệp tốt với giá hợp lý và nắm giữ dài hạn — đã ảnh hưởng tới nhiều thế hệ nhà đầu tư trên toàn cầu, cùng cam kết hiến tặng phần lớn tài sản cho từ thiện."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/legal/transactional/greg-abel-his-own-berkshire-following-warren-buffetts-death-2026-12-02/" },
-            { ten: "CNN", link: "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary?cid=external-feeds_iluminar_meta" },
-            { ten: "MarketWatch", link: "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9" }
-          ],
-          gio: "Sáng, Dec 3"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Đồng minh phương Tây bàn lệnh cấm 'ngược' nhắm vào tàu chở xăng dầu vào Nga — 40 nước họp ở Paris về 'đội tàu bóng tối'",
+          baiViet: [
+            "Các đồng minh phương Tây sẽ họp trong ngày thứ Sáu 4/12 để thúc đẩy kế hoạch trừng phạt mới nhắm vào các nước có tàu tiếp tục chở xăng dầu vào Nga, theo đề xuất gọi là 'lệnh cấm dịch vụ hàng hải ngược'. Phát biểu trước hội nghị tại Paris do Pháp và Anh đồng chủ trì với khoảng 40 quốc gia khác về 'đội tàu bóng tối' chở dầu của Nga, Ngoại trưởng Pháp Jean-Noël Barrot cho biết các nước sẽ cùng tuyên bố không chấp nhận việc Nga tiếp tục vận hành những con tàu này, đồng thời tìm cách chặn đứng dòng nhiên liệu chảy vào Nga. 'Chúng tôi sẽ áp đặt trừng phạt để ngăn Nga có được xăng và dầu diesel', ông Barrot nói với đài BFM. 'Các lệnh trừng phạt sẽ nhắm vào những tàu không phải rời Nga chở dầu đi bán, mà là đang chạy tới Nga.'",
+            "Đề xuất này đang được thảo luận trong Liên minh châu Âu như một phần của gói trừng phạt thứ 22 nhằm vào Nga vì cuộc chiến ở Ukraine, dù một số nước thành viên vẫn chưa đồng ý. Khác với các lệnh cấm hiện nay vốn nhắm vào dầu Nga xuất khẩu, cơ chế 'ngược' sẽ chặn dịch vụ hàng hải đối với tàu chở sản phẩm dầu mỏ vào Nga. Bối cảnh là 'đội tàu bóng tối' — ước tính từ 800 tới 2.000 tàu chở dầu cũ, không đăng ký rõ ràng — đang vận chuyển khoảng 70–80% lượng dầu thô Nga xuất khẩu bằng đường biển, mang về tới 100 tỷ USD mỗi năm. EU đã đưa khoảng 670 tàu vào danh sách đen, và các nước châu Âu đã bắt giữ hơn chục tàu nghi vấn từ đầu năm tới nay. Mới đây, lực lượng hải quân EU lần đầu tiên lên kiểm tra một tàu nghi thuộc đội tàu bóng tối ở biển Arab, sau khi phát hiện tàu này chạy không treo cờ.",
+            "Hội nghị Paris, do ông Barrot và Ngoại trưởng Anh Ed Miliband đồng chủ trì cùng lãnh đạo chính sách đối ngoại EU Kaja Kallas, còn bàn cách tăng số vụ lên tàu kiểm tra, bắt giữ và thu hồi cờ của các tàu nghi vấn, cũng như vận động thêm đồng minh ngoài châu Âu tham gia. Các bộ trưởng cũng sẽ thảo luận rủi ro môi trường và an ninh từ những tàu già cỗi này — Pháp từng bắt giữ một tàu treo cờ Benin nghi buôn lậu dầu ngoài khơi đảo Réunion hồi tháng 10. Với cuộc chiến sắp bước sang năm thứ năm vào tháng 2/2027, hội nghị được xem là phép thử xem 40 nước có thể đi xa hơn tuyên bố chung để phối hợp cưỡng chế thực sự trên biển hay không."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/allies-discuss-targeting-fuel-supplies-russia-france-says-2026-12-04/" },
+            { ten: "The National", link: "https://www.thenationalnews.com/news/europe/2026/12/02/eu-naval-force-boards-russian-shadow-fleet-tanker-in-arabian-sea-for-first-time/" },
+            { ten: "Bangkok Post (AFP)", link: "https://www.bangkokpost.com/world/3366325/france-uk-cohost-talks-to-combat-russias-shadow-fleet" }
+          ],
+          gio: "Chiều, Dec 4"
+        },
         {
           tieuDe: "Pháp: Le Pen nói rủi ro khủng hoảng nợ khiến Pháp không còn chỗ viện trợ hàng tỷ euro cho Ukraine",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 3"
         },
-        {
-          tieuDe: "Mỹ: Lutnick đồng ý ra điều trần kín ngày 17/12 về vụ Nvidia — sau một ngày từ chối khiến cả đảng Cộng hòa dọa trát đòi hầu tòa",
-          baiViet: [
-            "Bộ trưởng Thương mại Mỹ Howard Lutnick sẽ ra trình diện trước Ủy ban Ngân hàng Thượng viện vào ngày 17/12 trong một buổi phỏng vấn kín, có tuyên thệ và ghi biên bản, về vụ bê bối xuất khẩu chip AI của Nvidia sang Trung Quốc — theo xác nhận của người phát ngôn ủy ban hôm thứ Tư 2/12. Diễn biến này khép lại chưa đầy 24 giờ hỗn loạn: hôm thứ Ba, ông Lutnick bất ngờ rút khỏi phiên điều trần công khai đã lên lịch ngày 10/12, khiến Chủ tịch Ủy ban Tim Scott — đảng viên Cộng hòa — gọi quyết định đó là 'đáng lo ngại và có thể mang nhiều ý nghĩa', đồng thời cảnh báo sẵn sàng dùng trát đòi hầu tòa để buộc ông ra điều trần. Thượng nghị sĩ John Kennedy cũng tuyên bố sẽ bỏ phiếu ủng hộ trát đòi hầu tòa dù ông không phải chủ tịch ủy ban.",
-            "Nhà Trắng bác bỏ thông tin cho rằng chính quyền đã ngăn Bộ trưởng ra điều trần, khẳng định không có chỉ đạo nào như vậy, và Tổng thống Donald Trump nói ông Lutnick 'muốn' ra điều trần trước Quốc hội. Tuy nhiên, hình thức buổi làm việc ngày 17/12 vẫn gây tranh cãi: đây là phỏng vấn kín thay vì phiên điều trần công khai như kế hoạch ban đầu, khiến nhiều nghị sĩ bất bình. Thượng nghị sĩ Elizabeth Warren — thành viên Dân chủ cấp cao của ủy ban — nói ông Lutnick phải điều trần công khai và cho biết Chủ tịch Scott đã không tham khảo ý kiến bà khi đổi sang hình thức kín. Thượng nghị sĩ Cộng hòa Thom Tillis cho biết ông sẽ bỏ qua buổi phỏng vấn và chỉ đọc biên bản, đồng thời để ngỏ khả năng dùng trát đòi buộc ông Lutnick phải xuất hiện công khai.",
-            "Trọng tâm của cuộc điều trần là vai trò giám sát của Bộ Thương mại đối với dòng chip AI tiên tiến chảy sang Trung Quốc, trong bối cảnh bê bối quanh CEO Nvidia Jensen Huang — người vừa thừa nhận 'những sai lầm nghiêm trọng' trong mối quan hệ với nữ giám đốc công nghệ Trung Quốc Alice Huang, cựu lãnh đạo công ty điện toán đám mây Megaspeed bị nghi giúp Bắc Kinh tiếp cận chip Nvidia. Ông Huang đã điều trần kín gần 12 giờ trước hai ủy ban Hạ viện hôm 1/12 và dự kiến xuất hiện công khai trước Ủy ban Ngân hàng Thượng viện vào hôm nay 3/12. Chủ tịch Scott đã yêu cầu Bộ Thương mại lưu giữ toàn bộ tài liệu, hồ sơ và thông tin liên lạc liên quan tới Nvidia và Megaspeed, đồng thời mời Thứ trưởng phụ trách Công nghiệp và An ninh Jeffrey Kessler ra điều trần. Dù lịch trình mới đã được chốt, phe Dân chủ tuyên bố sẽ tiếp tục đào sâu vụ Nvidia khi họ nắm quyền kiểm soát Quốc hội vào năm tới."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/" },
-            { ten: "CNN", link: "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony?cid=external-feeds_iluminar_meta" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing" }
-          ],
-          gio: "Sáng, Dec 3"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Hàn Quốc: tòa phúc thẩm giảm án cựu Tổng thống Yoon trong vụ drone bay sang Triều Tiên — từ 30 năm xuống 23 năm",
+          baiViet: [
+            "Tòa án Cấp cao Seoul hôm thứ Sáu 4/12 đã giảm án tù của cựu Tổng thống Yoon Suk Yeol từ 30 năm xuống 23 năm trong vụ án ra lệnh cho drone bay sang Triều Tiên, với lý do hai tội danh mà tòa sơ thẩm kết luận — lạm quyền và giúp đỡ kẻ thù — nên được coi là một tội duy nhất. Tòa phúc thẩm cũng giảm án của cựu Bộ trưởng Quốc phòng Kim Yong-hyun từ 30 năm xuống 23 năm, và của cựu chỉ huy Bộ Tư lệnh Phản gián Quốc phòng Yeo In-hyung từ 15 năm xuống 10 năm. Cựu chỉ huy Bộ Tư lệnh Tác chiến Drone Kim Yong-dae được giảm từ 3 năm tù treo 5 năm xuống còn 2 tháng rưỡi tù treo 4 năm. Tòa vẫn giữ kết luận rằng chiến dịch drone nhằm tạo cớ để ban bố thiết quân luật, nhưng cho rằng chưa đủ bằng chứng cho thấy nó gây thiệt hại thực tế cho lợi ích quân sự của Hàn Quốc.",
+            "Vụ án bắt nguồn từ các chuyến bay drone quân sự sang Bình Nhưỡng vào khoảng tháng 10/2024, khoảng hai tháng trước khi ông Yoon bất ngờ ban bố thiết quân luật trong bài phát biểu truyền hình đêm khuya ngày 3/12/2024. Theo cáo buộc, ông Yoon ra lệnh cho đơn vị tác chiến drone bay vào lãnh thổ Triều Tiên để khiêu khích Bình Nhưỡng đáp trả, tạo ra cái cớ an ninh cho việc ban bố thiết quân luật. Triều Tiên khi đó đã nổi giận và cáo buộc miền Nam thả cả truyền đơn tuyên truyền. Tòa phúc thẩm nhận định các bị cáo 'đã lợi dụng căng thẳng quân sự giữa hai miền Triều Tiên và dùng quyền lực tới mức tối đa để kích động hành động khiêu khích từ Triều Tiên', nhưng vẫn giảm nhẹ hình phạt. Phía ông Yoon tuyên bố sẽ kháng cáo tiếp, khẳng định chiến dịch drone là biện pháp an ninh chính đáng, không liên quan tới thiết quân luật.",
+            "Ông Yoon hiện vẫn bị giam và đang đối mặt với 10 vụ án hình sự khác nhau. Riêng với tội danh nổi dậy qua việc ban bố thiết quân luật, ông đã bị tuyên án tù chung thân hồi tháng 2 và đang kháng cáo — phán quyết phúc thẩm cho tội danh này dự kiến được công bố ngày 26/1/2027. Lệnh thiết quân luật tháng 12/2024 chỉ kéo dài khoảng 6 giờ trước khi Quốc hội bỏ phiếu bác bỏ, nhưng đã đẩy Hàn Quốc vào cuộc khủng hoảng chính trị chưa từng có và dẫn tới việc ông Yoon bị luận tội, bị Tòa án Hiến pháp xác nhận bãi nhiệm hồi tháng 4/2025. Phán quyết hôm nay khép lại một chương trong loạt vụ án của ông Yoon, nhưng chương lớn nhất — vụ nổi dậy — vẫn còn chờ phán quyết vào đầu năm sau."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/south-korea-court-reduces-yoons-jail-sentence-north-korea-drone-case-23-years-2026-12-04/" },
+            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261204006951315" },
+            { ten: "Korea Herald", link: "https://www.koreaherald.com/article/10959695" }
+          ],
+          gio: "Chiều, Dec 4"
+        },
         {
           tieuDe: "Mexico đàm phán với Nga sau khi công dân bị dụ sang chiến trường Ukraine qua tin tuyển dụng giả",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "The Standard", link: "https://www.thestandard.com.hk/finance/article/350312/Chinas-services-activity-growth-quickens-but-employment-falls-private-PMI-shows" }
           ],
           gio: "Chiều, Dec 3"
-        },
-        {
-          tieuDe: "Nhật Bản: đồng yên xuyên mốc 160 yên/USD, Tokyo cảnh báo sẵn sàng can thiệp — đồng USD lên cao nhất 21 tháng",
-          baiViet: [
-            "Đồng yên Nhật đã rơi xuống mức thấp nhất trong 4 tháng trong phiên thứ Tư 2/12, khi tỷ giá USD/JPY vượt mốc 160 và có lúc chạm 161,50 yên đổi một USD — mức yếu nhất kể từ cuối tháng 7, thời điểm Tokyo phối hợp cùng Washington can thiệp thị trường. Bộ trưởng Tài chính Nhật Bản Satsuki Katayama lập tức lên tiếng cảnh báo, khẳng định lập trường của Nhật Bản 'không thay đổi: chúng tôi sẵn sàng hành động quyết liệt nếu tình hình đòi hỏi'. Đây là lần đầu tiên đồng yên quay lại vùng bị coi là 'lằn ranh đỏ' của Tokyo kể từ đợt can thiệp chung lịch sử hồi tháng 7, khi Nhật Bản chi kỷ lục 50 tỷ USD chỉ trong một ngày để vực dậy đồng tiền.",
-            "Động lực chính tới từ bên kia Thái Bình Dương: số liệu kinh tế Mỹ mạnh mẽ hôm thứ Ba đã củng cố kỳ vọng Cục Dự trữ Liên bang (Fed) sẽ tăng lãi suất ngay trong tuần tới, đẩy lợi suất trái phiếu kho bạc Mỹ lên cao và chỉ số đồng USD (DXY) lên 104,78 — cao nhất 21 tháng. Chênh lệch lãi suất Mỹ–Nhật vì thế càng nới rộng, khiến đồng yên trở thành đồng tiền bị bán mạnh nhất trong nhóm G10. Ngân hàng Trung ương Nhật Bản (BOJ) được cho là gần như chắc chắn sẽ tăng lãi suất tại cuộc họp ngày 17–18/12, từ 1,25% lên 1,50% theo tín hiệu của Thống đốc Kazuo Ueda, nhưng giới đầu tư vẫn cho rằng BOJ đi sau Fed một tới hai bước — và điều thị trường chờ đợi là liệu BOJ có thuyết phục được rằng họ thực sự hướng tới lãi suất trung tính quanh 1,75% hay cao hơn, thay vì chỉ tăng mang tính tượng trưng.",
-            "Giới phân tích chia rẽ về khả năng Tokyo thực sự can thiệp lúc này. Ngân hàng ING ước tính giá trị hợp lý ngắn hạn của USD/JPY quanh 159,2–159,6 và cho rằng giới chức có thể ưu tiên cảnh báo bằng lời trước, nhất là khi đà yếu của yên chủ yếu do yếu tố vĩ mô chứ không phải đầu cơ — nhưng nếu tỷ giá vọt nhanh lên 162 vào cuối tuần, rủi ro can thiệp sẽ tăng mạnh. Citigroup dự báo chính phủ sẽ can thiệp quanh mốc 162, sau đó cặp tiền có thể rơi về 155. Nhiều nhà giao dịch cho rằng Tokyo có thể chờ tới sau cuộc họp của Fed ngày 9/12 rồi mới quyết định. Trong khi đó đồng euro cũng rơi xuống 1,0853 USD — thấp nhất kể từ tháng 4/2025 — và bảng Anh xuống 1,3015 USD, gần đáy 20 tháng, khi đồng bạc xanh mạnh lên trên diện rộng. Với các doanh nghiệp xuất nhập khẩu, một đồng yên yếu kéo dài đồng nghĩa chi phí nhập khẩu năng lượng và nguyên liệu của Nhật Bản tiếp tục đội lên, đúng lúc BOJ đứng trước quyết định lãi suất quan trọng nhất trong năm."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.globalbankingandfinance.com/dollar-holds-near-21-month-high-yen-faces-rising/" },
-            { ten: "Morningstar", link: "https://www.morningstar.com/news/dow-jones/202612021676/yen-falls-sharply-putting-markets-on-intervention-watch-update" },
-            { ten: "FXStreet", link: "https://www.fxstreet.com/news/japanese-yen-weakness-against-us-dollar-raises-intervention-risk-ing-202612021311" }
-          ],
-          gio: "Sáng, Dec 3"
         },
 
 
