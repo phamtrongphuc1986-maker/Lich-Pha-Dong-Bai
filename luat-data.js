@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "03/12/2026",
+  capNhat: "04/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -1698,6 +1698,159 @@ window.LUAT_QUOC_TE = {
         { ten: "New Mobility News — Reminder: Belgium's road rules change from September 1 (31/08/2026)", link: "https://newmobility.news/en/2026/08/31/reminder-belgiums-road-rules-change-from-september-1/" },
         { ten: "RAPP — New highway code 2027: what changes in Belgium", link: "https://www.rapp-app.com/en/blog/new-highway-code-2027" },
         { ten: "Learn Driving Theory — Major Changes to the Belgian Road Code (2026)", link: "https://www.learndrivingtheory.com/en/belgium/article/belgian-road-code-changes-2026" }
+      ]
+    },
+    {
+      id: "pt-ma-tuy-phi-hinh-su-hoa-2001",
+      nuoc: "pt",
+      tieuDe: "Bồ Đào Nha: mang ma túy trong giới hạn 10 ngày dùng thì không đi tù — nhưng ma túy vẫn là bất hợp pháp",
+      tomTat: "Từ 01/7/2001, Bồ Đào Nha phi hình sự hóa việc tàng trữ, mua và sử dụng mọi loại ma túy trong giới hạn dùng cá nhân 10 ngày: cần sa 25g, cocaine 2g, heroin 1g. Người bị bắt chỉ ra trước Ủy ban Cai nghiện (CDT), không có án hình sự; nhưng vượt ngưỡng là bị truy tố tội buôn bán, khung tới 12 năm tù.",
+      ngay: "04/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/View_from_Castelo_de_S._Jorge_-_Lisbon_-_Portugal.jpg/960px-View_from_Castelo_de_S._Jorge_-_Lisbon_-_Portugal.jpg",
+      muc: [
+        {
+          h: "Luật 30/2000: phi hình sự hóa, không phải hợp pháp hóa",
+          p: [
+            "Đạo luật về Phi hình sự hóa việc sử dụng ma túy của Bồ Đào Nha (Luật 30/2000) được Quốc hội thông qua ngày 08/11/2000 và có hiệu lực từ ngày 01/7/2001. Điều 2 của luật quy định việc sử dụng, mua và tàng trữ ma túy để tiêu dùng cá nhân là vi phạm hành chính, không còn là tội hình sự. Đây là điểm nhiều du khách hiểu sai: ma túy ở Bồ Đào Nha vẫn hoàn toàn bất hợp pháp — cảnh sát vẫn tịch thu tang vật, và người vi phạm vẫn bị xử lý, chỉ là xử lý theo hướng y tế thay vì bỏ tù.",
+            "Luật chỉ áp dụng cho người sử dụng, không áp dụng cho bất kỳ ai tham gia chuỗi cung ứng. Sản xuất, buôn bán và phân phối ma túy vẫn là tội hình sự nghiêm trọng: khung hình phạt tiêu chuẩn cho tội buôn bán là 4–12 năm tù, nặng hơn nếu có tổ chức hoặc tình tiết tăng nặng. Ngay cả trồng cây cần sa để dùng cho bản thân cũng bị truy tố hình sự, không được hưởng cơ chế hành chính."
+          ]
+        },
+        {
+          h: "Ngưỡng dùng cá nhân 10 ngày: cần sa 25g, cocaine 2g, heroin 1g",
+          p: [
+            "Ranh giới giữa vi phạm hành chính và tội buôn bán nằm ở số lượng. Luật Bồ Đào Nha định nghĩa dùng cá nhân là lượng không vượt quá mức tiêu thụ trung bình của một người trong 10 ngày, với các ngưỡng cụ thể do quy định hành chính ấn định: cần sa dạng thảo mộc 25g, nhựa cần sa (hashish) 5g, dầu cần sa 2,5g; cocaine 2g; heroin 1g; thuốc lắc (MDMA) 1g; amphetamine 1g.",
+            "Vượt ngưỡng dù chỉ một chút cũng đủ để cảnh sát chuyển sang hướng truy tố buôn bán — và khi đó ý định bán hay không không còn quan trọng, vì luật suy đoán người cầm lượng lớn là để bán. Đây chính là cái bẫy lớn nhất với những ai nghe nói \"Bồ Đào Nha cho phép ma túy\" mà không biết tới bảng ngưỡng này."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/4/48/Marijuana.jpg"
+        },
+        {
+          h: "Ủy ban Cai nghiện (CDT): phiên họp y tế, không phải phiên tòa",
+          p: [
+            "Người bị bắt với lượng ma túy dưới ngưỡng sẽ bị tịch thu tang vật và nhận giấy triệu tập ra trước Ủy ban Cai nghiện địa phương (Comissão para a Dissuasão da Toxicodependência, gọi tắt là CDT). Mỗi ủy ban gồm 3 thành viên: 2 chuyên gia y tế hoặc công tác xã hội do Bộ trưởng Y tế bổ nhiệm (bác sĩ, nhà tâm lý, nhân viên xã hội) và 1 chuyên gia pháp lý do Bộ trưởng Tư pháp bổ nhiệm. Phiên họp không phải phiên tòa: ủy ban đánh giá thói quen sử dụng, hoàn cảnh xã hội và mức độ nghiện của người đó, với tinh thần gần với buổi tiếp nhận của dịch vụ xã hội hơn là xét xử.",
+            "Với người ra trước CDT lần đầu và được đánh giá là sử dụng không có vấn đề, luật bắt buộc đình chỉ vụ việc — không phạt tiền, không bắt điều trị, không để lại hậu quả gì. Trên thực tế, đại đa số các vụ CDT kết thúc theo cách này. Chỉ khi ủy ban xác định mức độ rủi ro trung bình hoặc nghiện, họ mới đề nghị tư vấn, giới thiệu điều trị chuyên sâu; từ chối các dịch vụ được đề nghị có thể dẫn tới phạt tiền, lao động công ích hoặc tịch thu tài sản để thi hành phạt."
+          ]
+        },
+        {
+          h: "Mức phạt hành chính khi không được đình chỉ: phạt tiền 25 euro tới 1 tháng lương tối thiểu",
+          p: [
+            "Khi vụ việc không được đình chỉ, CDT có thể áp dụng các chế tài hành chính — không tạo án tích hình sự. Các chế tài gồm: phạt tiền từ 25 euro tới mức lương tối thiểu quốc gia; cấm tới một số địa điểm như hộp đêm; cấm giao du với một số người nhất định; đình chỉ giấy phép hành nghề (ảnh hưởng bác sĩ, luật sư, tài xế taxi và các nghề có giấy phép); đình chỉ quyền mang súng; cấm xuất cảnh. Thời hạn các chế tài từ tối thiểu 1 tháng tới tối đa 3 năm. Lệnh cấm xuất cảnh thường chỉ áp dụng với người tái phạm không nghiện hoặc người nghiện từ chối điều trị — không áp dụng cho trường hợp lần đầu, rủi ro thấp.",
+            "Luật áp dụng như nhau cho mọi người đang ở trên lãnh thổ Bồ Đào Nha, không phân biệt quốc tịch: du khách bị bắt với lượng dùng cá nhân cũng đi qua quy trình CDT như công dân, không bị án hình sự và không ảnh hưởng tới hồ sơ xin visa sau này. Nhưng mang vượt ngưỡng thì bị truy tố hình sự bất kể quốc tịch — và một án buôn bán ma túy ở nước ngoài sẽ gây rắc rối rất lớn cho việc đi lại và nhập cư về sau."
+          ]
+        },
+        {
+          h: "Kết quả sau hơn 20 năm: tử vong do quá liều giảm hơn 80%",
+          p: [
+            "Bồ Đào Nha chuyển sang mô hình y tế trong bối cảnh khủng hoảng heroin cuối thập niên 1990: khoảng 1% dân số dùng heroin, tỷ lệ nhiễm HIV và tử vong do quá liều thuộc hàng cao nhất châu Âu. Sau hơn hai thập kỷ, số ca tử vong do quá liều giảm hơn 80%: từ 369 ca năm 1999 xuống còn 54 ca năm 2015. Tỷ lệ chẩn đoán HIV mới ở người dùng ma túy giảm từ 52% tổng số ca mới năm 2000 xuống còn 6% năm 2015, và số người bị giam vì tội ma túy giảm 43% trong giai đoạn 1999–2016.",
+            "Bức tranh không hoàn toàn tích cực: tỷ lệ sử dụng ma túy nói chung không tăng đáng kể, nhưng vẫn còn các điểm nóng sử dụng công khai ở Lisbon và áp lực về nguồn lực cho hệ thống điều trị. Tranh luận chính trị về mô hình này ngày càng gay gắt, một số đảng kêu gọi siết chặt trở lại — tuy nhiên tính tới đầu năm 2025, khung cốt lõi của Luật 30/2000 vẫn còn nguyên hiệu lực."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "LegalClarity — Portugal Drug Decriminalization: Laws, Thresholds & Outcomes (đối chiếu UC Berkeley Law, EUDA)", link: "https://legalclarity.org/portugal-drug-decriminalization-laws-and-penalties/" },
+        { ten: "EUDA — Threshold quantities for drug offences (bảng ngưỡng chính thức của EU)", link: "https://www.euda.europa.eu/publications/topic-overviews/threshold-quantities-for-drug-offences/html_en" },
+        { ten: "Hughes & Stevens — Re-examining the evidence on the Portuguese decriminalisation of illicit drugs (ResearchGate)", link: "https://www.researchgate.net/publication/51975168_A_resounding_success_or_a_disastrous_failure_Re-examining_the_interpretation_of_evidence_on_the_Portuguese_decriminalisation_of_illicit_drugs" }
+      ]
+    },
+    {
+      id: "gr-bo-luat-giao-thong-moi-2025",
+      nuoc: "gr",
+      tieuDe: "Hy Lạp: Bộ luật giao thông mới 2025 — trong khu dân cư chỉ còn 30 km/h, say rượu trên 1,1 g/l có thể đi tù",
+      tomTat: "Luật 5209/2025 của Hy Lạp có hiệu lực từ 13/9/2025, siết mạnh mọi lỗi nguy hiểm: tốc độ mặc định trong khu dân cư 30 km/h, say rượu 0,5–0,8 g/l phạt 350 euro, trên 1,1 g/l phạt từ 1.200 euro kèm tù; dùng điện thoại, không thắt dây an toàn, không đội mũ bảo hiểm đều 350 euro + treo bằng 30 ngày, tái phạm trong 5 năm phạt gấp nhiều lần.",
+      ngay: "04/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Akropolis_2015.jpg/960px-Akropolis_2015.jpg",
+      muc: [
+        {
+          h: "Luật 5209/2025: Quốc hội thông qua tháng 6/2025, có hiệu lực 13/9/2025",
+          p: [
+            "Quốc hội Hy Lạp thông qua Bộ luật Giao thông Đường bộ mới (Luật 5209/2025, Công báo Chính phủ A' 100 ngày 13/6/2025) vào ngày 11/6/2025, và bộ luật có hiệu lực đầy đủ từ ngày 13/9/2025. Mục tiêu được Thứ trưởng Bộ Hạ tầng và Giao thông Konstantinos Kyranakis nêu rõ khi trình luật: không phải để trừng phạt mà để phòng ngừa — Hy Lạp có tỷ lệ tai nạn và tử vong giao thông thuộc hàng cao ở châu Âu, và riêng năm 2024, lái xe say rượu liên quan tới 25% số ca tử vong trên đường.",
+            "Triết lý xử phạt thay đổi căn bản: thay vì thu biển số xe như trước, luật mới chuyển sang xử phạt trực tiếp người lái (phạt tiền + treo bằng), và mọi lỗi tái phạm trong vòng 5 năm đều bị tăng nặng mạnh. Tiền phạt thu được sẽ đổ vào một quỹ an toàn giao thông chuyên cải tạo hạ tầng như nâng cấp đèn tín hiệu và nút giao nguy hiểm."
+          ]
+        },
+        {
+          h: "Tốc độ: 30 km/h trong khu dân cư, vượt quá 50 km/h phạt 700 euro",
+          p: [
+            "Thay đổi lớn nhất với người lái xe thuê là tốc độ mặc định trong khu dân cư: 30 km/h trên đường một làn mỗi chiều, chỉ 50 km/h trên đường hai làn mỗi chiều hoặc có dải phân cách — trừ khi biển báo quy định khác. Mức 30 km/h này trở thành mặc định từ ngày 01/01/2026. Đường đất ngoài khu dân cư giới hạn 40 km/h nếu không có biển báo.",
+            "Mức phạt chạy quá tốc độ theo từng bậc: vượt tới 20 km/h phạt 150 euro; vượt 20–30 km/h phạt 150 euro kèm treo bằng 20 ngày; vượt 30–50 km/h phạt 350 euro kèm treo bằng và giữ biển số 30 ngày; vượt trên 50 km/h phạt 700 euro kèm treo bằng 60 ngày; chạy trên 200 km/h phạt 2.000 euro và treo bằng 1 năm. Tái phạm trong 5 năm: lần đầu tái phạm phạt 1.000 euro, treo bằng tới 180 ngày."
+          ]
+        },
+        {
+          h: "Say rượu lái xe: giới hạn 0,5 g/l, ba bậc phạt tới 4.000 euro và tù",
+          p: [
+            "Giới hạn nồng độ cồn cho đa số tài xế là 0,5 g/l máu (0,25 mg/l hơi thở); riêng người lái xe máy, xe tay ga, tài xế mới và tài xế chuyên nghiệp chỉ được 0,2 g/l. Ba bậc xử phạt: 0,5–0,8 g/l phạt 350 euro và treo bằng 30 ngày; 0,8–1,1 g/l phạt 700 euro, treo bằng 90 ngày và bắt buộc giữ xe; trên 1,1 g/l phạt từ 1.200 euro, treo bằng và biển số 180 ngày, xe bị tạm giữ từ 2 tháng tới 5 năm, và tòa có thể tuyên án tù tối thiểu 2 tháng. Từ chối đo nồng độ cồn được tính như vượt 1,1 g/l.",
+            "Tái phạm say rượu bị tăng nặng rất mạnh: lần tái phạm thứ nhất phạt 2.000 euro, treo bằng 7 năm; lần thứ hai phạt 4.000 euro, treo bằng 10 năm. Với mức trên 1,1 g/l, Ayvens ghi nhận mức phạt có thể lên tới 4.000 euro đối với người tái phạm, kèm đình chỉ bằng lái tới 10 năm và khả năng ngồi tù."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Bafometro.JPG/960px-Bafometro.JPG"
+        },
+        {
+          h: "Điện thoại, dây an toàn, mũ bảo hiểm, đèn đỏ: đồng loạt 350–700 euro",
+          p: [
+            "Dùng điện thoại khi lái xe (nay mở rộng sang đồng hồ thông minh, máy tính bảng và thiết bị cầm tay khác) phạt 350 euro và treo bằng 30 ngày; tái phạm lần 1 phạt 1.000 euro, treo bằng 180 ngày; lần 2 phạt 2.000 euro, treo bằng 1 năm. Nếu dùng điện thoại mà gây tai nạn, mức tái phạm lên tới 4.000 euro và treo bằng 8 năm, đồng thời áp dụng Điều 290A Bộ luật Hình sự về lái xe nguy hiểm (có án tù).",
+            "Không thắt dây an toàn: tài xế phạt 350 euro, treo bằng 30 ngày; hành khách không thắt dây cũng bị phạt 150 euro (cả tài xế và hành khách cùng bị phạt). Không đội mũ bảo hiểm (cả người lái và người ngồi sau xe máy, xe tay ga): 350 euro và treo bằng 30 ngày cho mỗi người vi phạm. Vượt đèn đỏ phạt 700 euro, tái phạm 2.000 euro kèm treo bằng 1 năm; không dừng ở biển STOP phạt 350 euro và treo bằng 30 ngày, nếu gây tai nạn tăng lên tới 4.000 euro và treo bằng 8 năm với người tái phạm."
+          ]
+        },
+        {
+          h: "Người đi bộ, xe scooter điện và camera phạt nguội cũng vào luật mới",
+          p: [
+            "Lần đầu tiên, người đi bộ cũng bị phạt: 30 euro nếu vượt đèn đỏ hoặc không dùng vạch sang đường. Xe scooter điện bị siết: tốc độ tối đa 25 km/h, chỉ được chạy trên đường có giới hạn tới 50 km/h, cấm lên cao tốc; trong khu vực đi bộ giới hạn 15 km/h; cấm đeo tai nghe, bắt buộc dùng làn xe đạp, cấm chở thêm người. Lấn làn xe buýt và taxi phạt 150 euro; đỗ xe máy theo chiều dọc nay được phép, và có quy định mới cho xe motorhome.",
+            "Luật thứ hai đi kèm, Luật 5256/2025, xây dựng hệ thống phạt nguội bằng camera trên toàn quốc: camera ghi lỗi, phạt gửi điện tử tới chủ xe, và chủ xe có 7 ngày để khai tên người lái. Du khách thuê xe ở Hy Lạp cần nhớ: phạt nguội sẽ tìm tới chủ xe cho thuê, và công ty cho thuê sẽ trừ tiền phạt vào thẻ của khách kèm phí xử lý — vi phạm ở Hy Lạp không còn \"đi rồi là xong\" như trước."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Ayvens Greece — New Highway Code: Stricter Penalties & New Rules for Road Safety (Luật 5209/2025)", link: "https://www.ayvens.com/en-gr/about-us/blog/driver-safety/new-highway-code/" },
+        { ten: "Honest Crete — Crete driving fines and speed limits (đối chiếu văn bản Luật 5209/2025, Công báo A' 100)", link: "https://honestcrete.com/guides/driving-fines-and-speed-limits-in-crete/" },
+        { ten: "Creta Motor — Driving Rules in Crete: Speeds, Alcohol, Roundabouts (Luật 5209/2025)", link: "https://cretamotor.gr/driving-rules-crete/" }
+      ]
+    },
+    {
+      id: "tr-luat-giao-thong-moi-2026",
+      nuoc: "tr",
+      tieuDe: "Thổ Nhĩ Kỳ: luật giao thông mới 2026 — say rượu phạt 25.000 lira, gây gổ trên đường phạt 180.000 lira",
+      tomTat: "Quốc hội Thổ Nhĩ Kỳ thông qua tháng 02/2026 gói sửa đổi 36 điều của Luật Giao thông Đường bộ: say rượu lần đầu 25.000 lira, lần ba 150.000 lira; dùng ma túy khi lái xe 150.000 lira và hủy bằng; vượt đèn đỏ tăng dần tới 80.000 lira; không bằng 40.000 lira, lái xe khi bằng đã bị thu hồi 200.000 lira; đăng clip khoe vi phạm giao thông lên mạng cũng bị phạt 25.000 lira.",
+      ngay: "04/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bosphorus_Bridge_%281973%29_in_Istanbul.jpg/960px-Bosphorus_Bridge_%281973%29_in_Istanbul.jpg",
+      muc: [
+        {
+          h: "Luật mới được Quốc hội thông qua tháng 02/2026",
+          p: [
+            "Đề xuất sửa đổi Luật Giao thông Đường bộ gồm 36 điều đã được Đại hội đồng Quốc hội Thổ Nhĩ Kỳ (TBMM) thông qua và trở thành luật vào tháng 02/2026. Bộ trưởng Nội vụ Ali Yerlikaya — người công bố dự luật từ tháng 10/2025 — cho biết mục tiêu là giảm một nửa số người chết vì tai nạn giao thông vào năm 2030, và các khảo sát cho thấy hơn 85% người dân ủng hộ siết chặt luật giao thông. Phần lớn điều khoản có hiệu lực 2 tháng sau khi luật được công bố.",
+            "Điểm khác biệt lớn nhất của luật mới là tính lũy tiến: hầu hết các lỗi đều có thang phạt tăng dần theo số lần tái phạm trong 1 năm hoặc 5 năm, thay cho mức phạt cố định như trước. Cùng một lỗi, lần thứ ba có thể đắt gấp 6 lần lần đầu — và kèm theo treo bằng dài ngày."
+          ]
+        },
+        {
+          h: "Say rượu và ma túy: 25.000 lira lần đầu, 150.000 lira lần ba, ma túy là hủy bằng",
+          p: [
+            "Ngưỡng nồng độ cồn khi lái xe ở Thổ Nhĩ Kỳ là 0,50 phần nghìn. Lái xe vượt ngưỡng này bị phạt 25.000 lira kèm treo bằng 6 tháng cho lần đầu; lần thứ hai trong vòng 5 năm phạt 50.000 lira và treo bằng 2 năm; lần thứ ba trở lên phạt 150.000 lira và treo bằng 5 năm. Trước luật mới, mức phạt say rượu lần đầu chỉ là 9.267 lira — tức luật mới tăng gần gấp ba.",
+            "Lái xe khi sử dụng ma túy hoặc chất kích thích bị phạt 150.000 lira và hủy bằng lái. Từ chối để lực lượng chức năng đo nồng độ cồn hoặc xét nghiệm ma túy chịu cùng mức 150.000 lira và bị tịch thu bằng 5 năm. Đây là điểm du khách cần đặc biệt lưu ý: ở Thổ Nhĩ Kỳ, từ chối thổi máy đo không phải lối thoát mà là lỗi nặng nhất trong nhóm nồng độ cồn."
+          ]
+        },
+        {
+          h: "Chạy quá tốc độ, vượt đèn đỏ, dùng điện thoại: thang phạt tăng dần",
+          p: [
+            "Trong khu dân cư, chạy quá tốc độ 6–10 km/h phạt 2.000 lira; 11–15 km/h phạt 4.000; 16–20 km/h phạt 6.000; 21–25 km/h phạt 8.000; 26–35 km/h phạt 12.000; 36–45 km/h phạt 15.000; 46–55 km/h phạt 20.000 kèm treo bằng 30 ngày; 56–65 km/h phạt 25.000 kèm treo bằng 60 ngày; trên 66 km/h phạt 30.000 lira kèm treo bằng 90 ngày. Ngoài khu dân cư, thang tương tự từ 2.000 lira (vượt 11–15 km/h) lên tới 30.000 lira (vượt trên 71 km/h).",
+            "Vượt đèn đỏ: lần đầu 5.000 lira, lần hai trong 1 năm 10.000 lira, lần ba 15.000, lần bốn 20.000, lần năm 30.000, lần sáu 80.000 lira; người vi phạm đèn đỏ 6 lần trong 1 năm bị thu hồi bằng. Dùng điện thoại khi lái xe: lần đầu 5.000 lira, lần hai trong 1 năm 10.000 lira, từ lần ba trở đi 20.000 lira mỗi lần kèm treo bằng 30 ngày. Không thắt dây an toàn phạt 2.500 lira."
+          ]
+        },
+        {
+          h: "Gây gổ trên đường, bỏ chạy khỏi hiện trường, không bằng: những mức phạt \"khủng\" nhất",
+          p: [
+            "Luật mới nhắm thẳng vào hành vi hung hăng trên đường: bám theo xe khác với ý định tấn công hoặc bước xuống xe để gây gổ bị phạt hành chính 180.000 lira, kèm treo bằng 60 ngày và cấm lưu thông xe 30 ngày; bằng bị thu hồi chỉ được trả lại sau khi qua kiểm tra tâm lý kỹ thuật. Lái xe không có bằng phạt 40.000 lira; lái xe khi bằng đang bị tạm thu hồi hoặc đã bị hủy phạt 200.000 lira; không tuân thủ hiệu lệnh \"dừng xe\" của cảnh sát phạt 200.000 lira kèm treo bằng và cấm xe 60 ngày.",
+            "Bỏ chạy khỏi hiện trường tai nạn không có lý do chính đáng phạt 46.000 lira, treo bằng 2 năm, và nếu tai nạn gây chết người hoặc thương tích thì thêm án tù 1–3 năm. Không nhường đường cho xe cứu thương hoặc xe cứu hỏa phạt 46.000 lira kèm tịch thu bằng; đoàn xe cưới lạng lách, đi ngược chiều hoặc dừng xe chặn đường phạt 90.000 lira; lái xe \"drift\" (xoay xe biểu diễn) phạt 46.000 lira, treo bằng 60 ngày và cấm xe 60 ngày, tái phạm lần hai trong 5 năm thì hủy bằng. Dùng biển số giả hoặc biển số của xe khác phạt 140.000 lira kèm treo bằng 30 ngày."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Istanbul%2C_Turkey_Bosporus.jpg/960px-Istanbul%2C_Turkey_Bosporus.jpg"
+        },
+        {
+          h: "Đăng clip khoe vi phạm lên mạng cũng bị phạt 25.000 lira",
+          p: [
+            "Một điều khoản rất mới của luật 2026: người đăng tải và ca ngợi hành vi vi phạm giao thông lên mạng xã hội bị phạt hành chính 25.000 lira. Đây là phản ứng của nhà chức trách trước trào lưu quay clip lạng lách, đua xe, \"drift\" đăng TikTok, Instagram để câu view — nay chính đoạn clip đó trở thành bằng chứng để phạt người đăng.",
+            "Bộ Nội vụ Thổ Nhĩ Kỳ cũng cho biết đang phát triển hai ứng dụng mới: một ứng dụng cảnh báo vị trí kiểm tra radar trên tuyến đường trước khi khởi hành (chỉ báo có kiểm tra trên tuyến, không báo vị trí chính xác), và ứng dụng \"Đã xử lý\" để người dân chụp ảnh, quay video các vi phạm giao thông và mất an toàn công cộng gửi cho cơ quan chức năng. Với du khách thuê xe tự lái ở Thổ Nhĩ Kỳ, bài học rút ra rất rõ: đừng quay clip \"cho vui\" khi vi phạm, và đừng nghĩ lỗi nhỏ ở Thổ Nhĩ Kỳ rẻ như trước — mức phạt mới cao gấp nhiều lần mức cũ."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Haberler — The new law has passed through the Parliament (luật sửa đổi Luật Giao thông Đường bộ, 13/02/2026)", link: "https://en.haberler.com/the-new-law-has-passed-through-the-parliament-19562478/" },
+        { ten: "Daily Sabah — Türkiye to enforce new traffic law on Jan. 1, 2026, Yerlikaya says (21/10/2025)", link: "https://www.dailysabah.com/politics/legislation/turkiye-to-enforce-new-traffic-law-on-jan-1-2026-yerlikaya-says" },
+        { ten: "Türkiye Today — Türkiye hikes traffic fines sharply in new road safety law", link: "https://www.turkiyetoday.com/nation/turkiye-dramatically-increases-traffic-penalties-as-new-law-passes-3202073" }
       ]
     }
   ]
