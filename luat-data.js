@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "04/12/2026",
+  capNhat: "05/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -1851,6 +1851,160 @@ window.LUAT_QUOC_TE = {
         { ten: "Haberler — The new law has passed through the Parliament (luật sửa đổi Luật Giao thông Đường bộ, 13/02/2026)", link: "https://en.haberler.com/the-new-law-has-passed-through-the-parliament-19562478/" },
         { ten: "Daily Sabah — Türkiye to enforce new traffic law on Jan. 1, 2026, Yerlikaya says (21/10/2025)", link: "https://www.dailysabah.com/politics/legislation/turkiye-to-enforce-new-traffic-law-on-jan-1-2026-yerlikaya-says" },
         { ten: "Türkiye Today — Türkiye hikes traffic fines sharply in new road safety law", link: "https://www.turkiyetoday.com/nation/turkiye-dramatically-increases-traffic-penalties-as-new-law-passes-3202073" }
+      ]
+    },
+    {
+      id: "eg-luat-giao-thong-sua-doi-2025",
+      nuoc: "eg",
+      tieuDe: "Ai Cập: tăng mạnh phạt giao thông cuối 2025 — chạy quá tốc độ phạt tới 10.000 bảng, tái phạm gấp đôi",
+      tomTat: "Ngày 24/12/2025, Nội các Ai Cập duyệt gói sửa đổi Luật Giao thông số 66/1973: chạy quá tốc độ hoặc sai làn phạt 2.000–10.000 bảng Ai Cập, tái phạm trong 6 tháng phạt gấp đôi, vi phạm lần ba trong một năm bị treo bằng 1 năm; xe không bằng lưu hành bị tạm giữ. Nhưng tới tháng 02/2026 chính phủ rút dự luật khỏi Quốc hội để soạn luật giao thông mới toàn diện, nên luật hiện hành vẫn là Luật 66/1973.",
+      ngay: "05/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cairo_traffic_near_Muhammad_Ali_mosque_in_Cairo_Egypt.jpg/960px-Cairo_traffic_near_Muhammad_Ali_mosque_in_Cairo_Egypt.jpg",
+      muc: [
+        {
+          h: "Chính phủ duyệt gói sửa đổi ngày 24/12/2025",
+          p: [
+            "Ngày 24/12/2025, Nội các Ai Cập do Thủ tướng Mostafa Madbouly chủ trì đã duyệt gói sửa đổi lớn đối với Luật Giao thông số 66 năm 1973, với mục tiêu siết chặt răn đe trước tình trạng tai nạn giao thông và vi phạm tràn lan. Theo thông báo của chính phủ, gói sửa đổi tăng mạnh tiền phạt, bổ sung hình thức treo bằng và tù giam cho nhiều nhóm vi phạm: chạy quá tốc độ, lái xe không bằng, vi phạm môi trường và gian lận giấy tờ xe.",
+            "Cơ quan Thống kê Trung ương Ai Cập (CAPMAS) cho biết số người chết vì tai nạn giao thông năm 2024 là 5.260 người, giảm 10,3% so với 5.861 người năm 2023; nhưng số người bị thương lại tăng lên 76.362 người so với 71.016 người năm 2023. Giới chức cho rằng phần lớn vụ tai nạn nghiêm trọng do yếu tố con người: chạy quá tốc độ, không tuân thủ luật, lái xe không bằng và xe trong tình trạng kém."
+          ]
+        },
+        {
+          h: "Mức phạt trong dự luật: tốc độ 2.000–10.000 bảng, tái phạm gấp đôi",
+          p: [
+            "Theo dự luật được Nội các duyệt, chạy quá tốc độ và đi sai làn trên các tuyến đường chỉ định bị phạt từ 2.000 đến 10.000 bảng Ai Cập (EGP), mức cao gấp nhiều lần khung phạt hiện hành. Tái phạm trong vòng 6 tháng thì tiền phạt tăng gấp đôi, và vi phạm lần thứ ba trong một năm sẽ bị treo bằng lái 1 năm.",
+            "Xe lưu hành không có giấy phép hoặc đăng kiểm đã hết hạn sẽ bị tạm giữ hành chính, chủ xe phải nộp đủ thuế lưu hành hằng năm còn thiếu, cộng thêm một khoản bằng một phần ba thuế hằng năm, tối đa tính cho 5 năm. Người đổ rác hoặc phế thải xây dựng ra đường, gây tiếng ồn quá mức, xả khí thải độc hại hoặc chở hàng không chằng buộc, hàng nguy hiểm không an toàn sẽ bị phạt tới 15.000 bảng."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cairo_traffic_near_Mohamed_Naguib_station_in_Egypt.jpg/960px-Cairo_traffic_near_Mohamed_Naguib_station_in_Egypt.jpg"
+        },
+        {
+          h: "Lỗi nặng: không bằng, giả biển số — tới 1 năm tù",
+          p: [
+            "Các lỗi nghiêm trọng hơn — lái xe không có giấy phép lưu hành, làm giả hoặc tẩy xóa biển số, dùng biển số không đúng quy định hoặc che giấu dữ liệu biển số — sẽ bị phạt tù tới 1 năm và phạt tiền tới 5.000 bảng. Mức phạt tăng gấp đôi nếu tái phạm, và người vi phạm lần thứ ba sẽ bị tù giam bắt buộc.",
+            "Gói sửa đổi cũng tăng nặng các vi phạm về bằng lái và đào tạo: lái xe không có bằng lái hợp lệ, vi phạm quy định về học lái và trường dạy lái, vi phạm theo từng loại phương tiện — có trường hợp phạt tới 30.000 bảng. Lái xe ẩu của xe vận tải nhanh, cố tình cản trở giao thông, làm giả dữ liệu chính thức, mở trường dạy lái không phép và hành hung cảnh sát giao thông có thể bị tù tới 1 năm đối với người tái phạm nhiều lần."
+          ]
+        },
+        {
+          h: "Dự luật bị rút tháng 02/2026: luật hiện hành vẫn là Luật 66/1973",
+          p: [
+            "Điểm du khách cần biết rõ: gói sửa đổi này chưa bao giờ thành luật. Tháng 02/2026, chính phủ Ai Cập gửi thư chính thức tới Quốc hội xin rút dự luật đã trình trong nhiệm kỳ lập pháp thứ ba để chuẩn bị một dự luật giao thông mới toàn diện, và Quốc hội đã hoãn việc xem xét sửa đổi. Tới nay luật giao thông mới toàn diện vẫn chưa được trình lên Quốc hội, nên đường phố Ai Cập vẫn chịu sự điều chỉnh của Luật Giao thông số 66/1973.",
+            "Theo luật hiện hành, lái xe khi say rượu hoặc dùng ma túy bị cấm tuyệt đối mà không có ngưỡng nồng độ cồn cho phép: người vi phạm có thể bị phạt tù 3 tháng đến 1 năm, phạt tiền 1.000–3.000 bảng, hoặc cả hai hình phạt, và mức phạt tăng gấp đôi nếu tái phạm trong vòng 1 năm. Dùng điện thoại khi lái xe theo luật hiện hành chỉ bị phạt 50–100 bảng — thấp hơn nhiều so với mức dự kiến trong gói sửa đổi đã bị rút."
+          ]
+        },
+        {
+          h: "Bài học cho du khách tự lái xe ở Ai Cập",
+          p: [
+            "Ai Cập là một trong những nước có giao thông đô thị đông đúc và hỗn loạn nhất khu vực, đặc biệt ở Cairo. Du khách thuê xe tự lái cần mang đủ giấy tờ xe và bằng lái, tuyệt đối không uống rượu trước khi lái, và lưu ý rằng cảnh sát có thể kiểm tra ma túy ngẫu nhiên trên đường cao tốc — năm 2025, Quỹ Kiểm soát Ma túy đã xét nghiệm hơn 175.000 tài xế đường dài, tăng mạnh so với 47.000 người năm trước.",
+            "Vì dự luật tăng phạt đã bị rút, mức phạt thực tế áp dụng vẫn theo Luật 66/1973 và các nghị định hướng dẫn; nhưng xu hướng chung là nhà chức trách đang siết chặt thực thi, và một luật giao thông mới toàn diện có thể được trình bất cứ lúc nào. Trước chuyến đi, du khách nên kiểm tra lại quy định mới nhất tại cơ quan giao thông địa phương hoặc đại sứ quán."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "State Information Service (Ai Cập) — Egypt cabinet approves tougher traffic law penalties to curb road accidents (24/12/2025)", link: "https://sis.gov.eg/en/media-center/news/egypt-cabinet-approves-tougher-traffic-law-penalties-to-curb-road-accidents/" },
+        { ten: "Ahram Online — Egypt parliament delays Traffic Law amendments pending comprehensive rewrite", link: "https://english.ahram.org.eg/News/561676.aspx" },
+        { ten: "Daily News Egypt — Egyptian cabinet approves tougher traffic law penalties to improve road safety (24/12/2025)", link: "https://dailynewsegypt.com/2025/12/24/egyptian-cabinet-approves-tougher-traffic-law-penalties-to-improve-road-safety/" }
+      ]
+    },
+    {
+      id: "za-can-sa-muc-dich-ca-nhan-2024",
+      nuoc: "za",
+      tieuDe: "Nam Phi: Luật Cần sa vì Mục đích Cá nhân 2024 — dùng riêng được phép, bán vẫn có thể đi tù 10 năm",
+      tomTat: "Ngày 28/05/2024, Tổng thống Cyril Ramaphosa ký ban hành Luật Cần sa vì Mục đích Cá nhân (Đạo luật số 7 năm 2024), đưa Nam Phi thành nước đầu tiên ở châu Phi cho phép người trưởng thành dùng, tàng trữ và trồng cần sa vì mục đích riêng tư. Buôn bán vẫn bị cấm và có thể bị tù tới 10 năm; vượt quá lượng tối đa do quy định ấn định có thể bị tù tới 5 năm. Dự thảo quy định tháng 02/2026 đề xuất mức tối đa 750g và 5 cây mỗi người.",
+      ngay: "05/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cape_Town_%28ZA%29%2C_Table_Mountain_--_2024_--_2825.jpg/960px-Cape_Town_%28ZA%29%2C_Table_Mountain_--_2024_--_2825.jpg",
+      muc: [
+        {
+          h: "Luật được ký ngày 28/05/2024 — nước đầu tiên ở châu Phi",
+          p: [
+            "Chỉ một ngày trước cuộc tổng tuyển cử 27/05/2024, Tổng thống Cyril Ramaphosa đã ký ban hành Luật Cần sa vì Mục đích Cá nhân (Cannabis for Private Purposes Act, Đạo luật số 7 năm 2024), được đăng Công báo Chính phủ ngày 03/06/2024. Luật này đưa cần sa ra khỏi Đạo luật về Ma túy và Buôn bán Ma túy, hoàn tất quá trình bắt đầu từ phán quyết năm 2018 của Tòa án Hiến pháp (vụ Prince), khi tòa tuyên việc người trưởng thành dùng cần sa riêng tư tại nhà là quyền hiến định và yêu cầu Quốc hội ban hành khung pháp lý.",
+            "Theo tuyên bố của Phủ Tổng thống, luật điều chỉnh việc trồng, tàng trữ và sử dụng cần sa của người trưởng thành trong môi trường riêng tư, đồng thời quy định việc xóa án tích cho những người từng bị kết án tàng trữ, sử dụng hoặc buôn bán cần sa chỉ dựa trên suy đoán buôn bán."
+          ]
+        },
+        {
+          h: "Người trưởng thành được làm gì — và không được làm gì",
+          p: [
+            "Luật định nghĩa \\\"người trưởng thành\\\" là người từ 18 tuổi trở lên. Người trưởng thành được dùng hoặc tàng trữ cần sa ở nơi riêng tư, được tàng trữ cần sa ở nơi công cộng (nhưng không được dùng ở đó), được trồng cần sa ở nơi riêng tư, và được cho hoặc nhận cần sa từ một người trưởng thành khác mà không có bất kỳ khoản đền đáp nào, trong nơi riêng tư vì mục đích riêng tư.",
+            "Luật cấm dùng cần sa ở nơi riêng tư khi có trẻ em hoặc người trưởng thành không đồng ý ở đó, và cấm hút gần cửa sổ, cửa ra vào hoặc lối thông gió của nơi khác đến mức khói gây phiền hà cho người khác. Trẻ em được bảo vệ riêng: cấm cho trẻ em dùng hoặc tàng trữ cần sa, cấm thuê trẻ em buôn bán cần sa; người có trách nhiệm chỉ được cho trẻ dùng cần sa khi có đơn của bác sĩ. Người trưởng thành tàng trữ cần sa phải cất giữ ở nơi an toàn mà trẻ em không tiếp cận được."
+          ]
+        },
+        {
+          h: "Ngưỡng bao nhiêu là hợp pháp? Luật giao cho quy định, dự thảo đề xuất 750g và 5 cây",
+          p: [
+            "Điểm cần đọc kỹ: văn bản luật đã ký không ghi con số cụ thể nào. Điều 4 của luật chỉ nói người tàng trữ, trồng hoặc vận chuyển cần sa vượt \\\"mức tối đa do quy định ấn định\\\" là phạm tội — còn con số cụ thể được giao cho Bộ trưởng Tư pháp ban hành bằng quy định theo Điều 6. Các con số 600g và 4 cây thường được báo chí nhắc tới xuất phát từ các bản dự thảo luật trước đó, không phải văn bản luật đã ban hành.",
+            "Ngày 03/02/2026, Bộ Tư pháp và Phát triển Hiến pháp đã công bố dự thảo quy định đầu tiên để lấy ý kiến công chúng, đề xuất: mỗi người trưởng thành được tàng trữ tối đa 750g cần sa (cả nơi riêng tư lẫn nơi công cộng, phải che giấu khỏi tầm nhìn), trồng tối đa 5 cây cần sa ở nơi riêng tư, và vận chuyển tối đa 750g. Dự thảo này vẫn đang trong quá trình tham vấn, chưa phải quy định chính thức — và bản thân đạo luật cũng chỉ có hiệu lực vào ngày Tổng thống công bố; tính đến tháng 11/2026, giới phân tích pháp lý chưa tìm thấy thông báo có hiệu lực nào."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cannabis_sativa-flowering_phase_side.jpg"
+        },
+        {
+          h: "Khung phạt: buôn bán tới 10 năm, vượt ngưỡng tới 5 năm, hút nơi công cộng phạt 2.000 rand",
+          p: [
+            "Buôn bán cần sa — bán, mua để bán, quảng cáo bán, xuất nhập khẩu hoặc trồng để bán — là tội hình sự, bị phạt tiền hoặc tù tới 10 năm, hoặc cả hai. Tàng trữ, trồng hoặc vận chuyển vượt mức tối đa do quy định ấn định bị phạt tiền hoặc tù tới 5 năm.",
+            "Các lỗi nhẹ hơn bị phạt tiền tối đa 2.000 rand (khoảng 110 đô la Mỹ): dùng cần sa ở nơi công cộng; dùng cần sa trong xe trên đường công cộng; không cất giữ cần sa ngoài tầm với của trẻ em; dùng cần sa ở nơi riêng tư ngay trước mặt trẻ em hoặc người không đồng ý; hút cần sa gần cửa sổ, cửa ra vào của nơi khác. Cho trẻ em dùng cần sa khi không có đơn bác sĩ bị phạt tới 12 tháng tù; thuê trẻ em buôn bán cần sa bị tù tới 10 năm."
+          ]
+        },
+        {
+          h: "Xóa án tích cũ và điểm du khách cần nhớ",
+          p: [
+            "Điều 5 của luật quy định xóa án tích cho người từng bị kết án vì dùng hoặc tàng trữ cần sa theo các luật cũ (kể cả luật của các \\\"quê hương\\\" cũ trước năm 1993), và cho người từng bị kết án buôn bán cần sa chỉ dựa trên suy đoán định lượng. Đây là một trong những điểm tiến bộ nhất của luật, giúp nhiều người từng vướng án nhỏ vì cần sa được làm sạch hồ sơ.",
+            "Du khách cần nhớ rõ: Nam Phi không hợp pháp hóa việc mua bán — không có cửa hàng hay quầy bán cần sa hợp pháp nào, mọi giao dịch mua bán đều là tội hình sự. Cần sa chỉ được dùng trong không gian riêng tư, không được hút nơi công cộng, và việc mang cần sa qua biên giới vẫn là hành vi buôn lậu ma túy. Vì luật vẫn chờ ngày có hiệu lực và quy định về lượng tối đa vẫn đang ở dạng dự thảo, du khách nên kiểm tra tình trạng pháp lý mới nhất trước chuyến đi."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Government Gazette số 50744 — Cannabis for Private Purposes Act, 2024 (Act No. 7 of 2024, toàn văn luật chính thức)", link: "https://www.parliament.gov.za/storage/app/media/Acts/2024/Act_7_of_2024_Cannabis_for_Private_Purposes_Act.pdf" },
+        { ten: "The Presidency (Nam Phi) — President Cyril Ramaphosa assents to the Cannabis Private Purposes Bill (28/05/2024)", link: "https://www.gov.za/news/media-statements/president-cyril-ramaphosa-assents-cannabis-private-purposes-bill-28-may-2024" },
+        { ten: "Parliamentary Monitoring Group — Cannabis for Private Purposes Regulations, 2025 (dự thảo quy định 03/02/2026)", link: "https://pmg.org.za/files/260202Draft_Cannabis_Regulations_removed.pdf" },
+        { ten: "Al Jazeera — South Africa legalises cannabis use. Will the rest of Africa follow? (10/06/2024)", link: "https://www.aljazeera.com/news/2024/6/10/south-africa-legalises-cannabis-use-will-the-rest-of-africa-follow" }
+      ]
+    },
+    {
+      id: "br-can-sa-40g-2024",
+      nuoc: "br",
+      tieuDe: "Brazil: Tòa án Tối cao 2024 — cầm tối đa 40g cần sa để dùng riêng không còn là tội hình sự",
+      tomTat: "Tháng 06/2024, Tòa án Tối cao Liên bang Brazil (STF) phán quyết việc tàng trữ cần sa để dùng riêng không còn là tội hình sự, và ấn định ngưỡng 40g hoặc 6 cây cái để phân biệt người dùng với kẻ buôn bán. Cần sa vẫn là chất cấm: cảnh sát vẫn tịch thu, người dùng vẫn bị cảnh cáo và phải học lớp giáo dục; buôn bán vẫn bị tù 5–15 năm.",
+      ngay: "05/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/960px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg",
+      muc: [
+        {
+          h: "Phán quyết sau 9 năm chờ đợi: vụ RE 635.659",
+          p: [
+            "Ngày 25/06/2024, Tòa án Tối cao Liên bang Brazil (STF) kết thúc vụ án RE 635.659 — vụ kiện kéo dài từ năm 2015 về tính hợp hiến của Điều 28 Luật Ma túy số 11.343/2006. Tòa tuyên việc mua, tàng trữ, mang theo hoặc vận chuyển cần sa để dùng riêng không còn cấu thành tội hình sự. Ngày hôm sau (26/06/2024), tòa ấn định ngưỡng cụ thể để phân biệt người dùng với kẻ buôn bán: tối đa 40g cần sa hoặc tối đa 6 cây cái.",
+            "Brazil trở thành quốc gia đông dân nhất thế giới (khoảng 203 triệu dân) phi hình sự hóa việc tàng trữ cần sa để dùng riêng. Chánh án Luís Roberto Barroso cho biết lý do cốt lõi là luật cũ không có tiêu chí phân biệt người dùng với kẻ buôn bán, khiến nhiều thanh niên — phần lớn là người nghèo, người da màu sống ở ngoại ô — bị bỏ tù vì tàng trữ lượng nhỏ."
+          ]
+        },
+        {
+          h: "Ngưỡng 40g và 6 cây cái: suy đoán là người dùng, không phải tuyệt đối",
+          p: [
+            "Ngưỡng 40g là suy đoán tương đối, có hiệu lực cho đến khi Quốc hội ban hành con số khác bằng luật. Người bị bắt với tối đa 40g hoặc 6 cây cái được suy đoán là người dùng — nhưng cảnh sát vẫn có thể bắt về tội buôn bán ngay cả khi dưới 40g nếu có dấu hiệu bán hàng rõ ràng như đóng gói chia lẻ, cân tiểu ly, sổ ghi chép bán hàng, nhiều loại ma túy trộn lẫn, hoặc tin nhắn khách hàng trong điện thoại.",
+            "Ngược lại, vượt quá 40g cũng không tự động thành buôn bán: thẩm phán vẫn có thể kết luận là dùng riêng nếu hoàn cảnh vụ việc cho thấy như vậy. Trước phán quyết này, luật Brazil không có con số khách quan nào — việc phân biệt người dùng với kẻ buôn bán hoàn toàn phụ thuộc vào đánh giá chủ quan của cảnh sát, công tố viên và thẩm phán từng vụ."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/960px-Brazilian_National_Congress.jpg"
+        },
+        {
+          h: "Không phải hợp pháp hóa: vẫn bị tịch thu, cảnh cáo, học lớp giáo dục",
+          p: [
+            "Điểm dễ hiểu lầm nhất: Tòa án Tối cao không hợp pháp hóa cần sa. Tàng trữ để dùng riêng vẫn là hành vi bất hợp pháp (illicit), chỉ không còn là tội hình sự. Cảnh sát vẫn tịch thu cần sa trong mọi trường hợp, người dùng vẫn phải ra trước thẩm phán để nghe cảnh cáo về tác hại của ma túy và có thể bị buộc tham gia khóa học giáo dục, theo Điều 28 của Luật 11.343/2006.",
+            "Hút cần sa ở nơi công cộng vẫn bị cấm và chịu cùng các biện pháp hành chính. Phán quyết chỉ áp dụng cho cần sa (Cannabis sativa) — các chất khác vẫn chịu đầy đủ Điều 28, kể cả lao động công ích. Phán quyết áp dụng cho mọi người đang ở trên lãnh thổ Brazil, không phân biệt quốc tịch, nên du khách cũng nằm trong phạm vi điều chỉnh."
+          ]
+        },
+        {
+          h: "Buôn bán vẫn nặng: 5–15 năm tù",
+          p: [
+            "Buôn bán ma túy theo Điều 33 của Luật 11.343/2006 vẫn là tội hình sự nghiêm trọng: phạt tù 5–15 năm kèm phạt tiền 500–1.500 ngày phạt (đơn vị phạt tính theo thu nhập của bị cáo). Mua, bán, vận chuyển để bán, nhập khẩu hay tặng cho cần sa đều nằm trong nhóm này.",
+            "Tòa cũng yêu cầu Hội đồng Tư pháp Quốc gia (CNJ) rà soát lại các hồ sơ cũ: những người từng bị xử lý hoặc kết án theo Điều 28 hoặc Điều 33 với lượng cần sa tối đa 40g hoặc 6 cây cái sẽ được xem xét lại để giảm án hoặc trả tự do. Đợt rà soát đầu tiên năm 2025 đã được triển khai với 33 tòa án trên cả nước."
+          ]
+        },
+        {
+          h: "Quốc hội phản ứng: đề xuất sửa hiến pháp vẫn đang chờ",
+          p: [
+            "Phán quyết vấp phải phản ứng mạnh từ Quốc hội Brazil. Thượng viện đã thông qua đề xuất sửa đổi hiến pháp (gọi là PEC das Drogas) nhằm ghi trực tiếp vào Hiến pháp rằng tàng trữ ma túy là tội, bất kể số lượng hay loại chất — điều này nếu được thông qua sẽ lấn át phán quyết của Tòa án Tối cao. Tính đến đầu năm 2026, đề xuất này vẫn đang chờ xem xét tại Hạ viện.",
+            "Phán quyết của Tòa án Tối cao đã trở thành chung thẩm ngày 18/03/2025 sau khi tòa bác bỏ nhất trí các yêu cầu sửa đổi của viện kiểm sát và cơ quan bào chữa công bang São Paulo hồi tháng 02/2025. Tuy vậy, chừng nào PEC das Drogas còn treo, khung pháp lý về cần sa ở Brazil vẫn mang tính tạm thời — du khách không nên coi ngưỡng 40g là \\\"quyền\\\" được mang cần sa, mà chỉ là ranh giới để tránh bị truy tố hình sự trong một vụ việc cụ thể."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Conectas Direitos Humanos — Nine years into the case, the Brazilian Federal Supreme Court decriminalizes possession of marijuana for personal use (25/06/2024)", link: "https://conectas.org/en/noticias/nine-years-into-the-case-the-brazilian-federal-supreme-court-stf-decriminalizes-possession-of-marijuana-for-personal-use/" },
+        { ten: "International IDEA — Brazil: Supreme Court decriminalises marijuana possession for personal use (June 2024)", link: "https://www.idea.int/democracytracker/report/brazil/june-2024" },
+        { ten: "Malay Mail — Brazil's top court rules pot possession up to 40g no longer a crime (27/06/2024)", link: "https://www.malaymail.com/news/world/2024/06/27/brazils-top-court-rules-pot-possession-up-to-40g-no-longer-a-crime/141745" }
       ]
     }
   ]
