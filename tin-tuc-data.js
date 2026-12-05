@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Sáu 04/12/2026 — bản tin chiều",
+  capNhat: "Thứ Bảy 05/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Kim Jong-un thăm cấp nhà nước Trung Quốc lần đầu sau 44 năm — Bắc Kinh và Bình Nhưỡng xích lại gần nhau",
+          baiViet: [
+            "Nhà lãnh đạo Triều Tiên Kim Jong-un đã kết thúc chuyến thăm cấp nhà nước tới Trung Quốc từ ngày 1 đến 3/12, chuyến thăm chính thức đầu tiên của ông tới Bắc Kinh và là chuyến thăm cấp nhà nước đầu tiên của một lãnh đạo Triều Tiên sau 44 năm, kể từ khi ông nội ông, Kim Nhật Thành, tới Bắc Kinh năm 1982. Ông Kim đi bằng đoàn tàu bọc thép quen thuộc, tới ga Bắc Kinh vào chiều 1/12 cùng phu nhân Ri Sol-ju, được Chủ tịch Tập Cận Bình và phu nhân Bành Lệ Viện đón tiếp trọng thể tại Đại lễ đường Nhân dân với nghi lễ 21 phát súng chào mừng. Đây là chuyến thăm Trung Quốc thứ bảy của ông Kim kể từ khi lên nắm quyền cuối năm 2011, và diễn ra chưa đầy nửa năm sau chuyến thăm cấp nhà nước của ông Tập tới Bình Nhưỡng hồi tháng 6.",
+            "Trong cuộc hội đàm tối 1/12, hai nhà lãnh đạo nhất trí cùng nhau bảo vệ chủ quyền và an ninh của hai nước thông qua trao đổi chiến lược chặt chẽ, đồng thời cam kết mở rộng hợp tác chính trị, kinh tế và văn hóa. Ngày 2/12, ông Kim được mời vào Trung Nam Hải — khu compound nơi ở và làm việc của giới lãnh đạo cao nhất Trung Quốc — để uống trà và ăn trưa cùng ông Tập, lần đầu tiên ông bước vào nơi này trong bảy chuyến thăm. Ông cũng thăm Trường Đảng Trung ương, học viện đào tạo cán bộ cấp cao của Đảng Cộng sản Trung Quốc. Ngày 3/12, ông Kim tới Thiên Tân, tham quan cảng Thiên Tân và khu phố văn hóa cổ cùng Ủy viên Thường vụ Vương Hỗ Ninh, rồi trở về nước trong ngày.",
+            "Giới quan sát nhận định chuyến thăm nhằm củng cố quan hệ với nước bảo trợ kinh tế lớn nhất của Bình Nhưỡng trong bối cảnh Triều Tiên vẫn chịu các lệnh trừng phạt quốc tế nặng nề vì chương trình hạt nhân, đồng thời khẳng định vị thế khu vực của ông Kim sau khi nước này xích lại gần Nga qua hợp tác liên quan tới chiến sự Ukraine. Chủ tịch Tập gọi đây là chuyến thăm 'lịch sử' và cho biết hai bên đạt 'đồng thuận quan trọng mới' về duy trì trao đổi cấp cao, làm sâu sắc hợp tác thực chất và giao lưu nhân dân. Một số nhà phân tích cho rằng chuyến thăm còn đặt ông Tập vào vị trí có thể chuyển thông điệp từ ông Kim tới Tổng thống Mỹ Donald Trump tại hội nghị thượng đỉnh G20 ở Miami trong tháng này, trong lúc Bắc Kinh tìm cách đóng vai trò trung gian cho đối thoại Washington — Bình Nhưỡng."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/pomp-symbolism-mark-kim-jong-uns-first-state-visit-china-2026-12-04/" },
+            { ten: "Yonhap", link: "https://m-en.yna.co.kr/view/AEN20261202001452315" },
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/china-xi-jinping-north-korea-steadfast-support-visit-6597826" }
+          ],
+          gio: "Sáng, Dec 5"
+        },
         {
           tieuDe: "Thượng viện Mỹ nhất trí thông qua dự luật Epstein thứ hai — quả bóng giờ sang tay Tổng thống Trump",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 4"
         },
-        {
-          tieuDe: "Ukraine kêu gọi thêm phòng không khi 60 tên lửa đánh chặn Patriot vẫn chờ Lầu Năm Góc ký duyệt",
-          baiViet: [
-            "Tổng thống Ukraine Volodymyr Zelensky ngày thứ Tư 2/12 đã kêu gọi đồng minh viện trợ thêm hệ thống phòng không, sau khi các đợt không kích của Nga vào Kyiv và nhiều thành phố khác khiến ít nhất 17 người thiệt mạng. Lời kêu gọi được đưa ra trong lúc 60 tên lửa đánh chặn Patriot mà Ukraine yêu cầu vẫn đang chờ Bộ trưởng Quốc phòng Mỹ Pete Hegseth ký phê duyệt — trong đó có 40 quả PAC-3 hiện đại và 20 quả PAC-2 đời cũ hơn. Theo hai nguồn thạo tin, việc phê duyệt 40 quả PAC-3 đã nằm trên bàn ông Hegseth từ tháng 8, và Kyiv chưa nhận được đợt giao hàng nào theo chương trình PURL kể từ giữa tháng 9. 'Điều quan trọng là các chiến sĩ của chúng ta nhận được sự hỗ trợ cần thiết — hệ thống phòng không, đạn dược cho tiêm kích F-16 và đẩy nhanh sản xuất tên lửa đánh chặn', ông Zelensky viết trên Telegram.",
-            "Chương trình PURL (Prioritized Ukraine Requirements List) là cơ chế mà các đồng minh châu Âu bỏ tiền mua vũ khí Mỹ cho Kyiv, nhưng Lầu Năm Góc vẫn phải phê duyệt từng yêu cầu trước khi lô hàng được hình thành và chuyển đi. Tổng thư ký NATO Mark Rutte hôm thứ Ba nói rằng toàn bộ số PAC-3 đặt mua qua PURL đã được giao, nhưng các nguồn thạo tin cho biết ông Rutte chỉ nói về những quả đã được ông Hegseth phê duyệt trước đó, còn lô bổ sung vẫn đang chờ. Ngoại trưởng Mỹ Marco Rubio thừa nhận lo ngại thiếu đạn phòng không của Ukraine là 'có cơ sở', song cho biết nhu cầu tên lửa đánh chặn từ gần như mọi quốc gia đều đang rất cao. Kho dự trữ của Mỹ cũng đã hao hụt sau cuộc chiến với Iran, trong khi một số nước châu Âu giữ lại tên lửa cho nhu cầu phòng thủ của chính họ.",
-            "Tổng thống Zelensky cho biết một thỏa thuận riêng về 48 tên lửa Patriot vẫn chưa được ký dù đã có nguồn tài trợ từ đồng minh, và ông đã yêu cầu các đối tác chuyển ngay 300 tên lửa đánh chặn từ kho dự trữ của họ, đổi lại Kyiv sẽ nhận các quả mới từ hợp đồng sau. Hôm 29/11, ông cảnh báo Nga đang chuẩn bị thêm các đợt tấn công sau khi tình báo Ukraine ghi nhận Moscow tăng sản xuất và tích trữ tên lửa. Ngoại trưởng Andrii Sybiha cho biết sẽ nêu vấn đề này với các đồng nghiệp NATO tại hội nghị thượng đỉnh đang diễn ra ở Brussels. Lầu Năm Góc chưa đưa ra bình luận ngay lập tức."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/business/aerospace-defense/ukraine-appeals-more-air-defenses-60-patriot-interceptors-await-pentagon-2026-12-02/" },
-            { ten: "Kyiv Post", link: "https://www.kyivpost.com/post/91915" },
-            { ten: "Defense News", link: "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/" }
-          ],
-          gio: "Chiều, Dec 3"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "CEO Nvidia Jensen Huang bị chất vấn gay gắt tại Thượng viện Mỹ — thừa nhận chip AI bị tuồn sang Trung Quốc",
+          baiViet: [
+            "Giám đốc điều hành Nvidia Jensen Huang đã trải qua gần ba giờ chất vấn căng thẳng trước Ủy ban Ngân hàng Thượng viện Mỹ hôm thứ Năm 3/12, khi các thượng nghị sĩ cả hai đảng đồng loạt chỉ trích ông về vụ bê bối tình ái liên quan tới một phụ nữ bị nghi có liên hệ với tình báo Trung Quốc và về việc chip AI tiên tiến của Nvidia lọt sang Trung Quốc bất chấp lệnh cấm xuất khẩu của Mỹ. Lần đầu tiên ông Huang công khai thừa nhận: 'Đáng tiếc là tôi tin rằng máy tính chứa chip của chúng tôi đang bị tuồn lậu.' Trước đó ông từng nhiều lần khẳng định không có bằng chứng nào cho thấy chip Nvidia bị chuyển hướng trái phép. Ông cũng tiết lộ mối quan hệ với Alice Huang — cựu giám đốc hãng Megaspeed có trụ sở tại Singapore, bị cáo buộc tuồn chip Nvidia sang Trung Quốc — bắt đầu từ năm 2024 và kéo dài tới đầu năm 2026, dù Nvidia đã đưa Megaspeed vào danh sách cấm bán.",
+            "Phiên điều trần diễn ra sau khi hội đồng quản trị Nvidia nhất trí khôi phục chức vụ cho ông Huang tháng trước, sau khi Tổng thống Donald Trump can thiệp và công ty nhận được cam kết từ các quan chức cấp cao về an ninh quốc gia. Các thượng nghị sĩ cho rằng ông Huang đã không tự nguyện khai báo với hội đồng quản trị về mối quan hệ của mình và đã từ chức trước khi hội đồng họp bàn về tương lai của ông. Thượng nghị sĩ Pete Ricketts đề nghị trát đòi toàn bộ hội đồng quản trị ra điều trần, được Chủ tịch Tim Scott và thượng nghị sĩ Elizabeth Warren — người sẽ nắm ghế chủ tịch ủy ban khi đảng Dân chủ kiểm soát Quốc hội từ tháng 1 — đồng tình về nguyên tắc. Ủy ban cũng bỏ phiếu chuẩn bị trát đòi Bộ trưởng Thương mại Howard Lutnick nếu ông không ra điều trần công khai vào ngày 17/12, sau khi ông Lutnick đồng ý rồi lại rút lại lời hứa ra điều trần về vụ Nvidia.",
+            "Căng thẳng chưa dừng lại: Ủy ban Tình báo Hạ viện đã yêu cầu ông Huang tham dự một phiên điều trần kín vào ngày 10/12 để làm rõ khả năng tình báo Trung Quốc xâm nhập Nvidia và liệu công nghệ nhạy cảm của Mỹ có bị lộ hay không. Trước đó, ông Huang đã trải qua buổi phỏng vấn kín gần 12 giờ với hai ủy ban Hạ viện hôm thứ Ba. Cổ phiếu Nvidia giảm 0,8% trong phiên giao dịch qua đêm sau phiên điều trần và vẫn thấp hơn khoảng 20% so với đầu năm. Các thượng nghị sĩ còn đặt câu hỏi về khoản đóng góp 25 triệu USD của Nvidia cho dự án phòng khiêu vũ của Nhà Trắng, cho thấy các tập đoàn công nghệ lớn đang trở thành tâm điểm giám sát lưỡng đảng và có thể thành chủ đề tranh cử năm 2028."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/" },
+            { ten: "Daily Sabah", link: "https://www.dailysabah.com/business/economy/remarkable-grilling-takeaways-from-senate-hearing-for-nvidia-ceo" },
+            { ten: "NPR (WNCW)", link: "https://www.wncw.org/2026-12-04/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing" }
+          ],
+          gio: "Sáng, Dec 5"
+        },
         {
           tieuDe: "Đồng minh phương Tây bàn lệnh cấm 'ngược' nhắm vào tàu chở xăng dầu vào Nga — 40 nước họp ở Paris về 'đội tàu bóng tối'",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 4"
         },
-        {
-          tieuDe: "Đan Mạch ký tuyên bố răn đe hạt nhân với Pháp — Paris mở rộng 'ô' hạt nhân cho đồng minh châu Âu",
-          baiViet: [
-            "Thủ tướng Đan Mạch Mette Frederiksen sẽ gặp Tổng thống Pháp Emmanuel Macron tại Paris trong ngày thứ Năm 3/12 để ký một tuyên bố về ý định hợp tác răn đe hạt nhân, chính phủ Đan Mạch cho biết trong một thông cáo. Bà Frederiksen nói việc thắt chặt hợp tác với các đồng minh là quan trọng trong một thế giới ngày càng bất định, viện dẫn cuộc chiến của Nga ở Ukraine cùng với 'số vụ phá hoại, tấn công mạng và ám sát ở châu Âu ngày càng tăng' mà phương Tây quy cho Moscow. Đây là bước đi mới nhất cho thấy các nước châu Âu đang tìm cách củng cố an ninh của chính mình khi quan hệ xuyên Đại Tây Dương có dấu hiệu rạn nứt.",
-            "Hồi tháng 3, ông Macron tuyên bố Pháp sẽ mở rộng kho vũ khí hạt nhân và tăng cường khả năng răn đe trong một hợp tác chưa từng có với các đối tác châu Âu, mô tả đây là thay đổi lớn trong học thuyết hạt nhân của Pháp. Kể từ đó, khoảng một chục đồng minh châu Âu đã tham gia, gồm Đức, Hy Lạp, Ba Lan, Hà Lan, Bỉ, Thụy Điển và nay là Đan Mạch. Pháp là quốc gia duy nhất trong Liên minh châu Âu sở hữu vũ khí hạt nhân, nên 'ô' răn đe của Paris ngày càng được xem là trụ cột an ninh của khối trong bối cảnh các nước lo ngại về cam kết của Mỹ.",
-            "Copenhagen cho biết từ tháng 3 rằng hợp tác chiến lược này không bao gồm việc đặt vũ khí hạt nhân trên lãnh thổ Đan Mạch. Ngoài tuyên bố về ý định ký kết, chính phủ Đan Mạch không công bố thêm chi tiết nào về nội dung kế hoạch trong ngày thứ Năm. Giới quan sát cho rằng giá trị của tuyên bố nằm ở tín hiệu chính trị nhiều hơn là chi tiết quân sự: một nước Bắc Âu vốn thận trọng như Đan Mạch công khai đặt mình dưới 'ô' hạt nhân Pháp cho thấy châu Âu đang chuẩn bị cho kịch bản phải tự lo an ninh của mình nhiều hơn trước."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france" },
-            { ten: "Offshore Energy", link: "https://energynews.oedigital.com/power-markets/2026/12/03/denmark-signs-up-to-french-nuclear-deterrence-as-us-ties-fray" }
-          ],
-          gio: "Chiều, Dec 3"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Đức: công đoàn và ngành năng lượng thúc chính phủ thông qua cải cách trợ giá điện tái tạo trước hạn chót cuối năm",
+          baiViet: [
+            "Các công đoàn và hiệp hội ngành năng lượng Đức hôm thứ Sáu 4/12 đã cùng kêu gọi chính phủ của Thủ tướng Friedrich Merz thông qua ngay trong tuần tới gói cải cách trợ giá điện tái tạo, theo văn bản mà Reuters tiếp cận được. Lời kêu gọi được đưa ra trong lúc thỏa thuận thỏa hiệp mà các nghị sĩ liên minh CDU/CSU và SPD đạt được hôm thứ Hai đang có nguy cơ đổ vỡ vì tranh cãi mới trong khối bảo thủ của ông Merz: Bộ trưởng Kinh tế Katherina Reiche được cho là đang tìm cách chặn thỏa thuận này. Thời gian đang cạn dần — sự phê chuẩn của Ủy ban châu Âu đối với luật năng lượng tái tạo hiện hành theo quy định viện trợ nhà nước sẽ hết hạn vào cuối năm nay, và nếu không có luật mới, các nhà máy điện tái tạo mới sẽ rơi vào khoảng trống tài trợ từ tháng 1/2027.",
+            "Thỏa hiệp do hai phó trưởng đoàn nghị sĩ Sepp Müller (CDU/CSU) và Armand Zorn (SPD) thống nhất trong thư chung ngày 30/11 giữ lại mức giá mua điện cố định cho các hệ thống điện mặt trời mái nhà nhỏ tới 20 kW trong năm năm nữa, với thời gian hưởng giá ưu đãi 20 năm — một nhượng bộ quan trọng so với dự thảo trước đó của chính phủ vốn muốn chấm dứt cơ chế này. Với các hệ thống từ 21 đến 50 kW, chủ đầu tư được lựa chọn hưởng giá trị thị trường, còn từ 51 kW trở lên phải bán điện trực tiếp ra thị trường. Gói cải cách còn thay cơ chế dự trữ điều độ gây tranh cãi bằng giới hạn công suất đấu nối mới: điện gió trên bờ nối lưới ở mức 280 W/m² diện tích cánh quạt, điện mặt trời ở 70% công suất, và thấp hơn nữa tại các khu vực tắc nghẽn lưới. Mục tiêu điện tái tạo chiếm ít nhất 80% tổng tiêu thụ điện vào năm 2030 được giữ nguyên.",
+            "Phía ủng hộ thỏa hiệp cho rằng nó vừa bảo vệ điện mặt trời hộ gia đình, vừa kiềm chế chi phí hệ thống: hạn ngạch gió ở miền Nam nước Đức được kỳ vọng tiết kiệm gần 7 tỷ euro chi phí hệ thống điện. Nhưng bà Reiche vẫn phản đối và cho rằng hiện đại hóa lưới điện chỉ có thể thực hiện bằng vốn tư nhân, đồng thời bác bỏ khả năng quốc hữu hóa thêm các đơn vị vận hành lưới điện — việc nâng cấp lưới truyền tải tới năm 2045 có thể tốn tới 392 tỷ euro, chưa kể khoảng 239 tỷ euro cho lưới phân phối. Nếu Quốc hội không thông qua gói cải cách trước cuối năm, giới đầu tư điện gió và điện mặt trời sẽ đối mặt với bất định kéo dài, đúng lúc Đức cần đẩy nhanh chuyển đổi năng lượng để đạt các mục tiêu khí hậu đã cam kết."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/energy/unions-industry-urge-germany-pass-green-power-reforms-2026-12-04/" },
+            { ten: "pv magazine", link: "https://www.pv-magazine.com/2026/12/01/germany-sets-out-solar-tariff-and-grid-connection-reforms/" },
+            { ten: "Wind Industry", link: "https://www.windindustry.com/news/world/article-7796-eeg-reform-and-grid-package-coalition-compromise-in-sight-solar-feed-in-tariff-to-stay-redispatch-reservation-to-be-dropped" }
+          ],
+          gio: "Sáng, Dec 5"
+        },
         {
           tieuDe: "Hàn Quốc: tòa phúc thẩm giảm án cựu Tổng thống Yoon trong vụ drone bay sang Triều Tiên — từ 30 năm xuống 23 năm",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Al Arabiya English", link: "https://english.alarabiya.net/News/world/2026/12/03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says" }
           ],
           gio: "Sáng, Dec 4"
-        },
-        {
-          tieuDe: "Trung Quốc: dịch vụ tăng tốc trong tháng 11 nhưng việc làm giảm lần đầu từ tháng 4 — PMI lên 51,4",
-          baiViet: [
-            "Hoạt động dịch vụ của Trung Quốc đã tăng nhanh hơn trong tháng 11, nhưng số việc làm trong ngành lại giảm lần đầu tiên kể từ tháng 4, theo khảo sát khu vực tư nhân công bố ngày thứ Năm 3/12. Chỉ số PMI dịch vụ tổng hợp của RatingDog tăng lên 51,4 trong tháng 11, từ mức 50,8 của tháng 10, vượt dự báo thị trường là 50,6 và tiếp tục nằm trên mốc 50 phân biệt tăng trưởng với suy giảm. Đơn hàng mới vẫn tăng tháng thứ 47 liên tiếp, nhưng tốc độ đã chậm lại mức yếu nhất kể từ tháng 7; đơn hàng xuất khẩu mới cũng tăng chậm nhất trong ba tháng.",
-            "Điểm đáng chú ý nằm ở chỉ số việc làm: nhân sự trong ngành dịch vụ giảm lần đầu tiên sau 8 tháng, với tốc độ cắt giảm nhanh nhất kể từ tháng 4, do cả nghỉ việc tự nguyện lẫn sa thải. Các doanh nghiệp cho biết lượng công việc tồn đọng đã được xử lý hết khi áp lực công suất giảm xuống, nên họ có thể đáp ứng nhu cầu bằng nhân sự hiện có mà không cần tuyển thêm. Niềm tin kinh doanh của doanh nghiệp dịch vụ cũng suy yếu xuống mức thấp nhất trong bốn tháng, với lý do là triển vọng kinh tế vĩ mô và cạnh tranh khốc liệt, dù kế hoạch mở rộng kinh doanh vẫn giữ tâm lý chung ở mức tích cực.",
-            "Bức tranh dịch vụ trái chiều này xuất hiện cùng lúc với một số tín hiệu tiêu dùng tích cực: kỳ nghỉ thu của học sinh ở nhiều thành phố Trung Quốc trong tháng 11 đã đẩy lượng đặt vé máy bay cho khách dưới 12 tuổi tăng 55% so với cùng kỳ năm ngoái, theo nền tảng đặt vé Qunar. Cùng ngày, Thống đốc Ngân hàng Nhân dân Trung Quốc (PBOC) Phan Công Thắng cho biết ngân hàng trung ương sẽ tiếp tục đánh giá tác động của trí tuệ nhân tạo đối với tăng trưởng, chính sách tiền tệ và ổn định tài chính, đồng thời duy trì lập trường chính sách nới lỏng để hỗ trợ tăng trưởng ổn định và thị trường tài chính vận hành trơn tru."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/business/finance/chinas-services-activity-growth-quickens-employment-falls-private-pmi-shows-2026-12-03/" },
-            { ten: "Finimize", link: "https://finimize.com/content/chinas-services-kept-growing-but-hiring-slipped" },
-            { ten: "The Standard", link: "https://www.thestandard.com.hk/finance/article/350312/Chinas-services-activity-growth-quickens-but-employment-falls-private-PMI-shows" }
-          ],
-          gio: "Chiều, Dec 3"
         },
 
 
