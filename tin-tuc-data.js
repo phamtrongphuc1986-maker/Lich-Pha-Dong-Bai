@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Bảy 05/12/2026 — bản tin sáng",
+  capNhat: "Thứ Bảy 05/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Israel tấn công 6 nghi phạm vũ trang ở miền nam Syria — trực thăng trúng đạn, Damascus mở kênh khẩn với Mỹ",
+          baiViet: [
+            "Quân đội Israel cho biết hôm thứ Sáu 4/12 đã tấn công 6 nghi phạm vũ trang gần khu vực mà Israel gọi là 'vùng an ninh' ở miền nam Syria, sau khi nhóm này nổ súng vào một máy bay không người lái của Israel khiến nó rơi xuống đất. Trực thăng tấn công, xe tăng và pháo binh Israel đã được điều tới hiện trường và tiêu diệt toàn bộ 6 người. Quân đội Israel khẳng định binh sĩ của mình không bị thương, dù một trực thăng chiến đấu bị trúng đạn bộ binh, hư hại nhẹ, và vẫn hạ cánh an toàn xuống một sân bay gần Cao nguyên Golan sau khi hoàn thành nhiệm vụ. Bộ trưởng Quốc phòng Israel Israel Katz ban đầu thông báo ít nhất 4 người thiệt mạng khi chiến dịch còn đang diễn ra, đồng thời tuyên bố lực lượng Israel sẽ tiếp tục hoạt động để 'ngăn chặn mọi phần tử khủng bố'.",
+            "Vụ việc diễn ra tại khu vực lưu vực sông Yarmouk, vùng nông thôn Daraa, gần vùng đệm do Israel kiểm soát. Hãng thông tấn nhà nước Syria SANA dẫn lời một quan chức an ninh tỉnh Daraa cho biết lực lượng Syria đã phát hiện một nhóm vũ trang nghi tìm cách xâm nhập khu vực và đang tiến hành 'điều tra sâu' để xác định diễn biến, danh tính những người liên quan và ai đứng sau nhóm này. Quân đội Syria cho biết một máy bay không người lái của họ được cử tới khu vực cũng đã bị nhóm vũ trang bắn rơi. Truyền thông Syria đưa tin trực thăng Israel đã nã súng máy về phía Wadi al-Ruqqad gần làng Abdin, trong khi người dân ở cộng đồng Hispin thuộc phía nam Cao nguyên Golan được yêu cầu ở trong nhà cho tới khi có thông báo mới.",
+            "Bộ Ngoại giao Syria đã mở các kênh liên lạc khẩn cấp với Mỹ và các trung gian quốc tế để thông báo về tình hình, theo SANA dẫn nguồn ngoại giao. Vụ đụng độ làm nổi bật tình trạng căng thẳng kéo dài ở miền nam Syria kể từ khi Israel thiết lập vùng an ninh trên thực tế tại đây sau sự sụp đổ của chính quyền cựu Tổng thống Bashar al-Assad tháng 12/2024 — lực lượng Israel thường xuyên tuần tra, lập chốt kiểm soát và tiến hành khám xét, đột kích các làng mạc trong khu vực. Giới quan sát cho rằng vụ việc cho thấy nguy cơ leo thang vẫn hiện hữu dọc biên giới Syria — Israel, dù cả hai bên đều chưa đưa ra con số thương vong chính thức ngoài 6 nghi phạm bị quân đội Israel xác nhận đã thiệt mạng."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/israeli-military-says-it-struck-armed-suspects-in-southern-syria" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone" }
+          ],
+          gio: "Chiều, Dec 5"
+        },
         {
           tieuDe: "Kim Jong-un thăm cấp nhà nước Trung Quốc lần đầu sau 44 năm — Bắc Kinh và Bình Nhưỡng xích lại gần nhau",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 4"
         },
-        {
-          tieuDe: "Lực lượng quốc tế Gaza chuẩn bị triển khai 500 quân tới Rafah trong 60 ngày — nhiệm vụ giải giáp Hamas vẫn chưa có lộ trình",
-          baiViet: [
-            "Tướng Jasper Jeffers, chỉ huy Lực lượng Ổn định Quốc tế (ISF) tại Gaza, ngày thứ Năm 3/12 cho biết lực lượng này có thể tiếp nhận tới 500 quân trong vòng 60 ngày tới, với đợt đầu tiên đóng quân tại thành phố Rafah ở phía nam Gaza, giáp biên giới Ai Cập. Phát biểu tại buổi họp báo ở trụ sở ISF tại Kiryat Gat, Israel, ông Jeffers cho biết lực lượng đã lập một căn cứ hậu cần gần cửa khẩu Kerem Shalom và sẽ dựng một căn cứ tạm thời tại Rafah để đón các đơn vị đầu tiên. ISF được thành lập theo thỏa thuận ngừng bắn do Mỹ làm trung gian năm 2025 và kế hoạch 20 điểm của Tổng thống Donald Trump, với sự giám sát của 'Hội đồng Hòa bình' do ông Trump đứng đầu. Thủ tướng Israel Benjamin Netanyahu trong tuần này đã phê duyệt đợt triển khai thí điểm hạn chế của ISF dưới áp lực từ phía Mỹ.",
-            "Nhiệm vụ của lực lượng, theo lời ông Jeffers, là 'thiết lập an ninh, kiểm soát và tạo điều kiện cho việc giải giáp' — một nhiệm vụ mà chính ông mô tả là 'vô cùng phức tạp'. Ông không nêu chi tiết lực lượng sẽ giải giáp Hamas bằng cách nào, cũng không đưa ra thời gian bắt đầu, và không xác định nước nào sẽ đóng quân trong đợt đầu. Các thỏa thuận chính thức đã đạt được với Morocco, Kosovo và Albania; theo truyền thông Israel, Morocco và Uganda nhiều khả năng là hai nước đầu tiên đưa quân vào Gaza. Bộ Ngoại giao Israel khẳng định nhiệm vụ duy nhất của lực lượng là giải giáp Hamas, trong khi phía Mỹ nhấn mạnh rằng dù ISF do Mỹ chỉ huy, sẽ không có binh sĩ Mỹ nào triển khai vào Gaza. Ủy ban an ninh Israel đã cho phép triển khai tối đa 4.000 quân nước ngoài tại dải Gaza.",
-            "Đợt triển khai diễn ra trong bối cảnh lệnh ngừng bắn đã kéo dài hơn một năm nhưng hơn 2 triệu dân Gaza vẫn phải sống trong lều bạt và các tòa nhà hư hại, trong khi lực lượng Israel kiểm soát phần lớn dải đất. Mưa lớn từ đầu tuần đã làm ngập các trại tị nạn và cả một số cơ sở y tế, giữa lúc mùa đông bắt đầu, dù các bên trung gian khẳng định Israel đã đồng ý cho phép đưa nơi trú ẩn kiên cố hơn vào Gaza. Những bất đồng cốt lõi — giải giáp Hamas, rút quân Israel và tái thiết Gaza — vẫn chưa được giải quyết. Tướng Jeffers, người từng giám sát cơ chế thực thi lệnh ngừng bắn Israel–Lebanon năm 2024, thừa nhận sự hoài nghi của Israel về khả năng một lực lượng gìn giữ hòa bình quốc tế có thể giải giáp được một nhóm vũ trang, nhưng cam kết lực lượng sẽ bắt đầu từ những nhiệm vụ cơ bản nhất."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says-2026-12-03/" },
-            { ten: "Defense News", link: "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/" },
-            { ten: "Arab News", link: "https://www.arabnews.com/article/international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days-3015085" }
-          ],
-          gio: "Sáng, Dec 4"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Ngân hàng Trung ương Canada sắp tăng lãi suất lần hai liên tiếp lên 2,75% vào ngày 9/12 — lạm phát vẫn trên mục tiêu",
+          baiViet: [
+            "Ngân hàng Trung ương Canada (BoC) sẽ tăng lãi suất qua đêm thêm 0,25 điểm phần trăm lên 2,75% vào ngày 9/12 tới, lần tăng thứ hai liên tiếp, và có thể tăng thêm ít nhất một lần nữa trước giữa năm 2027 để kiềm chế lạm phát vẫn trên mục tiêu — theo kết quả khảo sát các nhà kinh tế do Reuters thực hiện và công bố hôm thứ Sáu 4/12. Đa số áp đảo các nhà kinh tế được hỏi, 24 trên 30 người, dự báo ngân hàng sẽ tăng lãi suất vào tuần tới; khoảng một nửa số người được khảo sát, 15 trên 28, cho rằng sẽ còn ít nhất một đợt tăng nữa trong nửa đầu năm 2027, sau đó lãi suất được kỳ vọng giữ ổn định quanh mức 3,00%. Đây sẽ là lần tăng thứ hai kể từ khi BoC nâng lãi suất lên 2,50% ngày 28/10 — lần tăng đầu tiên kể từ tháng 7/2023, chấm dứt chuỗi 7 lần giữ nguyên ở mức 2,25%.",
+            "Thị trường tài chính gần như đã chắc chắn về quyết định này: nhà đầu tư đánh giá khả năng BoC thắt chặt vào tuần tới ở mức khoảng 95%, tăng từ 92% trước khi báo cáo việc làm tháng 11 được công bố, và đồng đô la Canada đã lên mức cao nhất trong ba tuần sau dữ liệu việc làm. Báo cáo GDP mới nhất cũng củng cố lập luận tăng lãi suất: kinh tế Canada tăng trưởng 2,2% theo năm trong quý 3, cao hơn mức 1,5% mà các nhà kinh tế dự báo và vượt cả mức dự báo 2,0% của chính BoC, nhờ nhu cầu trong nước mạnh hơn và các số liệu quý trước được điều chỉnh tăng. Lạm phát Canada hiện ở mức 3,1%, vẫn cao hơn mục tiêu 2% của ngân hàng trung ương.",
+            "Giới phân tích cho rằng BoC đang đi ngược xu hướng của nhiều ngân hàng trung ương lớn khác: trong khi Cục Dự trữ Liên bang Mỹ (Fed) cũng được kỳ vọng tăng lãi suất 0,25 điểm phần trăm trong cùng tuần tới, phần lớn các ngân hàng trung ương G7 còn lại đang giữ nguyên hoặc tính tới chuyện nới lỏng. Với Canada, sức ép tới từ chi phí năng lượng và giá cả dịch vụ dai dẳng — Thống đốc Tiff Macklem đã phát tín hiệu trong bài phát biểu tại Toronto đầu tuần rằng lạm phát có thể còn dai dẳng dù giá dầu và biên lợi nhuận lọc dầu đã hạ nhiệt. Quyết định ngày 9/12 sẽ là lần điều chỉnh lãi suất cuối cùng của BoC trong năm 2026, và giới đầu tư sẽ theo dõi sát hướng dẫn của ngân hàng về lộ trình năm 2027: liệu đợt tăng tháng 12 có phải là lần cuối trong chu kỳ thắt chặt này hay chỉ là bước đệm cho mức 3,00% vào giữa năm sau."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/bank-canada-raise-interest-rates-december-9-again-next-year-2026-12-04/" },
+            { ten: "Reuters", link: "https://www.reuters.com/markets/us/canadian-dollar-hits-three-week-high-jobs-data-boosts-rate-hike-bets-2026-12-04/" },
+            { ten: "QNC News", link: "https://qncnews.com/2026/12/04/bank-of-canada-set-to-raise-rates-to-2-75-per-cent-on-december-9-in-second-straight-hike/" }
+          ],
+          gio: "Chiều, Dec 5"
+        },
         {
           tieuDe: "CEO Nvidia Jensen Huang bị chất vấn gay gắt tại Thượng viện Mỹ — thừa nhận chip AI bị tuồn sang Trung Quốc",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 4"
         },
-        {
-          tieuDe: "Pháp: Le Pen nói rủi ro khủng hoảng nợ khiến Pháp không còn chỗ viện trợ hàng tỷ euro cho Ukraine",
-          baiViet: [
-            "Ứng viên tổng thống hàng đầu của phe cực hữu Pháp, bà Marine Le Pen, ngày thứ Năm 3/12 tuyên bố nguy cơ khủng hoảng nợ công là nỗi ám ảnh 'sáng, trưa, tối' của bà, và Pháp không còn đủ khả năng gửi hàng tỷ euro viện trợ tài chính cho Ukraine. Phát biểu trước một nhóm phóng viên được chọn lọc, bà Le Pen cảnh báo Pháp chỉ còn 'vài bước nữa' là rơi vào khủng hoảng nợ, và tình hình tài chính công bấp bênh sẽ buộc nước này phải đưa ra những lựa chọn chi tiêu khó khăn — trong đó có việc thu hẹp hỗ trợ cho Kyiv, quốc gia đang ở năm thứ năm của cuộc chiến tiêu hao kể từ khi Nga phát động chiến dịch quân sự năm 2022. Bà cho biết đã nói với đại sứ Ukraine hồi tháng trước rằng nếu lên nắm quyền, bà sẽ chấm dứt viện trợ mới, chỉ giữ lại các cam kết đã ký trước đó.",
-            "Dù vậy, bà Le Pen khẳng định dưới sự lãnh đạo của mình, Pháp vẫn sẽ tiếp tục huấn luyện binh sĩ Ukraine, cung cấp viện trợ nhân đạo và trang bị vũ khí phòng thủ. Bà cũng tái khẳng định phản đối Ukraine gia nhập Liên minh châu Âu, cho rằng các lãnh đạo châu Âu nên ngừng đưa ra những lời hứa mà họ không giữ được, đồng thời nhắc lại mong muốn đưa Pháp ra khỏi bộ chỉ huy quân sự tích hợp của NATO — dù vẫn tôn trọng các cam kết phòng thủ tập thể theo Điều 5. Bà nói sẵn sàng đóng góp quân cho một lực lượng gìn giữ hòa bình tại Ukraine sau khi có thỏa thuận hòa bình, tốt nhất là theo ủy quyền của Liên hợp quốc thay vì NATO. Bà gọi Nga là mối đe dọa đối với châu Âu vì là cường quốc hạt nhân đang gây chiến ở rìa lục địa, nhưng cho rằng không thể có giải pháp quân sự cho cuộc chiến.",
-            "Những con số đằng sau lập trường của bà cho thấy sức nặng của áp lực ngân sách trong nước: Viện Kiel tính toán Pháp đã cung cấp gần 8 tỷ euro viện trợ song phương cho Ukraine — quân sự, tài chính và nhân đạo — tính tới tháng 10/2026, ít hơn nhiều so với 32 tỷ euro của Đức và 24 tỷ euro của Anh, dù Paris không công bố số liệu đầy đủ về hỗ trợ cho Kyiv. Nợ công của Pháp hiện ở mức 119% GDP, và bà Le Pen đã cam kết thực hiện tiết kiệm ngân sách ròng 140 tỷ euro trong nhiệm kỳ tổng thống 5 năm. Tuyên bố này là dấu hiệu rõ ràng nhất cho tới nay về cách một chính quyền do bà lãnh đạo sẽ định hình lại chính sách đối ngoại của Pháp: gắn chặt viện trợ quốc tế với tình hình tài chính trong nước."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/frances-le-pen-says-debt-risk-leaves-no-room-billions-ukraine-aid-2026-12-03/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/frances-le-pen-says-debt-risk-leaves-no-room-for-billions-in-ukraine-aid" },
-            { ten: "PRM.ua", link: "https://prm.ua/en/le-pen-announced-intention-to-end-financial-aid-to-ukraine-if-she-comes-to-power/" }
-          ],
-          gio: "Sáng, Dec 4"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Trump mời lãnh đạo G20 ăn tối tại Mar-a-Lago trước thượng đỉnh Miami — Putin vắng mặt, Nga cử Lavrov",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump xác nhận hôm thứ Sáu 4/12 rằng ông đã mời các lãnh đạo của 20 nền kinh tế lớn nhất thế giới tới ăn tối tại câu lạc bộ Mar-a-Lago ở Palm Beach vào tối 14/12, ngay trước thềm hội nghị thượng đỉnh G20 diễn ra ngày 14–15/12 tại khu nghỉ dưỡng Trump National Doral gần Miami. 'Họ sẽ ở Mar-a-Lago', ông Trump nói với báo giới, nhắc tới các tổng thống, thủ tướng tham dự cuộc họp thường niên của nhóm. Ông cho biết thêm có tới 15 quốc gia 'rất quan trọng' khác đã xin được tham dự buổi tối này, dù chỉ với tư cách không phát biểu — một con số mà ông gọi là 'rất bất thường'. Để phục vụ sự kiện, khoảng 70 dặm đường cao tốc Florida's Turnpike và đoạn đường đông đúc nhất của đại lộ Southern sẽ phải đóng cửa từ khoảng 15h tới 19h ngày 14/12.",
+            "Thượng đỉnh Miami là hội nghị G20 thường kỳ lần thứ 21 và là lần đầu tiên ông Trump đăng cai một hội nghị G20 trực tiếp trong vai trò chủ nhà, giữa nhiệm kỳ tổng thống thứ hai của ông. Chủ đề mà Mỹ đặt ra cho nhiệm kỳ chủ tịch G20 năm nay là 'Tăng trưởng thông qua bãi bỏ quy định, nguồn năng lượng dồi dào và đổi mới'. Theo chương trình, các lãnh đạo sẽ tập trung vào ba ưu tiên: thúc đẩy tăng trưởng kinh tế bằng cách giảm gánh nặng quy định, bảo đảm nguồn cung năng lượng dồi dào với giá phải chăng, và đổi mới trong trí tuệ nhân tạo cùng các công nghệ mới nổi. Danh sách khách mời mang đậm dấu ấn của ông Trump: Ba Lan được mời dù Nga phản đối, cho rằng thay đổi thành viên cần có đồng thuận; Nam Phi — nước chủ nhà G20 năm ngoái — không được mời; Tổng thống Ukraine Volodymyr Zelensky tính tới cuối tháng 11 vẫn chưa có lời mời chính thức, dù Đức công khai kêu gọi mời ông.",
+            "Về thành phần tham dự, Tổng thống Nga Vladimir Putin — người được ông Trump mời — sẽ vắng mặt và Nga sẽ cử Ngoại trưởng Sergey Lavrov thay thế, trong khi Chủ tịch Trung Quốc Tập Cận Bình dự kiến có mặt sau cuộc gặp ba bên với ông Trump và ông Putin bên lề hội nghị APEC ở Thâm Quyến. Tổng thống Brazil Luiz Inácio Lula da Silva dự kiến tham dự sau khi tái đắc cử, Tổng thống Mexico Claudia Sheinbaum đã xác nhận sẽ tới, còn Thủ tướng Canada Mark Carney được cho là sẽ tham dự dù chưa công bố chính thức. Hai lãnh đạo châu Phi duy nhất được mời với tư cách khách mời là Tổng thống Nigeria Bola Tinubu và Tổng thống Kenya William Ruto. Giới quan sát nhận định thượng đỉnh Miami sẽ là phép thử quan trọng cho quan hệ của ông Trump với các lãnh đạo lớn — đặc biệt là với ông Tập — và cho thấy cách Washington định hình lại diễn đàn G20 theo hướng thực dụng, ít tuyên bố chung mang tính khát vọng hơn so với các kỳ trước."
+          ],
+          nguon: [
+            { ten: "Palm Beach Post", link: "https://www.palmbeachpost.com/story/news/trump/2026/12/04/trump-invites-g20-leaders-to-dinner-at-mar-a-lago-during-g20/93084288007/" },
+            { ten: "Global Governance Media", link: "https://www.globalgovernancemedia.org/the-g20-in-miami-the-trump-twenty/" },
+            { ten: "TVC News", link: "https://www.tvcnews.tv/trump-invites-tinubu-ruto-to-2026-g20-summit-in-miami/" }
+          ],
+          gio: "Chiều, Dec 5"
+        },
         {
           tieuDe: "Đức: công đoàn và ngành năng lượng thúc chính phủ thông qua cải cách trợ giá điện tái tạo trước hạn chót cuối năm",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Korea Herald", link: "https://www.koreaherald.com/article/10959695" }
           ],
           gio: "Chiều, Dec 4"
-        },
-        {
-          tieuDe: "Mexico đàm phán với Nga sau khi công dân bị dụ sang chiến trường Ukraine qua tin tuyển dụng giả",
-          baiViet: [
-            "Tổng thống Mexico Claudia Sheinbaum ngày thứ Năm 3/12 cho biết công dân Mexico đang bị tuyển mộ để tham chiến trong cuộc chiến Nga–Ukraine, và chính quyền nước này đang liên hệ với đại sứ quán Nga để xử lý vụ việc. Phát biểu tại buổi họp báo buổi sáng, bà Sheinbaum cho biết đã yêu cầu Ngoại trưởng Roberto Velasco liên hệ với đại sứ Nga tại Mexico để rà soát các trường hợp được báo cáo và xác định những người được tuyển đang ở đâu. 'Có những trường hợp như vậy', bà nói, đồng thời cho biết một số người vẫn giữ liên lạc với gia đình ở quê nhà.",
-            "Đầu tuần này, Hội đồng Công dân về An ninh và Tư pháp của Mexico City đã phát hiện một đường dây nhắm vào người dân Mỹ Latin thông qua các quảng cáo tuyển dụng giả mạo — chủ yếu trên Facebook và Instagram — dụ dỗ dân thường bằng các vị trí thợ máy, bảo vệ, công nhân xây dựng và thợ điện, rồi đưa họ vào các hoạt động quân sự liên quan tới cuộc xung đột. Theo hội đồng, hơn 80 người đàn ông, chủ yếu đến từ nhiều bang của Mexico, đã bị tuyển mộ theo cách này. Bà Sheinbaum chưa xác nhận được con số hơn 80 người, nhưng thừa nhận có những trường hợp đã tham gia xung đột, có người tự nguyện, ở cả hai phía Nga và Ukraine.",
-            "Vụ việc cho thấy cuộc chiến ở Ukraine đã lan sang cả Mỹ Latin thông qua mạng lưới tuyển dụng lừa đảo trên mạng xã hội, buộc chính quyền Mexico phải xử lý bằng con đường ngoại giao với Nga để xác minh số phận công dân của mình. Đây cũng là lời cảnh báo về một hình thức tuyển mộ mới: không còn là lời kêu gọi nhập ngũ công khai, mà là những tin tuyển dụng việc làm dân sự tưởng chừng vô hại, nhắm vào những người lao động đang tìm việc làm ở nước ngoài. Giới chức Mexico chưa công bố biện pháp cụ thể nào ngoài việc rà soát các trường hợp qua kênh ngoại giao, trong khi con số thực tế những người đã bị đưa sang chiến trường vẫn chưa được xác định."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/americas/mexico-talks-with-russia-over-citizens-recruited-ukraine-war-president-says-2026-12-03/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says" },
-            { ten: "Al Arabiya English", link: "https://english.alarabiya.net/News/world/2026/12/03/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says" }
-          ],
-          gio: "Sáng, Dec 4"
         },
 
 
