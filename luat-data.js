@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "05/12/2026",
+  capNhat: "06/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -2005,6 +2005,162 @@ window.LUAT_QUOC_TE = {
         { ten: "Conectas Direitos Humanos — Nine years into the case, the Brazilian Federal Supreme Court decriminalizes possession of marijuana for personal use (25/06/2024)", link: "https://conectas.org/en/noticias/nine-years-into-the-case-the-brazilian-federal-supreme-court-stf-decriminalizes-possession-of-marijuana-for-personal-use/" },
         { ten: "International IDEA — Brazil: Supreme Court decriminalises marijuana possession for personal use (June 2024)", link: "https://www.idea.int/democracytracker/report/brazil/june-2024" },
         { ten: "Malay Mail — Brazil's top court rules pot possession up to 40g no longer a crime (27/06/2024)", link: "https://www.malaymail.com/news/world/2024/06/27/brazils-top-court-rules-pot-possession-up-to-40g-no-longer-a-crime/141745" }
+      ]
+    },
+    {
+      id: "mx-cam-thuoc-la-dien-tu-2025",
+      nuoc: "mx",
+      tieuDe: "Mexico: cấm thuốc lá điện tử trong Hiến pháp 2025 — buôn bán có thể tù tới 8 năm",
+      tomTat: "Mexico là nước đầu tiên trên thế giới ghi lệnh cấm thuốc lá điện tử trực tiếp vào Hiến pháp: sửa đổi Điều 4 và Điều 5 được công bố ngày 17/01/2025, có hiệu lực từ 18/01/2025. Luật Y tế sửa đổi tháng 01/2026 biến hành vi sản xuất, nhập khẩu, phân phối và bán vape thành tội hình sự: tù 1–8 năm và phạt 100–2.000 UMA (khoảng 11.731–234.620 peso năm 2026). Riêng tàng trữ và sử dụng cá nhân không vì mục đích thương mại thì không bị hình sự hóa.",
+      ngay: "06/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Monumental_Flag%2C_Zocalo%2C_Mexico_20250907_p1.jpg/960px-Monumental_Flag%2C_Zocalo%2C_Mexico_20250907_p1.jpg",
+      muc: [
+        {
+          h: "Quốc hội thông qua tháng 12/2024: 410–24 ở Hạ viện, 110–5 ở Thượng viện",
+          p: [
+            "Ngày 03/12/2024, Hạ viện Mexico thông qua với 410 phiếu thuận, 24 phiếu chống đề xuất sửa đổi Hiến pháp để cấm thuốc lá điện tử và các thiết bị tương tự, đồng thời siết chặt việc sản xuất, phân phối và bán các chất độc hại, tiền chất hóa học và fentanyl dùng ngoài mục đích y tế. Ngày 11/12/2024, Thượng viện thông qua áp đảo với 110 phiếu thuận, 5 phiếu chống. Sau khi được quốc hội của cả 32 bang phê chuẩn, sắc lệnh sửa đổi được Tổng thống Claudia Sheinbaum ký ngày 16/01/2025 và đăng Công báo Liên bang (DOF) ngày 17/01/2025, có hiệu lực từ 18/01/2025.",
+            "Sửa đổi bổ sung đoạn 5 vào Điều 4 của Hiến pháp: để bảo đảm quyền được bảo vệ sức khỏe, pháp luật sẽ xử phạt mọi hoạt động liên quan tới thuốc lá điện tử, vape và các thiết bị tương tự. Đoạn 2 mới của Điều 5 cấm mọi nghề nghiệp, ngành nghề, thương mại trong nước hay quốc tế, công việc hay hoạt động nào khác gắn với các sản phẩm này. Mexico trở thành quốc gia đầu tiên trên thế giới đưa lệnh cấm vape vào Hiến pháp."
+          ]
+        },
+        {
+          h: "Luật Y tế tháng 01/2026: buôn bán vape thành tội hình sự",
+          p: [
+            "Cải cách Luật Y tế Tổng quát được đăng Công báo ngày 15/01/2026 và có hiệu lực từ 16/01/2026, bổ sung các Điều 282 Ter, 282 Quater và 282 Quinquies cùng Điều 456 Bis. Điều 282 Quater cấm trên toàn lãnh thổ việc mua để bán, chế biến, sản xuất, pha trộn, đóng gói, vận chuyển vì mục đích thương mại, tàng trữ, nhập khẩu, xuất khẩu, buôn bán, phân phối, bán và cung cấp thuốc lá điện tử — kể cả loại dùng một lần và loại không chứa nicotine — cùng mọi quảng cáo, khuyến mãi cho các sản phẩm này trên mọi phương tiện.",
+            "Điều 456 Bis quy định mức phạt: tù 1–8 năm và phạt tiền 100–2.000 lần giá trị ngày của Đơn vị Đo lường và Cập nhật (UMA). Viện Thống kê INEGI ấn định UMA ngày năm 2026 là 117,31 peso, có hiệu lực từ 01/02/2026, nên mức phạt tiền tương đương khoảng 11.731–234.620 peso. UMA được cập nhật mỗi tháng 2 hằng năm, vì vậy số tiền peso thay đổi theo năm dù luật không đổi."
+          ]
+        },
+        {
+          h: "Du khách cần biết: mang theo và hút thì sao?",
+          p: [
+            "Điểm quan trọng với du khách: việc tàng trữ và sử dụng cá nhân vẫn hợp pháp chừng nào không có ý định thương mại — luật hình sự nhắm vào chuỗi cung ứng, không nhắm vào người dùng lẻ. Tuy nhiên, nhập khẩu và xuất khẩu các thiết bị này đã bị cấm bằng sắc lệnh tổng thống từ tháng 02/2020, nên du khách mang vape qua cửa khẩu có thể bị hải quan tịch thu thiết bị.",
+            "Quảng cáo và khuyến mãi vape bị cấm hoàn toàn trên mọi phương tiện. Lời khuyên thực tế: đừng mang thuốc lá điện tử vào Mexico, và đừng mua bán hay quảng bá các sản phẩm này trong thời gian ở đó — mức phạt hình sự 1–8 năm tù áp dụng cho cả người nước ngoài.",
+            "Mexico cấm thuốc lá điện tử ở cấp Hiến pháp — mức cấm cao nhất mà một quốc gia từng áp dụng với sản phẩm này."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Zocalo_-_West_Side_-_Mexico_2024.jpg/960px-Zocalo_-_West_Side_-_Mexico_2024.jpg"
+        },
+        {
+          h: "Lộ trình cấm kéo dài 6 năm",
+          p: [
+            "Lệnh cấm không xuất hiện trong một đêm. Tháng 02/2020, sắc lệnh tổng thống cấm nhập khẩu và xuất khẩu hệ thống phân phối nicotine điện tử; tháng 05/2022, lưu thông trong nước cũng bị hạn chế. Tháng 12/2024, Quốc hội đưa lệnh cấm vào Hiến pháp, và tháng 01/2026, Luật Y tế bổ sung chế tài hình sự cho toàn bộ chuỗi sản xuất — phân phối — bán hàng.",
+            "Đề xuất sửa đổi Hiến pháp vốn do cựu Tổng thống Andrés Manuel López Obrador trình lên Quốc hội trước khi mãn nhiệm, với lập luận các thiết bị hút thuốc gây hại sức khỏe cộng đồng, đặc biệt khiến trẻ em dễ nghiện. Chính quyền Sheinbaum tiếp tục đẩy mạnh chính sách này, đồng thời tăng mạnh thuế tiêu thụ đặc biệt với thuốc lá từ năm 2026."
+          ]
+        },
+        {
+          h: "Tranh cãi: gộp vape chung với fentanyl",
+          p: [
+            "Việc gộp lệnh cấm vape chung một gói sửa đổi với fentanyl và tiền chất ma túy tổng hợp gây tranh cãi ngay trong Quốc hội. Nghị sĩ đối lập Ector Jaime Ramirez cho rằng cách làm này là quá mức và làm nhẹ đi nỗ lực chống loại ma túy gây nghiện mạnh nhất. Một số ý kiến khác cảnh báo cấm tuyệt đối có thể đẩy thị trường vào tay buôn lậu, trong khi ngành thuốc lá cảnh báo việc tăng thuế thuốc lá 2026 có thể làm bùng nổ buôn lậu thuốc lá điếu.",
+            "Dù vậy, đa số áp đảo ở cả hai viện — và việc đưa lệnh cấm lên tầm Hiến pháp — khiến việc đảo ngược gần như không thể chỉ bằng một đạo luật thường. Với du khách Việt Nam, thông điệp thực tế rất rõ: ở Mexico, vape không phải là mặt hàng được quản lý mà là mặt hàng bị cấm."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Reuters (qua SRN News) — Mexico's lower house passes constitutional ban on e-cigarettes, vapes (03/12/2024)", link: "https://srnnews.com/mexicos-lower-house-passes-constitutional-ban-on-e-cigarettes-vapes/" },
+        { ten: "Lexology — Mexico: Government promotes reforms and amendments to health legislation (2025)", link: "https://www.lexology.com/library/detail.aspx?g=b41e25b7-dfd0-4573-9940-4807a69a9c78" },
+        { ten: "Business Law Digest — Why Are Vapes Illegal in Mexico? (2026)", link: "https://businesslawdigest.com/why-are-vapes-illegal-in-mexico/" }
+      ]
+    },
+    {
+      id: "ar-nghi-dinh-366-2025-nhap-cu",
+      nuoc: "ar",
+      tieuDe: "Argentina: Nghị định 366/2025 siết nhập cư — trục xuất dễ hơn, y tế và đại học thu phí người nước ngoài",
+      tomTat: "Ngày 14/05/2025, Tổng thống Javier Milei ban hành Nghị định 366/2025 siết chặt toàn diện luật nhập cư Argentina: trục xuất được mở rộng xuống mọi tội phạm (trước đây chỉ khi án trên 3 năm), thời hạn kháng nghị trục xuất rút từ 30 ngày xuống 15 ngày, giấy tạm trú precaria rút từ 180 ngày xuống 90 ngày, người nước ngoài không thường trú phải trả phí y tế công và phải có bảo hiểm y tế mới được nhập cảnh, đại học công được phép thu học phí sinh viên nước ngoài.",
+      ngay: "06/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Casa_Rosada%2C_Buenos_Aires%2C_Argentina.jpg/960px-Casa_Rosada%2C_Buenos_Aires%2C_Argentina.jpg",
+      muc: [
+        {
+          h: "Nghị định 366/2025: ban hành ngày 14/05/2025, có hiệu lực ngay hôm sau",
+          p: [
+            "Ngày 14/05/2025, Tổng thống Javier Milei ký Nghị định 366/2025 sửa đổi Luật Di trú 25.871, được công bố trên Công báo và có hiệu lực từ ngày hôm sau. Đây là đợt siết nhập cư lớn nhất của Argentina trong nhiều thập kỷ, diễn ra chỉ vài ngày trước bầu cử cơ quan lập pháp thành phố Buenos Aires.",
+            "Phần lý do của nghị định nêu rõ bối cảnh: 1,25 triệu người nhập cư đã bị trục xuất khỏi Hoa Kỳ và con số này sẽ còn tăng, nên \"rất có thể một bộ phận đáng kể trong số những người bị trục xuất đó sẽ định cư hoặc tìm cách định cư tại Argentina\". Nghị định cho rằng Argentina trước đây quá dễ dãi trong việc cho người nước ngoài nhập cảnh và sử dụng miễn phí dịch vụ y tế, giáo dục, gây áp lực lên kinh tế và dịch vụ thiết yếu của người dân."
+          ]
+        },
+        {
+          h: "Quốc tịch và thường trú: siết chặt điều kiện",
+          p: [
+            "Về quốc tịch, từ nay chỉ những người có 2 năm cư trú hợp pháp liên tục tại Argentina, hoặc chứng minh đã \"thực hiện một khoản đầu tư đáng kể\" trong nước, mới được nộp đơn xin quốc tịch. Nghị định 524/2025 ban hành cùng tháng quy định cụ thể: đầu tư từ 500.000 USD trở lên có thể xin quốc tịch mà không cần thời gian cư trú.",
+            "Về thường trú, người xin phải chứng minh có \"đủ phương tiện tài chính để sinh sống\" tại Argentina và có lý lịch tư pháp sạch từ nước xuất xứ. Giấy chứng nhận tạm trú (precaria) — vốn cấp trong lúc chờ xét duyệt — rút từ 180 ngày xuống còn 90 ngày, và từ nay không còn được dùng làm bằng chứng về gốc rễ để xin quốc tịch hay thường trú."
+          ]
+        },
+        {
+          h: "Trục xuất: từ án trên 3 năm xuống mọi tội, kể cả chưa có án chung thẩm",
+          p: [
+            "Trước đây, cơ quan chức năng chỉ được trục xuất hoặc từ chối nhập cảnh người nước ngoài có án tù trên 3 năm. Nghị định mới mở rộng xuống mọi tội: bất kỳ người nước ngoài nào bị kết án — bất kể mức án — đều bị từ chối nhập cảnh, và người nào phạm bất kỳ tội gì tại Argentina cũng có thể bị trục xuất. Cả tội có khung hình phạt dưới 5 năm tù cũng thuộc diện trục xuất.",
+            "Phạm vi còn mở rộng hơn nữa: trục xuất được phép ngay cả khi chưa có bản án chung thẩm, hoặc khi có \"nghi ngờ có căn cứ\" về hành vi phạm tội. Người nhập cảnh qua đường không được phép, làm giả giấy tờ di trú cũng bị trục xuất ngay. Thời hạn kháng nghị quyết định trục xuất rút từ 30 ngày xuống 15 ngày, và cơ quan tư pháp phải thông báo cho Cục Di trú mỗi khi một người nước ngoài bị truy tố."
+          ]
+        },
+        {
+          h: "Y tế và giáo dục không còn miễn phí cho mọi người nước ngoài",
+          p: [
+            "Về y tế, chỉ người có thường trú và các trường hợp cấp cứu mới được dùng miễn phí hệ thống y tế công. Người có tư cách tạm trú, quá cảnh hoặc cư trú bất hợp pháp phải trả phí dịch vụ hoặc xuất trình bảo hiểm y tế. Mọi du khách nhập cảnh Argentina đều phải có bảo hiểm y tế.",
+            "Về giáo dục, người nhập cư có tình trạng cư trú bất hợp pháp không còn được học tại các cơ sở giáo dục đại học hay sau trung học — chỉ được học tới hết trung học. Các trường đại học công được phép thu học phí sinh viên nước ngoài nếu tự chọn làm vậy, chấm dứt truyền thống khoảng 70 năm giáo dục đại học miễn phí cho mọi người. Một số tỉnh phía bắc và thành phố Buenos Aires đã bắt đầu thu phí y tế với người nước ngoài không thường trú ngay sau khi nghị định có hiệu lực.",
+            "Casa Rosada — phủ tổng thống Argentina tại Buenos Aires, nơi Nghị định 366/2025 được ký ban hành."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Casa_Rosada_Buenos_Aires.JPG/960px-Casa_Rosada_Buenos_Aires.JPG"
+        },
+        {
+          h: "Phản ứng và lưu ý cho du khách",
+          p: [
+            "Trung tâm Nghiên cứu Pháp lý và Xã hội (CELS) gọi hai quyết định về y tế và giáo dục là \"hoàn toàn bất hợp pháp và đi ngược Hiến pháp cùng các điều ước quốc tế mà Argentina đã tham gia\", đồng thời cảnh báo yêu cầu bắt buộc có bảo hiểm y tế để nhập cảnh có thể gây khó cho người không có nguồn lực hoặc sang thăm thân. Chính phủ đáp lại rằng mục tiêu là bảo vệ dịch vụ công cho người dân Argentina và ngăn Argentina trở thành \"mảnh đất màu mỡ cho tội phạm\".",
+            "Với du khách Việt Nam, điều thực tế nhất: luôn mua bảo hiểm y tế trước khi bay sang Argentina và mang theo khi nhập cảnh, giữ giấy tờ tùy thân và giấy tờ nhập cảnh hợp lệ, và lưu ý rằng bất kỳ vi phạm pháp luật nào — dù nhỏ — cũng có thể dẫn tới trục xuất và cấm nhập cảnh trở lại."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Associated Press (qua KHSU) — Argentina orders immigration crackdown with decree to 'make Argentina great again' (14/05/2025)", link: "https://www.khsu.org/2025-05-14/argentina-orders-immigration-crackdown-with-decree-to-make-argentina-great-again" },
+        { ten: "Buenos Aires Herald — Argentina's Milei toughens migration legislation via Trump-like decree (14/05/2025)", link: "https://buenosairesherald.com/human-rights/argentinas-milei-toughens-migration-legislation-via-trump-like-decree" },
+        { ten: "Buenos Aires Times — Milei's Argentina eyes deportations, tightens immigration rules (14/05/2025)", link: "https://www.batimes.com.ar/news/argentina/mileis-argentina-eyes-deportations-tightens-immigration-rules.phtml" }
+      ]
+    },
+    {
+      id: "cl-luat-bao-ve-du-lieu-21719-2024",
+      nuoc: "cl",
+      tieuDe: "Chile: Luật Bảo vệ Dữ liệu Cá nhân 21.719 — phạt tới 20.000 UTM, có hiệu lực từ 15/10/2027",
+      tomTat: "Sau hơn 7 năm tranh luận, Quốc hội Chile thông qua Luật 21.719 ngày 26/08/2024 và công bố ngày 13/12/2024, viết lại toàn bộ Luật 19.628 từ năm 1999 theo chuẩn GDPR: lập Cơ quan Bảo vệ Dữ liệu Cá nhân (APDP), trao cho người dân quyền truy cập, chỉnh sửa, xóa, phản đối và chuyển dữ liệu, với khung phạt 3 bậc tới 20.000 UTM (khoảng 1,4 tỷ peso, gần 1,5 triệu USD), tái phạm có thể tới 4% doanh thu năm. Luật 21.855 tháng 11/2026 dời ngày có hiệu lực từ 01/12/2026 sang 15/10/2027.",
+      ngay: "06/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Palacio_de_la_Moneda._Santiago%2C_Chile_03.jpg/960px-Palacio_de_la_Moneda._Santiago%2C_Chile_03.jpg",
+      muc: [
+        {
+          h: "Sau hơn 7 năm tranh luận: Quốc hội thông qua ngày 26/08/2024",
+          p: [
+            "Ngày 26/08/2024, Quốc hội Chile thông qua Luật 21.719 về Bảo vệ và Xử lý Dữ liệu Cá nhân, kết thúc hơn 7 năm thảo luận tại nghị viện. Luật được ban hành và đăng Công báo (Diario Oficial) ngày 13/12/2024. Về kỹ thuật, đây là đạo luật sửa đổi: nó viết lại và đổi tên Luật 19.628 năm 1999 thành \"Ley sobre Protección de los Datos Personales\" — lần cải tổ toàn diện đầu tiên của chế độ bảo vệ dữ liệu Chile trong 25 năm.",
+            "Luật cũ 19.628 gần như không có cơ chế thực thi: không có cơ quan giám sát chuyên trách, không có khung phạt hành chính, và người dân phải tự kiện ra tòa để bảo vệ dữ liệu của mình. Luật 21.719 đưa Chile tiệm cận chuẩn GDPR của Liên minh châu Âu, với cơ quan giám sát độc lập, các căn cứ xử lý dữ liệu rõ ràng và chế tài đủ sức răn đe."
+          ]
+        },
+        {
+          h: "Cơ quan mới APDP và các quyền của người dân",
+          p: [
+            "Luật lập ra Cơ quan Bảo vệ Dữ liệu Cá nhân (Agencia de Protección de Datos Personales — APDP), cơ quan công độc lập có quyền ban hành quy định, thanh tra, yêu cầu cung cấp thông tin, xử phạt và đình chỉ việc xử lý dữ liệu hoặc chuyển dữ liệu ra nước ngoài. APDP còn quản lý Sổ đăng ký Quốc gia về Chế tài và Tuân thủ — cơ sở dữ liệu công khai ghi lại các vi phạm.",
+            "Người dân được trao các quyền mới: truy cập dữ liệu của mình, yêu cầu chỉnh sửa, xóa, phản đối việc xử lý, hạn chế xử lý và chuyển dữ liệu sang đơn vị khác. Luật đặt ra 8 nguyên tắc xử lý dữ liệu, quy định chặt về sự đồng ý (phải tự nguyện, cụ thể và có thông tin đầy đủ), về dữ liệu nhạy cảm và về chuyển dữ liệu ra nước ngoài — chỉ được phép sang nước có mức bảo vệ tương đương hoặc khi có biện pháp bảo đảm phù hợp."
+          ]
+        },
+        {
+          h: "Khung phạt 3 bậc: tới 20.000 UTM",
+          p: [
+            "Luật chia vi phạm thành 3 bậc. Vi phạm nhẹ: cảnh cáo bằng văn bản hoặc phạt tới 5.000 UTM. Vi phạm nghiêm trọng: phạt tới 10.000 UTM — ví dụ xử lý dữ liệu không có căn cứ hợp pháp, cản trở quyền của người dân, bảo mật không đầy đủ hoặc chuyển dữ liệu trái phép. Vi phạm rất nghiêm trọng: phạt tới 20.000 UTM — ví dụ xử lý dữ liệu gian lận hoặc ác ý, chuyển dữ liệu nhạy cảm trái luật.",
+            "UTM là đơn vị thuế tháng của Chile, điều chỉnh theo lạm phát; với UTM tháng 10/2026 khoảng 72.151 peso, mức phạt tối đa 20.000 UTM tương đương khoảng 1,4 tỷ peso (gần 1,5 triệu USD). Tái phạm có thể bị phạt gấp 3 lần mức cơ bản — tới 60.000 UTM cho vi phạm rất nghiêm trọng. Với doanh nghiệp lớn tái phạm vi phạm nghiêm trọng hoặc rất nghiêm trọng, APDP có thể phạt 2% hoặc 4% doanh thu bán hàng và dịch vụ của năm trước, lấy mức nào cao hơn. Vi phạm rất nghiêm trọng còn có thể bị đình chỉ xử lý dữ liệu tới 30 ngày. Trong 12 tháng đầu, doanh nghiệp vừa và nhỏ chỉ bị cảnh cáo thay vì phạt tiền.",
+            "Dinh Tổng thống La Moneda tại Santiago — nơi Luật 21.719 được ban hành tháng 12/2024."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Santiago_de_Chile%2C_La_Moneda_%282019%29_02.jpg/960px-Santiago_de_Chile%2C_La_Moneda_%282019%29_02.jpg"
+        },
+        {
+          h: "Lùi hiệu lực: từ 01/12/2026 sang 15/10/2027",
+          p: [
+            "Khi ban hành, Luật 21.719 dự kiến có hiệu lực sau 24 tháng chuyển tiếp, tức ngày 01/12/2026, để doanh nghiệp có thời gian thích ứng và chính phủ kịp lập cơ quan mới. Tuy nhiên, Luật 21.855 — đăng Công báo ngày 23/11/2026 — đã dời ngày có hiệu lực toàn diện sang 15/10/2027, đồng thời mở rộng Hội đồng chỉ đạo của APDP từ 3 lên 5 thành viên và quy định hội đồng đầu tiên phải được chỉ định 6 tháng trước ngày luật có hiệu lực.",
+            "Cho tới 15/10/2027, chế độ cũ theo Luật 19.628 vẫn áp dụng. Doanh nghiệp và cơ quan nhà nước xử lý dữ liệu cá nhân tại Chile cần hoàn tất việc rà soát căn cứ xử lý, cập nhật chính sách đồng ý và chuẩn bị quy trình đáp ứng yêu cầu của người dân trước mốc này."
+          ]
+        },
+        {
+          h: "Vì sao luật này quan trọng với du khách và doanh nghiệp?",
+          p: [
+            "Luật áp dụng cho mọi tổ chức — doanh nghiệp, cơ quan nhà nước, trường học, bệnh viện — xử lý dữ liệu cá nhân tại Chile, kể cả dữ liệu của du khách: khách sạn, hãng hàng không, công ty du lịch hay ứng dụng đặt xe thu thập hộ chiếu, thẻ tín dụng và vị trí của du khách đều nằm trong phạm vi điều chỉnh. Du khách có quyền yêu cầu các đơn vị này cho biết họ đang giữ dữ liệu gì, yêu cầu xóa hoặc chỉnh sửa khi dữ liệu sai.",
+            "Với doanh nghiệp Việt Nam làm ăn với Chile, luật mới đồng nghĩa với nghĩa vụ minh bạch mới: phải ghi lại căn cứ xử lý cho từng hoạt động, có hợp đồng với đơn vị xử lý thay mặt mình, và báo cáo vi phạm dữ liệu cho APDP. Mức phạt tới 4% doanh thu cho thấy Chile đã coi bảo vệ dữ liệu là nghĩa vụ pháp lý thực sự, không còn là khuyến nghị."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Baker McKenzie (Connect On Tech) — Chile: Reform of the Data Protection Act (2024)", link: "https://connectontech.bakermckenzie.com/chile-reform-of-the-data-protection-act/" },
+        { ten: "Anguita Osorio — Law 21.719, Chile's New Personal Data Protection Law: Summary and What It Requires from Companies (cập nhật 25/11/2026)", link: "https://www.anguitaosorio.cl/en/ley-proteccion-de-datos/" },
+        { ten: "Recording Law — Chile Data Privacy Laws: Ley 21.719, New Agency and 2027 Start Date (2026)", link: "https://www.recordinglaw.com/world-laws/world-data-privacy-laws/chile-data-privacy-laws/" }
       ]
     }
   ]
