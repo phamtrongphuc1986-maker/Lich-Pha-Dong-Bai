@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Chủ Nhật 06/12/2026 — bản tin chiều",
+  capNhat: "Thứ Hai 07/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Gambia: Tổng thống Adama Barrow tái đắc cử nhiệm kỳ ba — thắng sít sao với 39% phiếu bầu",
+          baiViet: [
+            "Ủy ban Bầu cử Độc lập Gambia công bố kết quả hôm Chủ nhật: Tổng thống Adama Barrow tái đắc cử nhiệm kỳ ba với khoảng 39% số phiếu, tương đương 309.774 phiếu, vượt qua đối thủ chính là cựu Phó tổng thống Ousainou Darboe với khoảng 34%. Cựu thị trưởng Kanifing Talib Ahmed Bensouda về thứ ba với hơn 13%, trong khi nghị sĩ Almameh Gibba được khoảng 11%. Cuộc bầu cử có 7 ứng viên, tỷ lệ cử tri đi bầu đạt 68,8%, và ủy ban mô tả quá trình bỏ phiếu 'diễn ra hòa bình và trật tự'.",
+            "Barrow, 61 tuổi, lần đầu đắc cử năm 2016 khi lật đổ nhà lãnh đạo Yahya Jammeh sau 22 năm cầm quyền, rồi tái đắc cử năm 2021. Khi đó ông từng hứa chỉ làm tổng thống 3 năm và đưa ra giới hạn 2 nhiệm kỳ cùng cải cách hiến pháp — những cam kết mà ông sau đó không thực hiện. Thay vào đó, ông đã phục vụ đủ 2 nhiệm kỳ 5 năm, và với chiến thắng lần này, ông sẽ tiếp tục cầm quyền tới năm 2032. Trong chiến dịch tranh cử, Barrow nhấn mạnh các thành tựu như mở rộng mạng lưới đường bộ và tiếp cận điện, đồng thời nói với Reuters rằng nếu tái đắc cử, ông sẽ khởi động lại nỗ lực sửa đổi hiến pháp và đưa ra giới hạn nhiệm kỳ tổng thống.",
+            "Cuộc bầu cử diễn ra trong bối cảnh cử tri Gambia lo ngại về giá cả tăng cao và thất nghiệp — những vấn đề đã đẩy hàng nghìn người dân nước này liều mình vượt biển nguy hiểm sang châu Âu tìm việc. Ông Bensouda đã gọi điện chúc mừng tổng thống, theo đảng của Barrow. Với một chiến thắng chỉ hơn đối thủ chính 5 điểm phần trăm, nhiệm kỳ ba của Barrow mở ra trong lúc phe đối lập vẫn đặt câu hỏi về lời hứa cải cách hiến pháp mà ông đã đưa ra từ một thập kỷ trước."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/africa/gambias-barrow-holds-off-six-challengers-win-third-term-president-2026-12-06/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term" },
+            { ten: "AFP via Modern Ghana", link: "https://www.modernghana.com/news/1551094/gambias-barrow-clinches-third-presidential-term.html" }
+          ],
+          gio: "Sáng, Dec 7"
+        },
         {
           tieuDe: "Israel nói đã diệt thủ lĩnh quân sự của Hamas ở Gaza — người thứ năm giữ chức vụ này kể từ khi chiến sự bùng nổ",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 6"
         },
-        {
-          tieuDe: "Israel tấn công 6 nghi phạm vũ trang ở miền nam Syria — trực thăng trúng đạn, Damascus mở kênh khẩn với Mỹ",
-          baiViet: [
-            "Quân đội Israel cho biết hôm thứ Sáu 4/12 đã tấn công 6 nghi phạm vũ trang gần khu vực mà Israel gọi là 'vùng an ninh' ở miền nam Syria, sau khi nhóm này nổ súng vào một máy bay không người lái của Israel khiến nó rơi xuống đất. Trực thăng tấn công, xe tăng và pháo binh Israel đã được điều tới hiện trường và tiêu diệt toàn bộ 6 người. Quân đội Israel khẳng định binh sĩ của mình không bị thương, dù một trực thăng chiến đấu bị trúng đạn bộ binh, hư hại nhẹ, và vẫn hạ cánh an toàn xuống một sân bay gần Cao nguyên Golan sau khi hoàn thành nhiệm vụ. Bộ trưởng Quốc phòng Israel Israel Katz ban đầu thông báo ít nhất 4 người thiệt mạng khi chiến dịch còn đang diễn ra, đồng thời tuyên bố lực lượng Israel sẽ tiếp tục hoạt động để 'ngăn chặn mọi phần tử khủng bố'.",
-            "Vụ việc diễn ra tại khu vực lưu vực sông Yarmouk, vùng nông thôn Daraa, gần vùng đệm do Israel kiểm soát. Hãng thông tấn nhà nước Syria SANA dẫn lời một quan chức an ninh tỉnh Daraa cho biết lực lượng Syria đã phát hiện một nhóm vũ trang nghi tìm cách xâm nhập khu vực và đang tiến hành 'điều tra sâu' để xác định diễn biến, danh tính những người liên quan và ai đứng sau nhóm này. Quân đội Syria cho biết một máy bay không người lái của họ được cử tới khu vực cũng đã bị nhóm vũ trang bắn rơi. Truyền thông Syria đưa tin trực thăng Israel đã nã súng máy về phía Wadi al-Ruqqad gần làng Abdin, trong khi người dân ở cộng đồng Hispin thuộc phía nam Cao nguyên Golan được yêu cầu ở trong nhà cho tới khi có thông báo mới.",
-            "Bộ Ngoại giao Syria đã mở các kênh liên lạc khẩn cấp với Mỹ và các trung gian quốc tế để thông báo về tình hình, theo SANA dẫn nguồn ngoại giao. Vụ đụng độ làm nổi bật tình trạng căng thẳng kéo dài ở miền nam Syria kể từ khi Israel thiết lập vùng an ninh trên thực tế tại đây sau sự sụp đổ của chính quyền cựu Tổng thống Bashar al-Assad tháng 12/2024 — lực lượng Israel thường xuyên tuần tra, lập chốt kiểm soát và tiến hành khám xét, đột kích các làng mạc trong khu vực. Giới quan sát cho rằng vụ việc cho thấy nguy cơ leo thang vẫn hiện hữu dọc biên giới Syria — Israel, dù cả hai bên đều chưa đưa ra con số thương vong chính thức ngoài 6 nghi phạm bị quân đội Israel xác nhận đã thiệt mạng."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/israeli-military-says-it-struck-armed-suspects-in-southern-syria" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone" }
-          ],
-          gio: "Chiều, Dec 5"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Nhật tố tiêm kích J-15 Trung Quốc khóa radar vào F-15 gần Okinawa — lần đầu công khai, Tokyo phản đối Bắc Kinh",
+          baiViet: [
+            "Bộ Quốc phòng Nhật Bản cho biết tiêm kích J-15 của Trung Quốc, cất cánh từ tàu sân bay Liêu Ninh, đã hai lần khóa radar điều khiển hỏa lực vào tiêm kích F-15 của Lực lượng Phòng vệ trên không Nhật Bản trong ngày thứ Bảy 6/12, trên vùng biển quốc tế phía đông nam đảo chính Okinawa, gần eo biển Miyako. Lần thứ nhất kéo dài khoảng 3 phút vào buổi chiều, lần thứ hai khoảng 30 phút vào buổi tối. Các F-15 Nhật đã xuất kích để giám sát nhóm tàu sân bay Trung Quốc đang diễn tập cất hạ cánh; không phận Nhật không bị xâm phạm và không có phát đạn nào được bắn ra.",
+            "Bộ trưởng Quốc phòng Shinjiro Koizumi đã tổ chức họp báo khẩn cấp ngay sau 2 giờ sáng Chủ nhật 7/12, gọi đây là 'hành động nguy hiểm' vượt quá giới hạn cần thiết cho hoạt động an toàn của máy bay. Đây là lần đầu tiên Bộ Quốc phòng Nhật công khai một vụ khóa radar điều khiển hỏa lực của máy bay chiến đấu Trung Quốc nhằm vào máy bay Nhật — vụ việc tương tự trước đó là năm 2013, khi một tàu chiến Trung Quốc khóa radar vào tàu khu trục Nhật ở Biển Hoa Đông. Việc khóa radar điều khiển hỏa lực được coi là một trong những hành động đe dọa nhất của máy bay quân sự, vì nó báo hiệu khả năng tấn công tên lửa và buộc phi công đối phương phải cơ động tránh né.",
+            "Phía Trung Quốc đưa ra các giải thích không nhất quán: Hải quân Trung Quốc nói phía Nhật đã can thiệp vào hoạt động huấn luyện thường lệ của họ, trong khi Bộ Ngoại giao Trung Quốc sau đó nói radar được dùng chỉ là radar tìm kiếm. Vụ việc xảy ra đúng lúc căng thẳng Trung – Nhật leo thang quanh vấn đề Đài Loan, và giới chức Nhật cảnh báo một tính toán sai lầm trên không phận quốc tế đông đúc có thể nhanh chóng biến thành đối đầu quân sự. Tokyo cho biết đã gửi công hàm phản đối chính thức tới Bắc Kinh."
+          ],
+          nguon: [
+            { ten: "The Asahi Shimbun", link: "https://ajw-origin.potaufeu.asahi.com/ajw/articles/16208593" },
+            { ten: "Foundation for Defense of Democracies", link: "https://www.fdd.org/analysis/chinese-jets-target-japanese-fighters-escalating-tensions-between-beijing-and-tokyo/" },
+            { ten: "Inquirer", link: "https://globalnation.inquirer.net/301691/tokyo-says-china-military-aircraft-locked-radar-onto-japan-fighters" }
+          ],
+          gio: "Sáng, Dec 7"
+        },
         {
           tieuDe: "Mỹ bất ngờ mất 6.000 việc làm trong tháng 11 — thất nghiệp vẫn xuống 4%, thấp nhất gần 2 năm",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 6"
         },
-        {
-          tieuDe: "Ngân hàng Trung ương Canada sắp tăng lãi suất lần hai liên tiếp lên 2,75% vào ngày 9/12 — lạm phát vẫn trên mục tiêu",
-          baiViet: [
-            "Ngân hàng Trung ương Canada (BoC) sẽ tăng lãi suất qua đêm thêm 0,25 điểm phần trăm lên 2,75% vào ngày 9/12 tới, lần tăng thứ hai liên tiếp, và có thể tăng thêm ít nhất một lần nữa trước giữa năm 2027 để kiềm chế lạm phát vẫn trên mục tiêu — theo kết quả khảo sát các nhà kinh tế do Reuters thực hiện và công bố hôm thứ Sáu 4/12. Đa số áp đảo các nhà kinh tế được hỏi, 24 trên 30 người, dự báo ngân hàng sẽ tăng lãi suất vào tuần tới; khoảng một nửa số người được khảo sát, 15 trên 28, cho rằng sẽ còn ít nhất một đợt tăng nữa trong nửa đầu năm 2027, sau đó lãi suất được kỳ vọng giữ ổn định quanh mức 3,00%. Đây sẽ là lần tăng thứ hai kể từ khi BoC nâng lãi suất lên 2,50% ngày 28/10 — lần tăng đầu tiên kể từ tháng 7/2023, chấm dứt chuỗi 7 lần giữ nguyên ở mức 2,25%.",
-            "Thị trường tài chính gần như đã chắc chắn về quyết định này: nhà đầu tư đánh giá khả năng BoC thắt chặt vào tuần tới ở mức khoảng 95%, tăng từ 92% trước khi báo cáo việc làm tháng 11 được công bố, và đồng đô la Canada đã lên mức cao nhất trong ba tuần sau dữ liệu việc làm. Báo cáo GDP mới nhất cũng củng cố lập luận tăng lãi suất: kinh tế Canada tăng trưởng 2,2% theo năm trong quý 3, cao hơn mức 1,5% mà các nhà kinh tế dự báo và vượt cả mức dự báo 2,0% của chính BoC, nhờ nhu cầu trong nước mạnh hơn và các số liệu quý trước được điều chỉnh tăng. Lạm phát Canada hiện ở mức 3,1%, vẫn cao hơn mục tiêu 2% của ngân hàng trung ương.",
-            "Giới phân tích cho rằng BoC đang đi ngược xu hướng của nhiều ngân hàng trung ương lớn khác: trong khi Cục Dự trữ Liên bang Mỹ (Fed) cũng được kỳ vọng tăng lãi suất 0,25 điểm phần trăm trong cùng tuần tới, phần lớn các ngân hàng trung ương G7 còn lại đang giữ nguyên hoặc tính tới chuyện nới lỏng. Với Canada, sức ép tới từ chi phí năng lượng và giá cả dịch vụ dai dẳng — Thống đốc Tiff Macklem đã phát tín hiệu trong bài phát biểu tại Toronto đầu tuần rằng lạm phát có thể còn dai dẳng dù giá dầu và biên lợi nhuận lọc dầu đã hạ nhiệt. Quyết định ngày 9/12 sẽ là lần điều chỉnh lãi suất cuối cùng của BoC trong năm 2026, và giới đầu tư sẽ theo dõi sát hướng dẫn của ngân hàng về lộ trình năm 2027: liệu đợt tăng tháng 12 có phải là lần cuối trong chu kỳ thắt chặt này hay chỉ là bước đệm cho mức 3,00% vào giữa năm sau."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/bank-canada-raise-interest-rates-december-9-again-next-year-2026-12-04/" },
-            { ten: "Reuters", link: "https://www.reuters.com/markets/us/canadian-dollar-hits-three-week-high-jobs-data-boosts-rate-hike-bets-2026-12-04/" },
-            { ten: "QNC News", link: "https://qncnews.com/2026/12/04/bank-of-canada-set-to-raise-rates-to-2-75-per-cent-on-december-9-in-second-straight-hike/" }
-          ],
-          gio: "Chiều, Dec 5"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Brazil tính đàm phán thương mại song phương với Canada, bỏ qua Mercosur — khủng hoảng nghiêm trọng nhất 35 năm của khối",
+          baiViet: [
+            "Brazil và Canada sẽ theo đuổi một thỏa thuận thương mại song phương ngoài khuôn khổ Mercosur, ba người tham gia kế hoạch nói với Reuters. Động thái này diễn ra sau khi Uruguay và Argentina nộp đơn xin gia nhập Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) — khối thương mại tự do 12 thành viên trong đó có Canada — trong khi Argentina và Uruguay đồng thời trì hoãn các cuộc đàm phán của chính Mercosur với Ottawa. Một nhà ngoại giao Brazil cho biết các cuộc đàm phán Mercosur – Canada đã bị kẹt vì hai nước này, và 'mọi thứ sẽ phải thay đổi từ nay trở đi'.",
+            "Theo một người thân cận với các cuộc đàm phán, Brazil dự định tự mình đàm phán trực tiếp với Canada, và các thành viên Mercosur khác có thể tham gia sau nếu chấp nhận thỏa thuận đã thống nhất. 'Tôi chắc chắn rằng nếu chỉ có Brazil và Canada, chúng ta có thể kết thúc trong hai tháng', người này nói. Phía Canada tỏ ra sẵn sàng với một thỏa thuận song phương, dù vẫn còn lo ngại về nhập khẩu thịt bò Brazil. Đây là sự thay đổi đáng kể đối với Brazil — nước vốn luôn kiên trì đàm phán thương mại theo khối.",
+            "Căng thẳng được dự báo sẽ bùng phát tại thượng đỉnh Mercosur ngày 3–4/12 ở Montevideo, Uruguay, nơi Tổng thống Luiz Inacio Lula da Silva sẽ chất vấn các nhà lãnh đạo còn lại về cam kết của họ đối với tương lai của khối. Những người trong cuộc nói với Reuters rằng đây có thể trở thành cuộc khủng hoảng nội bộ nghiêm trọng nhất của Mercosur kể từ khi khối thành lập cách đây 35 năm — đặc biệt sau khi Mercosur vừa ký thỏa thuận thương mại với Liên minh châu Âu và mở đàm phán với Nhật Bản cùng Các Tiểu vương quốc Ả Rập Thống nhất."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/markets/commodities/brazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say-2026-12-01/" },
+            { ten: "Tekedia", link: "https://www.tekedia.com/brazil-plans-separate-trade-deal-with-canada-as-mercosur-faces-deepening-rift/" },
+            { ten: "TradersUnion", link: "https://tradersunion.com/news/geopolitics-trade/show/4495708-brazil-canada-mercosur-trade-talks/" }
+          ],
+          gio: "Sáng, Dec 7"
+        },
         {
           tieuDe: "Ngân hàng Trung ương Ấn Độ tăng lãi suất 50 điểm lên 6% — mức tăng mạnh nhất trong hơn 4 năm",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Asahi Shimbun", link: "https://www.asahi.com/ajw/articles/17106006" }
           ],
           gio: "Sáng, Dec 6"
-        },
-        {
-          tieuDe: "Trump mời lãnh đạo G20 ăn tối tại Mar-a-Lago trước thượng đỉnh Miami — Putin vắng mặt, Nga cử Lavrov",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump xác nhận hôm thứ Sáu 4/12 rằng ông đã mời các lãnh đạo của 20 nền kinh tế lớn nhất thế giới tới ăn tối tại câu lạc bộ Mar-a-Lago ở Palm Beach vào tối 14/12, ngay trước thềm hội nghị thượng đỉnh G20 diễn ra ngày 14–15/12 tại khu nghỉ dưỡng Trump National Doral gần Miami. 'Họ sẽ ở Mar-a-Lago', ông Trump nói với báo giới, nhắc tới các tổng thống, thủ tướng tham dự cuộc họp thường niên của nhóm. Ông cho biết thêm có tới 15 quốc gia 'rất quan trọng' khác đã xin được tham dự buổi tối này, dù chỉ với tư cách không phát biểu — một con số mà ông gọi là 'rất bất thường'. Để phục vụ sự kiện, khoảng 70 dặm đường cao tốc Florida's Turnpike và đoạn đường đông đúc nhất của đại lộ Southern sẽ phải đóng cửa từ khoảng 15h tới 19h ngày 14/12.",
-            "Thượng đỉnh Miami là hội nghị G20 thường kỳ lần thứ 21 và là lần đầu tiên ông Trump đăng cai một hội nghị G20 trực tiếp trong vai trò chủ nhà, giữa nhiệm kỳ tổng thống thứ hai của ông. Chủ đề mà Mỹ đặt ra cho nhiệm kỳ chủ tịch G20 năm nay là 'Tăng trưởng thông qua bãi bỏ quy định, nguồn năng lượng dồi dào và đổi mới'. Theo chương trình, các lãnh đạo sẽ tập trung vào ba ưu tiên: thúc đẩy tăng trưởng kinh tế bằng cách giảm gánh nặng quy định, bảo đảm nguồn cung năng lượng dồi dào với giá phải chăng, và đổi mới trong trí tuệ nhân tạo cùng các công nghệ mới nổi. Danh sách khách mời mang đậm dấu ấn của ông Trump: Ba Lan được mời dù Nga phản đối, cho rằng thay đổi thành viên cần có đồng thuận; Nam Phi — nước chủ nhà G20 năm ngoái — không được mời; Tổng thống Ukraine Volodymyr Zelensky tính tới cuối tháng 11 vẫn chưa có lời mời chính thức, dù Đức công khai kêu gọi mời ông.",
-            "Về thành phần tham dự, Tổng thống Nga Vladimir Putin — người được ông Trump mời — sẽ vắng mặt và Nga sẽ cử Ngoại trưởng Sergey Lavrov thay thế, trong khi Chủ tịch Trung Quốc Tập Cận Bình dự kiến có mặt sau cuộc gặp ba bên với ông Trump và ông Putin bên lề hội nghị APEC ở Thâm Quyến. Tổng thống Brazil Luiz Inácio Lula da Silva dự kiến tham dự sau khi tái đắc cử, Tổng thống Mexico Claudia Sheinbaum đã xác nhận sẽ tới, còn Thủ tướng Canada Mark Carney được cho là sẽ tham dự dù chưa công bố chính thức. Hai lãnh đạo châu Phi duy nhất được mời với tư cách khách mời là Tổng thống Nigeria Bola Tinubu và Tổng thống Kenya William Ruto. Giới quan sát nhận định thượng đỉnh Miami sẽ là phép thử quan trọng cho quan hệ của ông Trump với các lãnh đạo lớn — đặc biệt là với ông Tập — và cho thấy cách Washington định hình lại diễn đàn G20 theo hướng thực dụng, ít tuyên bố chung mang tính khát vọng hơn so với các kỳ trước."
-          ],
-          nguon: [
-            { ten: "Palm Beach Post", link: "https://www.palmbeachpost.com/story/news/trump/2026/12/04/trump-invites-g20-leaders-to-dinner-at-mar-a-lago-during-g20/93084288007/" },
-            { ten: "Global Governance Media", link: "https://www.globalgovernancemedia.org/the-g20-in-miami-the-trump-twenty/" },
-            { ten: "TVC News", link: "https://www.tvcnews.tv/trump-invites-tinubu-ruto-to-2026-g20-summit-in-miami/" }
-          ],
-          gio: "Chiều, Dec 5"
         },
 
 
