@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Bảy 05/12/2026 — bản tin chiều",
+  capNhat: "Chủ Nhật 06/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Liên minh do Saudi dẫn đầu mở 'phản ứng quân sự quyết định' với Houthi sau loạt tên lửa nhắm vào Riyadh",
+          baiViet: [
+            "Liên minh quân sự do Saudi Arabia dẫn đầu hôm thứ Bảy 5/12 tuyên bố đã mở một 'phản ứng quân sự quyết định' chống lại lực lượng Houthi được Iran hậu thuẫn, sau loạt tấn công nhắm vào dân thường và hạ tầng dân sự của Saudi Arabia. Sáng cùng ngày, phòng không của liên minh đã bắn hạ một tên lửa đạn đạo và một máy bay không người lái của Houthi nhắm vào thủ đô Riyadh, đồng thời chặn một drone khác bay về khu vực phía nam. Một tên lửa đạn đạo của Houthi đã đánh trúng cầu cảng tại cảng Farasan trên đảo Farasan ở Biển Đỏ, gây hư hại giới hạn và không có thương vong, còn một âm mưu tấn công nhà máy điện trên đảo này đã bị ngăn chặn. Liên minh cho biết đã phá hủy một bệ phóng tên lửa đạn đạo ở thủ đô Sanaa của Yemen, nơi được dùng trong vụ tấn công nhằm vào Jazan.",
+            "Đợt leo thang này nối tiếp nhiều tuần Houthi tăng cường tấn công Saudi Arabia gần như hằng ngày kể từ tháng 8, sau khi nhóm này tuyên bố sẽ phong tỏa các chuyến hàng năng lượng của Saudi qua Biển Đỏ. Đầu tuần, mảnh vỡ từ một tên lửa hành trình bị phòng không đánh chặn đã rơi trúng tòa tháp văn phòng Taawanyah ở trung tâm Riyadh, làm 4 người bị thương — lần đầu tiên một đòn tấn công của Houthi chạm tới khu trung tâm thành phố, dù nhóm này nhiều lần nhắm vào khu tài chính phía bắc thủ đô, các sân bay, giàn khoan dầu và tòa nhà chọc trời. Chính phủ Yemen cho biết chỉ riêng hôm thứ Sáu, máy bay chiến đấu đã thực hiện 16 đợt không kích nhằm vào các vị trí, điểm tập kết và thiết bị của Houthi tại tỉnh Taiz.",
+            "Phía Houthi cũng đẩy căng thẳng lên một nấc mới: phát ngôn viên quân sự Yahya Saree cảnh báo các hãng hàng không rằng không phận Saudi Arabia sẽ không an toàn trong những giờ tới, đồng thời đe dọa nhắm vào trụ sở của tập đoàn dầu khí Aramco và tháp Al Faisaliah ở Riyadh, kêu gọi nhân viên sơ tán. Đáp lại, liên minh yêu cầu dân thường rời khỏi trạm trung tâm al-Sabaha của Công ty Dầu mỏ Yemen ở ngoại ô Sanaa trước khi tấn công. Cuộc xung đột diễn ra trong bối cảnh nội chiến Yemen bùng phát trở lại từ tháng 7, với liên minh ủng hộ chính phủ được quốc tế công nhận chống lại lực lượng Houthi — và giới quan sát cảnh báo vòng xoáy tấn công — đáp trả này có thể đe dọa trực tiếp các tuyến vận chuyển năng lượng qua Biển Đỏ, huyết mạch dầu mỏ của thế giới."
+          ],
+          nguon: [
+            { ten: "Arab News", link: "https://www.arabnews.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3015302" },
+            { ten: "The National", link: "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/" },
+            { ten: "Malay Mail (AFP)", link: "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008" }
+          ],
+          gio: "Sáng, Dec 6"
+        },
         {
           tieuDe: "Israel tấn công 6 nghi phạm vũ trang ở miền nam Syria — trực thăng trúng đạn, Damascus mở kênh khẩn với Mỹ",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 5"
         },
-        {
-          tieuDe: "Thượng viện Mỹ nhất trí thông qua dự luật Epstein thứ hai — quả bóng giờ sang tay Tổng thống Trump",
-          baiViet: [
-            "Thượng viện Mỹ hôm thứ Tư 2/12 đã nhất trí thông qua dự luật buộc Bộ Tư pháp công bố thêm hồ sơ liên quan tới Jeffrey Epstein, đưa văn bản lên bàn Tổng thống Donald Trump để ông quyết định ký hay phủ quyết. Không một thượng nghị sĩ nào phản đối khi dự luật được đưa ra theo thủ tục đồng thuận nhất trí — một ngày sau khi Hạ viện thông qua với tỉ lệ áp đảo 419 phiếu thuận, 4 phiếu chống. Đây là đạo luật thứ hai về hồ sơ Epstein trong vòng một năm, sau khi Quốc hội năm ngoái thông qua đạo luật đầu tiên mà chính ông Trump đã ký, dù miễn cưỡng. Nhà Trắng cho biết sẽ xem xét dự luật khi nhận được, nhưng không nói rõ tổng thống có ký hay không.",
-            "Điểm mới của dự luật lần này, mang tên Epstein Files Transparency Act II, là nó trao thêm 'răng' cho việc thực thi: các tổng chưởng lý bang, nạn nhân của Epstein và cả nghị sĩ Quốc hội sẽ được quyền kiện Bộ Tư pháp nếu cho rằng bộ này giữ lại hồ sơ trái luật. Dự luật do hạ nghị sĩ Cộng hòa Thomas Massie đề xuất, đồng bảo trợ bởi hạ nghị sĩ Dân chủ Ro Khanna cùng một số nghị sĩ khác, ra đời sau khi các nạn nhân và nghị sĩ cho rằng Bộ Tư pháp vẫn giữ lại nhiều tài liệu dù đạo luật đầu tiên yêu cầu công bố toàn bộ. Bộ Tư pháp cho biết đã công bố hàng triệu trang tài liệu, nhưng phía nạn nhân khẳng định vẫn còn nhiều hồ sơ bị giữ lại. Theo Hiến pháp, tổng thống có 10 ngày, không kể Chủ nhật, kể từ khi dự luật được trình chính thức để ký, phủ quyết, hoặc để nó tự thành luật nếu Quốc hội còn họp.",
-            "Cuộc bỏ phiếu diễn ra trong bối cảnh chính trị đặc biệt nhạy cảm: một tháng sau khi đảng Cộng hòa thua lớn trong cuộc bầu cử giữa kỳ, đảng Dân chủ sẽ nắm quyền kiểm soát cả hai viện Quốc hội từ ngày 3/1/2027, còn ông Massie — tác giả dự luật — sẽ rời Quốc hội. Nếu ông Trump không ký và Quốc hội mãn nhiệm, dự luật có thể chết theo thủ tục 'phủ quyết bỏ túi'. Với các nạn nhân theo dõi phiên bỏ phiếu từ khán đài Thượng viện, đây là bước tiến mới nhất trong cuộc đấu kéo dài nhiều năm đòi minh bạch toàn bộ hồ sơ vụ án đã ám ảnh chính trường Mỹ — và quyết định cuối cùng giờ nằm trong tay tổng thống."
-          ],
-          nguon: [
-            { ten: "CNN", link: "https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump?cid=external-feeds_iluminar_meta" },
-            { ten: "The Hindu", link: "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece" },
-            { ten: "Anadolu Agency", link: "https://www.aa.com.tr/en/world/us-senate-unanimously-passes-bill-pressing-for-release-of-more-epstein-files/4145886" }
-          ],
-          gio: "Chiều, Dec 4"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Fed gần như chắc chắn tăng lãi suất ngày 9/12 — 101/101 nhà kinh tế trong khảo sát Reuters đồng thuận",
+          baiViet: [
+            "Cục Dự trữ Liên bang Mỹ (Fed) sẽ tăng lãi suất thêm 0,25 điểm phần trăm lên khoảng 4,00–4,25% tại cuộc họp ngày 8–9/12 tới, theo kết quả khảo sát của Reuters: toàn bộ 101 nhà kinh tế được hỏi đều dự báo một đợt tăng đúng mức này, không một ai cho rằng Fed sẽ giữ nguyên. Thị trường hợp đồng tương lai cũng định giá khả năng tăng lãi suất vào tuần tới ở mức khoảng 91–98%, gần như chắc chắn. Đây sẽ là lần tăng thứ hai trong vòng ba tháng, sau đợt tăng hồi tháng 9 đã chấm dứt ba năm Fed tạm dừng điều chỉnh lãi suất — và là lần tăng cuối cùng của Fed trong năm 2026.",
+            "Động lực chính vẫn là lạm phát dai dẳng trên mục tiêu 2% của Fed: chỉ số giá tiêu dùng (CPI) tăng 3,9% so với cùng kỳ tới tháng 10, lạm phát lõi theo chỉ số chi tiêu tiêu dùng cá nhân (PCE) ở mức 3,3%, còn giá bán buôn tăng tới 6,5%. Thống đốc Fed Christopher Waller đã công khai ủng hộ tăng 25 điểm phần trăm trong tháng 12 và nói rằng trong một số điều kiện lạm phát, thậm chí nên cân nhắc mức tăng 50 điểm. Khảo sát của Reuters dự báo lạm phát PCE sẽ duy trì trung bình 3,5% trong năm 2026 và 2,6% trong năm 2027, chỉ quay về mục tiêu 2% sớm nhất vào năm 2028.",
+            "Thị trường tài chính đã phản ánh gần như trọn vẹn kịch bản thắt chặt: đồng đô la Mỹ dao động gần mức cao nhất trong 20 tháng, lợi suất trái phiếu kho bạc kỳ hạn 10 năm — chuẩn cho lãi suất vay mua nhà, vay mua ô tô và thẻ tín dụng — duy trì trên 5%. Dù báo cáo việc làm tháng 11 công bố hôm 4/12 gây thất vọng, giới đầu tư vẫn không đổi dự báo về đợt tăng tuần tới; điều họ chờ đợi giờ là tín hiệu cho năm 2027: thị trường đang định giá khoảng 58–60% khả năng có thêm một đợt tăng vào cuộc họp ngày 27/1, và tới 67–82% vào tháng 3. Quyết định ngày 9/12, cùng với dự báo kinh tế cập nhật và buổi họp báo của Chủ tịch Fed, sẽ định hình chi phí vay mượn toàn cầu trong những tháng đầu năm sau."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/" },
+            { ten: "Investor's Business Daily", link: "https://www.investors.com/news/pce-inflation-oct-federal-reserve-sp-500-ai-nvidia-liquidity-crunch/" },
+            { ten: "FXStreet (Reuters poll)", link: "https://www.fxstreet.com/news/25-basis-points-is-the-unanimous-call-for-december-fed-hike-reuters-poll-202611101326" }
+          ],
+          gio: "Sáng, Dec 6"
+        },
         {
           tieuDe: "Ngân hàng Trung ương Canada sắp tăng lãi suất lần hai liên tiếp lên 2,75% vào ngày 9/12 — lạm phát vẫn trên mục tiêu",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 5"
         },
-        {
-          tieuDe: "Đồng minh phương Tây bàn lệnh cấm 'ngược' nhắm vào tàu chở xăng dầu vào Nga — 40 nước họp ở Paris về 'đội tàu bóng tối'",
-          baiViet: [
-            "Các đồng minh phương Tây sẽ họp trong ngày thứ Sáu 4/12 để thúc đẩy kế hoạch trừng phạt mới nhắm vào các nước có tàu tiếp tục chở xăng dầu vào Nga, theo đề xuất gọi là 'lệnh cấm dịch vụ hàng hải ngược'. Phát biểu trước hội nghị tại Paris do Pháp và Anh đồng chủ trì với khoảng 40 quốc gia khác về 'đội tàu bóng tối' chở dầu của Nga, Ngoại trưởng Pháp Jean-Noël Barrot cho biết các nước sẽ cùng tuyên bố không chấp nhận việc Nga tiếp tục vận hành những con tàu này, đồng thời tìm cách chặn đứng dòng nhiên liệu chảy vào Nga. 'Chúng tôi sẽ áp đặt trừng phạt để ngăn Nga có được xăng và dầu diesel', ông Barrot nói với đài BFM. 'Các lệnh trừng phạt sẽ nhắm vào những tàu không phải rời Nga chở dầu đi bán, mà là đang chạy tới Nga.'",
-            "Đề xuất này đang được thảo luận trong Liên minh châu Âu như một phần của gói trừng phạt thứ 22 nhằm vào Nga vì cuộc chiến ở Ukraine, dù một số nước thành viên vẫn chưa đồng ý. Khác với các lệnh cấm hiện nay vốn nhắm vào dầu Nga xuất khẩu, cơ chế 'ngược' sẽ chặn dịch vụ hàng hải đối với tàu chở sản phẩm dầu mỏ vào Nga. Bối cảnh là 'đội tàu bóng tối' — ước tính từ 800 tới 2.000 tàu chở dầu cũ, không đăng ký rõ ràng — đang vận chuyển khoảng 70–80% lượng dầu thô Nga xuất khẩu bằng đường biển, mang về tới 100 tỷ USD mỗi năm. EU đã đưa khoảng 670 tàu vào danh sách đen, và các nước châu Âu đã bắt giữ hơn chục tàu nghi vấn từ đầu năm tới nay. Mới đây, lực lượng hải quân EU lần đầu tiên lên kiểm tra một tàu nghi thuộc đội tàu bóng tối ở biển Arab, sau khi phát hiện tàu này chạy không treo cờ.",
-            "Hội nghị Paris, do ông Barrot và Ngoại trưởng Anh Ed Miliband đồng chủ trì cùng lãnh đạo chính sách đối ngoại EU Kaja Kallas, còn bàn cách tăng số vụ lên tàu kiểm tra, bắt giữ và thu hồi cờ của các tàu nghi vấn, cũng như vận động thêm đồng minh ngoài châu Âu tham gia. Các bộ trưởng cũng sẽ thảo luận rủi ro môi trường và an ninh từ những tàu già cỗi này — Pháp từng bắt giữ một tàu treo cờ Benin nghi buôn lậu dầu ngoài khơi đảo Réunion hồi tháng 10. Với cuộc chiến sắp bước sang năm thứ năm vào tháng 2/2027, hội nghị được xem là phép thử xem 40 nước có thể đi xa hơn tuyên bố chung để phối hợp cưỡng chế thực sự trên biển hay không."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/allies-discuss-targeting-fuel-supplies-russia-france-says-2026-12-04/" },
-            { ten: "The National", link: "https://www.thenationalnews.com/news/europe/2026/12/02/eu-naval-force-boards-russian-shadow-fleet-tanker-in-arabian-sea-for-first-time/" },
-            { ten: "Bangkok Post (AFP)", link: "https://www.bangkokpost.com/world/3366325/france-uk-cohost-talks-to-combat-russias-shadow-fleet" }
-          ],
-          gio: "Chiều, Dec 4"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Mỹ không mời lãnh đạo IMF và Ngân hàng Thế giới dự thượng đỉnh G20 Miami — phá lệ từ năm 2008",
+          baiViet: [
+            "Chính quyền Tổng thống Donald Trump sẽ không mời Tổng giám đốc Quỹ Tiền tệ Quốc tế (IMF) Kristalina Georgieva và Chủ tịch Ngân hàng Thế giới Ajay Banga tới dự hội nghị thượng đỉnh G20 tại Miami ngày 14–15/12, theo tin độc quyền của Bloomberg đưa ngày 3/12 và được Reuters xác nhận qua các nguồn thạo tin. Người phát ngôn IMF xác nhận bà Georgieva sẽ không tham dự thượng đỉnh, còn Ngân hàng Thế giới cho biết tới nay vẫn chưa nhận được thư mời. Nhà Trắng, IMF và Ngân hàng Thế giới đều chưa bình luận chính thức về quyết định này.",
+            "Động thái phá vỡ một truyền thống kéo dài gần hai thập kỷ: bà Georgieva đã dự mọi hội nghị thượng đỉnh G20 kể từ khi nhậm chức năm 2019, còn ông Banga dự cả ba kỳ thượng đỉnh kể từ khi lên nắm Ngân hàng Thế giới năm 2023. Hai định chế tài chính có trụ sở tại Washington vẫn luôn được mời với tư cách khách mời 'ex officio' kể từ khi G20 nâng lên cấp lãnh đạo năm 2008. Theo các nguồn thạo tin, lý do Washington đưa ra là tinh gọn chương trình nghị sự mà Mỹ cho là ngày càng cồng kềnh. Ngoại trưởng Marco Rubio, đồng thời là cố vấn an ninh quốc gia của ông Trump, cho biết dự kiến có 34 quốc gia tham dự thượng đỉnh, gồm các thành viên G20 và 12–14 quan sát viên.",
+            "Quyết định này nối tiếp chuỗi động thái xa cách của Washington với hai định chế Bretton Woods: hồi tháng 10, Bộ trưởng Tài chính Scott Bessent đã bỏ họp thường niên của IMF và Ngân hàng Thế giới ở Bangkok, cũng như cuộc họp các bộ trưởng tài chính G20. Ở chiều ngược lại, Anh — nước sẽ giữ ghế chủ tịch G20 năm 2027 — đã phát tín hiệu riêng rằng London sẽ mời lại lãnh đạo hai định chế tới thượng đỉnh Manchester ngày 27–28/11/2027. Thượng đỉnh Miami, diễn ra tại khu nghỉ dưỡng Trump National Doral với bữa tối tại Mar-a-Lago tối 14/12, vì vậy sẽ là phép thử cho thấy diễn đàn G20 dưới thời chủ tịch Mỹ được định hình lại ra sao — và liệu các định chế tài chính đa phương còn giữ vai trò trong căn phòng nơi các nền kinh tế lớn nhất thế giới ra quyết định hay không."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/us-is-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-2026-12-03/" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/united-states/us-snubs-imf-world-bank-chiefs-from-trumps-g-20-leaders-summit" },
+            { ten: "Asahi Shimbun", link: "https://www.asahi.com/ajw/articles/17106006" }
+          ],
+          gio: "Sáng, Dec 6"
+        },
         {
           tieuDe: "Trump mời lãnh đạo G20 ăn tối tại Mar-a-Lago trước thượng đỉnh Miami — Putin vắng mặt, Nga cử Lavrov",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Wind Industry", link: "https://www.windindustry.com/news/world/article-7796-eeg-reform-and-grid-package-coalition-compromise-in-sight-solar-feed-in-tariff-to-stay-redispatch-reservation-to-be-dropped" }
           ],
           gio: "Sáng, Dec 5"
-        },
-        {
-          tieuDe: "Hàn Quốc: tòa phúc thẩm giảm án cựu Tổng thống Yoon trong vụ drone bay sang Triều Tiên — từ 30 năm xuống 23 năm",
-          baiViet: [
-            "Tòa án Cấp cao Seoul hôm thứ Sáu 4/12 đã giảm án tù của cựu Tổng thống Yoon Suk Yeol từ 30 năm xuống 23 năm trong vụ án ra lệnh cho drone bay sang Triều Tiên, với lý do hai tội danh mà tòa sơ thẩm kết luận — lạm quyền và giúp đỡ kẻ thù — nên được coi là một tội duy nhất. Tòa phúc thẩm cũng giảm án của cựu Bộ trưởng Quốc phòng Kim Yong-hyun từ 30 năm xuống 23 năm, và của cựu chỉ huy Bộ Tư lệnh Phản gián Quốc phòng Yeo In-hyung từ 15 năm xuống 10 năm. Cựu chỉ huy Bộ Tư lệnh Tác chiến Drone Kim Yong-dae được giảm từ 3 năm tù treo 5 năm xuống còn 2 tháng rưỡi tù treo 4 năm. Tòa vẫn giữ kết luận rằng chiến dịch drone nhằm tạo cớ để ban bố thiết quân luật, nhưng cho rằng chưa đủ bằng chứng cho thấy nó gây thiệt hại thực tế cho lợi ích quân sự của Hàn Quốc.",
-            "Vụ án bắt nguồn từ các chuyến bay drone quân sự sang Bình Nhưỡng vào khoảng tháng 10/2024, khoảng hai tháng trước khi ông Yoon bất ngờ ban bố thiết quân luật trong bài phát biểu truyền hình đêm khuya ngày 3/12/2024. Theo cáo buộc, ông Yoon ra lệnh cho đơn vị tác chiến drone bay vào lãnh thổ Triều Tiên để khiêu khích Bình Nhưỡng đáp trả, tạo ra cái cớ an ninh cho việc ban bố thiết quân luật. Triều Tiên khi đó đã nổi giận và cáo buộc miền Nam thả cả truyền đơn tuyên truyền. Tòa phúc thẩm nhận định các bị cáo 'đã lợi dụng căng thẳng quân sự giữa hai miền Triều Tiên và dùng quyền lực tới mức tối đa để kích động hành động khiêu khích từ Triều Tiên', nhưng vẫn giảm nhẹ hình phạt. Phía ông Yoon tuyên bố sẽ kháng cáo tiếp, khẳng định chiến dịch drone là biện pháp an ninh chính đáng, không liên quan tới thiết quân luật.",
-            "Ông Yoon hiện vẫn bị giam và đang đối mặt với 10 vụ án hình sự khác nhau. Riêng với tội danh nổi dậy qua việc ban bố thiết quân luật, ông đã bị tuyên án tù chung thân hồi tháng 2 và đang kháng cáo — phán quyết phúc thẩm cho tội danh này dự kiến được công bố ngày 26/1/2027. Lệnh thiết quân luật tháng 12/2024 chỉ kéo dài khoảng 6 giờ trước khi Quốc hội bỏ phiếu bác bỏ, nhưng đã đẩy Hàn Quốc vào cuộc khủng hoảng chính trị chưa từng có và dẫn tới việc ông Yoon bị luận tội, bị Tòa án Hiến pháp xác nhận bãi nhiệm hồi tháng 4/2025. Phán quyết hôm nay khép lại một chương trong loạt vụ án của ông Yoon, nhưng chương lớn nhất — vụ nổi dậy — vẫn còn chờ phán quyết vào đầu năm sau."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/south-korea-court-reduces-yoons-jail-sentence-north-korea-drone-case-23-years-2026-12-04/" },
-            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261204006951315" },
-            { ten: "Korea Herald", link: "https://www.koreaherald.com/article/10959695" }
-          ],
-          gio: "Chiều, Dec 4"
         },
 
 
