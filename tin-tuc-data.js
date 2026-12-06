@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Chủ Nhật 06/12/2026 — bản tin sáng",
+  capNhat: "Chủ Nhật 06/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Israel nói đã diệt thủ lĩnh quân sự của Hamas ở Gaza — người thứ năm giữ chức vụ này kể từ khi chiến sự bùng nổ",
+          baiViet: [
+            "Quân đội Israel cho biết đã tiêu diệt Nafez Sbeih, thủ lĩnh cánh quân sự của Hamas, trong một cuộc không kích qua đêm nhằm vào Gaza. Trong tuyên bố chung với Bộ trưởng Quốc phòng, Thủ tướng Benjamin Netanyahu nói Sbeih từng tham gia nhiều vụ tấn công nhằm vào dân thường và binh sĩ Israel, đồng thời khẳng định Israel sẽ tiếp tục 'tính sổ' với toàn bộ lãnh đạo Hamas. Phía Hamas chưa công khai xác nhận cái chết của Sbeih, và Reuters cho biết chưa liên lạc được với nhóm này để lấy bình luận.",
+            "Đây là thủ lĩnh quân sự thứ năm của Hamas bị Israel tiêu diệt kể từ ngày 7/10/2023, khi các tay súng do Hamas dẫn đầu tấn công xuyên biên giới vào Israel, châm ngòi cho cuộc chiến ở Gaza. Israel vẫn tiến hành các cuộc không kích gần như hằng ngày tại Gaza kể từ khi lệnh ngừng bắn do Mỹ làm trung gian có hiệu lực vào tháng 10/2025; Tel Aviv nói mục tiêu là các tay súng Hamas từng tấn công dân thường và binh sĩ hoặc đe dọa lực lượng của mình trong dải đất này, trong khi hai bên liên tục cáo buộc nhau vi phạm lệnh ngừng bắn — một phần của kế hoạch rộng hơn do Mỹ hậu thuẫn nhằm chấm dứt chiến tranh.",
+            "Theo giới chức y tế Gaza, hơn 1.700 người Palestine đã thiệt mạng ở Gaza kể từ khi lệnh ngừng bắn bắt đầu, trong khi 5 binh sĩ Israel thiệt mạng trong cùng giai đoạn. Vụ không kích diễn ra đúng lúc căng thẳng khu vực leo thang trên nhiều mặt trận: liên minh do Saudi Arabia dẫn đầu vừa mở chiến dịch quân sự đáp trả Houthi, và eo biển Hormuz chứng kiến loạt vụ nổ trên các tàu chở dầu — cho thấy lệnh ngừng bắn mong manh ở Gaza đang bị thử thách bởi một Trung Đông ngày càng bất ổn."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/" },
+            { ten: "CGTN", link: "https://news.cgtn.com/news/2026-12-06/news-1SEAmSRWkyQ/p.html" },
+            { ten: "WION", link: "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-us-executes-fort-hood-gunman-pakistan-mine-attack-1796535889720/amp" }
+          ],
+          gio: "Chiều, Dec 6"
+        },
         {
           tieuDe: "Liên minh do Saudi dẫn đầu mở 'phản ứng quân sự quyết định' với Houthi sau loạt tên lửa nhắm vào Riyadh",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 5"
         },
-        {
-          tieuDe: "Kim Jong-un thăm cấp nhà nước Trung Quốc lần đầu sau 44 năm — Bắc Kinh và Bình Nhưỡng xích lại gần nhau",
-          baiViet: [
-            "Nhà lãnh đạo Triều Tiên Kim Jong-un đã kết thúc chuyến thăm cấp nhà nước tới Trung Quốc từ ngày 1 đến 3/12, chuyến thăm chính thức đầu tiên của ông tới Bắc Kinh và là chuyến thăm cấp nhà nước đầu tiên của một lãnh đạo Triều Tiên sau 44 năm, kể từ khi ông nội ông, Kim Nhật Thành, tới Bắc Kinh năm 1982. Ông Kim đi bằng đoàn tàu bọc thép quen thuộc, tới ga Bắc Kinh vào chiều 1/12 cùng phu nhân Ri Sol-ju, được Chủ tịch Tập Cận Bình và phu nhân Bành Lệ Viện đón tiếp trọng thể tại Đại lễ đường Nhân dân với nghi lễ 21 phát súng chào mừng. Đây là chuyến thăm Trung Quốc thứ bảy của ông Kim kể từ khi lên nắm quyền cuối năm 2011, và diễn ra chưa đầy nửa năm sau chuyến thăm cấp nhà nước của ông Tập tới Bình Nhưỡng hồi tháng 6.",
-            "Trong cuộc hội đàm tối 1/12, hai nhà lãnh đạo nhất trí cùng nhau bảo vệ chủ quyền và an ninh của hai nước thông qua trao đổi chiến lược chặt chẽ, đồng thời cam kết mở rộng hợp tác chính trị, kinh tế và văn hóa. Ngày 2/12, ông Kim được mời vào Trung Nam Hải — khu compound nơi ở và làm việc của giới lãnh đạo cao nhất Trung Quốc — để uống trà và ăn trưa cùng ông Tập, lần đầu tiên ông bước vào nơi này trong bảy chuyến thăm. Ông cũng thăm Trường Đảng Trung ương, học viện đào tạo cán bộ cấp cao của Đảng Cộng sản Trung Quốc. Ngày 3/12, ông Kim tới Thiên Tân, tham quan cảng Thiên Tân và khu phố văn hóa cổ cùng Ủy viên Thường vụ Vương Hỗ Ninh, rồi trở về nước trong ngày.",
-            "Giới quan sát nhận định chuyến thăm nhằm củng cố quan hệ với nước bảo trợ kinh tế lớn nhất của Bình Nhưỡng trong bối cảnh Triều Tiên vẫn chịu các lệnh trừng phạt quốc tế nặng nề vì chương trình hạt nhân, đồng thời khẳng định vị thế khu vực của ông Kim sau khi nước này xích lại gần Nga qua hợp tác liên quan tới chiến sự Ukraine. Chủ tịch Tập gọi đây là chuyến thăm 'lịch sử' và cho biết hai bên đạt 'đồng thuận quan trọng mới' về duy trì trao đổi cấp cao, làm sâu sắc hợp tác thực chất và giao lưu nhân dân. Một số nhà phân tích cho rằng chuyến thăm còn đặt ông Tập vào vị trí có thể chuyển thông điệp từ ông Kim tới Tổng thống Mỹ Donald Trump tại hội nghị thượng đỉnh G20 ở Miami trong tháng này, trong lúc Bắc Kinh tìm cách đóng vai trò trung gian cho đối thoại Washington — Bình Nhưỡng."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/pomp-symbolism-mark-kim-jong-uns-first-state-visit-china-2026-12-04/" },
-            { ten: "Yonhap", link: "https://m-en.yna.co.kr/view/AEN20261202001452315" },
-            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/china-xi-jinping-north-korea-steadfast-support-visit-6597826" }
-          ],
-          gio: "Sáng, Dec 5"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Mỹ bất ngờ mất 6.000 việc làm trong tháng 11 — thất nghiệp vẫn xuống 4%, thấp nhất gần 2 năm",
+          baiViet: [
+            "Kinh tế Mỹ bất ngờ mất 6.000 việc làm trong tháng 11, theo báo cáo của Bộ Lao động công bố hôm thứ Sáu 4/12 — thấp hơn rất nhiều so với dự báo tăng 90.000 việc làm của giới kinh tế, và là lần thứ hai trong 5 tháng số việc làm giảm. Cục Thống kê Lao động mô tả mức thay đổi này là 'về cơ bản không đổi', nhưng cú đảo chiều rất mạnh so với tháng 10, khi số việc làm tăng 144.000. Các số liệu tháng 9 và tháng 10 còn bị điều chỉnh giảm tổng cộng 78.000 việc làm, cho thấy thị trường lao động yếu hơn nhiều so với đánh giá ban đầu.",
+            "Nghịch lý của báo cáo nằm ở chỗ tỉ lệ thất nghiệp vẫn giảm xuống 4% từ mức 4,1% — thấp nhất kể từ tháng 1/2025 — chủ yếu vì 178.000 người rời khỏi lực lượng lao động, chứ không phải vì việc làm tăng. Tỉ lệ tham gia lực lượng lao động rơi xuống 61,8%. Ngành giải trí — khách sạn mất 31.000 việc làm, chuyển phát nhanh mất 22.000, vận tải — kho bãi mất 13.000 và bán lẻ mất 6.000, trong khi khu vực tư nhân chỉ tăng 6.000 và khu vực nhà nước giảm 12.000. Tăng trưởng lương theo năm chậm lại còn 3%. Báo cáo việc làm tư nhân ADP lại vẽ bức tranh khác hẳn, với 76.000 việc làm mới trong tháng 11.",
+            "Đây là dữ liệu kinh tế lớn cuối cùng trước cuộc họp chính sách của Cục Dự trữ Liên bang Mỹ ngày 9/12, nơi giới đầu tư gần như chắc chắn Fed sẽ tăng lãi suất 25 điểm cơ bản. Giới kinh tế cho rằng thị trường lao động chưa sụp đổ mà đang ở trạng thái 'ít tuyển, ít sa thải', song báo cáo yếu có thể khiến Fed thận trọng hơn với các đợt tăng lãi suất trong năm 2027. Thị trường chứng khoán Mỹ đã phản ứng tiêu cực trong phiên cuối tuần, khi nhà đầu tư cân nhắc khả năng tăng trưởng chậm lại đi kèm lạm phát vẫn cao."
+          ],
+          nguon: [
+            { ten: "Reuters (via Kitco)", link: "https://www.kitco.com/news/off-the-wire/2026-12-04/us-economy-unexpectedly-loses-jobs-november-unemployment-rate-falls-40" },
+            { ten: "CNN", link: "https://www.cnn.com/2026/12/04/economy/us-jobs-report-november?cid=external-feeds_iluminar_meta" },
+            { ten: "The Wall Street Journal", link: "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63" }
+          ],
+          gio: "Chiều, Dec 6"
+        },
         {
           tieuDe: "Fed gần như chắc chắn tăng lãi suất ngày 9/12 — 101/101 nhà kinh tế trong khảo sát Reuters đồng thuận",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 5"
         },
-        {
-          tieuDe: "CEO Nvidia Jensen Huang bị chất vấn gay gắt tại Thượng viện Mỹ — thừa nhận chip AI bị tuồn sang Trung Quốc",
-          baiViet: [
-            "Giám đốc điều hành Nvidia Jensen Huang đã trải qua gần ba giờ chất vấn căng thẳng trước Ủy ban Ngân hàng Thượng viện Mỹ hôm thứ Năm 3/12, khi các thượng nghị sĩ cả hai đảng đồng loạt chỉ trích ông về vụ bê bối tình ái liên quan tới một phụ nữ bị nghi có liên hệ với tình báo Trung Quốc và về việc chip AI tiên tiến của Nvidia lọt sang Trung Quốc bất chấp lệnh cấm xuất khẩu của Mỹ. Lần đầu tiên ông Huang công khai thừa nhận: 'Đáng tiếc là tôi tin rằng máy tính chứa chip của chúng tôi đang bị tuồn lậu.' Trước đó ông từng nhiều lần khẳng định không có bằng chứng nào cho thấy chip Nvidia bị chuyển hướng trái phép. Ông cũng tiết lộ mối quan hệ với Alice Huang — cựu giám đốc hãng Megaspeed có trụ sở tại Singapore, bị cáo buộc tuồn chip Nvidia sang Trung Quốc — bắt đầu từ năm 2024 và kéo dài tới đầu năm 2026, dù Nvidia đã đưa Megaspeed vào danh sách cấm bán.",
-            "Phiên điều trần diễn ra sau khi hội đồng quản trị Nvidia nhất trí khôi phục chức vụ cho ông Huang tháng trước, sau khi Tổng thống Donald Trump can thiệp và công ty nhận được cam kết từ các quan chức cấp cao về an ninh quốc gia. Các thượng nghị sĩ cho rằng ông Huang đã không tự nguyện khai báo với hội đồng quản trị về mối quan hệ của mình và đã từ chức trước khi hội đồng họp bàn về tương lai của ông. Thượng nghị sĩ Pete Ricketts đề nghị trát đòi toàn bộ hội đồng quản trị ra điều trần, được Chủ tịch Tim Scott và thượng nghị sĩ Elizabeth Warren — người sẽ nắm ghế chủ tịch ủy ban khi đảng Dân chủ kiểm soát Quốc hội từ tháng 1 — đồng tình về nguyên tắc. Ủy ban cũng bỏ phiếu chuẩn bị trát đòi Bộ trưởng Thương mại Howard Lutnick nếu ông không ra điều trần công khai vào ngày 17/12, sau khi ông Lutnick đồng ý rồi lại rút lại lời hứa ra điều trần về vụ Nvidia.",
-            "Căng thẳng chưa dừng lại: Ủy ban Tình báo Hạ viện đã yêu cầu ông Huang tham dự một phiên điều trần kín vào ngày 10/12 để làm rõ khả năng tình báo Trung Quốc xâm nhập Nvidia và liệu công nghệ nhạy cảm của Mỹ có bị lộ hay không. Trước đó, ông Huang đã trải qua buổi phỏng vấn kín gần 12 giờ với hai ủy ban Hạ viện hôm thứ Ba. Cổ phiếu Nvidia giảm 0,8% trong phiên giao dịch qua đêm sau phiên điều trần và vẫn thấp hơn khoảng 20% so với đầu năm. Các thượng nghị sĩ còn đặt câu hỏi về khoản đóng góp 25 triệu USD của Nvidia cho dự án phòng khiêu vũ của Nhà Trắng, cho thấy các tập đoàn công nghệ lớn đang trở thành tâm điểm giám sát lưỡng đảng và có thể thành chủ đề tranh cử năm 2028."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/" },
-            { ten: "Daily Sabah", link: "https://www.dailysabah.com/business/economy/remarkable-grilling-takeaways-from-senate-hearing-for-nvidia-ceo" },
-            { ten: "NPR (WNCW)", link: "https://www.wncw.org/2026-12-04/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing" }
-          ],
-          gio: "Sáng, Dec 5"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Ngân hàng Trung ương Ấn Độ tăng lãi suất 50 điểm lên 6% — mức tăng mạnh nhất trong hơn 4 năm",
+          baiViet: [
+            "Ngân hàng Dự trữ Ấn Độ (RBI) hôm thứ Sáu 4/12 đã tăng lãi suất repo chuẩn thêm 50 điểm cơ bản lên 6%, mức tăng mạnh nhất kể từ tháng 9/2022 và là đợt tăng thứ hai liên tiếp, nâng tổng mức tăng từ tháng 10 lên 75 điểm cơ bản. Ủy ban Chính sách Tiền tệ gồm 6 thành viên bỏ phiếu 5–1 ủng hộ quyết định này, với Thống đốc Sanjay Malhotra nhấn mạnh lạm phát — được ông gọi là 'kẻ giết người thầm lặng' — đang đe dọa tăng trưởng. Lãi suất cho vay của các ngân hàng thương mại và lãi suất tiền gửi được dự báo sẽ tăng theo.",
+            "Động thái cứng rắn này diễn ra sau khi lạm phát bán lẻ của Ấn Độ trong tháng 10 đạt 6,09% so với cùng kỳ, vượt ngưỡng chịu đựng trên 6% của ngân hàng trung ương lần đầu tiên sau 2 năm. RBI giữ nguyên lập trường 'thắt chặt có hiệu chỉnh', để ngỏ khả năng tăng thêm tùy theo dữ liệu sắp tới, đồng thời nâng dự báo lạm phát cả năm tài chính 2026–27 lên 5,3%. Lãi suất cơ sở tiền gửi (SDF) lên 5,75%, còn lãi suất cho vay cận biên (MSF) và lãi suất ngân hàng lên 6,25%.",
+            "Đáng chú ý, RBI đồng thời nâng dự báo tăng trưởng GDP năm tài chính 2026–27 từ 7,1% lên 7,5%, cho thấy ngân hàng trung ương tin rằng nền kinh tế đủ khỏe để chịu thêm thắt chặt. Chỉ 3 trong 14 nhà kinh tế được The Wall Street Journal khảo sát dự báo đúng mức tăng 50 điểm — phần lớn chỉ kỳ vọng 25 điểm. Biên bản cuộc họp sẽ được công bố ngày 18/12, và kỳ họp chính sách tiếp theo diễn ra ngày 3–5/2/2027. Quyết định của Ấn Độ nối dài làn sóng thắt chặt toàn cầu, khi Fed, Ngân hàng Trung ương Canada, ECB và Ngân hàng Anh đều được dự báo tăng lãi suất trong tháng 12."
+          ],
+          nguon: [
+            { ten: "The Economic Times", link: "https://economictimes.indiatimes.com/news/economy/policy/rbi-monetary-policy-december-2026-repo-rate-6-0-50bps-decision-mpc-meeting-sanjay-malhotra-key-announcements/articleshow/136439901.cms" },
+            { ten: "The Hindu", link: "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece" },
+            { ten: "The Wall Street Journal", link: "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d" }
+          ],
+          gio: "Chiều, Dec 6"
+        },
         {
           tieuDe: "Mỹ không mời lãnh đạo IMF và Ngân hàng Thế giới dự thượng đỉnh G20 Miami — phá lệ từ năm 2008",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "TVC News", link: "https://www.tvcnews.tv/trump-invites-tinubu-ruto-to-2026-g20-summit-in-miami/" }
           ],
           gio: "Chiều, Dec 5"
-        },
-        {
-          tieuDe: "Đức: công đoàn và ngành năng lượng thúc chính phủ thông qua cải cách trợ giá điện tái tạo trước hạn chót cuối năm",
-          baiViet: [
-            "Các công đoàn và hiệp hội ngành năng lượng Đức hôm thứ Sáu 4/12 đã cùng kêu gọi chính phủ của Thủ tướng Friedrich Merz thông qua ngay trong tuần tới gói cải cách trợ giá điện tái tạo, theo văn bản mà Reuters tiếp cận được. Lời kêu gọi được đưa ra trong lúc thỏa thuận thỏa hiệp mà các nghị sĩ liên minh CDU/CSU và SPD đạt được hôm thứ Hai đang có nguy cơ đổ vỡ vì tranh cãi mới trong khối bảo thủ của ông Merz: Bộ trưởng Kinh tế Katherina Reiche được cho là đang tìm cách chặn thỏa thuận này. Thời gian đang cạn dần — sự phê chuẩn của Ủy ban châu Âu đối với luật năng lượng tái tạo hiện hành theo quy định viện trợ nhà nước sẽ hết hạn vào cuối năm nay, và nếu không có luật mới, các nhà máy điện tái tạo mới sẽ rơi vào khoảng trống tài trợ từ tháng 1/2027.",
-            "Thỏa hiệp do hai phó trưởng đoàn nghị sĩ Sepp Müller (CDU/CSU) và Armand Zorn (SPD) thống nhất trong thư chung ngày 30/11 giữ lại mức giá mua điện cố định cho các hệ thống điện mặt trời mái nhà nhỏ tới 20 kW trong năm năm nữa, với thời gian hưởng giá ưu đãi 20 năm — một nhượng bộ quan trọng so với dự thảo trước đó của chính phủ vốn muốn chấm dứt cơ chế này. Với các hệ thống từ 21 đến 50 kW, chủ đầu tư được lựa chọn hưởng giá trị thị trường, còn từ 51 kW trở lên phải bán điện trực tiếp ra thị trường. Gói cải cách còn thay cơ chế dự trữ điều độ gây tranh cãi bằng giới hạn công suất đấu nối mới: điện gió trên bờ nối lưới ở mức 280 W/m² diện tích cánh quạt, điện mặt trời ở 70% công suất, và thấp hơn nữa tại các khu vực tắc nghẽn lưới. Mục tiêu điện tái tạo chiếm ít nhất 80% tổng tiêu thụ điện vào năm 2030 được giữ nguyên.",
-            "Phía ủng hộ thỏa hiệp cho rằng nó vừa bảo vệ điện mặt trời hộ gia đình, vừa kiềm chế chi phí hệ thống: hạn ngạch gió ở miền Nam nước Đức được kỳ vọng tiết kiệm gần 7 tỷ euro chi phí hệ thống điện. Nhưng bà Reiche vẫn phản đối và cho rằng hiện đại hóa lưới điện chỉ có thể thực hiện bằng vốn tư nhân, đồng thời bác bỏ khả năng quốc hữu hóa thêm các đơn vị vận hành lưới điện — việc nâng cấp lưới truyền tải tới năm 2045 có thể tốn tới 392 tỷ euro, chưa kể khoảng 239 tỷ euro cho lưới phân phối. Nếu Quốc hội không thông qua gói cải cách trước cuối năm, giới đầu tư điện gió và điện mặt trời sẽ đối mặt với bất định kéo dài, đúng lúc Đức cần đẩy nhanh chuyển đổi năng lượng để đạt các mục tiêu khí hậu đã cam kết."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/business/energy/unions-industry-urge-germany-pass-green-power-reforms-2026-12-04/" },
-            { ten: "pv magazine", link: "https://www.pv-magazine.com/2026/12/01/germany-sets-out-solar-tariff-and-grid-connection-reforms/" },
-            { ten: "Wind Industry", link: "https://www.windindustry.com/news/world/article-7796-eeg-reform-and-grid-package-coalition-compromise-in-sight-solar-feed-in-tariff-to-stay-redispatch-reservation-to-be-dropped" }
-          ],
-          gio: "Sáng, Dec 5"
         },
 
 
