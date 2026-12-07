@@ -5,12 +5,25 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Hai 07/12/2026 — bản tin chiều",
+  capNhat: "Thứ Ba 08/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Houthi tấn công bằng máy bay không người lái vào tháp Faisaliah ở thủ đô Riyadh",
+          baiViet: [
+            "Một máy bay không người lái đã lao vào mặt tiền phía đông của tháp Faisaliah, tòa nhà chọc trời biểu tượng của thủ đô Riyadh, vào tối Chủ nhật 6/12, gây hư hại vật chất ở mức hạn chế và không có người bị thương, theo thông báo của cơ quan phòng vệ dân sự Saudi Arabia. Phóng viên tại hiện trường cho biết đã nhìn thấy thiết bị bay ở tầm thấp trên bầu trời thành phố trước khi nó phát nổ khi va chạm với tòa tháp cao 267 mét, công trình chọc trời đầu tiên của Saudi Arabia, hoàn thành năm 2000 và là nơi đặt văn phòng, khách sạn cùng trung tâm thương mại.",
+            "Lực lượng Houthi ở Yemen đã lên tiếng nhận trách nhiệm về vụ tấn công. Phát ngôn viên quân sự của nhóm, Yahya Saree, gọi đây là một đòn đánh chính xác và cho rằng hành động nhằm đáp trả lời đe dọa của liên quân do Saudi Arabia dẫn đầu đối với thủ đô Sanaa do Houthi kiểm soát. Đáng chú ý, chỉ một ngày trước đó, nhóm này đã công khai cảnh báo sẽ nhắm vào tháp Faisaliah và trụ sở tập đoàn dầu khí Aramco nếu liên quân tấn công một cơ sở dầu mỏ ở Sanaa.",
+            "Giới chức Saudi Arabia cho biết hệ thống phòng không đã đánh chặn nhiều máy bay không người lái khác của Houthi hướng về khu vực Riyadh trong cùng ngày, trong đó có ba chiếc bị bắn hạ trước khi tới mục tiêu. Đây đã là vụ tấn công thứ năm nhằm vào một tòa nhà cao tầng ở Riyadh trong vòng một tháng, và cùng thời điểm Houthi còn tuyên bố đánh trúng một nhà máy điện trên đảo Farasan ở Biển Đỏ. Diễn biến cho thấy căng thẳng khu vực tiếp tục leo thang trong bối cảnh cuộc xung đột liên quan tới Iran vẫn chưa có lối thoát ngoại giao, khiến các nước vùng Vịnh phải đặt hệ thống phòng thủ trong tình trạng báo động cao."
+          ],
+          nguon: [
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower" },
+            { ten: "Arab News", link: "https://www.arabnews.com/saudi-arabia/muslim-world-league-gulf-bloc-condemn-houthi-strike-on-riyadh-tower-3015476" }
+          ],
+          gio: "Sáng, Dec 8"
+        },
         {
           tieuDe: "Máy bay C909 do Trung Quốc chế tạo lần đầu bay thương mại định kỳ tới Úc — tuyến Bali–Darwin từ 18/3/2027",
           baiViet: [
@@ -39,20 +52,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 7"
         },
-        {
-          tieuDe: "Israel nói đã diệt thủ lĩnh quân sự của Hamas ở Gaza — người thứ năm giữ chức vụ này kể từ khi chiến sự bùng nổ",
-          baiViet: [
-            "Quân đội Israel cho biết đã tiêu diệt Nafez Sbeih, thủ lĩnh cánh quân sự của Hamas, trong một cuộc không kích qua đêm nhằm vào Gaza. Trong tuyên bố chung với Bộ trưởng Quốc phòng, Thủ tướng Benjamin Netanyahu nói Sbeih từng tham gia nhiều vụ tấn công nhằm vào dân thường và binh sĩ Israel, đồng thời khẳng định Israel sẽ tiếp tục 'tính sổ' với toàn bộ lãnh đạo Hamas. Phía Hamas chưa công khai xác nhận cái chết của Sbeih, và Reuters cho biết chưa liên lạc được với nhóm này để lấy bình luận.",
-            "Đây là thủ lĩnh quân sự thứ năm của Hamas bị Israel tiêu diệt kể từ ngày 7/10/2023, khi các tay súng do Hamas dẫn đầu tấn công xuyên biên giới vào Israel, châm ngòi cho cuộc chiến ở Gaza. Israel vẫn tiến hành các cuộc không kích gần như hằng ngày tại Gaza kể từ khi lệnh ngừng bắn do Mỹ làm trung gian có hiệu lực vào tháng 10/2025; Tel Aviv nói mục tiêu là các tay súng Hamas từng tấn công dân thường và binh sĩ hoặc đe dọa lực lượng của mình trong dải đất này, trong khi hai bên liên tục cáo buộc nhau vi phạm lệnh ngừng bắn — một phần của kế hoạch rộng hơn do Mỹ hậu thuẫn nhằm chấm dứt chiến tranh.",
-            "Theo giới chức y tế Gaza, hơn 1.700 người Palestine đã thiệt mạng ở Gaza kể từ khi lệnh ngừng bắn bắt đầu, trong khi 5 binh sĩ Israel thiệt mạng trong cùng giai đoạn. Vụ không kích diễn ra đúng lúc căng thẳng khu vực leo thang trên nhiều mặt trận: liên minh do Saudi Arabia dẫn đầu vừa mở chiến dịch quân sự đáp trả Houthi, và eo biển Hormuz chứng kiến loạt vụ nổ trên các tàu chở dầu — cho thấy lệnh ngừng bắn mong manh ở Gaza đang bị thử thách bởi một Trung Đông ngày càng bất ổn."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/" },
-            { ten: "CGTN", link: "https://news.cgtn.com/news/2026-12-06/news-1SEAmSRWkyQ/p.html" },
-            { ten: "WION", link: "https://www.wionews.com/world/live-blog-latest-india-world-news-today-live-us-executes-fort-hood-gunman-pakistan-mine-attack-1796535889720/amp" }
-          ],
-          gio: "Chiều, Dec 6"
-        },
 
 
 
@@ -66,6 +65,19 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Anh ký thỏa thuận thương mại dịch vụ lịch sử với Thụy Sĩ",
+          baiViet: [
+            "Anh và Thụy Sĩ đã chính thức ký một hiệp định thương mại tự do mới tập trung vào lĩnh vực dịch vụ vào sáng thứ Hai 7/12 tại số 10 phố Downing, với sự tham dự của Thủ tướng Anh Andy Burnham và Tổng thống Thụy Sĩ Guy Parmelin. Chính phủ Anh gọi đây là thỏa thuận tốt nhất từ trước tới nay của nước này về xuất khẩu dịch vụ, đồng thời là bước nâng cấp lớn cho quan hệ thương mại song phương kể từ khi Anh rời Liên minh châu Âu. Theo ước tính của Bộ Thương mại Anh, thỏa thuận có thể giúp xuất khẩu dịch vụ của Anh sang Thụy Sĩ tăng thêm 5,2 tỷ bảng mỗi năm về dài hạn.",
+            "Điểm đáng chú ý nhất của hiệp định là các điều khoản tạo thuận lợi cho lao động dịch vụ: chuyên gia Anh được miễn thị thực tới Thụy Sĩ tối đa 90 ngày mỗi năm, còn doanh nghiệp hai nước được điều chuyển nhân sự sang làm việc ở nước còn lại trong thời gian lên tới 5 năm. Thỏa thuận cũng giảm bớt thủ tục giấy tờ, hỗ trợ thanh toán số và thương mại không giấy tờ, đồng thời mở đường cho việc xóa phí chuyển vùng di động giữa hai nước trong tương lai. Ngoài ra, theo một thỏa thuận riêng, công dân Anh sẽ được sử dụng cổng kiểm soát tự động tại các sân bay Zurich, Geneva và Basel từ năm 2030.",
+            "Hiệp định này thay thế các thỏa thuận có từ năm 1972 vốn được duy trì tạm thời sau Brexit, và là hiệp định thương mại hậu Brexit đầu tiên của Anh chỉ tập trung vào dịch vụ thay vì hàng hóa. Hai bên bắt đầu đàm phán hiện đại hóa quan hệ thương mại từ năm 2023 và đạt được thỏa thuận về nguyên tắc từ tháng 7 vừa qua. Tuy nhiên, người dân và doanh nghiệp sẽ chưa hưởng lợi ngay: hiệp định còn phải chờ quốc hội hai nước phê chuẩn và dự kiến có hiệu lực sớm nhất vào cuối năm 2028."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/uk/britain-switzerland-sign-deal-boost-services-trade-2026-12-07/" },
+            { ten: "GOV.UK", link: "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland" }
+          ],
+          gio: "Sáng, Dec 8"
+        },
         {
           tieuDe: "Bầu cử Pháp: Le Pen vẫn dẫn đầu vòng một, thị trưởng Cannes Lisnard bứt phá mạnh",
           baiViet: [
@@ -94,20 +106,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 7"
         },
-        {
-          tieuDe: "Mỹ bất ngờ mất 6.000 việc làm trong tháng 11 — thất nghiệp vẫn xuống 4%, thấp nhất gần 2 năm",
-          baiViet: [
-            "Kinh tế Mỹ bất ngờ mất 6.000 việc làm trong tháng 11, theo báo cáo của Bộ Lao động công bố hôm thứ Sáu 4/12 — thấp hơn rất nhiều so với dự báo tăng 90.000 việc làm của giới kinh tế, và là lần thứ hai trong 5 tháng số việc làm giảm. Cục Thống kê Lao động mô tả mức thay đổi này là 'về cơ bản không đổi', nhưng cú đảo chiều rất mạnh so với tháng 10, khi số việc làm tăng 144.000. Các số liệu tháng 9 và tháng 10 còn bị điều chỉnh giảm tổng cộng 78.000 việc làm, cho thấy thị trường lao động yếu hơn nhiều so với đánh giá ban đầu.",
-            "Nghịch lý của báo cáo nằm ở chỗ tỉ lệ thất nghiệp vẫn giảm xuống 4% từ mức 4,1% — thấp nhất kể từ tháng 1/2025 — chủ yếu vì 178.000 người rời khỏi lực lượng lao động, chứ không phải vì việc làm tăng. Tỉ lệ tham gia lực lượng lao động rơi xuống 61,8%. Ngành giải trí — khách sạn mất 31.000 việc làm, chuyển phát nhanh mất 22.000, vận tải — kho bãi mất 13.000 và bán lẻ mất 6.000, trong khi khu vực tư nhân chỉ tăng 6.000 và khu vực nhà nước giảm 12.000. Tăng trưởng lương theo năm chậm lại còn 3%. Báo cáo việc làm tư nhân ADP lại vẽ bức tranh khác hẳn, với 76.000 việc làm mới trong tháng 11.",
-            "Đây là dữ liệu kinh tế lớn cuối cùng trước cuộc họp chính sách của Cục Dự trữ Liên bang Mỹ ngày 9/12, nơi giới đầu tư gần như chắc chắn Fed sẽ tăng lãi suất 25 điểm cơ bản. Giới kinh tế cho rằng thị trường lao động chưa sụp đổ mà đang ở trạng thái 'ít tuyển, ít sa thải', song báo cáo yếu có thể khiến Fed thận trọng hơn với các đợt tăng lãi suất trong năm 2027. Thị trường chứng khoán Mỹ đã phản ứng tiêu cực trong phiên cuối tuần, khi nhà đầu tư cân nhắc khả năng tăng trưởng chậm lại đi kèm lạm phát vẫn cao."
-          ],
-          nguon: [
-            { ten: "Reuters (via Kitco)", link: "https://www.kitco.com/news/off-the-wire/2026-12-04/us-economy-unexpectedly-loses-jobs-november-unemployment-rate-falls-40" },
-            { ten: "CNN", link: "https://www.cnn.com/2026/12/04/economy/us-jobs-report-november?cid=external-feeds_iluminar_meta" },
-            { ten: "The Wall Street Journal", link: "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63" }
-          ],
-          gio: "Chiều, Dec 6"
-        },
 
 
 
@@ -121,6 +119,19 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Thủ tướng Ấn Độ Modi công du 4 nước, dự thượng đỉnh G20 tại Miami",
+          baiViet: [
+            "Bộ Ngoại giao Ấn Độ ngày thứ Hai 7/12 công bố lịch trình chuyến công du kéo dài một tuần của Thủ tướng Narendra Modi, từ ngày 10 tới 17/12, qua bốn nước là Cộng hòa Czech, Canada, Mỹ và Bỉ. Trọng tâm của chuyến đi là Hội nghị thượng đỉnh các nhà lãnh đạo G20 lần thứ 21, diễn ra tại Miami vào ngày 14 và 15/12 theo lời mời của Tổng thống Mỹ Donald Trump, nơi ông Modi dự kiến phát biểu tại ba phiên thảo luận về tăng trưởng và bãi bỏ quy định, an ninh năng lượng cùng đổi mới sáng tạo.",
+            "Chuyến đi mở đầu tại Prague vào ngày 10 và 11/12, chuyến thăm đầu tiên của một thủ tướng Ấn Độ tới Cộng hòa Czech. Ông Modi sẽ hội kiến Tổng thống Petr Pavel và hội đàm với Thủ tướng Andrej Babis về thương mại, đầu tư, hợp tác quốc phòng và khoa học công nghệ. Sau đó, ông tới Canada ngày 11 và 12/12, chuyến thăm song phương đầu tiên của ông tới nước này kể từ năm 2015, để hội đàm với Thủ tướng Mark Carney về thương mại, năng lượng, khoáng sản quan trọng, quốc phòng và giáo dục, đồng thời gặp gỡ cộng đồng người Ấn tại Toronto.",
+            "Tại Miami, bên cạnh các phiên họp chính thức của G20, ông Modi dự kiến có các cuộc gặp song phương với lãnh đạo nhiều nước thành viên để trao đổi về tăng trưởng bao trùm, an ninh năng lượng và phát triển dựa trên công nghệ, cùng những vấn đề mà các nước phương Nam quan tâm. Chuyến đi khép lại tại Bỉ vào ngày 16 và 17/12, nơi ông sẽ gặp gỡ lãnh đạo Liên minh châu Âu để thúc đẩy quan hệ Ấn Độ - EU, trong bối cảnh hai bên đang tiến gần tới việc ký kết một hiệp định thương mại tự do được chờ đợi từ lâu."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/india/india-pm-modi-visit-czech-republic-canada-us-belgium-december-10-17-2026-12-07/" },
+            { ten: "The Statesman", link: "https://www.thestatesman.com/india/pm-modis-four-nation-tour-to-focus-on-trade-investment-and-strategic-ties-1503671842.html" }
+          ],
+          gio: "Sáng, Dec 8"
+        },
         {
           tieuDe: "Hàn Quốc: khu trượt tuyết chật vật mở cửa vì mùa đông ấm bất thường — El Niño siêu mạnh",
           baiViet: [
@@ -148,20 +159,6 @@ window.TIN_TUC = {
             { ten: "TradersUnion", link: "https://tradersunion.com/news/geopolitics-trade/show/4495708-brazil-canada-mercosur-trade-talks/" }
           ],
           gio: "Sáng, Dec 7"
-        },
-        {
-          tieuDe: "Ngân hàng Trung ương Ấn Độ tăng lãi suất 50 điểm lên 6% — mức tăng mạnh nhất trong hơn 4 năm",
-          baiViet: [
-            "Ngân hàng Dự trữ Ấn Độ (RBI) hôm thứ Sáu 4/12 đã tăng lãi suất repo chuẩn thêm 50 điểm cơ bản lên 6%, mức tăng mạnh nhất kể từ tháng 9/2022 và là đợt tăng thứ hai liên tiếp, nâng tổng mức tăng từ tháng 10 lên 75 điểm cơ bản. Ủy ban Chính sách Tiền tệ gồm 6 thành viên bỏ phiếu 5–1 ủng hộ quyết định này, với Thống đốc Sanjay Malhotra nhấn mạnh lạm phát — được ông gọi là 'kẻ giết người thầm lặng' — đang đe dọa tăng trưởng. Lãi suất cho vay của các ngân hàng thương mại và lãi suất tiền gửi được dự báo sẽ tăng theo.",
-            "Động thái cứng rắn này diễn ra sau khi lạm phát bán lẻ của Ấn Độ trong tháng 10 đạt 6,09% so với cùng kỳ, vượt ngưỡng chịu đựng trên 6% của ngân hàng trung ương lần đầu tiên sau 2 năm. RBI giữ nguyên lập trường 'thắt chặt có hiệu chỉnh', để ngỏ khả năng tăng thêm tùy theo dữ liệu sắp tới, đồng thời nâng dự báo lạm phát cả năm tài chính 2026–27 lên 5,3%. Lãi suất cơ sở tiền gửi (SDF) lên 5,75%, còn lãi suất cho vay cận biên (MSF) và lãi suất ngân hàng lên 6,25%.",
-            "Đáng chú ý, RBI đồng thời nâng dự báo tăng trưởng GDP năm tài chính 2026–27 từ 7,1% lên 7,5%, cho thấy ngân hàng trung ương tin rằng nền kinh tế đủ khỏe để chịu thêm thắt chặt. Chỉ 3 trong 14 nhà kinh tế được The Wall Street Journal khảo sát dự báo đúng mức tăng 50 điểm — phần lớn chỉ kỳ vọng 25 điểm. Biên bản cuộc họp sẽ được công bố ngày 18/12, và kỳ họp chính sách tiếp theo diễn ra ngày 3–5/2/2027. Quyết định của Ấn Độ nối dài làn sóng thắt chặt toàn cầu, khi Fed, Ngân hàng Trung ương Canada, ECB và Ngân hàng Anh đều được dự báo tăng lãi suất trong tháng 12."
-          ],
-          nguon: [
-            { ten: "The Economic Times", link: "https://economictimes.indiatimes.com/news/economy/policy/rbi-monetary-policy-december-2026-repo-rate-6-0-50bps-decision-mpc-meeting-sanjay-malhotra-key-announcements/articleshow/136439901.cms" },
-            { ten: "The Hindu", link: "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece" },
-            { ten: "The Wall Street Journal", link: "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d" }
-          ],
-          gio: "Chiều, Dec 6"
         },
 
 
