@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Hai 07/12/2026 — bản tin sáng",
+  capNhat: "Thứ Hai 07/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Máy bay C909 do Trung Quốc chế tạo lần đầu bay thương mại định kỳ tới Úc — tuyến Bali–Darwin từ 18/3/2027",
+          baiViet: [
+            "Hãng hàng không TransNusa của Indonesia sẽ khai thác máy bay phản lực khu vực COMAC C909 do Trung Quốc chế tạo trên tuyến thường lệ giữa Denpasar (Bali) và thành phố Darwin ở miền bắc nước Úc từ ngày 18/3/2027 — chuyến bay chở khách theo lịch trình đầu tiên tới Úc bằng một máy bay thương mại do Trung Quốc sản xuất. Hãng sẽ bay 5 chuyến/tuần bằng máy bay 95 chỗ, vé đã mở bán từ ngày 3/12 với giá một chiều từ 1.999.000 rupiah (khoảng 165 đô la Úc). Chuyến 8B72 khởi hành từ Denpasar lúc 12h25 và hạ cánh ở Darwin lúc 16h40; chiều về 8B73 rời Darwin lúc 17h40, tới Bali lúc 20h55, theo giờ địa phương.",
+            "Điểm đáng chú ý là chiếc C909 — trước đây có tên ARJ21 — chưa được Cục Hàng không Liên bang Mỹ (FAA) hay Cơ quan An toàn Hàng không châu Âu (EASA) cấp chứng nhận kiểu loại. Cơ quan An toàn Hàng không Dân dụng Úc (CASA) xác nhận TransNusa được phép khai thác C909 trên các chuyến bay quốc tế tới Darwin vì máy bay có giấy chứng nhận đủ điều kiện bay tiêu chuẩn và Trung Quốc là thành viên của Tổ chức Hàng không Dân dụng Quốc tế (ICAO) — nhưng máy bay không được phép bay các chặng nội địa trong nước Úc. TransNusa hiện đã bay tới Perth 21 chuyến/tuần và Melbourne từ tháng 10/2026; Darwin sẽ là thành phố thứ ba của hãng tại Úc, nơi hãng phải cạnh tranh với Qantas, Jetstar và Indonesia AirAsia.",
+            "Thương vụ này đánh dấu thêm một bước trong quá trình mở rộng ra nước ngoài của Tập đoàn Máy bay Thương mại Trung Quốc (COMAC), vốn đang đẩy mạnh hiện diện tại Đông Nam Á. C909 đã được nhiều hãng trong khu vực đưa vào khai thác, và tuyến Bali–Darwin được xem là phép thử quan trọng: nếu vận hành suôn sẻ, nó có thể mở đường cho các máy bay Trung Quốc xuất hiện thường xuyên hơn trên bầu trời khu vực — dù con đường tới chứng nhận của phương Tây vẫn còn xa."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/china-built-c909-jet-set-first-scheduled-flights-australia-2026-12-07/" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/asia/australianz/china-built-c909-jet-set-for-first-scheduled-flights-on-bali-darwin-route" },
+            { ten: "Air Data News", link: "https://www.airdatanews.com/trans-nusa-to-introduce-chinas-c909-on-bali-darwin-flights-in-march-2027/" }
+          ],
+          gio: "Chiều, Dec 7"
+        },
         {
           tieuDe: "Gambia: Tổng thống Adama Barrow tái đắc cử nhiệm kỳ ba — thắng sít sao với 39% phiếu bầu",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 6"
         },
-        {
-          tieuDe: "Liên minh do Saudi dẫn đầu mở 'phản ứng quân sự quyết định' với Houthi sau loạt tên lửa nhắm vào Riyadh",
-          baiViet: [
-            "Liên minh quân sự do Saudi Arabia dẫn đầu hôm thứ Bảy 5/12 tuyên bố đã mở một 'phản ứng quân sự quyết định' chống lại lực lượng Houthi được Iran hậu thuẫn, sau loạt tấn công nhắm vào dân thường và hạ tầng dân sự của Saudi Arabia. Sáng cùng ngày, phòng không của liên minh đã bắn hạ một tên lửa đạn đạo và một máy bay không người lái của Houthi nhắm vào thủ đô Riyadh, đồng thời chặn một drone khác bay về khu vực phía nam. Một tên lửa đạn đạo của Houthi đã đánh trúng cầu cảng tại cảng Farasan trên đảo Farasan ở Biển Đỏ, gây hư hại giới hạn và không có thương vong, còn một âm mưu tấn công nhà máy điện trên đảo này đã bị ngăn chặn. Liên minh cho biết đã phá hủy một bệ phóng tên lửa đạn đạo ở thủ đô Sanaa của Yemen, nơi được dùng trong vụ tấn công nhằm vào Jazan.",
-            "Đợt leo thang này nối tiếp nhiều tuần Houthi tăng cường tấn công Saudi Arabia gần như hằng ngày kể từ tháng 8, sau khi nhóm này tuyên bố sẽ phong tỏa các chuyến hàng năng lượng của Saudi qua Biển Đỏ. Đầu tuần, mảnh vỡ từ một tên lửa hành trình bị phòng không đánh chặn đã rơi trúng tòa tháp văn phòng Taawanyah ở trung tâm Riyadh, làm 4 người bị thương — lần đầu tiên một đòn tấn công của Houthi chạm tới khu trung tâm thành phố, dù nhóm này nhiều lần nhắm vào khu tài chính phía bắc thủ đô, các sân bay, giàn khoan dầu và tòa nhà chọc trời. Chính phủ Yemen cho biết chỉ riêng hôm thứ Sáu, máy bay chiến đấu đã thực hiện 16 đợt không kích nhằm vào các vị trí, điểm tập kết và thiết bị của Houthi tại tỉnh Taiz.",
-            "Phía Houthi cũng đẩy căng thẳng lên một nấc mới: phát ngôn viên quân sự Yahya Saree cảnh báo các hãng hàng không rằng không phận Saudi Arabia sẽ không an toàn trong những giờ tới, đồng thời đe dọa nhắm vào trụ sở của tập đoàn dầu khí Aramco và tháp Al Faisaliah ở Riyadh, kêu gọi nhân viên sơ tán. Đáp lại, liên minh yêu cầu dân thường rời khỏi trạm trung tâm al-Sabaha của Công ty Dầu mỏ Yemen ở ngoại ô Sanaa trước khi tấn công. Cuộc xung đột diễn ra trong bối cảnh nội chiến Yemen bùng phát trở lại từ tháng 7, với liên minh ủng hộ chính phủ được quốc tế công nhận chống lại lực lượng Houthi — và giới quan sát cảnh báo vòng xoáy tấn công — đáp trả này có thể đe dọa trực tiếp các tuyến vận chuyển năng lượng qua Biển Đỏ, huyết mạch dầu mỏ của thế giới."
-          ],
-          nguon: [
-            { ten: "Arab News", link: "https://www.arabnews.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3015302" },
-            { ten: "The National", link: "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/" },
-            { ten: "Malay Mail (AFP)", link: "https://www.malaymail.com/news/world/2026/12/05/saudi-arabia-says-it-intercepts-houthi-missile-targeting-riyadh/246008" }
-          ],
-          gio: "Sáng, Dec 6"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Bầu cử Pháp: Le Pen vẫn dẫn đầu vòng một, thị trưởng Cannes Lisnard bứt phá mạnh",
+          baiViet: [
+            "Cuộc đua vào Điện Élysée đang nóng lên khi vòng một bầu cử tổng thống Pháp diễn ra ngày 18/4/2027. Thăm dò mới nhất của Toluna Harris Interactive (thực hiện ngày 2–3/12) cho thấy lãnh đạo cực hữu Marine Le Pen vẫn dẫn đầu vòng một với 31–33% ý định bỏ phiếu, tiếp theo là lãnh đạo cực tả Jean-Luc Mélenchon với 17–18%. Điểm mới là thị trưởng Cannes David Lisnard — ứng viên bảo thủ theo đường lối thị trường tự do — đã vươn lên 16–18%, tăng 4–7 điểm chỉ trong hai tuần và tăng tới 9 điểm trong một tháng, bám sát vị trí thứ hai.",
+            "Đà bứt phá của Lisnard chủ yếu lấy phiếu từ các ứng viên trung hữu khác như cựu thủ tướng Édouard Philippe và Gabriel Attal. Một thăm dò khác của Ifop-Fiducial (27–30/11, cho LCI, Le Figaro và Sud Radio) cho thấy nếu phe hữu và trung tâm chỉ cử một ứng viên duy nhất là Lisnard, ông sẽ đạt 22%, vượt Mélenchon (20%) để vào vòng hai gặp Le Pen — và dù vẫn thua Le Pen 47% so với 53% ở vòng hai, ông là đối thủ cạnh tranh nhất với bà. Trong khi đó, khảo sát của Toluna Harris Interactive còn cho thấy nếu Lisnard vào được vòng hai, ông có thể hòa Le Pen với tỷ lệ 50–50; còn nếu Mélenchon vào vòng hai, Le Pen sẽ thắng áp đảo 69% so với 31%.",
+            "Dù vậy, đà tăng của Lisnard vẫn mong manh: chưa tới một nửa cử tri ủng hộ ông (46%) nói rằng lựa chọn của họ là chắc chắn, so với 85% ở cử tri của Le Pen. Với khoảng 26 ứng viên đã tuyên bố tranh cử và hơn 4 tháng nữa mới tới ngày bỏ phiếu, cục diện vẫn có thể thay đổi — nhưng lần đầu tiên sau nhiều tháng, phe hữu Pháp có một ứng viên đủ sức mơ tới vòng hai."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/free-market-lisnard-gains-french-presidential-race-le-pen-still-ahead-poll-shows-2026-12-06/" },
+            { ten: "Ifop", link: "https://www.ifopgroup.com/en/article/presidential-election-barometer-wave-8" },
+            { ten: "Maeil Business Newspaper", link: "https://www.mk.co.kr/en/world/12226721" }
+          ],
+          gio: "Chiều, Dec 7"
+        },
         {
           tieuDe: "Nhật tố tiêm kích J-15 Trung Quốc khóa radar vào F-15 gần Okinawa — lần đầu công khai, Tokyo phản đối Bắc Kinh",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 6"
         },
-        {
-          tieuDe: "Fed gần như chắc chắn tăng lãi suất ngày 9/12 — 101/101 nhà kinh tế trong khảo sát Reuters đồng thuận",
-          baiViet: [
-            "Cục Dự trữ Liên bang Mỹ (Fed) sẽ tăng lãi suất thêm 0,25 điểm phần trăm lên khoảng 4,00–4,25% tại cuộc họp ngày 8–9/12 tới, theo kết quả khảo sát của Reuters: toàn bộ 101 nhà kinh tế được hỏi đều dự báo một đợt tăng đúng mức này, không một ai cho rằng Fed sẽ giữ nguyên. Thị trường hợp đồng tương lai cũng định giá khả năng tăng lãi suất vào tuần tới ở mức khoảng 91–98%, gần như chắc chắn. Đây sẽ là lần tăng thứ hai trong vòng ba tháng, sau đợt tăng hồi tháng 9 đã chấm dứt ba năm Fed tạm dừng điều chỉnh lãi suất — và là lần tăng cuối cùng của Fed trong năm 2026.",
-            "Động lực chính vẫn là lạm phát dai dẳng trên mục tiêu 2% của Fed: chỉ số giá tiêu dùng (CPI) tăng 3,9% so với cùng kỳ tới tháng 10, lạm phát lõi theo chỉ số chi tiêu tiêu dùng cá nhân (PCE) ở mức 3,3%, còn giá bán buôn tăng tới 6,5%. Thống đốc Fed Christopher Waller đã công khai ủng hộ tăng 25 điểm phần trăm trong tháng 12 và nói rằng trong một số điều kiện lạm phát, thậm chí nên cân nhắc mức tăng 50 điểm. Khảo sát của Reuters dự báo lạm phát PCE sẽ duy trì trung bình 3,5% trong năm 2026 và 2,6% trong năm 2027, chỉ quay về mục tiêu 2% sớm nhất vào năm 2028.",
-            "Thị trường tài chính đã phản ánh gần như trọn vẹn kịch bản thắt chặt: đồng đô la Mỹ dao động gần mức cao nhất trong 20 tháng, lợi suất trái phiếu kho bạc kỳ hạn 10 năm — chuẩn cho lãi suất vay mua nhà, vay mua ô tô và thẻ tín dụng — duy trì trên 5%. Dù báo cáo việc làm tháng 11 công bố hôm 4/12 gây thất vọng, giới đầu tư vẫn không đổi dự báo về đợt tăng tuần tới; điều họ chờ đợi giờ là tín hiệu cho năm 2027: thị trường đang định giá khoảng 58–60% khả năng có thêm một đợt tăng vào cuộc họp ngày 27/1, và tới 67–82% vào tháng 3. Quyết định ngày 9/12, cùng với dự báo kinh tế cập nhật và buổi họp báo của Chủ tịch Fed, sẽ định hình chi phí vay mượn toàn cầu trong những tháng đầu năm sau."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ahead-us-labour-data-2026-12-01/" },
-            { ten: "Investor's Business Daily", link: "https://www.investors.com/news/pce-inflation-oct-federal-reserve-sp-500-ai-nvidia-liquidity-crunch/" },
-            { ten: "FXStreet (Reuters poll)", link: "https://www.fxstreet.com/news/25-basis-points-is-the-unanimous-call-for-december-fed-hike-reuters-poll-202611101326" }
-          ],
-          gio: "Sáng, Dec 6"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Hàn Quốc: khu trượt tuyết chật vật mở cửa vì mùa đông ấm bất thường — El Niño siêu mạnh",
+          baiViet: [
+            "Các khu trượt tuyết Hàn Quốc đang chật vật mở cửa trong tháng 12 khi thời tiết mùa đông ấm bất thường khiến tuyết không đủ điều kiện, theo các quan chức khu nghỉ dưỡng. Khu Mona Yongpyong ở huyện Pyeongchang — nơi được mệnh danh là 'dãy Alps của Hàn Quốc' — mới chỉ mở 4 trong số 20 đường trượt. Ảnh vệ tinh do Reuters phân tích cho thấy khu Phoenix Snow Park cũng ở Pyeongchang chỉ có 3 đường trượt phủ tuyết vào ngày 4/12, trong khi cùng ngày năm 2022 có hơn một chục đường trượt phủ tuyết. Nhiệt độ ban ngày tại Pyeongchang — nơi đăng cai Olympic Mùa đông 2018 — được dự báo ở mức 3–10°C trong tuần này, cao hơn hẳn mức trung bình -2°C vào ngày 7/12 giai đoạn 1991–2020.",
+            "Ở Muju, tỉnh Jeonbuk, khu nghỉ dưỡng Deogyusan đã phải tạm dừng hoạt động từ ngày 6/12 sau khi 72 mm mưa trút xuống trong hai ngày cuối tuần, với nhiệt độ ban ngày 10,6–15,3°C — cao hơn nhiều so với mức trung bình theo mùa 5,9–6,6°C. Mưa kèm sấm sét đã làm tan cả lớp tuyết nhân tạo vừa được tạo ra, và ngày mở cửa trở lại vẫn chưa được ấn định. Các chuyên gia khí hậu cho rằng hiện tượng El Niño mạnh — một trong những đợt mạnh nhất từng được ghi nhận — đang tương tác với tình trạng nóng lên toàn cầu và khuếch đại lẫn nhau. Giáo sư Jong-Seong Kug (Đại học Quốc gia Seoul) nhận định biến đổi khí hậu cũng có thể đã góp phần tạo ra đợt El Niño siêu mạnh năm nay.",
+            "Ngày 1/12, Hàn Quốc đã ghi nhận hàng loạt kỷ lục nhiệt độ tháng 12: Seongsan trên đảo Jeju đạt 24,4°C — mức cao nhất trong tháng 12 kể từ khi bắt đầu quan trắc năm 1971; nhiệt độ thấp nhất buổi sáng tại Gangneung là 14°C — mức tối thiểu ngày cao nhất trong tháng 12 kể từ năm 1911. Dữ liệu sơ bộ của Dịch vụ Biến đổi Khí hậu Copernicus cho thấy nhiệt độ trung bình toàn cầu đã cao hơn trên 2°C so với thời kỳ tiền công nghiệp trong hơn 10 ngày liên tiếp kể từ 18/11. El Niño được dự báo đạt đỉnh trong tháng này và duy trì mạnh tới tháng 2, khiến các lễ hội mùa đông địa phương cũng phải thu hẹp kế hoạch — lễ hội Jecheon Winter Kingdom cắt giảm triển lãm tượng băng, còn lễ hội câu cá trên băng Hwacheon Sancheoneo dự kiến khai mạc ngày 10/1 đang cân nhắc giới hạn số người trên băng."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/markets/commodities/south-korean-ski-resorts-struggle-open-slopes-amid-unusually-warm-weather-2026-12-07/" },
+            { ten: "SBS News", link: "https://news.sbs.co.kr/english/article.do?news_id=N1008881165" },
+            { ten: "Korea JoongAng Daily", link: "https://www.koreajoongangdaily.com/korea/winter-loses-its-cool-as-super-el-nino-heats-up-the-planet/12999833" }
+          ],
+          gio: "Chiều, Dec 7"
+        },
         {
           tieuDe: "Brazil tính đàm phán thương mại song phương với Canada, bỏ qua Mercosur — khủng hoảng nghiêm trọng nhất 35 năm của khối",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "The Wall Street Journal", link: "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d" }
           ],
           gio: "Chiều, Dec 6"
-        },
-        {
-          tieuDe: "Mỹ không mời lãnh đạo IMF và Ngân hàng Thế giới dự thượng đỉnh G20 Miami — phá lệ từ năm 2008",
-          baiViet: [
-            "Chính quyền Tổng thống Donald Trump sẽ không mời Tổng giám đốc Quỹ Tiền tệ Quốc tế (IMF) Kristalina Georgieva và Chủ tịch Ngân hàng Thế giới Ajay Banga tới dự hội nghị thượng đỉnh G20 tại Miami ngày 14–15/12, theo tin độc quyền của Bloomberg đưa ngày 3/12 và được Reuters xác nhận qua các nguồn thạo tin. Người phát ngôn IMF xác nhận bà Georgieva sẽ không tham dự thượng đỉnh, còn Ngân hàng Thế giới cho biết tới nay vẫn chưa nhận được thư mời. Nhà Trắng, IMF và Ngân hàng Thế giới đều chưa bình luận chính thức về quyết định này.",
-            "Động thái phá vỡ một truyền thống kéo dài gần hai thập kỷ: bà Georgieva đã dự mọi hội nghị thượng đỉnh G20 kể từ khi nhậm chức năm 2019, còn ông Banga dự cả ba kỳ thượng đỉnh kể từ khi lên nắm Ngân hàng Thế giới năm 2023. Hai định chế tài chính có trụ sở tại Washington vẫn luôn được mời với tư cách khách mời 'ex officio' kể từ khi G20 nâng lên cấp lãnh đạo năm 2008. Theo các nguồn thạo tin, lý do Washington đưa ra là tinh gọn chương trình nghị sự mà Mỹ cho là ngày càng cồng kềnh. Ngoại trưởng Marco Rubio, đồng thời là cố vấn an ninh quốc gia của ông Trump, cho biết dự kiến có 34 quốc gia tham dự thượng đỉnh, gồm các thành viên G20 và 12–14 quan sát viên.",
-            "Quyết định này nối tiếp chuỗi động thái xa cách của Washington với hai định chế Bretton Woods: hồi tháng 10, Bộ trưởng Tài chính Scott Bessent đã bỏ họp thường niên của IMF và Ngân hàng Thế giới ở Bangkok, cũng như cuộc họp các bộ trưởng tài chính G20. Ở chiều ngược lại, Anh — nước sẽ giữ ghế chủ tịch G20 năm 2027 — đã phát tín hiệu riêng rằng London sẽ mời lại lãnh đạo hai định chế tới thượng đỉnh Manchester ngày 27–28/11/2027. Thượng đỉnh Miami, diễn ra tại khu nghỉ dưỡng Trump National Doral với bữa tối tại Mar-a-Lago tối 14/12, vì vậy sẽ là phép thử cho thấy diễn đàn G20 dưới thời chủ tịch Mỹ được định hình lại ra sao — và liệu các định chế tài chính đa phương còn giữ vai trò trong căn phòng nơi các nền kinh tế lớn nhất thế giới ra quyết định hay không."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/us-is-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-2026-12-03/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/united-states/us-snubs-imf-world-bank-chiefs-from-trumps-g-20-leaders-summit" },
-            { ten: "Asahi Shimbun", link: "https://www.asahi.com/ajw/articles/17106006" }
-          ],
-          gio: "Sáng, Dec 6"
         },
 
 
