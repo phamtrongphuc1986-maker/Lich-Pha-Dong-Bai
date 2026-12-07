@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "06/12/2026",
+  capNhat: "07/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -2161,6 +2161,156 @@ window.LUAT_QUOC_TE = {
         { ten: "Baker McKenzie (Connect On Tech) — Chile: Reform of the Data Protection Act (2024)", link: "https://connectontech.bakermckenzie.com/chile-reform-of-the-data-protection-act/" },
         { ten: "Anguita Osorio — Law 21.719, Chile's New Personal Data Protection Law: Summary and What It Requires from Companies (cập nhật 25/11/2026)", link: "https://www.anguitaosorio.cl/en/ley-proteccion-de-datos/" },
         { ten: "Recording Law — Chile Data Privacy Laws: Ley 21.719, New Agency and 2027 Start Date (2026)", link: "https://www.recordinglaw.com/world-laws/world-data-privacy-laws/chile-data-privacy-laws/" }
+      ]
+    },
+    {
+      id: "pe-ma-tuy-dieu-299-8g",
+      nuoc: "pe",
+      tieuDe: "Peru: cầm tối đa 8g cần sa để dùng riêng không bị phạt — nhưng mua bán vẫn đi tù 8–15 năm",
+      tomTat: "Peru không hợp pháp hóa cần sa, nhưng Điều 299 Bộ luật Hình sự quy định tàng trữ để dùng ngay cho bản thân dưới các ngưỡng — 8g cần sa, 2g cocaine, 5g bột coca — thì không bị trừng phạt. Vượt ngưỡng, mang hai loại ma túy cùng lúc, hay bất kỳ hành vi mua bán nào cũng có thể bị xử như buôn bán ma túy, với khung tù nhiều năm; Luật 32250 tháng 01/2025 vừa viết lại các điều về buôn bán ma túy.",
+      ngay: "07/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Peru_Machu_Picchu_Sunrise.jpg/960px-Peru_Machu_Picchu_Sunrise.jpg",
+      muc: [
+        {
+          h: "Điều 299: các ngưỡng \"không bị phạt\" khi dùng cho bản thân",
+          p: [
+            "Điều 299 Bộ luật Hình sự Peru — \"Posesión no punible\" (tàng trữ không bị phạt) — quy định không trừng phạt hành vi tàng trữ để \"dùng cho bản thân và ngay lập tức\" trong các giới hạn sau: 8g cần sa hoặc 2g các chất dẫn xuất của nó; 5g bột coca (pasta básica de cocaína); 2g cocaine hydrochloride; 1g nhựa thuốc phiện (latex) hoặc 200mg dẫn xuất của nó; 250mg thuốc lắc chứa MDA, MDMA, methamphetamine hoặc chất tương tự. Cách diễn đạt hiện hành của điều này do Luật 30681 năm 2017 viết lại, cùng luật hợp pháp hóa cần sa y tế.",
+            "Có một cái bẫy nằm ngay cuối điều luật: việc miễn phạt chỉ áp dụng khi người đó chỉ mang MỘT loại ma túy. Mang hai loại trở lên cùng lúc — dù mỗi loại đều dưới ngưỡng — là phạm tội. Ngoài ra, bao bì, tiền mặt hay dấu hiệu cho thấy ý định bán cũng có thể khiến cơ quan tố tụng không công nhận đây là \"dùng cho bản thân\", ngay cả khi lượng cầm dưới 8g."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Fuente%2C_Plaza_de_Armas%2C_Lima%2C_Per%C3%BA%2C_2015-07-28%2C_DD_28.JPG/960px-Fuente%2C_Plaza_de_Armas%2C_Lima%2C_Per%C3%BA%2C_2015-07-28%2C_DD_28.JPG"
+        },
+        {
+          h: "Không phải hợp pháp hóa: mua bán, trồng, sản xuất đều là tội hình sự",
+          p: [
+            "Cần sa giải trí vẫn hoàn toàn bất hợp pháp ở Peru: không có cửa hàng, không có người bán được cấp phép, không có cách nào mua cần sa để dùng cho vui một cách hợp pháp. Trồng, sản xuất hoặc bán cần sa bị phạt 8–15 năm tù. Người mua cũng dính tội của người bán: muốn có cần sa để dùng thì phải mua từ kẻ phạm tội, và bản thân giao dịch đó đã bất hợp pháp.",
+            "Tàng trữ vượt ngưỡng Điều 299, hoặc tàng trữ với dấu hiệu bán, bị truy tố theo các điều về buôn bán ma túy của Bộ luật Hình sự — khung hình phạt được phân bậc theo số lượng và tình tiết, và ngay bậc thấp nhất cũng là án tù nhiều năm. Luật 32250, công bố tháng 01/2025, vừa viết lại các điều về buôn bán ma túy: lượng nhỏ hơn nay rơi vào tội buôn bán mức độ nhẹ hơn nhưng vẫn phải đi tù, còn các vụ buôn bán có tình tiết tăng nặng (Điều 297) chịu án tù rất dài, trên một thập kỷ."
+          ]
+        },
+        {
+          h: "Cần sa y tế hợp pháp từ 2017, qua đơn thuốc và nhà thuốc",
+          p: [
+            "Luật 30681 năm 2017 hợp pháp hóa cần sa và các dẫn xuất của nó cho mục đích y tế và điều trị. Luật 31312 năm 2021 mở rộng cách bệnh nhân tiếp cận thuốc. Việc tiếp cận chạy qua sổ đăng ký bệnh nhân quốc gia do DIGEMID — cơ quan quản lý dược phẩm — quản lý, theo Nghị định Tối cao 004-2023-SA: bác sĩ kê đơn, sản phẩm chỉ được phát qua nhà thuốc; sản phẩm chứa từ 1% THC trở lên cần đơn đặc biệt.",
+            "Từ năm 2021, bệnh nhân đã đăng ký có thể lập hội từ hai thành viên trở lên để cùng trồng cần sa phục vụ điều trị — sản phẩm làm ra không được bán. Tự trồng tại nhà ngoài tuyến được cấp phép này vẫn bất hợp pháp. CBD cũng chỉ hợp pháp dưới dạng dược phẩm theo đơn: sản phẩm dưới 1% THC hoặc chỉ chứa CBD cần đơn thuốc thông thường và bệnh nhân phải có tên trong sổ đăng ký — không phải hàng chăm sóc sức khỏe bán tự do."
+          ]
+        },
+        {
+          h: "Lá coca: ngoại lệ văn hóa, nhưng đừng mang ra khỏi nước",
+          p: [
+            "Khác với cần sa, trồng cây coca và nhai lá coca, uống trà coca là tập quán văn hóa lâu đời ở Peru và được pháp luật dung thứ: lá coca được bán công khai ở chợ. Nhưng lá coca chứa cocaine, nên việc mang lá hoặc trà coca ra khỏi Peru có thể phạm luật ở nước đến — Bộ Ngoại giao Anh cảnh báo du khách không mang lá coca hay trà coca về Anh vì nhập khẩu chúng vào Anh là bất hợp pháp."
+          ]
+        },
+        {
+          h: "Du khách Việt cần nhớ gì?",
+          p: [
+            "Quy tắc 8g không có điều kiện về cư trú, nên về nguyên tắc cũng áp dụng với du khách. Nhưng thực tế đầy rủi ro: cảnh sát và công tố viên đánh giá cả hoàn cảnh, không chỉ cân nặng trên bàn cân; mua cần sa luôn dính tới tội của người bán; và luật vẫn để nhiều khoảng trống cho cảnh sát tùy nghi xử lý, với các trường hợp tham nhũng và lạm dụng người tàng trữ để dùng riêng từng được ghi nhận.",
+            "Bộ Ngoại giao Anh cảnh báo việc dùng ma túy và buôn bán ma túy ở Peru chịu án tù dài; Bộ Ngoại giao Mỹ lưu ý người vi phạm có thể phải chịu giam giữ dài trước xét xử và điều kiện nhà tù khắc nghiệt. Lời khuyên an toàn nhất: tránh xa cần sa hoàn toàn khi ở Peru."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "The Cannigma — Is Weed Legal in Peru? The 8-Gram Rule and Cannabis Laws (cập nhật 08/10/2026)", link: "https://cannigma.com/regulation/cannabis-laws-in-peru/" },
+        { ten: "NewPeruvian — Drugs in Peru: The Laws of Legal and Illegal Possession (Điều 299 Bộ luật Hình sự)", link: "https://newperuvian.com/drugs-in-peru-legal-and-illegal/" },
+        { ten: "Wikipedia — Cannabis in Peru (Luật 30681, Luật 32250/2025)", link: "https://en.wikipedia.org/wiki/Cannabis_in_Peru" }
+      ]
+    },
+    {
+      id: "co-lai-xe-uong-ruou-1696",
+      nuoc: "co",
+      tieuDe: "Colombia: lái xe khi say rượu — chỉ 0,02% đã bị treo bằng 1 năm, phạt tới 720 ngày lương tối thiểu",
+      tomTat: "Colombia áp dụng gần như \"không khoan nhượng\" với lái xe uống rượu: Luật 1696 năm 2013 phạt ngay từ 20mg cồn/100ml máu (0,02%). Lần đầu vi phạm đã bị treo bằng 1–10 năm tùy nồng độ, phạt 90–720 ngày lương tối thiểu, lao động công ích và tạm giữ xe; từ chối thổi máy đo bị phạt nặng nhất — 1.440 ngày lương và hủy bằng.",
+      ngay: "07/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bogot%C3%A1%2C_Santa_Fe%2C_2023-06_CN-02.jpg/960px-Bogot%C3%A1%2C_Santa_Fe%2C_2023-06_CN-02.jpg",
+      muc: [
+        {
+          h: "Ngưỡng 0,02%: thấp bậc nhất Mỹ Latinh",
+          p: [
+            "Luật 1696 năm 2013 viết lại Điều 152 Bộ luật Giao thông Quốc gia (Luật 769 năm 2002), chia mức phạt thành bốn bậc theo nồng độ cồn ethanol trong máu và ba tầng theo lần vi phạm thứ nhất, thứ hai hay thứ ba. Bậc thấp nhất — gọi là bậc 0 (grado cero) — bắt đầu từ 20mg ethanol/100ml máu toàn phần, tương đương 0,02% BAC. Dưới 20mg thì không bị phạt; từ 20mg trở lên là có phạt — và từ mốc này, cơ quan chức năng không cần xét nghiệm thêm chất khác.",
+            "Đây là một trong những ngưỡng thấp nhất Mỹ Latinh, thấp hơn nhiều so với mức 0,05% phổ biến ở châu Âu hay 0,08% ở Mỹ và Anh. Với thể trạng trung bình, một ly bia cũng có thể đủ để vượt ngưỡng 0,02%."
+          ]
+        },
+        {
+          h: "Bảng phạt lần đầu: treo bằng 1–10 năm, phạt 90–720 ngày lương tối thiểu",
+          p: [
+            "Bậc 0 (20–39mg/100ml): treo bằng 1 năm, phạt 90 ngày lương tối thiểu (SMDLV), lao động công ích 20 giờ, tạm giữ xe 1 ngày làm việc. Bậc 1 (40–99mg): treo bằng 3 năm, phạt 180 ngày lương tối thiểu, lao động công ích 30 giờ, tạm giữ xe 3 ngày. Bậc 2 (100–149mg): treo bằng 5 năm, phạt 360 ngày lương tối thiểu, lao động công ích 40 giờ, tạm giữ xe 6 ngày. Bậc 3 (từ 150mg trở lên): treo bằng 10 năm, phạt 720 ngày lương tối thiểu, lao động công ích 50 giờ, tạm giữ xe 10 ngày.",
+            "Tính theo lương tối thiểu ngày năm 2026 (khoảng 58.364 peso), mức phạt tiền lần đầu tương đương khoảng 5,25 triệu peso ở bậc 0 và khoảng 42 triệu peso ở bậc 3. Bằng lái bị giữ ngay lúc lập biên bản và lệnh giữ được ghi vào hệ thống RUNT ngay lập tức — tài xế rời khỏi tuyến ngay trong ngày, chứ không phải đợi vụ việc kết thúc. Các khoản phạt vì rượu không được giảm khi nộp sớm như nhiều lỗi giao thông khác."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Panor%C3%A1mica_de_Usaquen%2C_Bogot%C3%A1_D.C.jpg/960px-Panor%C3%A1mica_de_Usaquen%2C_Bogot%C3%A1_D.C.jpg"
+        },
+        {
+          h: "Tái phạm và từ chối đo: càng lúc càng nặng",
+          p: [
+            "Tái phạm tăng nặng rõ rệt: ở bậc 1, lần thứ hai bị treo bằng 6 năm, lần thứ ba bị hủy bằng; ở bậc 2, lần thứ hai treo 10 năm, lần thứ ba hủy bằng; ở bậc 3, chỉ cần vi phạm lần thứ hai là hủy bằng. Từ chối xét nghiệm hoặc bỏ chạy khỏi hiện trường bị xử mức cao nhất: phạt 1.440 ngày lương tối thiểu (khoảng 84 triệu peso năm 2026), tạm giữ xe 20 ngày làm việc và hủy bằng lái — đồng thời phải làm 50 giờ lao động công ích."
+          ]
+        },
+        {
+          h: "Lái xe dịch vụ công cộng: phạt gấp đôi",
+          p: [
+            "Theo điểm F Điều 131 Bộ luật Giao thông, khi tài xế làm việc trong dịch vụ công cộng, vận chuyển học sinh hoặc dạy lái xe, cả tiền phạt và thời gian treo bằng đều tăng gấp đôi, và xe luôn bị tạm giữ. Quy định này nhắm thẳng vào tài xế xe buýt, taxi và xe tải — những người cầm lái phương tiện chở nhiều người.",
+            "Ngoài ra, Bộ luật Lao động Colombia (Điều 60) cấm người lao động đến nơi làm việc trong tình trạng say rượu hoặc chịu tác dụng của ma túy; các doanh nghiệp vận tải còn phải có chương trình \"không khoan nhượng\" với rượu và chất kích thích theo Nghị quyết 40595 năm 2022 của Bộ Giao thông."
+          ]
+        },
+        {
+          h: "Say rượu gây tai nạn: 2,5–18 năm tù và hủy bằng vĩnh viễn",
+          p: [
+            "Khi tài xế say rượu gây tai nạn làm người khác bị thương hoặc chết, vụ việc không còn dừng ở xử phạt hành chính: người lái đối diện án tù từ 2,5 đến 18 năm và bị hủy bằng lái vĩnh viễn. Đây là lý do các chuyên gia xếp Colombia vào nhóm xử lý lái xe say rượu nghiêm khắc nhất Mỹ Latinh — ngưỡng gần bằng 0, phạt tiền tính bằng hàng chục ngày lương tối thiểu, và hậu quả hình sự khi gây tai nạn.",
+            "Với du khách Việt thuê xe tự lái ở Colombia: đừng uống dù chỉ một ly bia trước khi cầm lái — một ly cũng đủ vượt ngưỡng 0,02%."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Ruvi — Drunk driving penalties in Colombia: blood alcohol levels (Luật 1696/2013, 08/11/2026)", link: "https://ruvi.lat/en/blog/drunk-driving-penalties-colombia" },
+        { ten: "Wikipedia — Drunk driving law by country (Colombia: Luật 1696/2013)", link: "https://en.wikipedia.org/wiki/Drunk_driving_law_by_country" },
+        { ten: "AutoviaTest — Colombian Driving License 2026 (lương tối thiểu ngày 2026 ~58.364 peso)", link: "https://autoviatest.com/en/driving-test/colombia/facts" }
+      ]
+    },
+    {
+      id: "ke-lai-xe-uong-ruou-2026",
+      nuoc: "ke",
+      tieuDe: "Kenya: quy tắc lái xe uống rượu mới 2026 — tài xế thường 0,08%, tài xế chuyên nghiệp 0%",
+      tomTat: "Quy tắc Lái xe khi uống rượu 2026 của Kenya có hiệu lực từ 13/02/2026, lần đầu tiên ấn định con số giới hạn rõ ràng: tài xế thường vượt 35 microgam cồn/100ml hơi thở (0,08% trong máu) là vi phạm; tài xế xe dịch vụ công cộng, xe thương mại, xe đưa đón học sinh và người có bằng tạm thời phải hoàn toàn không có cồn. Vi phạm bị phạt tới 100.000 shilling Kenya, tù tới 2 năm và tước bằng 12 tháng.",
+      ngay: "07/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nairobi_skyline_P1000019.jpg/960px-Nairobi_skyline_P1000019.jpg",
+      muc: [
+        {
+          h: "Quy tắc 2026: lần đầu tiên có con số giới hạn rõ ràng",
+          p: [
+            "Bộ Giao thông Kenya công bố dự thảo Quy tắc Lái xe khi uống rượu 2025 qua Thông báo Công báo số 7856 ngày 18/06/2025, cùng ba bộ quy tắc khác về vận tải học sinh và xe thương mại. Sau quá trình lấy ý kiến, bộ quy tắc chính thức — Traffic (Drink-Driving) Rules, 2026 — có hiệu lực từ ngày 13/02/2026, được ban hành theo thẩm quyền sửa đổi Điều 4 của Luật Giao thông (Cap. 403).",
+            "Quy tắc 3(b) ấn định giới hạn cho tài xế ngoài ba nhóm chuyên nghiệp: tối đa 35 microgam cồn trong 100ml hơi thở (0,35 miligam/lít), tương đương 80 miligam trong 100ml máu (0,08%) hoặc 107 miligam trong 100ml nước tiểu. Trước đây Kenya xử lý lái xe say rượu theo Điều 44 Luật Giao thông mà không có con số giới hạn thống nhất trong quy tắc — việc ấn định số đo cụ thể giúp cảnh sát và tòa án xử lý nhất quán hơn."
+          ]
+        },
+        {
+          h: "Tài xế chuyên nghiệp và người học lái: không được có cồn",
+          p: [
+            "Quy tắc 3(a) áp dụng mức 0 tuyệt đối cho tài xế xe dịch vụ công cộng (PSV — matatu, xe buýt), xe thương mại, xe đưa đón học sinh và người giữ bằng lái tạm thời (provisional): chỉ cần phát hiện có cồn là vi phạm, không có ngưỡng dung sai. Đây là nhóm cầm lái phương tiện chở nhiều hành khách hoặc chở hàng, nên Kenya áp dụng chuẩn khắt khe nhất — tương tự cách nhiều nước quy định 0% cho tài xế chuyên nghiệp."
+          ]
+        },
+        {
+          h: "Mức phạt theo Điều 44: tới 100.000 shilling, 2 năm tù, tước bằng 12 tháng",
+          p: [
+            "Điều 44 Luật Giao thông quy định người lái xe, cố lái xe hoặc trông xe trên đường hay nơi công cộng khi vượt giới hạn cồn hoặc ma túy bị phạt tiền tối đa 100.000 shilling Kenya (khoảng 770 đô la Mỹ), tù tối đa 2 năm, hoặc cả hai hình phạt. Sau khi bị kết án, người vi phạm còn bị tước quyền giữ hoặc xin cấp bằng lái trong 12 tháng — tòa án có thể ra lệnh tước lâu hơn.",
+            "Từ chối cung cấp mẫu hơi thở cho cảnh sát cũng là một tội theo Quy tắc 2026 — không còn \"lối thoát\" bằng cách từ chối đo như trước đây. Kết quả xét nghiệm được thừa nhận trước tòa theo quy tắc đã định, và quy tắc còn cho phép xét nghiệm khi xảy ra tai nạn giao thông mà cảnh sát có lý do chính đáng để tin rằng người đó đang lái xe tại thời điểm đó."
+          ]
+        },
+        {
+          h: "Alcoblow: chốt kiểm tra ban đêm và cách máy đo hoạt động",
+          p: [
+            "Cảnh sát Kenya dùng thiết bị Alcoblow trong các chốt kiểm tra ngẫu nhiên, đặc biệt vào ban đêm gần khu vui chơi: thiết bị đọc hơi cồn từ sâu trong phổi — nơi hơi thở phản ánh sát nồng độ cồn trong máu — nên kẹo bạc hà, nước hay cà phê đen không thể đánh lừa máy. Cảnh sát dùng chế độ thụ động để sàng lọc không khí quanh tài xế, rồi chuyển sang chế độ chủ động để đo trực tiếp.",
+            "Chỉ thời gian mới hạ được nồng độ cồn: gan trung bình thải khoảng 0,015% BAC mỗi giờ — tương đương một ly chuẩn — nên một đêm uống nhiều vẫn có thể trượt máy đo vào sáng hôm sau. Hai ly bia có thể đủ hoặc không đủ vượt ngưỡng tùy thể trạng, tốc độ uống và dạ dày rỗng hay no — vì vậy cách duy nhất chắc chắn qua được chốt kiểm tra là không uống rồi lái."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skyline_of_Nairobi_06.jpg/960px-Skyline_of_Nairobi_06.jpg"
+        },
+        {
+          h: "Vì sao Kenya siết mạnh lúc này?",
+          p: [
+            "Lái xe khi say rượu vẫn là một trong những nguyên nhân hàng đầu gây tai nạn chết người ở Kenya. Cơ quan An toàn Giao thông Quốc gia (NTSA) đã mở rộng chiến dịch kiểm tra từ ngày 26/10/2026, tăng cường lực lượng vào các khung giờ rủi ro cao để ngăn chặn các yếu tố gây tai nạn có thể phòng tránh.",
+            "Theo số liệu cảnh sát trong Khảo sát Kinh tế 2026 của KNBS, Kenya ghi nhận 5.009 người chết vì tai nạn giao thông năm 2025 (số liệu tạm thời), tăng 5,5% so với 4.748 người năm 2024. Với du khách Việt thuê xe tự lái ở Kenya: nhớ lái bên trái, mang theo bằng lái quốc tế, và tuyệt đối không uống rượu trước khi lái — đặc biệt lưu ý các chốt Alcoblow hoạt động cả ngày lẫn đêm. Tiền taxi về khách sạn rẻ hơn nhiều so với một phiên tòa ở Nairobi."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "K24 Digital — Kenya's drink-driving limit explained (Quy tắc 2026, 25/11/2026)", link: "https://k24.digital/lifestyle/life-hacks/kenyas-drink-driving-limit-explained-is-1-beer-enough-to-get-you-arrested" },
+        { ten: "Nucleur Investments — Kenya Drink-Driving Alcohol Limits 2026 (Quy tắc 3(a)/3(b), 25/11/2026)", link: "https://nucleurinvestments.co.ke/articles/kenya-private-driver-alcohol-limits-2026-breath-blood-urine" },
+        { ten: "Pulse Kenya — Gov't Publishes New Traffic Rules (Công báo số 7856, 18/06/2025)", link: "https://www.pulse.co.ke/story/govt-publishes-new-traffic-rules-what-kenyan-drivers-must-prepare-for-2025062011315238390" }
       ]
     }
   ]
