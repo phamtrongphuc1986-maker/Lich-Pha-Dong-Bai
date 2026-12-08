@@ -575,9 +575,12 @@ function veThuyTrieu() {
   function haiSo(x) { return (x < 10 ? "0" : "") + x; }
   var homNay = haiSo(d.getDate()) + "/" + haiSo(d.getMonth() + 1) + "/" + d.getFullYear();
   var laHomNay = n.duong === homNay;
+  var dHomQua = new Date(d.getTime() - 86400000);
+  var homQua = haiSo(dHomQua.getDate()) + "/" + haiSo(dHomQua.getMonth() + 1) + "/" + dHomQua.getFullYear();
+  var laHomQua = n.duong === homQua;
   var html = "<div class='trieuDau'>"
     + "<button type='button' class='nutTrieu' id='trieuTruoc'" + (TRIEU.chiSo <= 0 ? " disabled" : "") + ">‹ Trước</button>"
-    + "<div class='trieuNgay'><strong>" + (laHomNay ? "Hôm nay " : "") + n.duong + "</strong>"
+    + "<div class='trieuNgay'><strong>" + (laHomNay ? "Hôm nay " : laHomQua ? "Hôm qua " : "") + n.duong + "</strong>"
     + (n.am ? "<span>Âm lịch " + n.am + "</span>" : "") + "</div>"
     + "<button type='button' class='nutTrieu' id='trieuSau'" + (TRIEU.chiSo >= TRIEU.ngay.length - 1 ? " disabled" : "") + ">Sau ›</button>"
     + "</div>";
@@ -586,8 +589,8 @@ function veThuyTrieu() {
   for (var h = 0; h < 24; h++) {
     var rong = Math.max(4, Math.round(gio[h] / cao * 100));
     html += "<div class='trieuHang" + (laHomNay && h === d.getHours() ? " gioNay" : "") + "'>"
-      + "<span class='trieuGio'>" + h + "h</span>"
       + "<div class='trieuThanh'><div class='trieuMuc' style='width:" + rong + "%'></div></div>"
+      + "<span class='trieuGio'>" + h + "h</span>"
       + "<span class='trieuSo'>" + dinhDangMuc(gio[h]) + "</span></div>";
   }
   html += "</div>";
@@ -629,7 +632,7 @@ function taiThuyTrieu() {
       var tenTram = document.getElementById("trieuTenTram");
       if (tenTram && kq.tram) tenTram.textContent = kq.tram;
       var nguon = document.getElementById("nguonThuyTrieu");
-      if (nguon) nguon.textContent = "Trạm " + (kq.tram || "") + " — nguồn: thegioimoicau.com. Mực nước theo giờ, đơn vị mét; xem được khoảng 2 tuần tới bằng nút Sau. Các quận, huyện của TP.HCM xem chung trạm Sài Gòn hoặc Cần Giờ.";
+      if (nguon) nguon.textContent = "Trạm " + (kq.tram || "") + " — nguồn: thegioimoicau.com. Mực nước theo giờ, đơn vị mét; xem hôm trước bằng nút Trước, khoảng 2 tuần tới bằng nút Sau. Các quận, huyện của TP.HCM xem chung trạm Sài Gòn hoặc Cần Giờ.";
     })
     .catch(function () {
       el.innerHTML = "<p class='ghiChuNho'>Không tải được lịch thủy triều. Kiểm tra kết nối mạng rồi mở lại trang.</p>";
