@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "07/12/2026",
+  capNhat: "08/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -2311,6 +2311,181 @@ window.LUAT_QUOC_TE = {
         { ten: "K24 Digital — Kenya's drink-driving limit explained (Quy tắc 2026, 25/11/2026)", link: "https://k24.digital/lifestyle/life-hacks/kenyas-drink-driving-limit-explained-is-1-beer-enough-to-get-you-arrested" },
         { ten: "Nucleur Investments — Kenya Drink-Driving Alcohol Limits 2026 (Quy tắc 3(a)/3(b), 25/11/2026)", link: "https://nucleurinvestments.co.ke/articles/kenya-private-driver-alcohol-limits-2026-breath-blood-urine" },
         { ten: "Pulse Kenya — Gov't Publishes New Traffic Rules (Công báo số 7856, 18/06/2025)", link: "https://www.pulse.co.ke/story/govt-publishes-new-traffic-rules-what-kenyan-drivers-must-prepare-for-2025062011315238390" }
+      ]
+    },
+    {
+      id: "ng-luat-ma-tuy-can-sa-2026",
+      nuoc: "ng",
+      tieuDe: "Nigeria: luật ma túy và cần sa — hút một điếu cũng tối thiểu 4 năm tù",
+      tomTat: "Nigeria cấm cần sa tuyệt đối: không có ngưỡng dùng riêng, không có cần sa y tế, không có CBD hợp pháp. Hút hoặc tàng trữ cần sa bị tối thiểu 4 năm tù và không được nộp phạt thay tù; trồng cần sa có thể lĩnh án tử hình hoặc tối thiểu 21 năm tù; buôn bán, nhập khẩu, sản xuất ma túy đá và các chất cấm khác bị chung thân. Tin đồn Nigeria đã áp án tử hình cho buôn ma túy là sai: dự luật 2024–2025 đã bị rút và Tổng thống từ chối ký.",
+      ngay: "08/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lagos_Island_and_Third_Mainland_Bridge.jpg/960px-Lagos_Island_and_Third_Mainland_Bridge.jpg",
+      muc: [
+        {
+          h: "Hai đạo luật, một mức nghiêm khắc",
+          p: [
+            "Cần sa ở Nigeria — trong luật gọi là \"Indian hemp\" (cần sa Ấn Độ) — bị cấm hoàn toàn cho cả mục đích giải trí lẫn y tế, và mọi hành vi tàng trữ, trồng, mua bán đều là tội hình sự. Hai đạo luật liên bang cùng điều chỉnh lĩnh vực này: Đạo luật Cần sa Ấn Độ (Indian Hemp Act, vốn là sắc lệnh năm 1966, sau đó sửa đổi) chuyên về cần sa, và Đạo luật Cơ quan Chống Ma túy Quốc gia (NDLEA Act) điều chỉnh chung mọi chất ma túy.",
+            "Cơ quan thực thi là NDLEA — một cơ quan rất tích cực: từ tháng 01/2021 đến tháng 03/2025, NDLEA báo cáo hơn 62.000 vụ bắt giữ và hơn 11.000 bản án. Không có thị trường hợp pháp, không có người bán được cấp phép, không có nơi nào được dung thứ — và cũng không có ngưỡng \"dùng riêng\" như nhiều nước khác."
+          ]
+        },
+        {
+          h: "Mức phạt theo Đạo luật Cần sa Ấn Độ: tối thiểu, không được giảm",
+          p: [
+            "Điểm đặc biệt của Đạo luật Cần sa Ấn Độ là nó quy định mức tối thiểu bắt buộc, không phải mức tối đa — thẩm phán không được tuyên thấp hơn. Hút hoặc tàng trữ cần sa: tối thiểu 4 năm tù, và không có lựa chọn nộp phạt thay cho tù. Trồng cần sa: án tử hình, hoặc tù tối thiểu 21 năm — luật liệt kê án tử hình trước, cho thấy Nigeria coi trồng cần sa nghiêm trọng tới mức nào.",
+            "Ngay cả việc sở hữu ống hút hay dụng cụ hút cần sa cũng là một tội riêng, với mức tối thiểu 5 năm tù. Người phạm tội từ 17 tuổi trở xuống bị 21 roi và 2 năm trong trường giáo dưỡng hoặc phạt 200 naira; nam dưới 19 tuổi còn có thể bị phạt roi tới 49 roi, chia thành từng đợt 7 roi mỗi ngày."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2014_Victoria_Island_Lagos_Nigeria_15006436297.jpg/960px-2014_Victoria_Island_Lagos_Nigeria_15006436297.jpg"
+        },
+        {
+          h: "Khung NDLEA Act: buôn bán ma túy là chung thân",
+          p: [
+            "Với các chất ma túy nói chung, Đạo luật NDLEA còn nặng hơn: nhập khẩu, sản xuất hoặc buôn bán ma túy bị tù chung thân; mua bán, giao dịch cũng bị chung thân; tàng trữ hoặc dùng cho bản thân bị 15–25 năm tù; phạm tội ma túy trong lúc mang vũ khí bị chung thân; cho phép sử dụng nhà đất làm nơi phạm tội ma túy bị tới 25 năm tù.",
+            "Người bị kết án theo Đạo luật NDLEA còn bị tịch thu toàn bộ tài sản liên quan đến tội phạm — kể cả tài sản mua bằng tiền ma túy, xe cộ, thiết bị dùng để phạm tội — và NDLEA có thể xin lệnh tòa phong tỏa tài sản ngay cả trước khi xét xử."
+          ]
+        },
+        {
+          h: "Tin đồn án tử hình 2024–2025: đã đề xuất nhưng KHÔNG thành luật",
+          p: [
+            "Nhiều bài báo năm 2024 đưa tin Nigeria đã áp án tử hình cho buôn bán ma túy — thông tin này là sai và cần đính chính. Tháng 05/2024, Thượng viện Nigeria bỏ phiếu đưa án tử hình vào dự luật sửa đổi Đạo luật NDLEA. Nhưng khi hai viện thống nhất văn bản cuối cùng vào tháng 11/2024, án tử hình đã bị thay bằng tù chung thân cho tội buôn bán ma túy khi mang vũ khí hoặc cải trang.",
+            "Sau đó, Tổng thống Bola Tinubu từ chối ký dự luật sửa đổi vào tháng 06/2025, nên toàn bộ dự luật không thành luật và các mức phạt cũ vẫn đang áp dụng. Nói cách khác: tới nay Nigeria vẫn chưa có án tử hình cho tội buôn bán ma túy theo Đạo luật NDLEA — mức cao nhất là chung thân, trừ tội trồng cần sa theo Đạo luật Cần sa Ấn Độ vẫn ghi án tử hình trong luật."
+          ]
+        },
+        {
+          h: "Cần sa y tế, CBD và làn sóng cải cách",
+          p: [
+            "Cần sa y tế hiện không hợp pháp ở Nigeria: không có chương trình, không có danh sách bệnh nhân, không bác sĩ nào được kê đơn hợp pháp. Chỉ có một ngoại lệ rất hẹp trong Đạo luật Cần sa Ấn Độ: chế phẩm y tế từ cần sa được nhập khẩu và bán hợp pháp nếu Bộ trưởng Y tế cấp phép và sản phẩm đăng ký với NAFDAC (Cơ quan Quản lý Thực phẩm và Dược phẩm Quốc gia). Ngoại lệ này không cho phép cá nhân mua hoa cần sa, tự trồng để chữa bệnh hay tự dùng sản phẩm không qua kiểm soát.",
+            "CBD cũng bất hợp pháp: không cơ quan quản lý nào của Nigeria công nhận CBD là sản phẩm tiêu dùng hợp pháp, và nhãn \"THC thấp\" không bảo vệ được ai. Cuộc tranh luận đang chuyển động: tháng 10/2025, người đứng đầu NDLEA nói cơ quan này sẵn sàng đối thoại về dầu cần sa; tháng 05/2026, một dự thảo luật về cần sa y tế và công nghiệp đã được thảo luận — nhưng tới nay chưa có dự luật nào được trình chính thức, và lệnh cấm hiện hành vẫn có hiệu lực đầy đủ."
+          ]
+        },
+        {
+          h: "Du khách Việt cần nhớ gì?",
+          p: [
+            "Du khách bị truy tố theo cùng luật như công dân Nigeria — hộ chiếu nước ngoài không cho bất kỳ ưu đãi hay sự bảo vệ nào. Bộ Ngoại giao Anh cảnh báo tàng trữ hoặc dùng ma túy, kể cả cần sa, sẽ bị án tù dài và phạt tiền nặng, kể cả khi chỉ quá cảnh qua sân bay Nigeria. Bộ Ngoại giao Mỹ cũng lưu ý công dân Mỹ vi phạm sẽ bị bắt và truy tố.",
+            "Lời khuyên an toàn nhất: để cần sa, dầu CBD, kẹo dẻo hay vape CBD ở nhà khi tới Nigeria — kể cả sản phẩm mua hợp pháp ở nước khác. Và đừng bao giờ nhận giữ hộ túi, vali hay gói hàng của người lạ ở sân bay: chỉ cần bị phát hiện đang cầm ma túy là đã có thể bị suy đoán là buôn bán."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "The Cannigma — Is Weed Legal in Nigeria? Cannabis Laws and CBD Rules (cập nhật 06/10/2026)", link: "https://cannigma.com/regulation/cannabis-laws-in-nigeria/" },
+        { ten: "LegalClarity — Is Weed Legal in Nigeria? Laws, Penalties & Reform (Đạo luật Cần sa Ấn Độ, Đạo luật NDLEA)", link: "https://legalclarity.org/is-weed-cannabis-legal-in-nigeria/" },
+        { ten: "Daily Post Nigeria — Amended NDLEA Act: NASS replaces death sentence with life imprisonment (21/11/2024)", link: "https://dailypost.ng/2024/11/21/amended-ndlea-act-nass-replaces-death-sentence-with-life-imprisonment-for-drug-trafficking/" }
+      ]
+    },
+    {
+      id: "pk-luat-ma-tuy-cnsa-1997",
+      nuoc: "pk",
+      tieuDe: "Pakistan: luật ma túy CNSA 1997 — án tù tính theo từng gam, án tử hình đã bỏ từ 2023",
+      tomTat: "Luật ma túy liên bang của Pakistan là Đạo luật Kiểm soát Chất ma túy 1997 (CNSA), xử phạt theo bảng cân nặng chi tiết cho từng loại chất: dưới 99g heroin đã có thể lĩnh 18 tháng đến 7 năm tù, từ 6kg heroin trở lên là không dưới chung thân. Đạo luật sửa đổi 2022 viết lại toàn bộ bảng phạt, và sửa đổi 2023 đã bỏ án tử hình khỏi mọi mức — mức cao nhất hiện nay là chung thân, trừ tỉnh Khyber Pakhtunkhwa vẫn giữ án tử hình cho một số trường hợp.",
+      ngay: "08/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Faisal_Mosque_islamabad_02.jpg/960px-Faisal_Mosque_islamabad_02.jpg",
+      muc: [
+        {
+          h: "Khung pháp lý: CNSA 1997 và Điều 9 quyết định mọi vụ án",
+          p: [
+            "Đạo luật Kiểm soát Chất ma túy 1997 (Control of Narcotic Substances Act 1997, Đạo luật XXV năm 1997) là luật liên bang chính về ma túy ở Pakistan, do Lực lượng Chống Ma túy (Anti-Narcotics Force — ANF) thực thi. Điều 6 cấm tàng trữ, Điều 7 cấm nhập khẩu và xuất khẩu, Điều 8 cấm buôn bán và tài trợ buôn bán; còn hình phạt cho mọi vi phạm ba điều này đều nằm ở Điều 9 — nơi quyết định thực sự của mọi vụ án ma túy.",
+            "Luật Pakistan không có tội \"dùng cho bản thân\" riêng nhẹ hơn: vài gam mang theo người cũng xử theo cùng Điều 6 như hàng tồn kho để bán — thứ thay đổi bản án là loại chất và khối lượng, đối chiếu với bảng trong Điều 9. Quốc hội đã viết lại toàn bộ bảng phạt qua Đạo luật sửa đổi 2022 (Đạo luật XX năm 2022), rồi bỏ án tử hình khỏi mọi mức qua Đạo luật XXXVIII năm 2023. Từ năm 2019, cả 4 tỉnh bang cũng ban hành luật ma túy riêng, nên mức án chính xác còn tùy vụ việc đăng ký ở đâu."
+          ]
+        },
+        {
+          h: "Bảng phạt heroin và morphine: từ 18 tháng tới chung thân",
+          p: [
+            "Theo bảng liên bang hợp nhất trên Pakistan Code (cập nhật tới 04/08/2023, đã gồm sửa đổi 2022 và 2023), mọi mức tù đều kèm tiền phạt. Heroin hoặc morphine tới 99g: 18 tháng đến 7 năm tù, phạt tới 25.000 rupee. Từ 100g đến 499g: 7 đến 10 năm tù, phạt 25.000 đến 125.000 rupee. Từ 500g đến 1.999g: 10 đến 14 năm tù, phạt 125.000 đến 500.000 rupee. Từ 6.000g trở lên: không dưới tù chung thân, phạt 1,5 đến 2 triệu rupee.",
+            "Cocaine có bảng riêng: tới 99g cũng 18 tháng đến 7 năm tù nhưng phạt tới 50.000 rupee; từ 5.000g trở lên là chung thân (ít nhất 20 năm) và phạt ít nhất 2,5 triệu rupee. Thuốc phiện tới 499g: 1 đến 6 năm tù, phạt tới 50.000 rupee."
+          ]
+        },
+        {
+          h: "Charas, thuốc phiện và thuốc đá \"ice\": cân theo từng loại",
+          p: [
+            "Charas (nhựa cần sa) tới 499g: 10 tháng đến 5 năm tù, phạt tới 40.000 rupee; từ 1.000g đến 4.999g: 9 đến 14 năm tù, phạt 80.000 đến 400.000 rupee. Nhóm Justice Project Pakistan lưu ý trong bản tóm tắt chính sách tháng 03/2025: vì bậc đầu tiên của cần sa chạy tới 999g, người mang 3g và người mang 900g để bán rơi vào cùng một khung — trong mỗi bậc, thẩm phán chọn mức án giữa tối thiểu và tối đa.",
+            "Thuốc đá \"ice\" (methamphetamine) không nằm trong bảng ma túy mà được xử như chất hướng thần, với các bậc tính theo khối lượng nhỏ hơn nhiều: tới 20g là 2 tháng đến 1 năm tù, phạt tới 50.000 rupee; trên 20g đến 50g là 1 đến 2 năm; trên 100g đến 500g là 3 đến 5 năm; trên 4kg là không dưới chung thân và phạt ít nhất 2,5 triệu rupee."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Top_Aerial_view_of_Faisal_Mosque.jpg/960px-Top_Aerial_view_of_Faisal_Mosque.jpg"
+        },
+        {
+          h: "Tình tiết tăng nặng và bảo lãnh rất khó",
+          p: [
+            "Hai điều khoản đẩy bản án lên mức tối đa của từng bậc: phạm tội \"bên trong hoặc gần trường học, cao đẳng, đại học, cơ sở giáo dục\" thì tòa phải tuyên mức tối đa; người đã từng bị kết án theo CNSA cũng nhận mức tối đa, và với tội tái phạm chất hướng thần trên 2kg thì án không dưới chung thân.",
+            "Các vụ ma túy được xét xử tại Tòa án Đặc biệt (Special Courts) theo Điều 46, không phải tòa án thông thường. Về bảo lãnh, Điều 51(2) của đạo luật liên bang quy định bảo lãnh \"thường không được chấp thuận\" trừ khi tòa thấy vụ việc phù hợp, và chỉ với khoản bảo đảm lớn. Thực tế, một vụ bắt giữ với lượng nhỏ vẫn có thể khiến người bị bắt ngồi tù hàng tuần hoặc hàng tháng trước khi xét xử."
+          ]
+        },
+        {
+          h: "Tỉnh bang mỗi nơi một luật — Khyber Pakhtunkhwa vẫn giữ án tử hình",
+          p: [
+            "Cả 4 tỉnh bang đã ban hành luật riêng, phần lớn sao chép bảng liên bang với mức phạt tiền cao hơn. Punjab thông qua Đạo luật Kiểm soát Chất ma túy 2025 (Đạo luật LXIV năm 2025) và lập Lực lượng Chống Ma túy cấp tỉnh. Sindh ban hành đạo luật 2024 với mức phạt cao hơn và quy định khu vực trường học trong vòng 300 mét. Balochistan thông qua đạo luật 2026 (Đạo luật XIII năm 2026), trong đó bảo lãnh \"sẽ không được chấp thuận\" và tòa phải xử xong trong 6 tháng.",
+            "Trường hợp đặc biệt là Khyber Pakhtunkhwa: đạo luật sửa đổi 2025 của tỉnh này (được thông qua ngày 20/03/2025) vẫn giữ \"tù chung thân hoặc án tử hình\" cho hơn 4kg chất hướng thần như thuốc đá. Chính phủ liên bang và ANF đã yêu cầu Tòa án Hiến pháp Liên bang hủy bỏ đạo luật 2019 của tỉnh này, theo báo Dawn ngày 16/01/2026 — tranh chấp này vẫn chưa ngã ngũ."
+          ]
+        },
+        {
+          h: "Thuốc theo toa và chính sách cai nghiện",
+          p: [
+            "Một cạm bẫy ít người ngờ tới: Danh mục I của CNSA liệt kê cả các thuốc kê đơn phổ biến như alprazolam và diazepam là chất hướng thần — không có đơn thuốc, cùng một vỉ thuốc có thể bị cân và truy tố như bất kỳ chất hướng thần nào. Ngoài ra, Lệnh Cấm (Thi hành Hadd) năm 1979 còn quy định người Hồi giáo dùng chất gây say có thể bị tới 3 năm tù vì tội \"uống rượu\".",
+            "Luật cũng có chương về điều trị: các tỉnh phải đăng ký người nghiện để điều trị và phục hồi, Chính phủ Liên bang trả tiền cho đợt cai nghiện bắt buộc đầu tiên. Đăng ký giúp được điều trị, nhưng không hủy bỏ cáo buộc tàng trữ đã đăng ký. Với du khách Việt: giữ thuốc kê đơn trong bao bì gốc kèm đơn thuốc, chỉ mang đúng lượng đơn ghi, và tuyệt đối không mua, giữ hộ hay chia sẻ thuốc cho người khác — chỉ riêng hành vi giữ hộ cũng đã là một tội theo Điều 6."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Legal By Country — Is Possession of Drugs a Crime in Pakistan? (CNSA Điều 9, bảng phạt hợp nhất tới 04/08/2023)", link: "https://legalbycountry.com/pakistan/is-possession-of-drugs-a-crime/" },
+        { ten: "LegalPK — Drug Laws in Pakistan: CNSA 1997 Penalties & Bail Explained (sửa đổi 2022–2023)", link: "http://legalpk.com/blog-post/drug-laws-cnsa-pakistan" },
+        { ten: "UNODC SHERLOC — Control of Narcotic Substances Act No. XXV of 1997 (văn bản luật gốc, Điều 4–18)", link: "https://sherloc.unodc.org/cld/en/legislation/pak/control_of_narcotic_substances_act_no._xxv_of_1997/chapter_ii/articles_4-18/act_xxv.html" }
+      ]
+    },
+    {
+      id: "bd-luat-ma-tuy-2018",
+      nuoc: "bd",
+      tieuDe: "Bangladesh: luật ma túy 2018 — hơn 200g yaba là tử hình hoặc chung thân",
+      tomTat: "Đạo luật Kiểm soát Ma túy 2018 của Bangladesh chia ma túy thành 3 hạng và phạt theo cân nặng tại Điều 36: mang trên 200g yaba (methamphetamine) hoặc trên 25g heroin/cocaine là tử hình hoặc chung thân; tài trợ, tổ chức buôn bán cũng có thể lĩnh án tử hình. Luật sửa đổi 2026 bổ sung tội phạm ma túy trên mạng (tới tử hình), cho Cục Kiểm soát Ma túy mang vũ khí và lập 22 tòa án chuyên trách ma túy từ tháng 09/2026.",
+      ngay: "08/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dhaka%2C_Bangladesh.jpg/960px-Dhaka%2C_Bangladesh.jpg",
+      muc: [
+        {
+          h: "Khung pháp lý: Đạo luật Kiểm soát Ma túy 2018",
+          p: [
+            "Đạo luật Kiểm soát Ma túy 2018 (Narcotics Control Act 2018, Đạo luật số 63 năm 2018) được Quốc hội Bangladesh thông qua ngày 14/11/2018 và có hiệu lực từ 27/12/2018, thay thế Đạo luật Kiểm soát Ma túy 1990. Đạo luật này liệt kê các chất bị kiểm soát trong Phụ lục thứ nhất, chia thành 3 hạng — ka (nghiêm trọng nhất), kha và ga — và Điều 36 gắn mỗi mục trong phụ lục với một bảng ngưỡng khối lượng và khung hình phạt riêng, gồm 34 mục.",
+            "Điều 9 cấm 4 nhóm hành vi với ma túy không phải rượu: trồng, sản xuất, chế biến, mang, vận chuyển, nhập và xuất khẩu; cung cấp, mua bán, tàng trữ, lưu kho, trưng bày; tiêu thụ và sử dụng; cùng với mưu toan, tài trợ và bảo trợ. Cục Kiểm soát Ma túy (Department of Narcotics Control — DNC) là cơ quan chủ trì thực thi, cùng với cảnh sát và các cơ quan khác."
+          ]
+        },
+        {
+          h: "Ngưỡng tử hình: yaba trên 200g, heroin trên 25g",
+          p: [
+            "Theo bảng tại Điều 36, yaba và methamphetamine được truy tố như chất dạng amphetamine thuộc hạng ka (luật không ghi tên \"yaba\" mà tính theo thành phần hoạt chất). Mang, vận chuyển, nhập hoặc xuất khẩu: tới 100g là 1–5 năm tù, 100–200g là 5–10 năm, trên 200g là tử hình hoặc chung thân. Tàng trữ, bán, cung cấp thì ngưỡng cao hơn: tới 200g là 1–5 năm, 200–400g là 5–10 năm, trên 400g là tử hình hoặc chung thân.",
+            "Heroin, cocaine và các chất hạng ka khác: tới 5g là 1–5 năm, 5–25g là 5–10 năm, trên 25g là tử hình hoặc chung thân. Theo DNC, khoảng 50 viên yaba nặng 5g — nghĩa là khoảng 2.000 viên đã chạm ngưỡng cao nhất. Mức phạt tối đa cho bất kỳ cá nhân hay tổ chức nào tài trợ hoặc bảo trợ buôn bán ma túy cũng là án tử hình. Lưu ý quan trọng: luật tính theo gam ghi trong biên bản thu giữ và được báo cáo giám định hóa học xác nhận, không tính theo số viên."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gulshan%2C_Dhaka_%2826079393433%29.jpg/960px-Gulshan%2C_Dhaka_%2826079393433%29.jpg"
+        },
+        {
+          h: "Các chất khác: thuốc phiện, cần sa, rượu và dùng ma túy",
+          p: [
+            "Thuốc phiện và chế phẩm từ thuốc phiện: tới 100g là 1–5 năm, 100–1.000g là 5–10 năm, trên 1.000g là 10–15 năm. Cần sa (ganja) và sản phẩm cần sa: tới 5kg là 6 tháng đến 5 năm, 5–15kg là 5–7 năm, trên 15kg là 7–10 năm — không có mục cần sa nào chạm tới khung tử hình. Rượu không có giấy phép: tới 10kg hoặc 10 lít là 6 tháng đến 3 năm, trên 100kg hoặc 100 lít là 5–10 năm.",
+            "Người dùng ma túy hạng ka bị 3 tháng đến 2 năm tù; nhưng Điều 36(4) cho phép tòa đưa người có vẻ là người dùng (không phải người bán) đi điều trị bằng chi phí của bản thân hoặc gia đình, và từ chối điều trị bị 6 tháng đến 5 năm. Tái phạm lần hai sau khi chấp hành xong án bị gấp đôi mức tối đa, tái phạm lần ba tối thiểu 20 năm — trừ khi hình phạt đã là tử hình hoặc chung thân. Lái xe trong tình trạng say bị tới 1 năm tù."
+          ]
+        },
+        {
+          h: "Sửa đổi 2026 và 22 tòa án chuyên trách ma túy",
+          p: [
+            "Đạo luật sửa đổi 2026 (Đạo luật số 101 năm 2026), ban hành và công báo tháng 07/2026, là lần sửa đổi lớn thứ hai của luật 2018. Điểm mới quan trọng nhất là tội phạm ma túy trên mạng: bán, cung cấp, quảng cáo, môi giới hoặc trao đổi về ma túy qua website, mạng xã hội, ứng dụng, dark web hay tin nhắn mã hóa, và thanh toán qua ví điện tử, tài sản ảo hoặc tiền mã hóa, đều trở thành tội — với mức tới tử hình và phạt tới 2 triệu taka, có thể truy tố chỉ dựa trên hồ sơ số, tài chính hoặc liên lạc mà không cần thu giữ ma túy thật.",
+            "Cùng với đó, cán bộ Cục Kiểm soát Ma túy được mang súng khi làm nhiệm vụ, Cục được vận hành kho vũ khí, nhà tạm giữ, kho tang vật, đội chó nghiệp vụ, chi nhánh tội phạm mạng và phòng thí nghiệm pháp y số riêng. Một Tòa án Chống Tội phạm Ma túy mới được lập theo Điều 44A, với quyền kháng cáo lên Tòa án Cấp cao trong 30 ngày làm việc. Đêm 03/09/2026, Bộ Tư pháp đã lập 22 tòa án chuyên trách này tại Dhaka, Chattogram, Cox's Bazar, Narayanganj, Cumilla và các quận khác; các vụ án đang chờ xử với mức tối thiểu 5 năm tù phải chuyển sang tòa chuyên trách trong 60 ngày."
+          ]
+        },
+        {
+          h: "Vì sao nhiều vụ ma túy trắng án?",
+          p: [
+            "Một khảo sát năm 2025 trên 500 bản án cho thấy 59% vụ ma túy kết thúc bằng trắng án, chủ yếu do nhân chứng không ra tòa hoặc lời khai không vững — thủ tục thường quyết định kết quả vụ án: biên bản thu giữ không có nhân chứng độc lập, chuỗi bảo quản tang vật bị đứt gãy, hoặc báo cáo giám định hóa học không đáng tin.",
+            "Bảo lãnh trong vụ ma túy cũng rất khó: Điều 47 yêu cầu nhà nước phải được nghe ý kiến trước, và cấm bảo lãnh khi có căn cứ hợp lý để tin rằng bị cáo có tội. Với du khách hay người lao động Việt tại Bangladesh, điều này có nghĩa là một vụ bắt giữ vì lượng nhỏ vẫn có thể đồng nghĩa với nhiều tuần hoặc nhiều tháng tạm giam trước khi xét xử — và án tích sẽ ảnh hưởng tới việc làm, thị thực và đi lại sau này."
+          ]
+        },
+        {
+          h: "Du khách Việt cần nhớ gì?",
+          p: [
+            "Yaba là loại ma túy phổ biến nhất ở Bangladesh và cũng là loại nguy hiểm nhất về mặt pháp lý: chỉ cần mang theo trên 200g — khoảng 2.000 viên — đã có thể lĩnh án tử hình hoặc chung thân, và ngay cả lượng nhỏ hơn cũng bị 1–5 năm tù. Đừng bao giờ nhận giữ hộ túi, gói hàng hay hành lý của người lạ, đặc biệt ở khu vực biên giới với Myanmar, nơi yaba tuồn vào nhiều nhất.",
+            "Cần sa tuy không chạm khung tử hình nhưng vẫn bị tù tới 10 năm. Rượu cần giấy phép: người nước ngoài được uống ở quán bar có giấy phép, còn người Hồi giáo chỉ được cấp phép uống vì lý do y tế theo đơn của bác sĩ. Shisha và khat cũng đã được đưa vào luật từ 2018 — hút shisha ở quán không phép cũng có thể rắc rối. Quy tắc chung: tránh xa mọi chất gây nghiện khi ở Bangladesh."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "TRW — Drug Laws Bangladesh: Critical 2026 Penalties and Defences (Điều 36, sửa đổi 2026, 22 tòa chuyên trách)", link: "https://trw.co/drug-laws-bangladesh/" },
+        { ten: "TRW — Narcotics Case Bail Bangladesh: 2026 Mistakes to Avoid (Điều 47, ngưỡng 200g yaba / 25g heroin)", link: "https://trw.co/narcotics-case-bail-bangladesh/" },
+        { ten: "The Daily Star — New narcotics bill passed in JS (Quốc hội thông qua, 27/10/2018)", link: "https://online-d11.thedailystar.net/country/news/js-passes-narcotics-control-bill-2018-1652584" },
+        { ten: "TalkingDrugs — Bangladesh to Begin Hanging People for Non-Violent Drug Offences (hiệu lực 27/12/2018)", link: "https://www.talkingdrugs.org/bangladesh-to-begin-hanging-people-for-non-violent-drug-offences/" }
       ]
     }
   ]
