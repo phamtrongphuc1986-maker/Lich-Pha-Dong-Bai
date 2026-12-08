@@ -5,12 +5,25 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Ba 08/12/2026 — bản tin sáng",
+  capNhat: "Thứ Ba 08/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Trung Quốc phê duyệt lô gallium đầu tiên sang Mỹ kể từ 2023 — chưa tới 1 tấn, đúng dịp gặp Trump–Tập",
+          baiViet: [
+            "Giới chức Trung Quốc đã phê duyệt lô hàng gallium đầu tiên sang Mỹ kể từ khi Bắc Kinh áp đặt kiểm soát xuất khẩu đối với kim loại chiến lược này vào năm 2023, theo ba người nắm rõ vấn đề nói với Reuters ngày 8/12. Lô hàng chưa tới 1 tấn, được duyệt vào khoảng thời điểm Tổng thống Mỹ Donald Trump gặp nhà lãnh đạo Trung Quốc Tập Cận Bình hồi tháng trước tại Thâm Quyến. Chưa rõ Bắc Kinh có cấp phép thêm lô nào nữa hay không, và cả ba nguồn tin đều đề nghị giấu tên vì đang bàn về hoạt động thương mại nhạy cảm.",
+            "Gallium là kim loại dùng trong sản xuất chip và làm chất phụ gia cho nam châm đất hiếm — một mắt xích nhỏ nhưng quan trọng trong chuỗi cung ứng công nghệ. Bắc Kinh áp kiểm soát xuất khẩu gallium từ năm 2023, rồi tháng 12/2024 tuyên bố cấm thực chất mọi lô gallium sang Mỹ để đáp trả việc Washington siết xuất khẩu chip tiên tiến sang Trung Quốc. Lệnh cấm được đình chỉ vào tháng 11/2025, và tháng trước Bắc Kinh gia hạn việc đình chỉ — áp dụng cả với germanium, antimon và một số vật liệu siêu cứng — tới ngày 27/1/2027. Dù vậy, số liệu hải quan Trung Quốc cho thấy không có lô gallium kim loại nào sang Mỹ kể từ tháng 6/2023, trong khi xuất khẩu sang các nước khác biến động mạnh: hơn 15 tấn trong tháng 10/2025 nhưng chỉ 3 kg vào tháng 4/2026.",
+            "Khối lượng chưa tới 1 tấn cho thấy đây mới là một cử chỉ thăm dò hơn là sự nối lại thương mại quy mô lớn, nhưng tín hiệu chính trị thì rõ ràng: đúng vào lúc hai nhà lãnh đạo vừa gặp nhau, Bắc Kinh chọn nới lỏng đúng mặt hàng từng là biểu tượng của cuộc đối đầu công nghệ. Bộ Thương mại Trung Quốc và Văn phòng Đại diện Thương mại Mỹ đều không trả lời đề nghị bình luận. Giới quan sát sẽ theo dõi liệu các lô tiếp theo — đặc biệt là germanium và antimon — có được duyệt trong thời gian đình chỉ còn lại hay không, vì đó mới là thước đo thật sự cho thấy căng thẳng khoáng sản chiến lược giữa hai nước đang hạ nhiệt hay chỉ tạm lắng."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/" },
+            { ten: "AsiaOne", link: "https://www.asiaone.com/china/china-approves-first-us-gallium-shipment-2023-sources-say" }
+          ],
+          gio: "Chiều, Dec 8"
+        },
         {
           tieuDe: "Houthi tấn công bằng máy bay không người lái vào tháp Faisaliah ở thủ đô Riyadh",
           baiViet: [
@@ -38,20 +51,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 7"
         },
-        {
-          tieuDe: "Gambia: Tổng thống Adama Barrow tái đắc cử nhiệm kỳ ba — thắng sít sao với 39% phiếu bầu",
-          baiViet: [
-            "Ủy ban Bầu cử Độc lập Gambia công bố kết quả hôm Chủ nhật: Tổng thống Adama Barrow tái đắc cử nhiệm kỳ ba với khoảng 39% số phiếu, tương đương 309.774 phiếu, vượt qua đối thủ chính là cựu Phó tổng thống Ousainou Darboe với khoảng 34%. Cựu thị trưởng Kanifing Talib Ahmed Bensouda về thứ ba với hơn 13%, trong khi nghị sĩ Almameh Gibba được khoảng 11%. Cuộc bầu cử có 7 ứng viên, tỷ lệ cử tri đi bầu đạt 68,8%, và ủy ban mô tả quá trình bỏ phiếu 'diễn ra hòa bình và trật tự'.",
-            "Barrow, 61 tuổi, lần đầu đắc cử năm 2016 khi lật đổ nhà lãnh đạo Yahya Jammeh sau 22 năm cầm quyền, rồi tái đắc cử năm 2021. Khi đó ông từng hứa chỉ làm tổng thống 3 năm và đưa ra giới hạn 2 nhiệm kỳ cùng cải cách hiến pháp — những cam kết mà ông sau đó không thực hiện. Thay vào đó, ông đã phục vụ đủ 2 nhiệm kỳ 5 năm, và với chiến thắng lần này, ông sẽ tiếp tục cầm quyền tới năm 2032. Trong chiến dịch tranh cử, Barrow nhấn mạnh các thành tựu như mở rộng mạng lưới đường bộ và tiếp cận điện, đồng thời nói với Reuters rằng nếu tái đắc cử, ông sẽ khởi động lại nỗ lực sửa đổi hiến pháp và đưa ra giới hạn nhiệm kỳ tổng thống.",
-            "Cuộc bầu cử diễn ra trong bối cảnh cử tri Gambia lo ngại về giá cả tăng cao và thất nghiệp — những vấn đề đã đẩy hàng nghìn người dân nước này liều mình vượt biển nguy hiểm sang châu Âu tìm việc. Ông Bensouda đã gọi điện chúc mừng tổng thống, theo đảng của Barrow. Với một chiến thắng chỉ hơn đối thủ chính 5 điểm phần trăm, nhiệm kỳ ba của Barrow mở ra trong lúc phe đối lập vẫn đặt câu hỏi về lời hứa cải cách hiến pháp mà ông đã đưa ra từ một thập kỷ trước."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/africa/gambias-barrow-holds-off-six-challengers-win-third-term-president-2026-12-06/" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term" },
-            { ten: "AFP via Modern Ghana", link: "https://www.modernghana.com/news/1551094/gambias-barrow-clinches-third-presidential-term.html" }
-          ],
-          gio: "Sáng, Dec 7"
-        },
 
 
 
@@ -65,6 +64,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Yen quanh 160,5 đổi 1 USD: Nhật Bản có thể can thiệp một mình nếu đồng tiền rơi sâu hơn",
+          baiViet: [
+            "Nhật Bản có thể can thiệp vào thị trường tiền tệ nếu đồng yen suy yếu vượt xa mốc 160 yen đổi 1 USD, và động thái đó nhiều khả năng sẽ là hành động đơn phương thay vì phối hợp với Washington, theo cựu thành viên hội đồng Ngân hàng Trung ương Nhật Bản Sayuri Shirai nói với Reuters ngày 8/12. Đồng USD giao dịch quanh mức 160,50 yen trong ngày thứ Ba, lơ lửng gần đúng vùng giá mà Tokyo từng can thiệp lần gần nhất vào ngày 31/7. Các đợt tăng lãi suất của Ngân hàng Trung ương Nhật Bản cùng những cảnh báo bằng lời của chính phủ tới nay vẫn chưa chặn được đà trượt của đồng yen, khi kỳ vọng chính sách tiền tệ Mỹ thắt chặt hơn tiếp tục nâng đỡ đồng bạc xanh.",
+            "Áp lực lên Tokyo đang dồn từ cả hai phía. Cục Dự trữ Liên bang Mỹ bắt đầu cuộc họp hai ngày trong hôm nay và thị trường gần như chắc chắn sẽ có thêm một đợt tăng lãi suất vào ngày mai, bất chấp Tổng thống Trump phản đối. Trong khi đó, Ngân hàng Trung ương Nhật Bản được cho là gần như chắc chắn sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp ngày 17–18/12, rồi có thể tăng tiếp vào tháng 1 hoặc tháng 3/2027. Tuần trước, đồng yen đã phá mốc 160 lần đầu kể từ tháng 7, buộc Bộ trưởng Tài chính Satsuki Katayama phải cảnh báo Tokyo sẵn sàng 'hành động quyết đoán' khi cần. Hồi tháng 7, Nhật Bản và Mỹ từng phối hợp can thiệp, mua vào 15,4 nghìn tỷ yen trong ba ngày khi đồng tiền chạm vùng 164.",
+            "Điểm khác biệt lần này là Washington đang bận với chính sách của riêng mình, nên Tokyo khó trông đợi một đợt can thiệp phối hợp như hồi tháng 7. Theo bà Shirai, Ngân hàng Trung ương Nhật Bản phải phát tín hiệu mạnh mẽ hơn rằng họ quyết tâm tiếp tục tăng lãi suất để chống lại đà rơi quá mức của đồng yen, bởi can thiệp thị trường chỉ có ý nghĩa khi kiềm chế những đợt bán tháo mang tính đầu cơ, lệch khỏi chênh lệch lãi suất thực tế. Đồng yen yếu kéo dài đang làm tăng chi phí sinh hoạt của các hộ gia đình Nhật qua giá hàng nhập khẩu — và đó chính là lý do chính phủ của Thủ tướng Sanae Takaichi, dù từng nổi tiếng ủng hộ nới lỏng tiền tệ, cũng không ngăn cản lộ trình tăng lãi suất dần dần của ngân hàng trung ương."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/markets/asia/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-2026-12-08/" },
+            { ten: "Channel NewsAsia", link: "https://www.channelnewsasia.com/business/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-6631246" },
+            { ten: "The Japan Times", link: "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/" }
+          ],
+          gio: "Chiều, Dec 8"
+        },
         {
           tieuDe: "Anh ký thỏa thuận thương mại dịch vụ lịch sử với Thụy Sĩ",
           baiViet: [
@@ -92,20 +105,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 7"
         },
-        {
-          tieuDe: "Nhật tố tiêm kích J-15 Trung Quốc khóa radar vào F-15 gần Okinawa — lần đầu công khai, Tokyo phản đối Bắc Kinh",
-          baiViet: [
-            "Bộ Quốc phòng Nhật Bản cho biết tiêm kích J-15 của Trung Quốc, cất cánh từ tàu sân bay Liêu Ninh, đã hai lần khóa radar điều khiển hỏa lực vào tiêm kích F-15 của Lực lượng Phòng vệ trên không Nhật Bản trong ngày thứ Bảy 6/12, trên vùng biển quốc tế phía đông nam đảo chính Okinawa, gần eo biển Miyako. Lần thứ nhất kéo dài khoảng 3 phút vào buổi chiều, lần thứ hai khoảng 30 phút vào buổi tối. Các F-15 Nhật đã xuất kích để giám sát nhóm tàu sân bay Trung Quốc đang diễn tập cất hạ cánh; không phận Nhật không bị xâm phạm và không có phát đạn nào được bắn ra.",
-            "Bộ trưởng Quốc phòng Shinjiro Koizumi đã tổ chức họp báo khẩn cấp ngay sau 2 giờ sáng Chủ nhật 7/12, gọi đây là 'hành động nguy hiểm' vượt quá giới hạn cần thiết cho hoạt động an toàn của máy bay. Đây là lần đầu tiên Bộ Quốc phòng Nhật công khai một vụ khóa radar điều khiển hỏa lực của máy bay chiến đấu Trung Quốc nhằm vào máy bay Nhật — vụ việc tương tự trước đó là năm 2013, khi một tàu chiến Trung Quốc khóa radar vào tàu khu trục Nhật ở Biển Hoa Đông. Việc khóa radar điều khiển hỏa lực được coi là một trong những hành động đe dọa nhất của máy bay quân sự, vì nó báo hiệu khả năng tấn công tên lửa và buộc phi công đối phương phải cơ động tránh né.",
-            "Phía Trung Quốc đưa ra các giải thích không nhất quán: Hải quân Trung Quốc nói phía Nhật đã can thiệp vào hoạt động huấn luyện thường lệ của họ, trong khi Bộ Ngoại giao Trung Quốc sau đó nói radar được dùng chỉ là radar tìm kiếm. Vụ việc xảy ra đúng lúc căng thẳng Trung – Nhật leo thang quanh vấn đề Đài Loan, và giới chức Nhật cảnh báo một tính toán sai lầm trên không phận quốc tế đông đúc có thể nhanh chóng biến thành đối đầu quân sự. Tokyo cho biết đã gửi công hàm phản đối chính thức tới Bắc Kinh."
-          ],
-          nguon: [
-            { ten: "The Asahi Shimbun", link: "https://ajw-origin.potaufeu.asahi.com/ajw/articles/16208593" },
-            { ten: "Foundation for Defense of Democracies", link: "https://www.fdd.org/analysis/chinese-jets-target-japanese-fighters-escalating-tensions-between-beijing-and-tokyo/" },
-            { ten: "Inquirer", link: "https://globalnation.inquirer.net/301691/tokyo-says-china-military-aircraft-locked-radar-onto-japan-fighters" }
-          ],
-          gio: "Sáng, Dec 7"
-        },
 
 
 
@@ -119,6 +118,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Mỹ yêu cầu Hàn Quốc chuyển thêm 7,6 tỷ USD cho nhà máy điện khí ở Texas trước 22/12",
+          baiViet: [
+            "Mỹ đã yêu cầu Hàn Quốc chuyển thêm 7,6 tỷ USD trong đợt góp vốn thứ hai để xây dựng một nhà máy điện chạy bằng khí đốt quy mô lớn phục vụ các trung tâm dữ liệu trí tuệ nhân tạo ở bang Texas, theo thông báo của Bộ Tài chính Hàn Quốc ngày 8/12. Yêu cầu được Washington gửi từ ngày 15/10 với hạn chót thanh toán là 22/12. Ủy ban chỉ đạo đầu tư chiến lược Hàn–Mỹ, cơ quan giám sát gói đầu tư 350 tỷ USD đã cam kết của Seoul vào Mỹ, sẽ ra quyết định cuối cùng vào cuối tháng 12 về việc có chuyển tiền hay không.",
+            "Dự án mang tên Project Star đặt tại Encinal, Texas, dự kiến xây nhà máy điện chu trình hỗn hợp chạy khí đốt công suất 6.472 megawatt với tổng chi phí 22,3 tỷ USD, nhằm cung cấp điện cho các trung tâm dữ liệu AI đang mọc lên dày đặc trong bang. Đây là dự án đầu tiên trong gói đầu tư chiến lược của Hàn Quốc vào Mỹ, và Seoul đã chuyển đợt đầu 2,4 tỷ USD vào tháng 10. Nếu đợt hai được duyệt, tổng số tiền Hàn Quốc chuyển trong năm nay sẽ lên tới 10 tỷ USD — tương đương 45% tổng chi phí dự án — dù công trình còn chưa khởi công. Theo kế hoạch, giai đoạn 1–2 sẽ động thổ vào năm 2027 và vận hành khoảng 2029–2030, giai đoạn 3–4 khởi công 2028–2029 và vận hành 2031–2032. Hai nhà phát triển chính là tập đoàn bất động sản Related Companies và hãng điện NextEra Energy.",
+            "Seoul chưa vội gật đầu. Bộ Tài chính Hàn Quốc cho biết đang rà soát tiến độ dự án và tính hợp lý của nhu cầu vốn, đồng thời yêu cầu phía Mỹ cung cấp bảng kê chi tiết cách dùng số tiền bổ sung theo từng thời điểm, giai đoạn và hạng mục chi — từ mua tua-bin khí, tua-bin hơi có thời gian giao hàng dài tới chi phí xây dựng. Dư luận Hàn Quốc đặt câu hỏi về tính khả thi thương mại của dự án và mức độ doanh nghiệp Hàn Quốc thực sự được hưởng lợi, khi phần lớn hợp đồng thiết bị và thi công đang được đàm phán với các đối tác Mỹ. Project Star là một phần trong cam kết đầu tư chiến lược 200 tỷ USD của Hàn Quốc — nằm trong gói 350 tỷ USD đổi lấy mức thuế 15% của Mỹ đối với hàng hóa Hàn Quốc — nên quyết định cuối tháng này sẽ là phép thử đầu tiên cho toàn bộ khuôn khổ hợp tác đó."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/" },
+            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261208007100320" },
+            { ten: "Korea Herald", link: "https://m.koreaherald.com/article/10962810" }
+          ],
+          gio: "Chiều, Dec 8"
+        },
         {
           tieuDe: "Thủ tướng Ấn Độ Modi công du 4 nước, dự thượng đỉnh G20 tại Miami",
           baiViet: [
@@ -145,20 +158,6 @@ window.TIN_TUC = {
             { ten: "Korea JoongAng Daily", link: "https://www.koreajoongangdaily.com/korea/winter-loses-its-cool-as-super-el-nino-heats-up-the-planet/12999833" }
           ],
           gio: "Chiều, Dec 7"
-        },
-        {
-          tieuDe: "Brazil tính đàm phán thương mại song phương với Canada, bỏ qua Mercosur — khủng hoảng nghiêm trọng nhất 35 năm của khối",
-          baiViet: [
-            "Brazil và Canada sẽ theo đuổi một thỏa thuận thương mại song phương ngoài khuôn khổ Mercosur, ba người tham gia kế hoạch nói với Reuters. Động thái này diễn ra sau khi Uruguay và Argentina nộp đơn xin gia nhập Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP) — khối thương mại tự do 12 thành viên trong đó có Canada — trong khi Argentina và Uruguay đồng thời trì hoãn các cuộc đàm phán của chính Mercosur với Ottawa. Một nhà ngoại giao Brazil cho biết các cuộc đàm phán Mercosur – Canada đã bị kẹt vì hai nước này, và 'mọi thứ sẽ phải thay đổi từ nay trở đi'.",
-            "Theo một người thân cận với các cuộc đàm phán, Brazil dự định tự mình đàm phán trực tiếp với Canada, và các thành viên Mercosur khác có thể tham gia sau nếu chấp nhận thỏa thuận đã thống nhất. 'Tôi chắc chắn rằng nếu chỉ có Brazil và Canada, chúng ta có thể kết thúc trong hai tháng', người này nói. Phía Canada tỏ ra sẵn sàng với một thỏa thuận song phương, dù vẫn còn lo ngại về nhập khẩu thịt bò Brazil. Đây là sự thay đổi đáng kể đối với Brazil — nước vốn luôn kiên trì đàm phán thương mại theo khối.",
-            "Căng thẳng được dự báo sẽ bùng phát tại thượng đỉnh Mercosur ngày 3–4/12 ở Montevideo, Uruguay, nơi Tổng thống Luiz Inacio Lula da Silva sẽ chất vấn các nhà lãnh đạo còn lại về cam kết của họ đối với tương lai của khối. Những người trong cuộc nói với Reuters rằng đây có thể trở thành cuộc khủng hoảng nội bộ nghiêm trọng nhất của Mercosur kể từ khi khối thành lập cách đây 35 năm — đặc biệt sau khi Mercosur vừa ký thỏa thuận thương mại với Liên minh châu Âu và mở đàm phán với Nhật Bản cùng Các Tiểu vương quốc Ả Rập Thống nhất."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/markets/commodities/brazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say-2026-12-01/" },
-            { ten: "Tekedia", link: "https://www.tekedia.com/brazil-plans-separate-trade-deal-with-canada-as-mercosur-faces-deepening-rift/" },
-            { ten: "TradersUnion", link: "https://tradersunion.com/news/geopolitics-trade/show/4495708-brazil-canada-mercosur-trade-talks/" }
-          ],
-          gio: "Sáng, Dec 7"
         },
 
 
