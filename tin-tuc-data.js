@@ -5,12 +5,25 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Ba 08/12/2026 — bản tin chiều",
+  capNhat: "Thứ Năm 10/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Ấn Độ–Canada tiến tới thỏa thuận bảo vệ thông tin tình báo trước chuyến thăm của Thủ tướng Modi",
+          baiViet: [
+            "Ấn Độ và Canada đang hướng tới việc hoàn tất một thỏa thuận bảo vệ thông tin nhạy cảm trong chuyến thăm sắp tới của Thủ tướng Ấn Độ Narendra Modi, theo ba nguồn tin Ấn Độ nói với Reuters ngày 10/12. Thỏa thuận sẽ đặt ra khung bảo vệ chính thức cho việc trao đổi thông tin mật của chính phủ — bao gồm tình báo và chi tiết nhạy cảm trong các hợp đồng quốc phòng, an ninh — mở đường cho hợp tác chặt chẽ hơn về quốc phòng, an ninh và công nghệ tiên tiến. Ông Modi sẽ có chuyến thăm song phương đầu tiên tới Canada kể từ năm 2015, vào ngày 11–12/12, trong lúc hai chính phủ cùng thúc đẩy hoàn tất một hiệp định thương mại và làm sâu sắc hợp tác an ninh.",
+            "Thỏa thuận này là bước đi mới nhất nhằm hàn gắn quan hệ song phương vốn rạn nứt sau cuộc khủng hoảng ngoại giao năm 2023, khi Canada cáo buộc Ấn Độ liên quan tới vụ sát hại một người ly khai theo đạo Sikh — cáo buộc mà New Delhi luôn bác bỏ. Kể từ đó, hai nước đã từng bước nối lại đối thoại cấp cao, khôi phục các kênh ngoại giao và thương mại, nhưng niềm tin — đặc biệt trong chia sẻ tình báo — vẫn là điểm nghẽn lớn nhất. Một khung bảo vệ thông tin có tính ràng buộc được xem là điều kiện tiên quyết để hai bên dám chia sẻ những gì nhạy cảm nhất, từ đánh giá tình báo tới chi tiết kỹ thuật của các dự án quốc phòng chung.",
+            "Nếu được ký kết trong chuyến thăm, thỏa thuận sẽ đánh dấu sự trở lại đầy đủ của quan hệ Ấn Độ–Canada sau ba năm đóng băng, đồng thời cho thấy cả hai bên đều đặt lợi ích thực dụng — thương mại, công nghệ, an ninh khu vực Ấn Độ Dương–Thái Bình Dương — lên trên những bất đồng chưa được giải quyết dứt điểm. Giới quan sát sẽ theo dõi xem hiệp định thương mại song phương có được chốt cùng lúc hay không, vì đó mới là thước đo cho thấy chuyến thăm lần này chỉ mang tính biểu tượng hay thực sự mở ra một chương mới trong quan hệ hai nước."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/americas/india-canada-seek-safeguards-intelligence-sharing-after-2023-rupture-2026-12-10/" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/asia/india-canada-seek-safeguards-for-intelligence-sharing-after-2023-rupture" }
+          ],
+          gio: "Chiều, Dec 10"
+        },
         {
           tieuDe: "Trung Quốc phê duyệt lô gallium đầu tiên sang Mỹ kể từ 2023 — chưa tới 1 tấn, đúng dịp gặp Trump–Tập",
           baiViet: [
@@ -37,20 +50,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 8"
         },
-        {
-          tieuDe: "Máy bay C909 do Trung Quốc chế tạo lần đầu bay thương mại định kỳ tới Úc — tuyến Bali–Darwin từ 18/3/2027",
-          baiViet: [
-            "Hãng hàng không TransNusa của Indonesia sẽ khai thác máy bay phản lực khu vực COMAC C909 do Trung Quốc chế tạo trên tuyến thường lệ giữa Denpasar (Bali) và thành phố Darwin ở miền bắc nước Úc từ ngày 18/3/2027 — chuyến bay chở khách theo lịch trình đầu tiên tới Úc bằng một máy bay thương mại do Trung Quốc sản xuất. Hãng sẽ bay 5 chuyến/tuần bằng máy bay 95 chỗ, vé đã mở bán từ ngày 3/12 với giá một chiều từ 1.999.000 rupiah (khoảng 165 đô la Úc). Chuyến 8B72 khởi hành từ Denpasar lúc 12h25 và hạ cánh ở Darwin lúc 16h40; chiều về 8B73 rời Darwin lúc 17h40, tới Bali lúc 20h55, theo giờ địa phương.",
-            "Điểm đáng chú ý là chiếc C909 — trước đây có tên ARJ21 — chưa được Cục Hàng không Liên bang Mỹ (FAA) hay Cơ quan An toàn Hàng không châu Âu (EASA) cấp chứng nhận kiểu loại. Cơ quan An toàn Hàng không Dân dụng Úc (CASA) xác nhận TransNusa được phép khai thác C909 trên các chuyến bay quốc tế tới Darwin vì máy bay có giấy chứng nhận đủ điều kiện bay tiêu chuẩn và Trung Quốc là thành viên của Tổ chức Hàng không Dân dụng Quốc tế (ICAO) — nhưng máy bay không được phép bay các chặng nội địa trong nước Úc. TransNusa hiện đã bay tới Perth 21 chuyến/tuần và Melbourne từ tháng 10/2026; Darwin sẽ là thành phố thứ ba của hãng tại Úc, nơi hãng phải cạnh tranh với Qantas, Jetstar và Indonesia AirAsia.",
-            "Thương vụ này đánh dấu thêm một bước trong quá trình mở rộng ra nước ngoài của Tập đoàn Máy bay Thương mại Trung Quốc (COMAC), vốn đang đẩy mạnh hiện diện tại Đông Nam Á. C909 đã được nhiều hãng trong khu vực đưa vào khai thác, và tuyến Bali–Darwin được xem là phép thử quan trọng: nếu vận hành suôn sẻ, nó có thể mở đường cho các máy bay Trung Quốc xuất hiện thường xuyên hơn trên bầu trời khu vực — dù con đường tới chứng nhận của phương Tây vẫn còn xa."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/china-built-c909-jet-set-first-scheduled-flights-australia-2026-12-07/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/asia/australianz/china-built-c909-jet-set-for-first-scheduled-flights-on-bali-darwin-route" },
-            { ten: "Air Data News", link: "https://www.airdatanews.com/trans-nusa-to-introduce-chinas-c909-on-bali-darwin-flights-in-march-2027/" }
-          ],
-          gio: "Chiều, Dec 7"
-        },
 
 
 
@@ -64,6 +63,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Fed tăng lãi suất lên 4–4,25% lần thứ hai trong năm 2026 — bỏ phiếu nhất trí, báo hiệu còn tăng tiếp năm 2027",
+          baiViet: [
+            "Cục Dự trữ Liên bang Mỹ (Fed) đã tăng lãi suất chuẩn thêm 0,25 điểm phần trăm lên biên độ 4–4,25% trong cuộc họp chính sách cuối cùng của năm, công bố chiều thứ Tư 9/12. Đây là lần tăng thứ hai trong năm 2026 — lần đầu là vào tháng 9, sau hơn ba năm Fed không tăng lãi suất. Quyết định được Ủy ban Thị trường Mở Liên bang (FOMC) thông qua với tỷ lệ nhất trí 12–0, trong bối cảnh lạm phát vẫn dai dẳng dù nền kinh tế Mỹ được đánh giá là đang tăng trưởng mạnh. Chủ tịch Fed Kevin Warsh cùng toàn bộ 12 thành viên đều bỏ phiếu tăng.",
+            "Fed đồng thời phát tín hiệu rằng chu kỳ thắt chặt chưa dừng lại: các quan chức dự báo sẽ còn tăng thêm lãi suất trong năm 2027 để kiềm chế lạm phát, bất chấp lời kêu gọi hạ lãi suất liên tục từ Tổng thống Donald Trump. Tuyên bố sau cuộc họp nhấn mạnh chi tiêu trong nước vẫn vững vàng dù mức độ bất định còn cao, một phần do diễn biến địa chính trị. Trên thị trường, chứng khoán Mỹ đóng cửa gần như đi ngang sau quyết định, khi nhà đầu tư cân nhắc giữa triển vọng lãi suất cao kéo dài và sức khỏe của nền kinh tế.",
+            "Đợt tăng lãi suất này có tác động lan tỏa ngay lập tức: đồng USD mạnh lên, gây thêm áp lực lên giá hàng hóa định giá bằng USD như dầu thô, đồng thời đẩy chi phí vay của người tiêu dùng Mỹ — thẻ tín dụng, vay mua nhà, vay mua xe — lên cao hơn trong những tuần tới. Với các ngân hàng trung ương khác, quyết định của Fed cũng thu hẹp dư địa nới lỏng, đặc biệt khi nhiều nền kinh tế vẫn đang vật lộn với lạm phát. Giới phân tích sẽ theo dõi sát báo cáo lạm phát và việc làm đầu năm 2027 để xem Fed có giữ đúng lộ trình tăng tiếp hay sẽ phải lùi bước nếu thị trường lao động suy yếu rõ rệt."
+          ],
+          nguon: [
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year" },
+            { ten: "Yonhap", link: "https://m-en.yna.co.kr/view/AEN20261210000551315?section=economy-finance/economy" },
+            { ten: "Bloomberg Law", link: "https://news.bloomberglaw.com/banking-law/fed-raises-interest-rates-signals-more-hikes-on-the-way" }
+          ],
+          gio: "Chiều, Dec 10"
+        },
         {
           tieuDe: "Yen quanh 160,5 đổi 1 USD: Nhật Bản có thể can thiệp một mình nếu đồng tiền rơi sâu hơn",
           baiViet: [
@@ -91,20 +104,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 8"
         },
-        {
-          tieuDe: "Bầu cử Pháp: Le Pen vẫn dẫn đầu vòng một, thị trưởng Cannes Lisnard bứt phá mạnh",
-          baiViet: [
-            "Cuộc đua vào Điện Élysée đang nóng lên khi vòng một bầu cử tổng thống Pháp diễn ra ngày 18/4/2027. Thăm dò mới nhất của Toluna Harris Interactive (thực hiện ngày 2–3/12) cho thấy lãnh đạo cực hữu Marine Le Pen vẫn dẫn đầu vòng một với 31–33% ý định bỏ phiếu, tiếp theo là lãnh đạo cực tả Jean-Luc Mélenchon với 17–18%. Điểm mới là thị trưởng Cannes David Lisnard — ứng viên bảo thủ theo đường lối thị trường tự do — đã vươn lên 16–18%, tăng 4–7 điểm chỉ trong hai tuần và tăng tới 9 điểm trong một tháng, bám sát vị trí thứ hai.",
-            "Đà bứt phá của Lisnard chủ yếu lấy phiếu từ các ứng viên trung hữu khác như cựu thủ tướng Édouard Philippe và Gabriel Attal. Một thăm dò khác của Ifop-Fiducial (27–30/11, cho LCI, Le Figaro và Sud Radio) cho thấy nếu phe hữu và trung tâm chỉ cử một ứng viên duy nhất là Lisnard, ông sẽ đạt 22%, vượt Mélenchon (20%) để vào vòng hai gặp Le Pen — và dù vẫn thua Le Pen 47% so với 53% ở vòng hai, ông là đối thủ cạnh tranh nhất với bà. Trong khi đó, khảo sát của Toluna Harris Interactive còn cho thấy nếu Lisnard vào được vòng hai, ông có thể hòa Le Pen với tỷ lệ 50–50; còn nếu Mélenchon vào vòng hai, Le Pen sẽ thắng áp đảo 69% so với 31%.",
-            "Dù vậy, đà tăng của Lisnard vẫn mong manh: chưa tới một nửa cử tri ủng hộ ông (46%) nói rằng lựa chọn của họ là chắc chắn, so với 85% ở cử tri của Le Pen. Với khoảng 26 ứng viên đã tuyên bố tranh cử và hơn 4 tháng nữa mới tới ngày bỏ phiếu, cục diện vẫn có thể thay đổi — nhưng lần đầu tiên sau nhiều tháng, phe hữu Pháp có một ứng viên đủ sức mơ tới vòng hai."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/free-market-lisnard-gains-french-presidential-race-le-pen-still-ahead-poll-shows-2026-12-06/" },
-            { ten: "Ifop", link: "https://www.ifopgroup.com/en/article/presidential-election-barometer-wave-8" },
-            { ten: "Maeil Business Newspaper", link: "https://www.mk.co.kr/en/world/12226721" }
-          ],
-          gio: "Chiều, Dec 7"
-        },
 
 
 
@@ -118,6 +117,19 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Xuất khẩu cà phê Brazil tăng 24% trong tháng 11 — Mỹ mua tăng 142% sau khi dỡ thuế",
+          baiViet: [
+            "Brazil, nước sản xuất và xuất khẩu cà phê lớn nhất thế giới, đã xuất khoảng 24% cà phê nhân nhiều hơn trong tháng 11 so với cùng kỳ năm ngoái, nhờ sức mua tăng mạnh từ Mỹ — khách hàng lớn nhất của nước này. Theo Hội đồng các nhà xuất khẩu cà phê Brazil (Cecafé) công bố ngày 9/12, tổng xuất khẩu cà phê nhân đạt 4,12 triệu bao 60 kg trong tháng 11; tính cả cà phê hòa tan và rang xay, tổng lượng xuất khẩu đạt 4,43 triệu bao, tăng 22,3%. Xuất khẩu arabica tăng khoảng 20% lên 3,68 triệu bao, trong khi robusta vọt gần 68% lên khoảng 435.000 bao. Tuy nhiên, doanh thu xuất khẩu lại giảm 2,6% xuống 1,51 tỷ USD do giá cà phê thế giới đi xuống.",
+            "Điểm nhấn của tháng là sự trở lại của thị trường Mỹ: lượng mua của Mỹ tăng vọt 142% lên 807.300 bao, trong đó arabica sang Mỹ đạt 686.823 bao — cao nhất kể từ tháng 12/2024 — và cà phê hòa tan đạt 81.438 bao, cao nhất kể từ tháng 1/2025. Chủ tịch Cecafé Marcos Matos cho rằng đà tăng này gắn trực tiếp với việc Mỹ dỡ bỏ khoản thuế bổ sung áp lên cà phê Brazil, giúp giao dịch trở lại bình thường; nhịp mua của Mỹ đã tăng tốc từ tháng 8, sau khi thuế được dỡ hoàn toàn, và từ tháng 9 Mỹ đã giành lại vị trí thị trường xuất khẩu lớn nhất của Brazil trong năm.",
+            "Tính từ tháng 1 tới hết tháng 11/2026, Brazil đã xuất khẩu 39 triệu bao cà phê, tăng 5,6% so với cùng kỳ, với doanh thu 13,462 tỷ USD — giảm 5,7% vì giá bình quân thấp hơn. Riêng thị trường Mỹ mua 5,392 triệu bao trong 11 tháng, tăng 6,84%, chiếm 13,8% tổng xuất khẩu. Câu chuyện cà phê Brazil cho thấy một nghịch lý quen thuộc của thương mại hàng hóa: sản lượng và thị phần có thể phục hồi nhanh khi rào cản thuế được gỡ, nhưng thu nhập của nông dân và nhà xuất khẩu vẫn bị bào mòn khi giá thế giới lao dốc — và triển vọng năm 2027 sẽ phụ thuộc nhiều vào vụ mùa 2026/27 cùng diễn biến tồn kho arabica tại New York."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/energy/brazil-coffee-exports-rise-24-november-boosted-by-us-demand-industry-group-says-2026-12-10/" },
+            { ten: "Revista Cultivar", link: "https://revistacultivar.com/news/Brazil-exports-4.4-million-bags-of-coffee-in-November" }
+          ],
+          gio: "Chiều, Dec 10"
+        },
         {
           tieuDe: "Mỹ yêu cầu Hàn Quốc chuyển thêm 7,6 tỷ USD cho nhà máy điện khí ở Texas trước 22/12",
           baiViet: [
@@ -144,20 +156,6 @@ window.TIN_TUC = {
             { ten: "The Statesman", link: "https://www.thestatesman.com/india/pm-modis-four-nation-tour-to-focus-on-trade-investment-and-strategic-ties-1503671842.html" }
           ],
           gio: "Sáng, Dec 8"
-        },
-        {
-          tieuDe: "Hàn Quốc: khu trượt tuyết chật vật mở cửa vì mùa đông ấm bất thường — El Niño siêu mạnh",
-          baiViet: [
-            "Các khu trượt tuyết Hàn Quốc đang chật vật mở cửa trong tháng 12 khi thời tiết mùa đông ấm bất thường khiến tuyết không đủ điều kiện, theo các quan chức khu nghỉ dưỡng. Khu Mona Yongpyong ở huyện Pyeongchang — nơi được mệnh danh là 'dãy Alps của Hàn Quốc' — mới chỉ mở 4 trong số 20 đường trượt. Ảnh vệ tinh do Reuters phân tích cho thấy khu Phoenix Snow Park cũng ở Pyeongchang chỉ có 3 đường trượt phủ tuyết vào ngày 4/12, trong khi cùng ngày năm 2022 có hơn một chục đường trượt phủ tuyết. Nhiệt độ ban ngày tại Pyeongchang — nơi đăng cai Olympic Mùa đông 2018 — được dự báo ở mức 3–10°C trong tuần này, cao hơn hẳn mức trung bình -2°C vào ngày 7/12 giai đoạn 1991–2020.",
-            "Ở Muju, tỉnh Jeonbuk, khu nghỉ dưỡng Deogyusan đã phải tạm dừng hoạt động từ ngày 6/12 sau khi 72 mm mưa trút xuống trong hai ngày cuối tuần, với nhiệt độ ban ngày 10,6–15,3°C — cao hơn nhiều so với mức trung bình theo mùa 5,9–6,6°C. Mưa kèm sấm sét đã làm tan cả lớp tuyết nhân tạo vừa được tạo ra, và ngày mở cửa trở lại vẫn chưa được ấn định. Các chuyên gia khí hậu cho rằng hiện tượng El Niño mạnh — một trong những đợt mạnh nhất từng được ghi nhận — đang tương tác với tình trạng nóng lên toàn cầu và khuếch đại lẫn nhau. Giáo sư Jong-Seong Kug (Đại học Quốc gia Seoul) nhận định biến đổi khí hậu cũng có thể đã góp phần tạo ra đợt El Niño siêu mạnh năm nay.",
-            "Ngày 1/12, Hàn Quốc đã ghi nhận hàng loạt kỷ lục nhiệt độ tháng 12: Seongsan trên đảo Jeju đạt 24,4°C — mức cao nhất trong tháng 12 kể từ khi bắt đầu quan trắc năm 1971; nhiệt độ thấp nhất buổi sáng tại Gangneung là 14°C — mức tối thiểu ngày cao nhất trong tháng 12 kể từ năm 1911. Dữ liệu sơ bộ của Dịch vụ Biến đổi Khí hậu Copernicus cho thấy nhiệt độ trung bình toàn cầu đã cao hơn trên 2°C so với thời kỳ tiền công nghiệp trong hơn 10 ngày liên tiếp kể từ 18/11. El Niño được dự báo đạt đỉnh trong tháng này và duy trì mạnh tới tháng 2, khiến các lễ hội mùa đông địa phương cũng phải thu hẹp kế hoạch — lễ hội Jecheon Winter Kingdom cắt giảm triển lãm tượng băng, còn lễ hội câu cá trên băng Hwacheon Sancheoneo dự kiến khai mạc ngày 10/1 đang cân nhắc giới hạn số người trên băng."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/markets/commodities/south-korean-ski-resorts-struggle-open-slopes-amid-unusually-warm-weather-2026-12-07/" },
-            { ten: "SBS News", link: "https://news.sbs.co.kr/english/article.do?news_id=N1008881165" },
-            { ten: "Korea JoongAng Daily", link: "https://www.koreajoongangdaily.com/korea/winter-loses-its-cool-as-super-el-nino-heats-up-the-planet/12999833" }
-          ],
-          gio: "Chiều, Dec 7"
         },
 
 
