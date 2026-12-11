@@ -5,12 +5,25 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Năm 10/12/2026 — bản tin chiều",
+  capNhat: "Thứ Sáu 11/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "EU hoãn thượng đỉnh tháng 12, dời đàm phán ngân sách gần 2.000 tỷ euro sang tháng 1/2027 — khoản vay 45 tỷ euro cho Ukraine cũng lùi theo",
+          baiViet: [
+            "Liên minh châu Âu đã hoãn thảo luận về ngân sách dài hạn 2028–2034 từ hội nghị thượng đỉnh dự kiến ngày 17–18/12 sang nửa cuối tháng 1/2027, sau khi Thủ tướng lâm thời Tây Ban Nha Pedro Sánchez gửi thư cho Chủ tịch Hội đồng châu Âu António Costa nói rằng ông không thể đàm phán hay cam kết thỏa thuận trong bối cảnh chính trị hiện tại, theo Reuters ngày 10/12. Ông Sánchez thất cử trong cuộc bầu cử quốc hội bất ngờ ngày 29/11, chấm dứt 8 năm cầm quyền; đảng Bảo thủ của Alberto Núñez Feijóo dự kiến lên nắm quyền, có thể vào giữa tháng 1. Hội nghị tháng 12 vì thế thu hẹp chỉ còn một bữa tối ngày 16/12 với Thủ tướng Ấn Độ Narendra Modi cùng các quyết định bổ nhiệm tại Ngân hàng Trung ương châu Âu.",
+            "Quyết định hoãn gây bất ngờ cho nhiều nước thành viên, bởi thất bại của ông Sánchez đã rõ từ lâu mà hội nghị vẫn được giữ lịch — một nhà ngoại giao nói với Reuters rằng cho tới gần đây, phía Tây Ban Nha vẫn khẳng định ông Sánchez có thể chốt thỏa thuận khung tài chính đa niên trước cuối năm, rồi đột ngột tuyên bố điều đó là không thể về mặt pháp lý. Ông Costa đã tham khảo ý kiến ông Feijóo cùng các lãnh đạo khác trước khi quyết định. Đề xuất thỏa hiệp ngân sách mới của ông Costa — dự kiến công bố ngày 11/12 — cũng bị lùi sang tháng 1, và mục tiêu có khung ngân sách vận hành từ 1/1/2028 giờ bị đe dọa.",
+            "Hệ quả trực tiếp là khoản vay 45 tỷ euro (khoảng 49 tỷ USD) dành cho Ukraine trong năm 2027 cũng bị lùi sang tháng 1, vì nhiều nước đã gắn hai việc với nhau. Gói này gồm 25 tỷ euro cho quốc phòng và 20 tỷ euro hỗ trợ ngân sách; trước đó Hungary, Slovakia và Séc đã từ chối tham gia, còn Bulgaria chỉ ủng hộ phần phi quân sự. Ngân sách quốc phòng Ukraine năm 2027 lên tới 150 tỷ euro, trong đó khoảng 40 tỷ euro vẫn chưa có nguồn. Trong lúc các cuộc bầu cử ở Pháp, Ý và Ba Lan đang tới gần, việc dời đàm phán càng làm tăng nguy cơ tài chính cho Kyiv trở thành đề tài tranh cử — đúng điều mà nhiều lãnh đạo EU muốn tránh."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate" }
+          ],
+          gio: "Sáng, Dec 11"
+        },
         {
           tieuDe: "Ấn Độ–Canada tiến tới thỏa thuận bảo vệ thông tin tình báo trước chuyến thăm của Thủ tướng Modi",
           baiViet: [
@@ -37,19 +50,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 8"
         },
-        {
-          tieuDe: "Houthi tấn công bằng máy bay không người lái vào tháp Faisaliah ở thủ đô Riyadh",
-          baiViet: [
-            "Một máy bay không người lái đã lao vào mặt tiền phía đông của tháp Faisaliah, tòa nhà chọc trời biểu tượng của thủ đô Riyadh, vào tối Chủ nhật 6/12, gây hư hại vật chất ở mức hạn chế và không có người bị thương, theo thông báo của cơ quan phòng vệ dân sự Saudi Arabia. Phóng viên tại hiện trường cho biết đã nhìn thấy thiết bị bay ở tầm thấp trên bầu trời thành phố trước khi nó phát nổ khi va chạm với tòa tháp cao 267 mét, công trình chọc trời đầu tiên của Saudi Arabia, hoàn thành năm 2000 và là nơi đặt văn phòng, khách sạn cùng trung tâm thương mại.",
-            "Lực lượng Houthi ở Yemen đã lên tiếng nhận trách nhiệm về vụ tấn công. Phát ngôn viên quân sự của nhóm, Yahya Saree, gọi đây là một đòn đánh chính xác và cho rằng hành động nhằm đáp trả lời đe dọa của liên quân do Saudi Arabia dẫn đầu đối với thủ đô Sanaa do Houthi kiểm soát. Đáng chú ý, chỉ một ngày trước đó, nhóm này đã công khai cảnh báo sẽ nhắm vào tháp Faisaliah và trụ sở tập đoàn dầu khí Aramco nếu liên quân tấn công một cơ sở dầu mỏ ở Sanaa.",
-            "Giới chức Saudi Arabia cho biết hệ thống phòng không đã đánh chặn nhiều máy bay không người lái khác của Houthi hướng về khu vực Riyadh trong cùng ngày, trong đó có ba chiếc bị bắn hạ trước khi tới mục tiêu. Đây đã là vụ tấn công thứ năm nhằm vào một tòa nhà cao tầng ở Riyadh trong vòng một tháng, và cùng thời điểm Houthi còn tuyên bố đánh trúng một nhà máy điện trên đảo Farasan ở Biển Đỏ. Diễn biến cho thấy căng thẳng khu vực tiếp tục leo thang trong bối cảnh cuộc xung đột liên quan tới Iran vẫn chưa có lối thoát ngoại giao, khiến các nước vùng Vịnh phải đặt hệ thống phòng thủ trong tình trạng báo động cao."
-          ],
-          nguon: [
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower" },
-            { ten: "Arab News", link: "https://www.arabnews.com/saudi-arabia/muslim-world-league-gulf-bloc-condemn-houthi-strike-on-riyadh-tower-3015476" }
-          ],
-          gio: "Sáng, Dec 8"
-        },
 
 
 
@@ -63,6 +63,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Phố Wall lao dốc ngày 10/12: Dow mất gần 1.600 điểm, Nasdaq giảm 3% — lạm phát dai dẳng, Fed diều hâu và nỗi lo vốn AI",
+          baiViet: [
+            "Chứng khoán Mỹ lao dốc mạnh trong phiên thứ Năm 10/12, ngày thứ hai liên tiếp thị trường phản ứng với lập trường diều hâu của Cục Dự trữ Liên bang (Fed). Chỉ số Dow Jones mất 1.586,58 điểm, tương đương 3,1%, chốt ở 49.148,59 điểm — mức giảm điểm lớn thứ hai trong năm; S&P 500 giảm 2,9% còn Nasdaq mất 3%, theo Investor's Business Daily. Đà bán tháo lan rộng cả ngày: toàn bộ các ngành trong S&P 500 đều chìm trong sắc đỏ, còn chỉ số đo nỗi sợ VIX nhảy vọt khoảng 13%.",
+            "Ba cú đòn dồn dập cùng lúc: số liệu lạm phát tháng 11 cho thấy CPI toàn phần tăng 3,7% so với cùng kỳ năm trước — dù giảm 0,1% so với tháng trước — trong khi CPI lõi tăng 2,9%, cao nhất kể từ tháng 9/2025; Fed hôm 9/12 đã tăng lãi suất 0,25 điểm phần trăm lên 4–4,25% với phiếu nhất trí và báo hiệu còn tăng thêm hai lần trong năm 2027; và tin công ty điện toán đám mây Nscale của Anh tạm dừng xây dựng trung tâm dữ liệu trị giá 45 tỷ USD cho Anthropic ở West Virginia — dự án nằm trong thỏa thuận điện toán 45 tỷ USD với tổng vốn đầu tư dự kiến hơn 69 tỷ USD. Nhà đầu tư giờ đặt cược khoảng 78–80% khả năng Fed tăng lãi suất tiếp ngay trong cuộc họp tháng 1, theo công cụ FedWatch của CME.",
+            "Nhóm cổ phiếu AI và công nghiệp dẫn đầu đà giảm: Caterpillar — nhà cung cấp thiết bị cho các dự án trung tâm dữ liệu — mất 7,8%, mức giảm mạnh nhất trong Dow; Nvidia giảm 5,5% xuống 125,57 USD, sát đáy 52 tuần, sau khi công bố báo cáo quý 10-Q chậm trễ và CEO Jensen Huang ra điều trần trước Ủy ban Tình báo Hạ viện; Microsoft mất 3,6%. Hiếm hoi đi ngược là Broadcom, tăng 2% nhờ doanh số chip AI tăng mạnh. Vàng cũng mất hơn 2% về khoảng 3.750 USD/ounce, còn Bitcoin rơi xuống dưới 48.000 USD. Giới phân tích cảnh báo nếu các dự án hạ tầng AI khác cũng gặp khó về vốn như Nscale, đợt bán tháo có thể lan ra ngoài nhóm công nghệ."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.channelnewsasia.com/business/stocks-fall-dollar-rises-rate-hike-outlook-in-focus-6661716" },
+            { ten: "Investor's Business Daily", link: "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/" },
+            { ten: "The Motley Fool", link: "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/" }
+          ],
+          gio: "Sáng, Dec 11"
+        },
         {
           tieuDe: "Fed tăng lãi suất lên 4–4,25% lần thứ hai trong năm 2026 — bỏ phiếu nhất trí, báo hiệu còn tăng tiếp năm 2027",
           baiViet: [
@@ -91,19 +105,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 8"
         },
-        {
-          tieuDe: "Anh ký thỏa thuận thương mại dịch vụ lịch sử với Thụy Sĩ",
-          baiViet: [
-            "Anh và Thụy Sĩ đã chính thức ký một hiệp định thương mại tự do mới tập trung vào lĩnh vực dịch vụ vào sáng thứ Hai 7/12 tại số 10 phố Downing, với sự tham dự của Thủ tướng Anh Andy Burnham và Tổng thống Thụy Sĩ Guy Parmelin. Chính phủ Anh gọi đây là thỏa thuận tốt nhất từ trước tới nay của nước này về xuất khẩu dịch vụ, đồng thời là bước nâng cấp lớn cho quan hệ thương mại song phương kể từ khi Anh rời Liên minh châu Âu. Theo ước tính của Bộ Thương mại Anh, thỏa thuận có thể giúp xuất khẩu dịch vụ của Anh sang Thụy Sĩ tăng thêm 5,2 tỷ bảng mỗi năm về dài hạn.",
-            "Điểm đáng chú ý nhất của hiệp định là các điều khoản tạo thuận lợi cho lao động dịch vụ: chuyên gia Anh được miễn thị thực tới Thụy Sĩ tối đa 90 ngày mỗi năm, còn doanh nghiệp hai nước được điều chuyển nhân sự sang làm việc ở nước còn lại trong thời gian lên tới 5 năm. Thỏa thuận cũng giảm bớt thủ tục giấy tờ, hỗ trợ thanh toán số và thương mại không giấy tờ, đồng thời mở đường cho việc xóa phí chuyển vùng di động giữa hai nước trong tương lai. Ngoài ra, theo một thỏa thuận riêng, công dân Anh sẽ được sử dụng cổng kiểm soát tự động tại các sân bay Zurich, Geneva và Basel từ năm 2030.",
-            "Hiệp định này thay thế các thỏa thuận có từ năm 1972 vốn được duy trì tạm thời sau Brexit, và là hiệp định thương mại hậu Brexit đầu tiên của Anh chỉ tập trung vào dịch vụ thay vì hàng hóa. Hai bên bắt đầu đàm phán hiện đại hóa quan hệ thương mại từ năm 2023 và đạt được thỏa thuận về nguyên tắc từ tháng 7 vừa qua. Tuy nhiên, người dân và doanh nghiệp sẽ chưa hưởng lợi ngay: hiệp định còn phải chờ quốc hội hai nước phê chuẩn và dự kiến có hiệu lực sớm nhất vào cuối năm 2028."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/uk/britain-switzerland-sign-deal-boost-services-trade-2026-12-07/" },
-            { ten: "GOV.UK", link: "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland" }
-          ],
-          gio: "Sáng, Dec 8"
-        },
 
 
 
@@ -117,6 +118,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Ấn Độ đòi Canada cam kết đầu tư hơn 100 tỷ USD đổi lấy mở cửa nông sản — Modi tới Canada hôm nay chốt hiệp định thương mại CEPA",
+          baiViet: [
+            "Ấn Độ muốn Canada cam kết đầu tư dài hạn có thể vượt 100 tỷ USD để đổi lấy việc mở cửa rộng hơn cho nông sản Canada, trong khuôn khổ hiệp định thương mại song phương hai nước đặt mục tiêu chốt trong tuần này, theo Cao ủy Ấn Độ tại Canada Dinesh Patnaik nói với Reuters ngày 8/12. Thủ tướng Narendra Modi bắt đầu chuyến thăm song phương đầu tiên tới Canada kể từ năm 2015 vào hôm nay 11/12, với trọng tâm là Hiệp định Đối tác Kinh tế Toàn diện (CEPA) có thể nâng thương mại song phương lên 50 tỷ USD vào năm 2030, từ mức gần 9 tỷ USD thương mại hàng hóa năm 2024–25.",
+            "Ông Patnaik cho biết Ấn Độ kỳ vọng Canada — một nền kinh tế G7 — cam kết trong 15–20 năm ở mức tương đương hoặc cao hơn khoản 100 tỷ USD mà Hiệp hội Thương mại Tự do châu Âu (EFTA) đã cam kết với New Delhi. Đổi lại, Ấn Độ đang cân nhắc hạn ngạch nhập khẩu miễn thuế cho đậu đỗ Canada, gồm đậu lăng và đậu Hà Lan vàng, dù khối lượng vẫn đang đàm phán và sẽ thấp hơn lượng xuất khẩu hằng năm hiện tại của Canada sang Ấn Độ. Ngoài ra, một doanh nghiệp Ấn Độ dự kiến cùng đối tác Canada đầu tư 5 tỷ đô la Canada xây trung tâm dữ liệu gần Ottawa, và hai bên đang đàm phán một thỏa thuận nhiên liệu uranium trị giá ít nhất 2,6 tỷ đô la Canada.",
+            "Trong chuyến thăm, ông Modi sẽ dự lễ trao giải hackathon và gặp cộng đồng người Ấn tại Toronto ngày 11/12 — dự kiến khoảng 30.000 người tại Rogers Centre — rồi hội đàm với Thủ tướng Canada Mark Carney tại Ottawa ngày 12/12, nơi hai bên dự kiến ký các thỏa thuận quốc phòng, an ninh, hợp tác hải quan và hàng không dân dụng cùng thư ý định về hợp tác vũ trụ. Ông Carney nói chuyến thăm nhằm chốt thỏa thuận thương mại tự do mới với Ấn Độ trong lúc Ottawa đa dạng hóa đối tác ngoài thị trường Mỹ; còn phía Ấn Độ cho biết ngay cả khi chưa ký chính thức trong chuyến thăm, việc tuyên bố kết thúc đàm phán cũng đủ để hai bên chuyển sang rà soát pháp lý trước khi ký kết vào năm sau."
+          ],
+          nguon: [
+            { ten: "The Hindu", link: "https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece" },
+            { ten: "CNBC TV18", link: "https://www.cnbctv18.com/economy/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says-mark-carney-pm-narendra-modi-us-president-donald-trump-20051051.htm" },
+            { ten: "Outlook India", link: "https://www.outlookindia.com/international/narendra-modi-canada-visit-india-canada-cepa-trade-deal-carney" }
+          ],
+          gio: "Sáng, Dec 11"
+        },
         {
           tieuDe: "Xuất khẩu cà phê Brazil tăng 24% trong tháng 11 — Mỹ mua tăng 142% sau khi dỡ thuế",
           baiViet: [
@@ -143,19 +158,6 @@ window.TIN_TUC = {
             { ten: "Korea Herald", link: "https://m.koreaherald.com/article/10962810" }
           ],
           gio: "Chiều, Dec 8"
-        },
-        {
-          tieuDe: "Thủ tướng Ấn Độ Modi công du 4 nước, dự thượng đỉnh G20 tại Miami",
-          baiViet: [
-            "Bộ Ngoại giao Ấn Độ ngày thứ Hai 7/12 công bố lịch trình chuyến công du kéo dài một tuần của Thủ tướng Narendra Modi, từ ngày 10 tới 17/12, qua bốn nước là Cộng hòa Czech, Canada, Mỹ và Bỉ. Trọng tâm của chuyến đi là Hội nghị thượng đỉnh các nhà lãnh đạo G20 lần thứ 21, diễn ra tại Miami vào ngày 14 và 15/12 theo lời mời của Tổng thống Mỹ Donald Trump, nơi ông Modi dự kiến phát biểu tại ba phiên thảo luận về tăng trưởng và bãi bỏ quy định, an ninh năng lượng cùng đổi mới sáng tạo.",
-            "Chuyến đi mở đầu tại Prague vào ngày 10 và 11/12, chuyến thăm đầu tiên của một thủ tướng Ấn Độ tới Cộng hòa Czech. Ông Modi sẽ hội kiến Tổng thống Petr Pavel và hội đàm với Thủ tướng Andrej Babis về thương mại, đầu tư, hợp tác quốc phòng và khoa học công nghệ. Sau đó, ông tới Canada ngày 11 và 12/12, chuyến thăm song phương đầu tiên của ông tới nước này kể từ năm 2015, để hội đàm với Thủ tướng Mark Carney về thương mại, năng lượng, khoáng sản quan trọng, quốc phòng và giáo dục, đồng thời gặp gỡ cộng đồng người Ấn tại Toronto.",
-            "Tại Miami, bên cạnh các phiên họp chính thức của G20, ông Modi dự kiến có các cuộc gặp song phương với lãnh đạo nhiều nước thành viên để trao đổi về tăng trưởng bao trùm, an ninh năng lượng và phát triển dựa trên công nghệ, cùng những vấn đề mà các nước phương Nam quan tâm. Chuyến đi khép lại tại Bỉ vào ngày 16 và 17/12, nơi ông sẽ gặp gỡ lãnh đạo Liên minh châu Âu để thúc đẩy quan hệ Ấn Độ - EU, trong bối cảnh hai bên đang tiến gần tới việc ký kết một hiệp định thương mại tự do được chờ đợi từ lâu."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/india/india-pm-modi-visit-czech-republic-canada-us-belgium-december-10-17-2026-12-07/" },
-            { ten: "The Statesman", link: "https://www.thestatesman.com/india/pm-modis-four-nation-tour-to-focus-on-trade-investment-and-strategic-ties-1503671842.html" }
-          ],
-          gio: "Sáng, Dec 8"
         },
 
 
