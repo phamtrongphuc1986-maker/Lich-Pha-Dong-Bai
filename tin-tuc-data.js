@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Sáu 11/12/2026 — bản tin sáng",
+  capNhat: "Thứ Sáu 11/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Hạ viện Mỹ bỏ phiếu 213–208 hạn chế chiến tranh Iran, Netanyahu bị lật đổ khỏi ghế thủ tướng Israel",
+          baiViet: [
+            "Hạ viện Mỹ ngày 10/12 đã bỏ phiếu sít sao 213–208 thông qua nghị quyết yêu cầu Tổng thống Donald Trump rút lực lượng Mỹ khỏi các hoạt động thù địch với Iran, trừ khi Quốc hội chính thức cho phép, theo Reuters. Toàn bộ 209 nghị sĩ Dân chủ cùng 4 nghị sĩ Cộng hòa bỏ phiếu thuận — đây là lần thứ tư Hạ viện ra nghị quyết quyền chiến tranh kể từ khi Mỹ và Israel tấn công Iran hồi tháng 2, và diễn ra chỉ vài tuần sau thất bại nặng của đảng Cộng hòa trong bầu cử giữa kỳ, khi cử tri bày tỏ bức xúc với cuộc chiến kéo dài hơn 9 tháng.",
+            "Cùng ngày ở Israel, cựu Tổng tham mưu trưởng Gadi Eisenkot đã lật đổ Thủ tướng Benjamin Netanyahu khi Quốc hội bỏ phiếu phê chuẩn chính phủ thiểu số mong manh của ông với tỷ lệ 58–50, 11 phiếu trắng trong Quốc hội 120 ghế, theo Reuters. Chiến thắng này chấm dứt quyền lực kéo dài của ông Netanyahu, người từng nhiều lần kêu gọi nối lại các cuộc không kích vào Iran; các nhà phân tích nhận định chính phủ Eisenkot có thể sẽ lùi bước khỏi những lời kêu gọi đó, dù vẫn tập trung đối phó các mối đe dọa chiến lược từ Tehran.",
+            "Thị trường phản ứng ngay lập tức: giá dầu Brent rơi hơn 3% trong phiên 11/12 xuống mức thấp nhất kể từ tháng 8, khi giới giao dịch cho rằng nguy cơ địa chính trị từng nâng đỡ giá dầu từ tháng 3 đang tan dần. Tuy vậy, nghị quyết của Hạ viện vẫn còn con đường khó khăn phía trước: Thượng viện chưa rõ có xem xét trước cuối năm hay không, còn chính phủ thiểu số của ông Eisenkot đối mặt nhiều thách thức cả trong nước lẫn quốc tế."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/" },
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321" },
+            { ten: "The National", link: "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/" }
+          ],
+          gio: "Chiều, Dec 11"
+        },
         {
           tieuDe: "EU hoãn thượng đỉnh tháng 12, dời đàm phán ngân sách gần 2.000 tỷ euro sang tháng 1/2027 — khoản vay 45 tỷ euro cho Ukraine cũng lùi theo",
           baiViet: [
@@ -37,19 +51,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 10"
         },
-        {
-          tieuDe: "Trung Quốc phê duyệt lô gallium đầu tiên sang Mỹ kể từ 2023 — chưa tới 1 tấn, đúng dịp gặp Trump–Tập",
-          baiViet: [
-            "Giới chức Trung Quốc đã phê duyệt lô hàng gallium đầu tiên sang Mỹ kể từ khi Bắc Kinh áp đặt kiểm soát xuất khẩu đối với kim loại chiến lược này vào năm 2023, theo ba người nắm rõ vấn đề nói với Reuters ngày 8/12. Lô hàng chưa tới 1 tấn, được duyệt vào khoảng thời điểm Tổng thống Mỹ Donald Trump gặp nhà lãnh đạo Trung Quốc Tập Cận Bình hồi tháng trước tại Thâm Quyến. Chưa rõ Bắc Kinh có cấp phép thêm lô nào nữa hay không, và cả ba nguồn tin đều đề nghị giấu tên vì đang bàn về hoạt động thương mại nhạy cảm.",
-            "Gallium là kim loại dùng trong sản xuất chip và làm chất phụ gia cho nam châm đất hiếm — một mắt xích nhỏ nhưng quan trọng trong chuỗi cung ứng công nghệ. Bắc Kinh áp kiểm soát xuất khẩu gallium từ năm 2023, rồi tháng 12/2024 tuyên bố cấm thực chất mọi lô gallium sang Mỹ để đáp trả việc Washington siết xuất khẩu chip tiên tiến sang Trung Quốc. Lệnh cấm được đình chỉ vào tháng 11/2025, và tháng trước Bắc Kinh gia hạn việc đình chỉ — áp dụng cả với germanium, antimon và một số vật liệu siêu cứng — tới ngày 27/1/2027. Dù vậy, số liệu hải quan Trung Quốc cho thấy không có lô gallium kim loại nào sang Mỹ kể từ tháng 6/2023, trong khi xuất khẩu sang các nước khác biến động mạnh: hơn 15 tấn trong tháng 10/2025 nhưng chỉ 3 kg vào tháng 4/2026.",
-            "Khối lượng chưa tới 1 tấn cho thấy đây mới là một cử chỉ thăm dò hơn là sự nối lại thương mại quy mô lớn, nhưng tín hiệu chính trị thì rõ ràng: đúng vào lúc hai nhà lãnh đạo vừa gặp nhau, Bắc Kinh chọn nới lỏng đúng mặt hàng từng là biểu tượng của cuộc đối đầu công nghệ. Bộ Thương mại Trung Quốc và Văn phòng Đại diện Thương mại Mỹ đều không trả lời đề nghị bình luận. Giới quan sát sẽ theo dõi liệu các lô tiếp theo — đặc biệt là germanium và antimon — có được duyệt trong thời gian đình chỉ còn lại hay không, vì đó mới là thước đo thật sự cho thấy căng thẳng khoáng sản chiến lược giữa hai nước đang hạ nhiệt hay chỉ tạm lắng."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/" },
-            { ten: "AsiaOne", link: "https://www.asiaone.com/china/china-approves-first-us-gallium-shipment-2023-sources-say" }
-          ],
-          gio: "Chiều, Dec 8"
-        },
 
 
 
@@ -63,6 +64,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Nhật Bản triển khai tên lửa tầm xa Type-25 tại Hokkaido, cách lãnh thổ Nga khoảng 250 km — Moscow dọa đáp trả",
+          baiViet: [
+            "Nhật Bản ngày 11/12 đã đưa hệ thống tên lửa siêu vượt âm Type-25 Hyper Velocity Gliding Projectile (HVGP) vào hoạt động tại căn cứ Kamifurano ở Hokkaido, đảo cực bắc gần Nga, theo Bộ Quốc phòng Nhật Bản nói với AFP. Đây là bộ tên lửa phản công mặt đất thứ ba của Nhật Bản và là căn cứ thứ hai có khả năng phản công mặt đất–mặt đất, sau Camp Fuji hồi tháng 3. Tên lửa bay với tốc độ trên Mach 5, tầm bắn vài trăm km — đủ vươn tới đảo Sakhalin của Nga — và Tokyo đang nâng cấp tầm bắn lên khoảng 2.000 km.",
+            "Nga đã phản đối mạnh mẽ từ trước: ngày 8/12, Bộ Ngoại giao Nga gửi công hàm phản đối tới Đại sứ quán Nhật Bản, gọi kế hoạch triển khai là hoàn toàn không thể chấp nhận được vì căn cứ Kamifurano chỉ cách đảo Kunashir trong quần đảo Kuril tranh chấp khoảng 200–250 km, và cảnh báo Moscow sẽ buộc phải có biện pháp đối phó để bảo vệ chủ quyền. Bộ trưởng Quốc phòng Nhật Bản Shinjiro Koizumi đáp lại rằng lo ngại của Moscow là vô căn cứ. Người dân địa phương cũng đã biểu tình phản đối hôm 5/12, lo sợ thị trấn trở thành mục tiêu trong xung đột.",
+            "Việc triển khai là một phần của cuộc cải tổ quân sự lớn mà Tokyo công bố tháng 12/2022, lần đầu cho Nhật Bản khả năng đáp trả bằng cách tấn công mục tiêu trên đất nước khác. Hệ thống Type-25 đầu tiên vào biên chế ngày 31/3 tại Camp Fuji, tỉnh Shizuoka. Giới phân tích cảnh báo động thái tại Hokkaido có thể làm tăng hoạt động quân sự của Nga gần lãnh thổ Nhật Bản, trong lúc quan hệ hai nước vốn đã căng thẳng vì tranh chấp lãnh thổ kéo dài từ sau Thế chiến II."
+          ],
+          nguon: [
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856" },
+            { ten: "South China Morning Post", link: "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures" },
+            { ten: "Anadolu Agency", link: "https://www.aa.com.tr/en/asia-pacific/russia-protests-japan-s-planned-deployment-of-hypersonic-missile-systems-on-hokkaido/4152177" }
+          ],
+          gio: "Chiều, Dec 11"
+        },
         {
           tieuDe: "Phố Wall lao dốc ngày 10/12: Dow mất gần 1.600 điểm, Nasdaq giảm 3% — lạm phát dai dẳng, Fed diều hâu và nỗi lo vốn AI",
           baiViet: [
@@ -91,20 +106,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 10"
         },
-        {
-          tieuDe: "Yen quanh 160,5 đổi 1 USD: Nhật Bản có thể can thiệp một mình nếu đồng tiền rơi sâu hơn",
-          baiViet: [
-            "Nhật Bản có thể can thiệp vào thị trường tiền tệ nếu đồng yen suy yếu vượt xa mốc 160 yen đổi 1 USD, và động thái đó nhiều khả năng sẽ là hành động đơn phương thay vì phối hợp với Washington, theo cựu thành viên hội đồng Ngân hàng Trung ương Nhật Bản Sayuri Shirai nói với Reuters ngày 8/12. Đồng USD giao dịch quanh mức 160,50 yen trong ngày thứ Ba, lơ lửng gần đúng vùng giá mà Tokyo từng can thiệp lần gần nhất vào ngày 31/7. Các đợt tăng lãi suất của Ngân hàng Trung ương Nhật Bản cùng những cảnh báo bằng lời của chính phủ tới nay vẫn chưa chặn được đà trượt của đồng yen, khi kỳ vọng chính sách tiền tệ Mỹ thắt chặt hơn tiếp tục nâng đỡ đồng bạc xanh.",
-            "Áp lực lên Tokyo đang dồn từ cả hai phía. Cục Dự trữ Liên bang Mỹ bắt đầu cuộc họp hai ngày trong hôm nay và thị trường gần như chắc chắn sẽ có thêm một đợt tăng lãi suất vào ngày mai, bất chấp Tổng thống Trump phản đối. Trong khi đó, Ngân hàng Trung ương Nhật Bản được cho là gần như chắc chắn sẽ nâng lãi suất chính sách lên 1,5% tại cuộc họp ngày 17–18/12, rồi có thể tăng tiếp vào tháng 1 hoặc tháng 3/2027. Tuần trước, đồng yen đã phá mốc 160 lần đầu kể từ tháng 7, buộc Bộ trưởng Tài chính Satsuki Katayama phải cảnh báo Tokyo sẵn sàng 'hành động quyết đoán' khi cần. Hồi tháng 7, Nhật Bản và Mỹ từng phối hợp can thiệp, mua vào 15,4 nghìn tỷ yen trong ba ngày khi đồng tiền chạm vùng 164.",
-            "Điểm khác biệt lần này là Washington đang bận với chính sách của riêng mình, nên Tokyo khó trông đợi một đợt can thiệp phối hợp như hồi tháng 7. Theo bà Shirai, Ngân hàng Trung ương Nhật Bản phải phát tín hiệu mạnh mẽ hơn rằng họ quyết tâm tiếp tục tăng lãi suất để chống lại đà rơi quá mức của đồng yen, bởi can thiệp thị trường chỉ có ý nghĩa khi kiềm chế những đợt bán tháo mang tính đầu cơ, lệch khỏi chênh lệch lãi suất thực tế. Đồng yen yếu kéo dài đang làm tăng chi phí sinh hoạt của các hộ gia đình Nhật qua giá hàng nhập khẩu — và đó chính là lý do chính phủ của Thủ tướng Sanae Takaichi, dù từng nổi tiếng ủng hộ nới lỏng tiền tệ, cũng không ngăn cản lộ trình tăng lãi suất dần dần của ngân hàng trung ương."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/markets/asia/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-2026-12-08/" },
-            { ten: "Channel NewsAsia", link: "https://www.channelnewsasia.com/business/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-6631246" },
-            { ten: "The Japan Times", link: "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/" }
-          ],
-          gio: "Chiều, Dec 8"
-        },
 
 
 
@@ -118,6 +119,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Chứng khoán châu Á lao dốc ngày 11/12: Kospi mất 5,4%, Taiex giảm 5,3% — nỗi lo vốn AI và Fed diều hâu lan khắp khu vực",
+          baiViet: [
+            "Chứng khoán châu Á đồng loạt lao dốc trong phiên thứ Sáu 11/12 khi nhà đầu tư lo ngại về tính bền vững của cơn sốt trí tuệ nhân tạo và triển vọng lãi suất cao kéo dài, theo Al Jazeera. Hàn Quốc và Đài Loan — hai thị trường gắn chặt nhất với AI — dẫn đầu đà giảm: chỉ số Kospi mất 5,4%, Taiex giảm 5,3%; Nikkei 225 của Nhật Bản mất 3,8%, còn S&P/ASX 200 của Australia giảm 2,4%. Hai nhà sản xuất chip nhớ lớn nhất thế giới là SK Hynix và Samsung Electronics mất lần lượt 8,1% và 5,9%; TSMC — hãng đúc chip theo hợp đồng lớn nhất thế giới — giảm 4,7%.",
+            "Cú sốc lan từ Phố Wall: Nasdaq mất hơn 3% và S&P 500 giảm 2,9% trong phiên 10/12, sau khi Fed tăng lãi suất lên 4–4,25% và dự báo còn tăng thêm hai lần trong năm 2027, đồng thời số liệu lạm phát tháng 11 của Mỹ tăng 3,7% so với cùng kỳ. Ngòi nổ trực tiếp là tin công ty Nscale — được Nvidia hậu thuẫn — tạm dừng xây trung tâm dữ liệu 45 tỷ USD ở West Virginia trong lúc tìm vốn, làm dấy lên nghi ngờ về khả năng chi trả của các dự án hạ tầng AI vốn vay nợ khổng lồ, theo Reuters.",
+            "Đồng USD mạnh lên nhờ dòng tiền tìm nơi trú ẩn, đẩy yen Nhật xuống quanh 161,5 đổi 1 USD và làm dấy lên lo ngại Tokyo có thể can thiệp. Giới phân tích nhận định cuộc tranh luận về tài chính AI đã vượt khỏi câu hỏi chi phí vốn để chạm tới chính khả năng huy động vốn — và nếu các dự án hạ tầng AI khác cũng gặp khó như Nscale, đợt bán tháo có thể còn lan rộng. Các thị trường mới nổi, trong đó có Ấn Độ, cũng được dự báo chịu sức ép khi dòng vốn có thể rút khỏi khu vực."
+          ],
+          nguon: [
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/amp/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors" },
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/" },
+            { ten: "FXStreet", link: "https://www.fxstreet.com/analysis/tech-rout-drives-bid-for-government-bonds-202612110728" }
+          ],
+          gio: "Chiều, Dec 11"
+        },
         {
           tieuDe: "Ấn Độ đòi Canada cam kết đầu tư hơn 100 tỷ USD đổi lấy mở cửa nông sản — Modi tới Canada hôm nay chốt hiệp định thương mại CEPA",
           baiViet: [
@@ -144,20 +159,6 @@ window.TIN_TUC = {
             { ten: "Revista Cultivar", link: "https://revistacultivar.com/news/Brazil-exports-4.4-million-bags-of-coffee-in-November" }
           ],
           gio: "Chiều, Dec 10"
-        },
-        {
-          tieuDe: "Mỹ yêu cầu Hàn Quốc chuyển thêm 7,6 tỷ USD cho nhà máy điện khí ở Texas trước 22/12",
-          baiViet: [
-            "Mỹ đã yêu cầu Hàn Quốc chuyển thêm 7,6 tỷ USD trong đợt góp vốn thứ hai để xây dựng một nhà máy điện chạy bằng khí đốt quy mô lớn phục vụ các trung tâm dữ liệu trí tuệ nhân tạo ở bang Texas, theo thông báo của Bộ Tài chính Hàn Quốc ngày 8/12. Yêu cầu được Washington gửi từ ngày 15/10 với hạn chót thanh toán là 22/12. Ủy ban chỉ đạo đầu tư chiến lược Hàn–Mỹ, cơ quan giám sát gói đầu tư 350 tỷ USD đã cam kết của Seoul vào Mỹ, sẽ ra quyết định cuối cùng vào cuối tháng 12 về việc có chuyển tiền hay không.",
-            "Dự án mang tên Project Star đặt tại Encinal, Texas, dự kiến xây nhà máy điện chu trình hỗn hợp chạy khí đốt công suất 6.472 megawatt với tổng chi phí 22,3 tỷ USD, nhằm cung cấp điện cho các trung tâm dữ liệu AI đang mọc lên dày đặc trong bang. Đây là dự án đầu tiên trong gói đầu tư chiến lược của Hàn Quốc vào Mỹ, và Seoul đã chuyển đợt đầu 2,4 tỷ USD vào tháng 10. Nếu đợt hai được duyệt, tổng số tiền Hàn Quốc chuyển trong năm nay sẽ lên tới 10 tỷ USD — tương đương 45% tổng chi phí dự án — dù công trình còn chưa khởi công. Theo kế hoạch, giai đoạn 1–2 sẽ động thổ vào năm 2027 và vận hành khoảng 2029–2030, giai đoạn 3–4 khởi công 2028–2029 và vận hành 2031–2032. Hai nhà phát triển chính là tập đoàn bất động sản Related Companies và hãng điện NextEra Energy.",
-            "Seoul chưa vội gật đầu. Bộ Tài chính Hàn Quốc cho biết đang rà soát tiến độ dự án và tính hợp lý của nhu cầu vốn, đồng thời yêu cầu phía Mỹ cung cấp bảng kê chi tiết cách dùng số tiền bổ sung theo từng thời điểm, giai đoạn và hạng mục chi — từ mua tua-bin khí, tua-bin hơi có thời gian giao hàng dài tới chi phí xây dựng. Dư luận Hàn Quốc đặt câu hỏi về tính khả thi thương mại của dự án và mức độ doanh nghiệp Hàn Quốc thực sự được hưởng lợi, khi phần lớn hợp đồng thiết bị và thi công đang được đàm phán với các đối tác Mỹ. Project Star là một phần trong cam kết đầu tư chiến lược 200 tỷ USD của Hàn Quốc — nằm trong gói 350 tỷ USD đổi lấy mức thuế 15% của Mỹ đối với hàng hóa Hàn Quốc — nên quyết định cuối tháng này sẽ là phép thử đầu tiên cho toàn bộ khuôn khổ hợp tác đó."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/" },
-            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261208007100320" },
-            { ten: "Korea Herald", link: "https://m.koreaherald.com/article/10962810" }
-          ],
-          gio: "Chiều, Dec 8"
         },
 
 
