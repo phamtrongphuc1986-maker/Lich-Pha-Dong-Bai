@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Sáu 11/12/2026 — bản tin chiều",
+  capNhat: "Thứ Bảy 12/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Trump thông báo Putin đồng ý ngừng bắn dịp lễ ở Ukraine: 31/12–2/1 và 6–8/1, kèm trao đổi 3.404 tù binh",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump ngày 11/12 thông báo Tổng thống Nga Vladimir Putin đã đồng ý ngừng bắn dịp lễ trong chiến tranh Ukraine, sau cuộc điện đàm mà ông Trump gọi là 'rất hiệu quả', theo Reuters. Hai đợt ngừng bắn dự kiến từ 31/12 đến 2/1 nhân dịp Năm mới và từ 6/1 đến 8/1 nhân dịp Giáng sinh Chính thống giáo, mỗi đợt bắt đầu lúc 0h01. Ông Trump cho biết Mỹ đã đề nghị thêm ba ngày 24–26/12 và hai bên đang xem xét. Tổng thống Ukraine Volodymyr Zelenskyy sau cuộc gọi riêng kéo dài hơn 50 phút với ông Trump cũng tuyên bố Kyiv ủng hộ đề xuất, gọi đó là 'chín ngày có thể giúp người dân thực sự cảm nhận ngoại giao và lãnh đạo có tác dụng'.",
+            "Cùng với ngừng bắn, ông Trump thông báo hai nước đã chốt xong đợt trao đổi tù binh thỏa thuận trong đàm phán do Mỹ làm trung gian tại Abu Dhabi tháng trước: 3.404 tù binh, mỗi bên 1.702 người, sẽ được về với gia đình trong tuần tới — đợt trao đổi lớn nhất kể từ khi chiến tranh bắt đầu, theo hãng tin Anadolu. Trợ lý của ông Putin, Yury Ushakov, xác nhận phía Nga đề xuất ngừng bắn dọc toàn bộ tiền tuyến và ông Trump 'ủng hộ ngay lập tức'. Diễn biến này trái ngược với lập trường trước đó của Điện Kremlin: tháng 12/2025 Nga từng bác đề xuất ngừng bắn Giáng sinh–Năm mới, và tháng 11/2026 người phát ngôn Dmitry Peskov còn nói Moscow sẽ không đồng ý bất kỳ lệnh ngừng bắn nào.",
+            "Dù vậy, vẫn còn nhiều dấu hỏi trước khi tiếng súng thực sự im lặng. Thời điểm ông Trump công bố, phía Ukraine chưa chính thức xác nhận chi tiết ngừng bắn, và đặc phái viên Jared Kushner thừa nhận 'còn rất nhiều việc phải làm' để chấm dứt chiến tranh. Các đợt ngừng bắn trước đây từng mong manh, và giao tranh vẫn tiếp diễn cho tới ngày 31/12. Giới quan sát sẽ theo dõi sát xem lệnh ngừng bắn có được cả hai bên tôn trọng trên toàn tuyến hay không — và liệu chín ngày yên tĩnh có mở đường cho một thỏa thuận dài hơi hơn sau dịp lễ."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire" },
+            { ten: "Associated Press", link: "https://www.military.com/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange" }
+          ],
+          gio: "Sáng, Dec 12"
+        },
         {
           tieuDe: "Hạ viện Mỹ bỏ phiếu 213–208 hạn chế chiến tranh Iran, Netanyahu bị lật đổ khỏi ghế thủ tướng Israel",
           baiViet: [
@@ -38,19 +52,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 11"
         },
-        {
-          tieuDe: "Ấn Độ–Canada tiến tới thỏa thuận bảo vệ thông tin tình báo trước chuyến thăm của Thủ tướng Modi",
-          baiViet: [
-            "Ấn Độ và Canada đang hướng tới việc hoàn tất một thỏa thuận bảo vệ thông tin nhạy cảm trong chuyến thăm sắp tới của Thủ tướng Ấn Độ Narendra Modi, theo ba nguồn tin Ấn Độ nói với Reuters ngày 10/12. Thỏa thuận sẽ đặt ra khung bảo vệ chính thức cho việc trao đổi thông tin mật của chính phủ — bao gồm tình báo và chi tiết nhạy cảm trong các hợp đồng quốc phòng, an ninh — mở đường cho hợp tác chặt chẽ hơn về quốc phòng, an ninh và công nghệ tiên tiến. Ông Modi sẽ có chuyến thăm song phương đầu tiên tới Canada kể từ năm 2015, vào ngày 11–12/12, trong lúc hai chính phủ cùng thúc đẩy hoàn tất một hiệp định thương mại và làm sâu sắc hợp tác an ninh.",
-            "Thỏa thuận này là bước đi mới nhất nhằm hàn gắn quan hệ song phương vốn rạn nứt sau cuộc khủng hoảng ngoại giao năm 2023, khi Canada cáo buộc Ấn Độ liên quan tới vụ sát hại một người ly khai theo đạo Sikh — cáo buộc mà New Delhi luôn bác bỏ. Kể từ đó, hai nước đã từng bước nối lại đối thoại cấp cao, khôi phục các kênh ngoại giao và thương mại, nhưng niềm tin — đặc biệt trong chia sẻ tình báo — vẫn là điểm nghẽn lớn nhất. Một khung bảo vệ thông tin có tính ràng buộc được xem là điều kiện tiên quyết để hai bên dám chia sẻ những gì nhạy cảm nhất, từ đánh giá tình báo tới chi tiết kỹ thuật của các dự án quốc phòng chung.",
-            "Nếu được ký kết trong chuyến thăm, thỏa thuận sẽ đánh dấu sự trở lại đầy đủ của quan hệ Ấn Độ–Canada sau ba năm đóng băng, đồng thời cho thấy cả hai bên đều đặt lợi ích thực dụng — thương mại, công nghệ, an ninh khu vực Ấn Độ Dương–Thái Bình Dương — lên trên những bất đồng chưa được giải quyết dứt điểm. Giới quan sát sẽ theo dõi xem hiệp định thương mại song phương có được chốt cùng lúc hay không, vì đó mới là thước đo cho thấy chuyến thăm lần này chỉ mang tính biểu tượng hay thực sự mở ra một chương mới trong quan hệ hai nước."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/americas/india-canada-seek-safeguards-intelligence-sharing-after-2023-rupture-2026-12-10/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/asia/india-canada-seek-safeguards-for-intelligence-sharing-after-2023-rupture" }
-          ],
-          gio: "Chiều, Dec 10"
-        },
 
 
 
@@ -64,6 +65,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Hạ viện Mỹ thông qua dự luật cấm xe Trung Quốc tới 2042, Thượng viện kẹt vì một phiếu phản đối của Rand Paul",
+          baiViet: [
+            "Hạ viện Mỹ ngày 9/12 đã thông qua bằng biểu quyết miệng dự luật Connected Vehicle Security Act (H.R. 8730), cấm nhập khẩu, sản xuất và bán xe — cùng phần mềm và phần cứng xe kết nối — có liên hệ với Trung Quốc, Nga, Iran và Triều Tiên, theo Wall Street Journal và Kelley Blue Book. Lệnh cấm xe có hiệu lực từ 1/1/2027, quy định về phần mềm áp dụng cho xe đời 2027 trở đi, phần cứng xe kết nối từ 1/1/2030, và kéo dài ít nhất tới năm 2042, Bộ Thương mại có thể gia hạn từng đợt 5 năm. Mức phạt vi phạm tối thiểu 1,5 triệu USD, hoặc gấp 5 lần giá trị giao dịch, cho mỗi xe bán trái phép.",
+            "Dự luật đang kẹt ở Thượng viện sau khi Thượng nghị sĩ Rand Paul (Cộng hòa, Kentucky) phản đối thủ tục thông qua nhanh bằng đồng thuận nhất trí ngày 10/12, theo USA Today. Ông Paul cho rằng điều khoản đặt ngưỡng sở hữu 15% có thể khiến Mercedes-Benz bị cấm bán xe từ năm 2030, do hãng có cổ đông Trung Quốc nắm tỷ lệ đáng kể — và ông phản đối về nguyên tắc các lệnh cấm thương mại. Một phiếu phản đối là đủ chặn thủ tục đồng thuận, buộc các nhà bảo trợ Bernie Moreno và Elissa Slotkin phải tìm con đường chậm hơn, trong khi Quốc hội khóa hiện tại kết thúc ngày 3/1/2027.",
+            "Các nhà bảo trợ vẫn còn một đường dự phòng: đưa nguyên văn dự luật vào dự luật ngân sách quốc phòng hằng năm (NDAA) mà hai viện đang phải thống nhất trước khi nghỉ. Bối cảnh là xe Trung Quốc vốn đã gần như không thể vào Mỹ vì thuế quan cao và quy định của Bộ Thương mại về công nghệ xe kết nối — dự luật này sẽ biến các rào cản tạm thời thành luật cứng trong 15 năm trở lên. Phe ủng hộ viện lý do an ninh quốc gia và nguy cơ thu thập dữ liệu qua xe kết nối; phe phản đối cảnh báo lệnh cấm lan quá rộng, chạm cả hãng xe phương Tây có cổ đông Trung Quốc."
+          ],
+          nguon: [
+            { ten: "USA Today", link: "https://www.usatoday.com/story/cars/news/2026/12/11/chinese-car-ban-senate-rand-paul-mercedes/93194055007/" },
+            { ten: "The Wall Street Journal", link: "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046" },
+            { ten: "Kelley Blue Book", link: "https://www.kbb.com/car-news/bill-to-ban-chinese-cars-passes-house-faces-uncertain-future/" }
+          ],
+          gio: "Sáng, Dec 12"
+        },
         {
           tieuDe: "Nhật Bản triển khai tên lửa tầm xa Type-25 tại Hokkaido, cách lãnh thổ Nga khoảng 250 km — Moscow dọa đáp trả",
           baiViet: [
@@ -92,20 +107,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 11"
         },
-        {
-          tieuDe: "Fed tăng lãi suất lên 4–4,25% lần thứ hai trong năm 2026 — bỏ phiếu nhất trí, báo hiệu còn tăng tiếp năm 2027",
-          baiViet: [
-            "Cục Dự trữ Liên bang Mỹ (Fed) đã tăng lãi suất chuẩn thêm 0,25 điểm phần trăm lên biên độ 4–4,25% trong cuộc họp chính sách cuối cùng của năm, công bố chiều thứ Tư 9/12. Đây là lần tăng thứ hai trong năm 2026 — lần đầu là vào tháng 9, sau hơn ba năm Fed không tăng lãi suất. Quyết định được Ủy ban Thị trường Mở Liên bang (FOMC) thông qua với tỷ lệ nhất trí 12–0, trong bối cảnh lạm phát vẫn dai dẳng dù nền kinh tế Mỹ được đánh giá là đang tăng trưởng mạnh. Chủ tịch Fed Kevin Warsh cùng toàn bộ 12 thành viên đều bỏ phiếu tăng.",
-            "Fed đồng thời phát tín hiệu rằng chu kỳ thắt chặt chưa dừng lại: các quan chức dự báo sẽ còn tăng thêm lãi suất trong năm 2027 để kiềm chế lạm phát, bất chấp lời kêu gọi hạ lãi suất liên tục từ Tổng thống Donald Trump. Tuyên bố sau cuộc họp nhấn mạnh chi tiêu trong nước vẫn vững vàng dù mức độ bất định còn cao, một phần do diễn biến địa chính trị. Trên thị trường, chứng khoán Mỹ đóng cửa gần như đi ngang sau quyết định, khi nhà đầu tư cân nhắc giữa triển vọng lãi suất cao kéo dài và sức khỏe của nền kinh tế.",
-            "Đợt tăng lãi suất này có tác động lan tỏa ngay lập tức: đồng USD mạnh lên, gây thêm áp lực lên giá hàng hóa định giá bằng USD như dầu thô, đồng thời đẩy chi phí vay của người tiêu dùng Mỹ — thẻ tín dụng, vay mua nhà, vay mua xe — lên cao hơn trong những tuần tới. Với các ngân hàng trung ương khác, quyết định của Fed cũng thu hẹp dư địa nới lỏng, đặc biệt khi nhiều nền kinh tế vẫn đang vật lộn với lạm phát. Giới phân tích sẽ theo dõi sát báo cáo lạm phát và việc làm đầu năm 2027 để xem Fed có giữ đúng lộ trình tăng tiếp hay sẽ phải lùi bước nếu thị trường lao động suy yếu rõ rệt."
-          ],
-          nguon: [
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year" },
-            { ten: "Yonhap", link: "https://m-en.yna.co.kr/view/AEN20261210000551315?section=economy-finance/economy" },
-            { ten: "Bloomberg Law", link: "https://news.bloomberglaw.com/banking-law/fed-raises-interest-rates-signals-more-hikes-on-the-way" }
-          ],
-          gio: "Chiều, Dec 10"
-        },
 
 
 
@@ -119,6 +120,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Nhập khẩu dầu thô Trung Quốc tháng 11 bật tăng 24% lên 12,24 triệu thùng/ngày — cao nhất 9 tháng, nhưng có thể hụt hơi từ tháng 1",
+          baiViet: [
+            "Nhập khẩu dầu thô của Trung Quốc tháng 11 đã bật tăng mạnh lên 12,24 triệu thùng/ngày, tăng 24% so với 9,88 triệu thùng/ngày của tháng 10, theo số liệu hải quan công bố ngày 8/12 mà Reuters dẫn lại. Tổng lượng nhập đạt 50,31 triệu tấn — mức cao nhất kể từ tháng 2 (12,53 triệu thùng/ngày) và cao thứ sáu trong lịch sử. Với tư cách nước nhập khẩu dầu lớn nhất thế giới, Trung Quốc đang trở lại mức nhập khẩu trước chiến tranh, đưa tổng 11 tháng đầu năm lên 450,12 triệu tấn.",
+            "Tuy nhiên, con số kỷ lục không phản ánh nhu cầu tiêu thụ đang hồi phục. Giới phân tích cho rằng các nhà máy lọc dầu đang tranh thủ bổ sung kho dự trữ đã cạn và dùng nốt hạn ngạch nhập khẩu cuối năm trước khi hết hạn, trong lúc dòng dầu Trung Đông qua eo biển Hormuz phục hồi từ cuối hè và giá dầu thời điểm chốt đơn hàng tháng 11 (khoảng tháng 8) còn thấp. Nhu cầu nhiên liệu nội địa Trung Quốc thực tế đang hướng tới mức giảm kỷ lục trong năm 2026 — tập đoàn Sinopec dự báo nhu cầu dầu cả năm giảm tới 8%.",
+            "Đà tăng này vì vậy có thể chỉ thoáng qua. Hãng phân tích Kpler ước tính xuất khẩu dầu Trung Đông tháng 11 chỉ đạt 17,03 triệu thùng/ngày, giảm so với 19,15 triệu thùng/ngày của tháng 10, nên lượng dầu cập cảng Trung Quốc có thể hụt hơi ngay từ tháng 1. Với thị trường dầu toàn cầu, thông điệp là hai mặt: nguồn cung qua Hormuz đã nối lại đủ để Trung Quốc tích trữ, nhưng đợt mua sắm này không đồng nghĩa nhu cầu châu Á đang tăng — và giá dầu thế giới vừa lao dốc xuống đáy 4 tháng càng củng cố nhận định đó."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J07O:0-china-s-crude-oil-imports-roar-in-november-but-may-whimper-by-january-russell/" },
+            { ten: "OilPrice", link: "https://oilprice.com/Energy/Crude-Oil/Chinas-Crude-Buying-Spree-May-Be-Short-Lived.amp.html" },
+            { ten: "TipRanks", link: "https://www.tipranks.com/news/the-fly-commod/chinese-crude-imports-reach-fastest-daily-pace-since-february" }
+          ],
+          gio: "Sáng, Dec 12"
+        },
         {
           tieuDe: "Chứng khoán châu Á lao dốc ngày 11/12: Kospi mất 5,4%, Taiex giảm 5,3% — nỗi lo vốn AI và Fed diều hâu lan khắp khu vực",
           baiViet: [
@@ -146,19 +161,6 @@ window.TIN_TUC = {
             { ten: "Outlook India", link: "https://www.outlookindia.com/international/narendra-modi-canada-visit-india-canada-cepa-trade-deal-carney" }
           ],
           gio: "Sáng, Dec 11"
-        },
-        {
-          tieuDe: "Xuất khẩu cà phê Brazil tăng 24% trong tháng 11 — Mỹ mua tăng 142% sau khi dỡ thuế",
-          baiViet: [
-            "Brazil, nước sản xuất và xuất khẩu cà phê lớn nhất thế giới, đã xuất khoảng 24% cà phê nhân nhiều hơn trong tháng 11 so với cùng kỳ năm ngoái, nhờ sức mua tăng mạnh từ Mỹ — khách hàng lớn nhất của nước này. Theo Hội đồng các nhà xuất khẩu cà phê Brazil (Cecafé) công bố ngày 9/12, tổng xuất khẩu cà phê nhân đạt 4,12 triệu bao 60 kg trong tháng 11; tính cả cà phê hòa tan và rang xay, tổng lượng xuất khẩu đạt 4,43 triệu bao, tăng 22,3%. Xuất khẩu arabica tăng khoảng 20% lên 3,68 triệu bao, trong khi robusta vọt gần 68% lên khoảng 435.000 bao. Tuy nhiên, doanh thu xuất khẩu lại giảm 2,6% xuống 1,51 tỷ USD do giá cà phê thế giới đi xuống.",
-            "Điểm nhấn của tháng là sự trở lại của thị trường Mỹ: lượng mua của Mỹ tăng vọt 142% lên 807.300 bao, trong đó arabica sang Mỹ đạt 686.823 bao — cao nhất kể từ tháng 12/2024 — và cà phê hòa tan đạt 81.438 bao, cao nhất kể từ tháng 1/2025. Chủ tịch Cecafé Marcos Matos cho rằng đà tăng này gắn trực tiếp với việc Mỹ dỡ bỏ khoản thuế bổ sung áp lên cà phê Brazil, giúp giao dịch trở lại bình thường; nhịp mua của Mỹ đã tăng tốc từ tháng 8, sau khi thuế được dỡ hoàn toàn, và từ tháng 9 Mỹ đã giành lại vị trí thị trường xuất khẩu lớn nhất của Brazil trong năm.",
-            "Tính từ tháng 1 tới hết tháng 11/2026, Brazil đã xuất khẩu 39 triệu bao cà phê, tăng 5,6% so với cùng kỳ, với doanh thu 13,462 tỷ USD — giảm 5,7% vì giá bình quân thấp hơn. Riêng thị trường Mỹ mua 5,392 triệu bao trong 11 tháng, tăng 6,84%, chiếm 13,8% tổng xuất khẩu. Câu chuyện cà phê Brazil cho thấy một nghịch lý quen thuộc của thương mại hàng hóa: sản lượng và thị phần có thể phục hồi nhanh khi rào cản thuế được gỡ, nhưng thu nhập của nông dân và nhà xuất khẩu vẫn bị bào mòn khi giá thế giới lao dốc — và triển vọng năm 2027 sẽ phụ thuộc nhiều vào vụ mùa 2026/27 cùng diễn biến tồn kho arabica tại New York."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/business/energy/brazil-coffee-exports-rise-24-november-boosted-by-us-demand-industry-group-says-2026-12-10/" },
-            { ten: "Revista Cultivar", link: "https://revistacultivar.com/news/Brazil-exports-4.4-million-bags-of-coffee-in-November" }
-          ],
-          gio: "Chiều, Dec 10"
         },
 
 
