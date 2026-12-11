@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "08/12/2026",
+  capNhat: "11/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -2486,6 +2486,185 @@ window.LUAT_QUOC_TE = {
         { ten: "TRW — Narcotics Case Bail Bangladesh: 2026 Mistakes to Avoid (Điều 47, ngưỡng 200g yaba / 25g heroin)", link: "https://trw.co/narcotics-case-bail-bangladesh/" },
         { ten: "The Daily Star — New narcotics bill passed in JS (Quốc hội thông qua, 27/10/2018)", link: "https://online-d11.thedailystar.net/country/news/js-passes-narcotics-control-bill-2018-1652584" },
         { ten: "TalkingDrugs — Bangladesh to Begin Hanging People for Non-Violent Drug Offences (hiệu lực 27/12/2018)", link: "https://www.talkingdrugs.org/bangladesh-to-begin-hanging-people-for-non-violent-drug-offences/" }
+      ]
+    },
+    {
+      id: "lk-sua-luat-ma-tuy-2026-methamphetamine-can-sa",
+      nuoc: "lk",
+      tieuDe: "Sri Lanka sửa luật ma túy 2026: sản xuất methamphetamine có thể lĩnh án tử hình, cần sa được định danh rõ trong luật",
+      tomTat: "Đạo luật sửa đổi số 27 năm 2026 của Sri Lanka đưa methamphetamine vào cùng nhóm tội sản xuất ma túy nặng nhất với heroin và cocaine, quy định phạt tiền 200.000–500.000 rupee hoặc tù 10–20 năm cho hành vi sản xuất các ma túy khác, ghi tên Cannabis sativa L. vào danh mục ma túy nguy hiểm và siết chặt tại ngoại với ngưỡng 100 gam.",
+      ngay: "11/12/2026",
+      anh: "https://upload.wikimedia.org/wikipedia/commons/5/5f/New_Sri_Lankan_Parliament_in_Kotte.jpg",
+      muc: [
+        {
+          h: "Đạo luật số 27 năm 2026 là gì",
+          p: [
+            "Quốc hội Sri Lanka đã thông qua hai dự luật sửa đổi Luật về Chất độc, Thuốc phiện và Ma túy nguy hiểm (Poisons, Opium and Dangerous Drugs Ordinance, Chương 218) trong phiên họp ngày 22/10/2026, theo hồ sơ chính thức của Quốc hội. Một trong hai dự luật này, mang mã soạn thảo L.D.-O 11/2026, sau đó được chứng thực thành Đạo luật sửa đổi số 27 năm 2026 vào ngày 30/10/2026 và đăng Công báo cùng ngày.",
+            "Đạo luật này sửa đổi bốn nội dung chính của luật gốc: tội sản xuất ma túy (Điều 54A), tội sản xuất ma túy trên biển quốc tế (Điều 54AA), quy định về tại ngoại (Điều 83) và danh mục ma túy nguy hiểm trong Phụ lục thứ ba. Đây là lần siết chặt luật ma túy lớn nhất của Sri Lanka kể từ khi một đạo luật sửa đổi khác hồi tháng 3/2026 đưa hành vi sản xuất ma túy trên biển quốc tế vào diện chịu án tử hình hoặc tù chung thân."
+          ]
+        },
+        {
+          h: "Methamphetamine lần đầu ngang hàng với heroin và cocaine",
+          p: [
+            "Điểm thay đổi quan trọng nhất nằm ở Điều 54A: từ nay hành vi sản xuất methamphetamine được liệt kê ngang hàng với sản xuất heroin, cocaine, morphine và thuốc phiện. Trước đây, khung hình phạt nặng nhất — tử hình hoặc tù chung thân — chỉ áp dụng cho việc sản xuất bốn chất kể trên theo bản sửa đổi năm 1984; việc bổ sung methamphetamine vào cùng một khoản luật đồng nghĩa chất này nay cũng thuộc diện chịu khung phạt cao nhất đó.",
+            "Điều 54AA cũng được sửa tương tự: hành vi sản xuất methamphetamine trên biển quốc tế nay là tội danh rõ ràng trong luật. Thay đổi này nối tiếp Đạo luật số 7 năm 2026 (đăng Công báo ngày 06/03/2026), theo đó việc sản xuất ma túy trên biển quốc tế bằng tàu đăng ký Sri Lanka hoặc tàu không quốc tịch đã bị xử tử hình hoặc tù chung thân, áp dụng cho cả công dân nước ngoài lẫn công dân Sri Lanka."
+          ]
+        },
+        {
+          h: "Sản xuất ma túy khác: phạt tiền 200.000–500.000 rupee hoặc tù 10–20 năm",
+          p: [
+            "Đạo luật bổ sung khoản (aa) mới vào Điều 54A, tội danh hóa việc sản xuất bất kỳ ma túy nguy hiểm nào thuộc Nhóm A, B, C, D và E trong Phần I của Phụ lục thứ ba — trừ năm chất heroin, cocaine, morphine, thuốc phiện và methamphetamine đã được xử lý riêng ở khoản trên. Người bị kết tội sẽ do Tòa án Tối cao (High Court) xét xử không có bồi thẩm đoàn.",
+            "Khung hình phạt cho tội danh mới này là phạt tiền không dưới 200.000 rupee và không quá 500.000 rupee, hoặc tù có thời hạn không dưới 10 năm và không quá 20 năm, hoặc cả hai hình phạt. Đây là lần đầu tiên luật Sri Lanka đặt ra một khung phạt riêng, có mức sàn rõ ràng, cho hành vi sản xuất cả danh mục ma túy nguy hiểm thay vì chỉ liệt kê từng chất cụ thể."
+          ]
+        },
+        {
+          h: "Cần sa được gọi tên đầy đủ trong luật",
+          p: [
+            "Đạo luật sửa đổi Phụ lục thứ ba để định danh cần sa một cách đầy đủ và chính xác hơn. Mục 26 của Nhóm B được viết lại thành cần sa là phần ngọn có hoa hoặc có quả của cây cần sa (nhựa chưa tách chiết); hai mục mới được thêm vào là 26A — Cannabis sativa L. — và 26B — mọi chế phẩm galenical (cao, cồn thuốc) của Cannabis sativa L.; đồng thời mục 27 về nhựa cần sa tách riêng (thô hoặc tinh chế) cũng được viết lại.",
+            "Việc ghi tên khoa học Cannabis sativa L. vào luật chấm dứt mọi tranh cãi về phạm vi áp dụng: từ nay cả cây, ngọn cây lẫn các chế phẩm chiết xuất đều là ma túy nguy hiểm thuộc Nhóm B. Cần lưu ý đạo luật không thay đổi thang khung phạt theo trọng lượng: theo bảng khung phạt hiện hành, tàng trữ cần sa dưới 1 kg bị phạt tù 1–2 năm và phạt tiền 20.000–50.000 rupee, còn từ 100 kg trở lên bị phạt tù 10–15 năm; cần sa không thuộc diện chịu án tử hình. Một ngoại lệ hẹp vẫn được giữ: thầy thuốc Ayurveda được phép nhận cần sa để bào chế thuốc, và từ tháng 8/2025 chính phủ cho phép trồng cần sa chỉ để xuất khẩu trong các khu vực do Ban Đầu tư quản lý, với giấy phép phải gia hạn mỗi 6 tháng."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cannabis_sativa_plant_%284%29.JPG"
+        },
+        {
+          h: "Siết tại ngoại: ngưỡng 100 gam, chỉ Tòa Phúc thẩm mới được cho tại ngoại",
+          p: [
+            "Điều 83 được viết lại để siết chặt việc cho tại ngoại trong các vụ ma túy nghiêm trọng. Người bị tình nghi hoặc bị buộc tội theo Điều 54A(1), 54AA(1) và (2) hoặc 54B sẽ không được tại ngoại, trừ khi Tòa Phúc thẩm (Court of Appeal) cho phép trong hoàn cảnh đặc biệt, khi đồng thời thỏa hai điều kiện: lượng ma túy tinh khiết theo báo cáo của Chuyên viên Phân tích Chính phủ (Government Analyst) từ 100 gam trở lên — hoặc tổng lượng từ 100 gam trở lên nếu chưa có báo cáo — và tội danh có khung hình phạt tử hình hoặc tù chung thân.",
+            "Ngưỡng 100 gam này thay thế ngưỡng 10 gam trước đây, tức là phạm vi các vụ án phải chuyển lên Tòa Phúc thẩm để xét tại ngoại được thu hẹp lại, nhưng đổi lại, với các vụ từ 100 gam trở lên, cánh cửa tại ngoại gần như đóng hoàn toàn ở cấp Tòa án Tối cao. Đạo luật còn quy định Tòa Phúc thẩm, một khi đã thụ lý vụ việc, sẽ tiếp tục giữ thẩm quyền ngay cả khi báo cáo phân tích sau đó cho thấy lượng tinh khiết thực tế dưới 100 gam, trừ khi tòa này tự quyết định chuyển vụ việc về Tòa án Tối cao có thẩm quyền."
+          ]
+        },
+        {
+          h: "Bối cảnh: án tử hình vẫn nằm trên giấy, tranh luận chưa ngã ngũ",
+          p: [
+            "Sri Lanka vẫn giữ án tử hình trong luật nhưng đã không thi hành án nào kể từ vụ treo cổ cuối cùng vào tháng 6/1976 — tròn 50 năm. Mọi tổng thống từ đó đến nay đều từ chối ký lệnh thi hành, khiến nước này nằm trong nhóm hơn 40 quốc gia giữ án tử hình mà không thi hành; tính đến cuối năm 2024, Sri Lanka có hơn 1.000 tù nhân đang chờ thi hành án, đông nhất trong nhóm này.",
+            "Tháng 8/2026, Hội đồng điều hành quốc gia chống ma túy “Ratama Ekata” (Cả nước đoàn kết) do Tổng thống Anura Kumara Dissanayake chủ trì đã thảo luận việc thi hành án tử hình với người buôn ma túy, nhưng phát ngôn viên Nội các Nalinda Jayatissa khẳng định đây mới chỉ là đề xuất của một số bên, chưa có quyết định cuối cùng. Bối cảnh của đợt siết luật là chiến dịch truy quét bắt đầu ngày 30/10/2025, với hơn 230.000 người bị bắt và hơn 15.900 kg ma túy bị thu giữ tính đến tháng 7/2026; hệ thống 26 nhà tù của nước này vốn chỉ đủ chỗ cho 10.000 phạm nhân nhưng đang giam giữ hơn 40.000 người."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/0/07/Colombo_Skyline_Jan_2022.jpg"
+        }
+      ],
+      nguon: [
+        { ten: "Quốc hội Sri Lanka — Poisons, Opium and Dangerous Drugs (Amendment) Act, No. 27 of 2026 (chứng thực 30/10/2026)", link: "https://documents.gov.lk/api/content-file-proxy?file=/act-content/Pl%2015932%5BE%5D_1793879018.pdf" },
+        { ten: "Lakbima News — Parliament Passes Two Drug Bills (23/10/2026)", link: "https://lakbimanews.lk/parliament-drug-law-amendments-old-annual-reports-october-2026/" },
+        { ten: "Jaffna Monitor — Sri Lanka Weighs Executions for Drug Offenders, 50 Years After Its Last Hanging", link: "https://www.jaffnamonitor.com/sri-lanka-weighs-executions-for-drug-offenders-50-years-after-its-last-hanging/" },
+        { ten: "Asiannabis — Cannabis Law in Sri Lanka (2026): Weight-Based Penalties, the Ayurveda Route and Export Growing", link: "https://asiannabis.com/t/cannabis-law-in-sri-lanka-2026-weight-based-penalties-the-ayurveda-route-and-export-growing/2024" }
+      ]
+    },
+    {
+      id: "np-can-sa-gandaki-2026",
+      nuoc: "np",
+      tieuDe: "Nepal: tỉnh Gandaki hợp pháp hóa trồng cần sa y tế và công nghiệp từ 2026 — lệnh cấm liên bang vẫn còn hiệu lực",
+      tomTat: "Ngày 09/07/2026, tỉnh Gandaki trở thành tỉnh đầu tiên của Nepal hợp pháp hóa việc trồng cần sa — chỉ cho mục đích y tế và công nghiệp, với ngưỡng THC tối đa 0,3%, giấy phép 5 năm và quy trình cấp phép 3 giai đoạn. Luật được tỉnh trưởng xác thực ngày 03/08/2026 sau một cuộc tranh chấp hiến pháp với chính quyền liên bang. Nhưng trên toàn quốc, Đạo luật Kiểm soát Ma túy 1976 vẫn cấm cần sa: dùng cần sa tới 1 tháng tù hoặc phạt 2.000 rupee, tàng trữ trên 10 kg tới 10 năm tù và 100.000 rupee; dùng giải trí vẫn bất hợp pháp ở mọi nơi, kể cả Gandaki. Tháng 11/2026, Tòa án Tối cao Nepal đã ra lệnh buộc chính phủ ban hành quy định cấp phép trồng cần sa trong 3 tháng — tính đến cuối tháng 11/2026 vẫn chưa có quy định hay giấy phép nào được ban hành.",
+      ngay: "11/12/2026",
+      anh: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bhang.jpg/1280px-Bhang.jpg",
+      muc: [
+        {
+          h: "Bối cảnh: cần sa từng hợp pháp, rồi bị cấm toàn quốc từ 1976",
+          p: [
+            "Cần sa từng là mặt hàng hợp pháp, được cấp phép và đánh thuế ở Nepal cho tới tháng 07/1973, khi chính phủ thu hồi toàn bộ giấy phép trồng, mua bán cần sa và đóng cửa các cửa hàng hashish trên phố Freak Street ở Kathmandu. Tháng 09/1976, Quốc hội thông qua Đạo luật Kiểm soát Ma túy (Narcotic Drugs (Control) Act, 2033 — Đạo luật số 24 năm 1976), cấm trồng, sản xuất, mua bán, vận chuyển, nhập khẩu, xuất khẩu, tàng trữ và sử dụng cần sa trên toàn quốc. Nepal gia nhập Công ước duy nhất về ma túy 1961 vào ngày 29/06/1987 với một bảo lưu tạm thời cho phép dùng cần sa phi y tế, nhưng theo Điều 49 của công ước, việc dùng này phải chấm dứt trong vòng 25 năm.",
+            "Luật liên bang không phân biệt cây gai dầu công nghiệp với cần sa gây nghiện, không đặt ngưỡng THC và không có quy định riêng về CBD — mọi sản phẩm chứa CBD đều chịu cùng lệnh cấm năm 1976. Hướng dẫn du lịch của chính phủ Anh cảnh báo du khách rằng cảnh sát Nepal có thể tịch thu sản phẩm chứa CBD và truy tố tội tàng trữ ma túy. Không có hướng dẫn chính thức nào về việc mang thuốc cần sa theo đơn của bác sĩ vào Nepal, và xuất nhập khẩu cần sa đều bị cấm theo Điều 4 của đạo luật."
+          ]
+        },
+        {
+          h: "Bước ngoặt 2026: Gandaki là tỉnh đầu tiên hợp pháp hóa trồng cần sa",
+          p: [
+            "Ngày 09/07/2026, Hội đồng tỉnh Gandaki nhất trí thông qua “Dự luật Quy định và Sử dụng việc Trồng Cần sa vì Mục đích Y tế và Công nghiệp, 2026” (Bill to Regulate and Utilise Cannabis Cultivation for Medicinal and Industrial Purposes, 2026), trở thành tỉnh đầu tiên của Nepal hợp pháp hóa việc trồng cần sa — nhưng chỉ cho mục đích y tế và công nghiệp, dưới một hệ thống cấp phép được kiểm soát chặt chẽ. Mục tiêu của luật là tạo việc làm, tăng thu nhập cho nông dân và thu hút đầu tư vào chế biến dược phẩm, sợi, dầu và các sản phẩm công nghiệp. Hạt cây gai dầu (bhang, hay bhango) vốn dùng làm dưa chua và chutney trong ẩm thực địa phương được luật xếp là nguyên liệu công nghiệp.",
+            "Luật chỉ thành hình sau một cuộc tranh chấp hiến pháp chưa từng có. Tỉnh trưởng Dilli Raj Bhatta trả lại dự luật ngày 24/07/2026, cho rằng một số điều khoản mâu thuẫn với Đạo luật Kiểm soát Ma túy 1976 của liên bang và tỉnh đã vượt quá thẩm quyền lập pháp — lần đầu tiên trong lịch sử tỉnh Gandaki một tỉnh trưởng trả lại dự luật để xem xét lại. Hội đồng tỉnh bác bỏ các quan ngại này và thông qua lại dự luật ngày 31/07/2026 mà không sửa một chữ nào. Theo Điều 201(4) của Hiến pháp, một khi hội đồng tỉnh thông qua lại dự luật, tỉnh trưởng buộc phải xác thực trong vòng 15 ngày — ông Bhatta đã ký xác thực ngày 03/08/2026. Luật có hiệu lực khi được đăng trên công báo tỉnh; tuy nhiên tính đến 16/11/2026, quy định hướng dẫn chi tiết vẫn chưa được ban hành và chưa có giấy phép trồng nào được cấp."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Annapurna_Pokhara_Nepal_Feb13_DSC_1667.jpg/1280px-Annapurna_Pokhara_Nepal_Feb13_DSC_1667.jpg"
+        },
+        {
+          h: "Ngưỡng THC 0,3% và vùng trồng được chỉ định",
+          p: [
+            "Biện pháp bảo vệ quan trọng nhất của luật Gandaki là giới hạn nồng độ tetrahydrocannabinol (THC) — hợp chất gây tác dụng tâm thần của cần sa — ở mức tối đa 0,3% đối với cần sa trồng vì mục đích công nghiệp, ngưỡng được quốc tế công nhận để phân biệt cây gai dầu công nghiệp với cần sa gây nghiện. Cây trồng phải được xét nghiệm hóa học tại phòng thí nghiệm được chứng nhận trước khi thu hoạch, lưu kho, chế biến, bán hoặc vận chuyển. Tỉnh có thể lập phòng xét nghiệm riêng hoặc hợp tác với các trường đại học và viện nghiên cứu để phân tích hàm lượng THC trước khi sản phẩm ra thị trường.",
+            "Cần sa sẽ không được trồng khắp tỉnh. Bộ Công nghiệp và Du lịch tỉnh sẽ chỉ định các vùng trồng cụ thể sau khi tham khảo ý kiến của Đơn vị Quy định và Quản lý Trồng Cần sa mới thành lập; chỉ những huyện hoặc đơn vị địa phương được thông báo trên công báo tỉnh mới đủ điều kiện. Khi chọn vùng trồng, chính quyền phải cân nhắc độ phù hợp của đất, tiềm năng sản xuất, chất lượng cây trồng, an ninh công cộng, khả năng giám sát và tác động tới sản xuất lương thực — đồng thời ưu tiên đất hoang, đất bỏ hoang hoặc đất năng suất thấp. Bộ cũng sẽ quyết định diện tích tối đa mỗi người được cấp phép được trồng."
+          ]
+        },
+        {
+          h: "Cấp phép 3 giai đoạn: từ chấp thuận sơ bộ tới giấy phép 5 năm",
+          p: [
+            "Luật Gandaki tạo ra quy trình cấp phép 3 giai đoạn nhằm ngăn chặn việc xin giấy phép đầu cơ và chỉ cho những người đủ điều kiện tham gia. Giai đoạn một là chấp thuận sơ bộ: người xin phải nộp giấy tờ sở hữu hoặc thuê đất, khuyến nghị của chính quyền địa phương, mục đích sử dụng (y tế hay công nghiệp), sản lượng dự kiến và cam kết mua hàng của một công ty dược phẩm hoặc nhà sản xuất. Diện tích đất tối thiểu là 2 ropani (khoảng 1.018 m²); chấp thuận sơ bộ có hiệu lực 1 năm và nếu không hoàn thành hạ tầng để xin giấy phép trong thời hạn đó thì phải làm lại từ đầu.",
+            "Giai đoạn hai yêu cầu người trồng xây dựng hạ tầng bắt buộc trước khi được cấp phép: hàng rào hoặc tường bao quanh khu trồng, hệ thống an ninh, kho bảo quản an toàn và cơ sở chế biến nếu chế biến tại chỗ. Giai đoạn ba là cấp giấy phép chính thức, với hồ sơ đất đai chi tiết, ảnh khu trồng, hợp đồng thuê tối thiểu 5 năm (nếu thuê đất), hợp đồng mua bán với bên mua được phép và cam kết không có tiền án ma túy trong 10 năm qua; thanh tra chính phủ sẽ kiểm tra tại chỗ trước khi cấp phép. Giấy phép có hiệu lực 5 năm và phải gia hạn trước khi hết hạn; giấy phép có thể cho mục đích y tế, công nghiệp hoặc cả hai. Sau khi được cấp phép, người trồng phải duy trì hạ tầng an ninh, báo cáo ngay mọi vụ mất cắp hay hư hại cây trồng cho cảnh sát và đơn vị quản lý, thông báo trước khi thu hoạch, lưu kho hay bán, và ghi chép đầy đủ diện tích trồng, số cây, sản lượng, doanh số và người mua."
+          ]
+        },
+        {
+          h: "Thu hoạch, vận chuyển dưới giám sát và khung phạt hành chính",
+          p: [
+            "Luật Gandaki áp đặt các biện pháp kiểm soát đặc biệt nghiêm ngặt đối với thu hoạch và vận chuyển. Người trồng phải thông báo bằng điện tử cho cơ quan quản lý khi cây chín; một thanh tra chính phủ sẽ ấn định lịch thu hoạch và phải có mặt trước khi bắt đầu cắt cây. Sản lượng thu hoạch phải được ghi nhận chính thức trước mặt chủ tịch khu phố, thành viên ủy ban giám sát địa phương và cảnh sát, sau đó nộp cho đơn vị quản lý. Vận chuyển còn chặt chẽ hơn: sản phẩm chỉ được vận chuyển sau khi thanh tra niêm phong từng lô hàng và ghi lại nội dung; hàng niêm phong không được mở trong quá trình vận chuyển, chỉ được mở tại điểm đến trước mặt chính quyền huyện và cảnh sát. Nếu xe hỏng hoặc gặp tai nạn, hàng phải được niêm phong lại và lập biên bản trước khi tiếp tục vận chuyển. Những phần của cây cần sa có thể dùng làm ma túy nhưng không phù hợp cho mục đích y tế hay công nghiệp phải bị tiêu hủy sau thu hoạch, kèm báo cáo tiêu hủy gửi cảnh sát và cơ quan quản lý.",
+            "Các vi phạm hành chính nhẹ — như không ghi chép sổ sách hoặc vận chuyển không có phê duyệt, không niêm phong — bị đơn vị quản lý phạt từ 50.000 đến 500.000 rupee Nepal, với quyền kháng cáo lên tòa án huyện trong vòng 35 ngày. Trồng cần sa không giấy phép, trồng vượt diện tích cho phép hoặc bán sản phẩm ngoài hệ thống được phê duyệt vẫn bị xử lý theo luật ma túy liên bang. Cơ cấu giám sát gồm 4 tầng: ủy ban chỉ đạo cấp tỉnh do thủ hiến chủ trì; Đơn vị Quy định và Quản lý Trồng Cần sa thuộc Bộ Công nghiệp và Du lịch; ủy ban giám sát cấp khu phố do chủ tịch khu phố đứng đầu. Thu nhập từ việc trồng có giấy phép được tính là thu nhập nông nghiệp khi tính thuế; đầu tư nước ngoài và xuất khẩu vẫn chịu luật liên bang. Luật cũng quy định thành lập các trung tâm cai nghiện cần sa và lạm dụng chất gây nghiện."
+          ]
+        },
+        {
+          h: "Khung phạt liên bang vẫn áp dụng — và lệnh của Tòa án Tối cao",
+          p: [
+            "Điều 14(1) của Đạo luật Kiểm soát Ma túy 1976 quy định khung phạt với cần sa theo khối lượng (đơn vị tiền: rupee Nepal). Dùng cần sa: tù tới 1 tháng hoặc phạt tới 2.000 rupee. Trồng tới 25 cây: tù tới 3 tháng hoặc phạt tới 3.000 rupee; trồng trên 25 cây: tù tới 3 năm hoặc phạt 5.000–25.000 rupee. Tàng trữ, mua, bán, vận chuyển, nhập hoặc xuất khẩu: tới 50 g — tù tới 3 tháng hoặc phạt tới 3.000 rupee; 50 g–500 g — tù 1 tháng đến 1 năm và phạt 1.000–5.000 rupee; 500 g–2 kg — tù 6 tháng đến 2 năm và phạt 2.000–10.000 rupee; 2–10 kg — tù 1–3 năm và phạt 5.000–25.000 rupee; trên 10 kg — tù 2–10 năm và phạt 15.000–100.000 rupee. Không có án tử hình đối với cần sa. Dùng thuốc phiện hoặc coca: tù tới 1 năm hoặc phạt tới 10.000 rupee; buôn bán trên 100 g chế phẩm thuốc phiện/coca: tù 15 năm đến chung thân và phạt 500.000–2.500.000 rupee. Tái phạm (Điều 16): mỗi lần tái phạm cộng thêm tới 5 năm tù và 100.000 rupee. Điều 12 đặt gánh nặng chứng minh lên người bị phát hiện có cần sa trong tay hoặc trên đất của mình; Điều 19 cho phép viên chức kiểm soát ma túy thả người vi phạm nhỏ lần đầu nếu cam kết; người đang điều trị tại trung tâm được chính phủ công nhận không bị phạt theo Điều 19A.",
+            "Ngày 18/05/2025, Tòa án Tối cao Nepal ra lệnh (mandamus) yêu cầu chính phủ ban hành quy định theo Đạo luật 1976 trong vòng 3 tháng để cấp phép trồng cần sa có kiểm soát vì mục đích y tế, khoa học và công nghiệp; toàn văn lệnh được công bố ngày 01/11/2026. Tính đến 22/11/2026, vẫn chưa có quy định liên bang nào được ban hành và chưa có giấy phép nào được cấp; lệnh này không bao gồm việc dùng cần sa giải trí. Dự luật liên bang về cần sa (Cannabis (Regulation and Control) Act, 2025) vẫn chưa được thông qua — kỳ họp mùa thu của Quốc hội liên bang kết thúc ngày 02/10/2026 mà dự luật không được đưa ra biểu quyết, và Bộ Nội vụ liên bang khẳng định Đạo luật 1976 vẫn có hiệu lực cao hơn, Gandaki không thể triển khai luật của tỉnh nếu không có sự cho phép của liên bang. Với du khách Việt, cần nhớ: dùng cần sa giải trí vẫn là tội hình sự trên toàn Nepal, kể cả ở tỉnh Gandaki; du khách chịu cùng luật ma túy như công dân Nepal, không có ngoại lệ — ngoại lệ duy nhất được dung thứ là việc các tu sĩ (sadhu) dùng cần sa trong nghi lễ tại đền Pashupatinath vào lễ Maha Shivaratri hằng năm."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "The Kathmandu Post — Inside Gandaki's new cannabis law: Who can grow it, where, and under what rules (07/08/2026)", link: "https://kathmandupost.com/gandaki-province/2026/08/07/inside-gandaki-s-new-cannabis-law-who-can-grow-it-where-and-under-what-rules" },
+        { ten: "The Kathmandu Post — Gandaki pushes marijuana law through despite federal law concerns (03/08/2026)", link: "https://kathmandupost.com/gandaki-province/2026/08/03/gandaki-pushes-marijuana-law-through-despite-federal-law-concerns" },
+        { ten: "My Republica — Gandaki Province legalizes cannabis cultivation for medicinal, industrial use (09/07/2026)", link: "https://myrepublica.nagariknetwork.com/news/gandaki-province-legalizes-cannabis-cultivation-for-medicinal-industrial-us-33-65.html" },
+        { ten: "Asiannabis — Cannabis Law in Nepal (2026): Federal Ban and Gandaki Province's 2026 Cultivation Law (Điều 14, lệnh Tòa án Tối cao)", link: "https://asiannabis.com/t/cannabis-law-in-nepal-2026-federal-ban-and-gandaki-provinces-2026-cultivation-law/2029" },
+        { ten: "HashNepal — Frequently Asked Questions: Cannabis in Nepal (lệnh Tòa án Tối cao 18/05/2025, tình hình đến 22/11/2026)", link: "http://hashnepal.com/faq" }
+      ]
+    },
+    {
+      id: "mm-luat-ma-tuy-1993-sua-doi-2025",
+      nuoc: "mm",
+      tieuDe: "Myanmar: luật ma túy 1993 — tàng trữ 5–10 năm, buôn bán có thể tử hình (sửa đổi 2018 và 2025)",
+      tomTat: "Luật Ma túy và Chất hướng thần 1993 của Myanmar (sửa đổi 2018 và sửa đổi lần hai ngày 31/12/2025) giữ một trong những khung phạt nặng nhất Đông Nam Á: tàng trữ, vận chuyển hay trồng cần sa dù chỉ một lượng nhỏ cũng bị 5–10 năm tù; mang trên 3g heroin, morphine, methamphetamine hoặc cocaine bị suy đoán là để bán; sản xuất, buôn bán, nhập hoặc xuất khẩu có thể lĩnh từ 15 năm tù đến chung thân hoặc tử hình. Điểm mới của sửa đổi 2018 là bỏ tù người dùng ma túy, thay bằng điều trị bắt buộc; sửa đổi 2025 định nghĩa lại 'chung thân' là tù đến chết và viết lại toàn bộ bảng ngưỡng suy đoán bán.",
+      ngay: "11/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20160813_Shwedagon_Pagoda_9949_DxO.jpg/960px-20160813_Shwedagon_Pagoda_9949_DxO.jpg",
+      muc: [
+        {
+          h: "Khung pháp lý: Luật 1993 và hai lần sửa đổi",
+          p: [
+            "Luật Ma túy và Chất hướng thần (Narcotic Drugs and Psychotropic Substances Law), Luật số 1/1993 của Hội đồng Khôi phục Trật tự và Pháp luật Nhà nước, ban hành ngày 27/01/1993 và thay thế luật ma túy 1974. Luật này liệt kê cây thuốc phiện, cây coca, cây cần sa cùng mọi chất chiết xuất từ chúng là ma túy, đồng thời giao Bộ Y tế quyền tuyên bố thêm chất khác vào danh sách bằng thông báo — vì vậy danh mục chất cấm có thể mở rộng mà không cần sửa luật.",
+            "Luật được sửa đổi lần đầu bằng Luật số 6/2018 của Quốc hội Liên bang (Pyidaungsu Hluttaw) ngày 14/02/2018, cùng ngày Chính phủ công bố Chính sách Kiểm soát Ma túy Quốc gia đầu tiên (20/02/2018). Lần sửa đổi thứ hai — Luật số 17/2025 — do Hội đồng Quốc phòng và An ninh Quốc gia ban hành ngày 31/12/2025, bản tiếng Anh đăng trên báo Global New Light of Myanmar ngày 07/01/2026. Cơ quan chỉ đạo chống ma túy là một cơ quan trung ương do Bộ trưởng Nội vụ làm chủ tịch, với Ủy ban Trung ương Kiểm soát Lạm dụng Ma túy (CCDAC) là đầu mối báo cáo với Ban Kiểm soát Ma túy Quốc tế (INCB); Bộ Y tế phụ trách điều trị cho người dùng."
+          ]
+        },
+        {
+          h: "Thang hình phạt: từ 5 năm tù đến tử hình",
+          p: [
+            "Luật chia hành vi thành ba bậc. Điều 16(a) và 16(c): trồng cây cần sa, tàng trữ, vận chuyển, chuyển giao ma túy hay chất hướng thần không nhằm mục đích bán — 5 đến 10 năm tù, có thể kèm phạt tiền, bất kể số lượng là bao nhiêu. Điều 19: tàng trữ hoặc vận chuyển nhằm mục đích bán, chào bán hoặc thỏa thuận bán — từ 10 năm tù đến chung thân. Điều 20: sản xuất, phân phối, mua bán, nhập khẩu hoặc xuất khẩu — từ 15 năm tù đến chung thân hoặc tử hình.",
+            "Án tử hình chỉ xuất hiện ở Điều 20 và không phải là hình phạt bắt buộc: điều luật dùng từ 'hoặc tử hình' bên cạnh án tù, nên tòa có quyền chọn mức tù. Tổ chức Harm Reduction International xếp Myanmar vào nhóm 'áp dụng mang tính biểu tượng' — không có vụ hành quyết hay tuyên án tử hình nào vì tội ma túy trong 5 năm gần đây. Tuy vậy, án tử hình vẫn đang được thi hành trở lại ở Myanmar nói chung: 4 người bị hành quyết vào tháng 07/2022 vì tội chính trị, lần đầu tiên kể từ năm 1988. Mưu toan, âm mưu, tổ chức, tài trợ hay xúi giục đều bị xử như tội hoàn thành (Điều 21); phạm tội trong băng nhóm ma túy, dùng vũ khí, lợi dụng trẻ em hoặc lạm dụng chức vụ, và tái phạm, đều phải chịu mức tối đa của khung (Điều 22, 23); ma túy, tiền và phương tiện sẽ bị tịch thu sau khi kết án theo Điều 19 hoặc 20 (Điều 24)."
+          ]
+        },
+        {
+          h: "Ngưỡng suy đoán bán: chỉ 3g heroin hay ma túy đá đã đủ",
+          p: [
+            "Điều 26 quy định: khi bị bắt giữ với khối lượng từ ngưỡng trở lên, luật suy đoán người đó tàng trữ để bán và vụ án nhảy lên bậc Điều 19 (từ 10 năm đến chung thân). Sửa đổi 2025 đã viết lại toàn bộ bảng ngưỡng này: heroin, morphine, methamphetamine và cocaine mỗi loại 3g — gộp hai hoặc ba loại cũng chỉ cần tổng 3g; thuốc phiện thô hoặc tinh chế 100g; lá kratom khô 1,5kg, lá tươi 6kg; cần sa, chiết xuất cần sa và lá coca mỗi loại 100g. Với các chất khác không được nêu tên, ngưỡng chung là 3g hoặc 100ml.",
+            "Riêng cần sa, ngưỡng 100g do sửa đổi 2018 đặt ra (luật gốc 1993 quy định 75g) và được sửa đổi 2025 giữ nguyên. Lưu ý quan trọng cho du khách: dưới ngưỡng không có nghĩa là an toàn — tàng trữ dù chỉ vài gam vẫn là tội theo Điều 16(c) với 5–10 năm tù. Khuyến cáo của Bộ Ngoại giao Anh (FCDO) viết thẳng: tàng trữ ma túy bất hợp pháp ở Myanmar có thể bị phạt tiền và tù từ 5 đến 10 năm 'bất kể số lượng', còn buôn bán ma túy bị tối thiểu 15 năm tù hoặc tử hình."
+          ]
+        },
+        {
+          h: "Sửa đổi 2018: bỏ tù người dùng, chuyển sang điều trị",
+          p: [
+            "Điểm thay đổi lớn nhất của sửa đổi 2018 là xóa Điều 15 cũ của luật 1993 — điều từng phạt người dùng ma túy 3–5 năm tù và bắt buộc đăng ký điều trị, nếu không tuân thủ sẽ bị tù thêm. Từ 2018, người dùng ma túy 'phải được điều trị y tế' thay vì ngồi tù; tòa chỉ có thể đưa người từ chối điều trị hoặc phá vỡ cam kết đi điều trị trong 6 tháng. Người dùng vi phạm nội quy trung tâm điều trị bị 240–360 giờ lao động công ích thay cho án tù.",
+            "Tuy nhiên, các chuyên gia và báo cáo rà soát luật chỉ ra một mâu thuẫn ngay trong lòng cải cách: dùng ma túy thì không còn bị tù, nhưng tàng trữ dù chỉ một lượng nhỏ vẫn bị 5–10 năm — mà dùng mà không tàng trữ thì gần như không thể. Vì vậy trên thực tế người nghiện vẫn đối mặt với án tù dài, và các mức phạt ở Điều 16, 19, 20 hoàn toàn không được sửa đổi 2018 đụng tới. Chính sách Kiểm soát Ma túy Quốc gia 2018 đặt mục tiêu 'giảm hại' và coi người dùng là bệnh nhân, nhưng chính sách này chỉ là văn bản định hướng, không phải luật, nên không thắng được các điều khoản hình sự trong luật."
+          ]
+        },
+        {
+          h: "Sửa đổi 2025: 'chung thân' nghĩa là tù đến chết",
+          p: [
+            "Luật số 17/2025, ban hành ngày 31/12/2025, thay cụm từ 'tù chung thân không giới hạn' trong phần mở đầu của Điều 19 và Điều 20 bằng 'tù chung thân', đồng thời bổ sung định nghĩa mới tại Điều 2(i): chung thân là án tù buộc người bị kết án phải ở tù cho đến chết. Đây là lần đầu tiên luật ma túy Myanmar định nghĩa rõ chung thân theo nghĩa đen, khiến hai bậc cao nhất của thang hình phạt trở nên nặng hơn về thực chất dù con số năm tối thiểu không đổi: Điều 19 là 10 năm đến tù đến chết, Điều 20 là 15 năm đến tù đến chết hoặc tử hình.",
+            "Cùng với đó, sửa đổi 2025 nâng độ tuổi trẻ em trong tình tiết tăng nặng của Điều 22 từ dưới 16 tuổi lên dưới 18 tuổi — lợi dụng trẻ vị thành niên để phạm tội ma túy nay bị xử mức tối đa trong phạm vi rộng hơn — và quy định thời gian cai nghiện 3 tháng đối với người dùng vi phạm cam kết điều trị. Bảng ngưỡng suy đoán bán tại Điều 26 cũng được viết lại đầy đủ như đã nêu ở trên, lần đầu tiên đưa kratom (lá khô 1,5kg, lá tươi 6kg) và mức gộp 3g cho nhiều chất vào luật."
+          ]
+        },
+        {
+          h: "Bối cảnh Tam giác Vàng và lời khuyên cho du khách Việt",
+          p: [
+            "Myanmar nằm ở trung tâm Tam giác Vàng và từ 2023 đã trở thành nước sản xuất thuốc phiện lớn nhất thế giới, vượt qua Afghanistan sau khi Taliban cấm trồng cây thuốc phiện. Theo khảo sát của Văn phòng Liên Hợp Quốc về Ma túy và Tội phạm (UNODC) công bố ngày 12/12/2023, diện tích trồng cây thuốc phiện ở Myanmar tăng 18% lên 47.100 ha so với 40.100 ha năm trước, sản lượng ước tính 1.080 tấn — tăng 36% và cao nhất kể từ năm 2001. Bang Shan là vùng trồng chính, chiếm khoảng 88% diện tích, trong khi methamphetamine dạng viên (yaba) và ma túy đá sản xuất trong nước tràn qua biên giới sang Thái Lan, Lào, Trung Quốc và Bangladesh.",
+            "Với du khách Việt, luật Myanmar không có bất kỳ ngoại lệ nào cho cần sa: không chương trình cần sa y tế, không sản phẩm cần sa nào được đăng ký, không giới hạn THC và không có ngoại lệ cho cây gai dầu hay CBD — mọi chất chiết xuất từ cây cần sa đều là ma túy. Vụ án năm 2020 ở Myingyan là lời cảnh báo rõ ràng: một công nhân Myanmar làm việc cho trang trại gai dầu của Mỹ bị kết án 20 năm tù, dù chính quyền vùng đã phê duyệt trồng thử nghiệm — giấy phép địa phương không bảo vệ được ai trước luật ma túy quốc gia. Thuốc theo toa mang theo người tối đa 14 ngày, cần đơn thuốc gốc và giấy chứng nhận của bác sĩ được cơ quan y tế nước sở tại xác nhận; ketamine, tramadol và kratom bị cấm hoàn toàn. Quy tắc chung: không mang, không giữ hộ, không nhận bất kỳ chất nào khả nghi khi ở Myanmar — kể cả thuốc lá điện tử chứa tinh dầu cần sa."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Field_of_opium.jpg/960px-Field_of_opium.jpg"
+        }
+      ],
+      nguon: [
+        { ten: "GOV.UK — FCDO travel advice: Myanmar, Safety and security (tàng trữ 5–10 năm bất kể số lượng; buôn bán tối thiểu 15 năm hoặc tử hình)", link: "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security" },
+        { ten: "Asiannabis — Cannabis Law in Myanmar (2026): Narcotics Law After 2018, Penalties and Travel Rules (Luật 1/1993, sửa đổi 6/2018, bảng hình phạt Điều 16/19/20, ngưỡng 100g, không có cần sa y tế/CBD)", link: "https://asiannabis.com/t/cannabis-law-in-myanmar-2026-narcotics-law-after-2018-penalties-and-travel-rules/2025" },
+        { ten: "2CB — DOM in Myanmar: is it legal? (Luật 17/2025: định nghĩa chung thân là tù đến chết, bảng ngưỡng Điều 26 mới — 3g heroin/morphine/meth/cocaine, 100g thuốc phiện/cần sa, kratom 1,5kg khô/6kg tươi)", link: "https://2cb.com/legality/dom/myanmar" },
+        { ten: "UN News — Myanmar overtakes Afghanistan as world's top opium producer (UNODC 12/12/2023: 47.100 ha, 1.080 tấn, tăng 36%)", link: "https://news.un.org/en/story/2023/12/1144702" }
       ]
     }
   ]
