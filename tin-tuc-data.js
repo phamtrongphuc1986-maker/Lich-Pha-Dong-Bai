@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Bảy 12/12/2026 — bản tin sáng",
+  capNhat: "Thứ Bảy 12/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "FIA yêu cầu Liên đoàn Ô tô Nga đóng cửa văn phòng tại Ukraine trong 3 tháng — vi phạm điều lệ sau khiếu nại từ tháng 8",
+          baiViet: [
+            "Liên đoàn Ô tô Quốc tế (FIA) đã yêu cầu Liên đoàn Ô tô Nga (RAF) đóng cửa mọi văn phòng và chi nhánh đang hoạt động trên lãnh thổ Ukraine trong vòng ba tháng, sau cuộc bỏ phiếu của Hội đồng Thể thao Mô tô Thế giới ngày 10/12 tại Thượng Hải, theo Reuters. FIA xác nhận sự hiện diện của RAF tại Ukraine vi phạm điều lệ của FIA và bộ quy tắc thể thao quốc tế. Các văn phòng bị ảnh hưởng nằm ở Crimea, thành phố Sevastopol cùng các tỉnh Donetsk và Zaporizhzhia — những vùng lãnh thổ được Liên hợp quốc công nhận là thuộc chủ quyền Ukraine.",
+            "Vụ việc bắt đầu từ khiếu nại chính thức mà Liên đoàn Ô tô Ukraine (FAU) gửi lên FIA hồi tháng 8, cho rằng phía Nga đã mở rộng hoạt động sang các vùng lãnh thổ bị chiếm đóng. Trước cuộc bỏ phiếu, FAU vận động ráo riết bằng thư từ và điện thoại tới các thành viên FIA để giành ủng hộ. Người phát ngôn FIA cho biết RAF đã được thông báo chính thức về yêu cầu đóng cửa, và hạn chót rơi vào khoảng giữa tháng 3/2027. Đây là lần hiếm hoi một liên đoàn thể thao quốc tế ra phán quyết trực tiếp về hoạt động của Nga tại các vùng lãnh thổ Ukraine kể từ khi chiến tranh toàn diện nổ ra tháng 2/2022.",
+            "Quyết định này cho thấy thể thao quốc tế vẫn là một mặt trận ngoại giao song song với chiến trường và bàn đàm phán. Trong khi Tổng thống Mỹ Donald Trump vừa thông báo Nga đồng ý ngừng bắn dịp lễ ở Ukraine, FIA chọn cách siết kỷ luật nội bộ: không cấm vận vận động viên, mà gỡ bỏ bộ máy tổ chức của Nga khỏi lãnh thổ Ukraine. Giới quan sát sẽ theo dõi xem RAF có tuân thủ hạn ba tháng hay không — và liệu các liên đoàn thể thao khác có noi theo tiền lệ này trong những tháng tới."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/sports/formula1/fia-orders-russian-automobile-federation-close-offices-ukraine-2026-12-12/" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/sport/formula-one/fia-orders-russian-automobile-federation-to-close-offices-in-ukraine" },
+            { ten: "LIGA.net", link: "https://news.liga.net/en/war/news/the-fia-has-ordered-the-russian-automobile-federation-to-close-its-branches-in-the-occupied-territories-of-ukraine" }
+          ],
+          gio: "Chiều, Dec 12"
+        },
         {
           tieuDe: "Trump thông báo Putin đồng ý ngừng bắn dịp lễ ở Ukraine: 31/12–2/1 và 6–8/1, kèm trao đổi 3.404 tù binh",
           baiViet: [
@@ -39,19 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 11"
         },
-        {
-          tieuDe: "EU hoãn thượng đỉnh tháng 12, dời đàm phán ngân sách gần 2.000 tỷ euro sang tháng 1/2027 — khoản vay 45 tỷ euro cho Ukraine cũng lùi theo",
-          baiViet: [
-            "Liên minh châu Âu đã hoãn thảo luận về ngân sách dài hạn 2028–2034 từ hội nghị thượng đỉnh dự kiến ngày 17–18/12 sang nửa cuối tháng 1/2027, sau khi Thủ tướng lâm thời Tây Ban Nha Pedro Sánchez gửi thư cho Chủ tịch Hội đồng châu Âu António Costa nói rằng ông không thể đàm phán hay cam kết thỏa thuận trong bối cảnh chính trị hiện tại, theo Reuters ngày 10/12. Ông Sánchez thất cử trong cuộc bầu cử quốc hội bất ngờ ngày 29/11, chấm dứt 8 năm cầm quyền; đảng Bảo thủ của Alberto Núñez Feijóo dự kiến lên nắm quyền, có thể vào giữa tháng 1. Hội nghị tháng 12 vì thế thu hẹp chỉ còn một bữa tối ngày 16/12 với Thủ tướng Ấn Độ Narendra Modi cùng các quyết định bổ nhiệm tại Ngân hàng Trung ương châu Âu.",
-            "Quyết định hoãn gây bất ngờ cho nhiều nước thành viên, bởi thất bại của ông Sánchez đã rõ từ lâu mà hội nghị vẫn được giữ lịch — một nhà ngoại giao nói với Reuters rằng cho tới gần đây, phía Tây Ban Nha vẫn khẳng định ông Sánchez có thể chốt thỏa thuận khung tài chính đa niên trước cuối năm, rồi đột ngột tuyên bố điều đó là không thể về mặt pháp lý. Ông Costa đã tham khảo ý kiến ông Feijóo cùng các lãnh đạo khác trước khi quyết định. Đề xuất thỏa hiệp ngân sách mới của ông Costa — dự kiến công bố ngày 11/12 — cũng bị lùi sang tháng 1, và mục tiêu có khung ngân sách vận hành từ 1/1/2028 giờ bị đe dọa.",
-            "Hệ quả trực tiếp là khoản vay 45 tỷ euro (khoảng 49 tỷ USD) dành cho Ukraine trong năm 2027 cũng bị lùi sang tháng 1, vì nhiều nước đã gắn hai việc với nhau. Gói này gồm 25 tỷ euro cho quốc phòng và 20 tỷ euro hỗ trợ ngân sách; trước đó Hungary, Slovakia và Séc đã từ chối tham gia, còn Bulgaria chỉ ủng hộ phần phi quân sự. Ngân sách quốc phòng Ukraine năm 2027 lên tới 150 tỷ euro, trong đó khoảng 40 tỷ euro vẫn chưa có nguồn. Trong lúc các cuộc bầu cử ở Pháp, Ý và Ba Lan đang tới gần, việc dời đàm phán càng làm tăng nguy cơ tài chính cho Kyiv trở thành đề tài tranh cử — đúng điều mà nhiều lãnh đạo EU muốn tránh."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/eu-postpones-clash-over-2028-2034-budget-until-jan-spain-unable-negotiate-2026-12-10/" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate" }
-          ],
-          gio: "Sáng, Dec 11"
-        },
 
 
 
@@ -65,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Trump ký chỉ thị an ninh mạng NSPM-19: cơ quan liên bang có 90 ngày rà soát rủi ro hệ thống, dùng AI tìm lỗ hổng",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump ngày 11/12 đã ký bản ghi nhớ an ninh quốc gia NSPM-19 mang tên 'Tăng cường an ninh mạng Mỹ trong kỷ nguyên siêu trí tuệ', yêu cầu các cơ quan dân sự liên bang rà soát toàn diện hệ thống công nghệ của mình trước các mối đe dọa mạng ngày càng tinh vi, theo AFP. Mỗi cơ quan phải lập danh mục đầy đủ các hệ thống công nghệ thông tin và công nghệ vận hành có kết nối internet trong vòng 30 ngày, rồi hoàn thành đánh giá rủi ro toàn diện cho từng hệ thống trong vòng 90 ngày. Các hệ thống trọng yếu phải được xác định trong 60 ngày và đánh giá sâu trong 60 ngày tiếp theo.",
+            "Điểm đáng chú ý là chỉ thị yêu cầu các cơ quan dùng trí tuệ nhân tạo — mà chính quyền gọi là 'siêu trí tuệ' — để phát hiện và vá lỗ hổng ở những nơi 'được phép, phù hợp và hiệu quả', đồng thời lập lộ trình loại bỏ hoặc thay thế các hệ thống cũ, hết hạn hỗ trợ trong vòng 12 tháng, tùy ngân sách được cấp. Văn bản cũng giao Nhà Trắng xem xét việc đặt tiêu chuẩn an ninh mạng tối thiểu làm điều kiện nhận một số khoản tài trợ liên bang, và yêu cầu Cơ quan An ninh mạng và Cơ sở hạ tầng (CISA) đẩy mạnh các công cụ phòng thủ dùng AI. AFP lưu ý chỉ thị không kèm thêm ngân sách mới cho nỗ lực này.",
+            "NSPM-19 nối tiếp sắc lệnh hành pháp tháng 6/2026 về đổi mới và an ninh AI, cho thấy an ninh mạng đã trở thành một trụ cột trong chương trình nghị sự công nghệ của chính quyền Trump — cùng lúc Nhà Trắng chuẩn bị đăng cai thượng đỉnh G20 với trí tuệ nhân tạo là một trong ba chủ đề chính. Với các cơ quan liên bang, đồng hồ đã bắt đầu chạy: danh mục hệ thống phải xong trước giữa tháng 1/2027, còn bản đánh giá rủi ro đầy đủ phải hoàn thành trong quý đầu năm sau."
+          ],
+          nguon: [
+            { ten: "AFP", link: "https://www.malaymail.com/amp/news/world/2026/12/12/trump-gives-us-agencies-90-days-to-find-cyber-flaws-as-ai-threats-grow/246909" },
+            { ten: "Nextgov", link: "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/" },
+            { ten: "The White House", link: "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/" }
+          ],
+          gio: "Chiều, Dec 12"
+        },
         {
           tieuDe: "Hạ viện Mỹ thông qua dự luật cấm xe Trung Quốc tới 2042, Thượng viện kẹt vì một phiếu phản đối của Rand Paul",
           baiViet: [
@@ -93,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 11"
         },
-        {
-          tieuDe: "Phố Wall lao dốc ngày 10/12: Dow mất gần 1.600 điểm, Nasdaq giảm 3% — lạm phát dai dẳng, Fed diều hâu và nỗi lo vốn AI",
-          baiViet: [
-            "Chứng khoán Mỹ lao dốc mạnh trong phiên thứ Năm 10/12, ngày thứ hai liên tiếp thị trường phản ứng với lập trường diều hâu của Cục Dự trữ Liên bang (Fed). Chỉ số Dow Jones mất 1.586,58 điểm, tương đương 3,1%, chốt ở 49.148,59 điểm — mức giảm điểm lớn thứ hai trong năm; S&P 500 giảm 2,9% còn Nasdaq mất 3%, theo Investor's Business Daily. Đà bán tháo lan rộng cả ngày: toàn bộ các ngành trong S&P 500 đều chìm trong sắc đỏ, còn chỉ số đo nỗi sợ VIX nhảy vọt khoảng 13%.",
-            "Ba cú đòn dồn dập cùng lúc: số liệu lạm phát tháng 11 cho thấy CPI toàn phần tăng 3,7% so với cùng kỳ năm trước — dù giảm 0,1% so với tháng trước — trong khi CPI lõi tăng 2,9%, cao nhất kể từ tháng 9/2025; Fed hôm 9/12 đã tăng lãi suất 0,25 điểm phần trăm lên 4–4,25% với phiếu nhất trí và báo hiệu còn tăng thêm hai lần trong năm 2027; và tin công ty điện toán đám mây Nscale của Anh tạm dừng xây dựng trung tâm dữ liệu trị giá 45 tỷ USD cho Anthropic ở West Virginia — dự án nằm trong thỏa thuận điện toán 45 tỷ USD với tổng vốn đầu tư dự kiến hơn 69 tỷ USD. Nhà đầu tư giờ đặt cược khoảng 78–80% khả năng Fed tăng lãi suất tiếp ngay trong cuộc họp tháng 1, theo công cụ FedWatch của CME.",
-            "Nhóm cổ phiếu AI và công nghiệp dẫn đầu đà giảm: Caterpillar — nhà cung cấp thiết bị cho các dự án trung tâm dữ liệu — mất 7,8%, mức giảm mạnh nhất trong Dow; Nvidia giảm 5,5% xuống 125,57 USD, sát đáy 52 tuần, sau khi công bố báo cáo quý 10-Q chậm trễ và CEO Jensen Huang ra điều trần trước Ủy ban Tình báo Hạ viện; Microsoft mất 3,6%. Hiếm hoi đi ngược là Broadcom, tăng 2% nhờ doanh số chip AI tăng mạnh. Vàng cũng mất hơn 2% về khoảng 3.750 USD/ounce, còn Bitcoin rơi xuống dưới 48.000 USD. Giới phân tích cảnh báo nếu các dự án hạ tầng AI khác cũng gặp khó về vốn như Nscale, đợt bán tháo có thể lan ra ngoài nhóm công nghệ."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.channelnewsasia.com/business/stocks-fall-dollar-rises-rate-hike-outlook-in-focus-6661716" },
-            { ten: "Investor's Business Daily", link: "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/" },
-            { ten: "The Motley Fool", link: "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/" }
-          ],
-          gio: "Sáng, Dec 11"
-        },
 
 
 
@@ -120,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Thượng đỉnh G20 khai mạc 14–15/12 tại khu nghỉ dưỡng Doral của Trump ở Miami: chương trình gọn 3 trụ cột, Putin vắng mặt",
+          baiViet: [
+            "Thượng đỉnh lãnh đạo G20 lần thứ 21 sẽ khai mạc ngày 14–15/12 tại khu nghỉ dưỡng Trump National Doral ở Miami, bang Florida — lần đầu tiên Mỹ đăng cai sự kiện này kể từ năm 2009, theo Reuters. Với tư cách chủ tịch G20 năm 2026, Tổng thống Donald Trump đã thu gọn chương trình nghị sự truyền thống xuống còn ba trụ cột: tăng trưởng thông qua bãi bỏ quy định, năng lượng giá phải chăng và an toàn, cùng công nghệ mới dẫn đầu bởi trí tuệ nhân tạo. Các quan chức cấp cao (sherpa) đã họp tại Miami từ 10–12/12 để chốt văn bản cuối cùng, và ông Trump dự kiến mời các lãnh đạo dự tiệc tối tại khu nghỉ Mar-a-Lago ngày 14/12.",
+            "Danh sách khách mời phản ánh rõ dấu ấn của chủ nhà: Tổng thống Nga Vladimir Putin không tham dự — Nga cử Ngoại trưởng Sergey Lavrov thay thế; Tổng thống Ukraine Volodymyr Zelenskyy không được mời; Nam Phi cũng vắng mặt sau khi Mỹ tẩy chay thượng đỉnh năm ngoái ở Johannesburg. Bù lại, ông Trump mời 14–15 lãnh đạo ngoài G20, trong đó có Việt Nam, và dự kiến gặp riêng Chủ tịch Trung Quốc Tập Cận Bình bên lề để bàn thương mại — trong khi đàm phán thương mại Mỹ–Ấn và Mỹ–Trung vẫn chưa ngã ngũ. Thủ tướng Ấn Độ Narendra Modi cũng sẽ có mặt, với thỏa thuận thương mại Ấn–Mỹ là tâm điểm song phương.",
+            "Reuters nhận định thượng đỉnh diễn ra trong bối cảnh ông Trump vừa hứng chịu thất bại nặng nề ở bầu cử giữa kỳ, nên Doral vừa là sân khấu phô diễn vừa là phép thử ngoại giao. An ninh được đặt ở mức cao nhất với quy chế sự kiện an ninh đặc biệt quốc gia, Sở Mật vụ phụ trách toàn bộ. Nếu chương trình gọn nhẹ này đạt được tuyên bố chung thực chất về năng lượng và AI, đó sẽ là thắng lợi mà chủ nhà cần; ngược lại, một thượng đỉnh không tuyên bố chung sẽ củng cố nhận định rằng G20 đang mất dần vai trò điều phối kinh tế toàn cầu."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/podcasts/g20-trumps-lame-duck-era-2026-12-12/" },
+            { ten: "Diplomatic Courier", link: "https://www.diplomaticourier.com/posts/in-miami-a-slimmer-g20-tests-whether-less-can-deliver-more" },
+            { ten: "Palm Beach Post", link: "https://www.palmbeachpost.com/story/news/trump/2026/12/11/trump-g20-in-miami-as-ai-wars-nvidia-scandal-unsettle-world/93158012007/" }
+          ],
+          gio: "Chiều, Dec 12"
+        },
         {
           tieuDe: "Nhập khẩu dầu thô Trung Quốc tháng 11 bật tăng 24% lên 12,24 triệu thùng/ngày — cao nhất 9 tháng, nhưng có thể hụt hơi từ tháng 1",
           baiViet: [
@@ -147,20 +162,6 @@ window.TIN_TUC = {
             { ten: "FXStreet", link: "https://www.fxstreet.com/analysis/tech-rout-drives-bid-for-government-bonds-202612110728" }
           ],
           gio: "Chiều, Dec 11"
-        },
-        {
-          tieuDe: "Ấn Độ đòi Canada cam kết đầu tư hơn 100 tỷ USD đổi lấy mở cửa nông sản — Modi tới Canada hôm nay chốt hiệp định thương mại CEPA",
-          baiViet: [
-            "Ấn Độ muốn Canada cam kết đầu tư dài hạn có thể vượt 100 tỷ USD để đổi lấy việc mở cửa rộng hơn cho nông sản Canada, trong khuôn khổ hiệp định thương mại song phương hai nước đặt mục tiêu chốt trong tuần này, theo Cao ủy Ấn Độ tại Canada Dinesh Patnaik nói với Reuters ngày 8/12. Thủ tướng Narendra Modi bắt đầu chuyến thăm song phương đầu tiên tới Canada kể từ năm 2015 vào hôm nay 11/12, với trọng tâm là Hiệp định Đối tác Kinh tế Toàn diện (CEPA) có thể nâng thương mại song phương lên 50 tỷ USD vào năm 2030, từ mức gần 9 tỷ USD thương mại hàng hóa năm 2024–25.",
-            "Ông Patnaik cho biết Ấn Độ kỳ vọng Canada — một nền kinh tế G7 — cam kết trong 15–20 năm ở mức tương đương hoặc cao hơn khoản 100 tỷ USD mà Hiệp hội Thương mại Tự do châu Âu (EFTA) đã cam kết với New Delhi. Đổi lại, Ấn Độ đang cân nhắc hạn ngạch nhập khẩu miễn thuế cho đậu đỗ Canada, gồm đậu lăng và đậu Hà Lan vàng, dù khối lượng vẫn đang đàm phán và sẽ thấp hơn lượng xuất khẩu hằng năm hiện tại của Canada sang Ấn Độ. Ngoài ra, một doanh nghiệp Ấn Độ dự kiến cùng đối tác Canada đầu tư 5 tỷ đô la Canada xây trung tâm dữ liệu gần Ottawa, và hai bên đang đàm phán một thỏa thuận nhiên liệu uranium trị giá ít nhất 2,6 tỷ đô la Canada.",
-            "Trong chuyến thăm, ông Modi sẽ dự lễ trao giải hackathon và gặp cộng đồng người Ấn tại Toronto ngày 11/12 — dự kiến khoảng 30.000 người tại Rogers Centre — rồi hội đàm với Thủ tướng Canada Mark Carney tại Ottawa ngày 12/12, nơi hai bên dự kiến ký các thỏa thuận quốc phòng, an ninh, hợp tác hải quan và hàng không dân dụng cùng thư ý định về hợp tác vũ trụ. Ông Carney nói chuyến thăm nhằm chốt thỏa thuận thương mại tự do mới với Ấn Độ trong lúc Ottawa đa dạng hóa đối tác ngoài thị trường Mỹ; còn phía Ấn Độ cho biết ngay cả khi chưa ký chính thức trong chuyến thăm, việc tuyên bố kết thúc đàm phán cũng đủ để hai bên chuyển sang rà soát pháp lý trước khi ký kết vào năm sau."
-          ],
-          nguon: [
-            { ten: "The Hindu", link: "https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece" },
-            { ten: "CNBC TV18", link: "https://www.cnbctv18.com/economy/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-envoy-says-mark-carney-pm-narendra-modi-us-president-donald-trump-20051051.htm" },
-            { ten: "Outlook India", link: "https://www.outlookindia.com/international/narendra-modi-canada-visit-india-canada-cepa-trade-deal-carney" }
-          ],
-          gio: "Sáng, Dec 11"
         },
 
 
