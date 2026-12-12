@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "11/12/2026",
+  capNhat: "12/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -2665,6 +2665,170 @@ window.LUAT_QUOC_TE = {
         { ten: "Asiannabis — Cannabis Law in Myanmar (2026): Narcotics Law After 2018, Penalties and Travel Rules (Luật 1/1993, sửa đổi 6/2018, bảng hình phạt Điều 16/19/20, ngưỡng 100g, không có cần sa y tế/CBD)", link: "https://asiannabis.com/t/cannabis-law-in-myanmar-2026-narcotics-law-after-2018-penalties-and-travel-rules/2025" },
         { ten: "2CB — DOM in Myanmar: is it legal? (Luật 17/2025: định nghĩa chung thân là tù đến chết, bảng ngưỡng Điều 26 mới — 3g heroin/morphine/meth/cocaine, 100g thuốc phiện/cần sa, kratom 1,5kg khô/6kg tươi)", link: "https://2cb.com/legality/dom/myanmar" },
         { ten: "UN News — Myanmar overtakes Afghanistan as world's top opium producer (UNODC 12/12/2023: 47.100 ha, 1.080 tấn, tăng 36%)", link: "https://news.un.org/en/story/2023/12/1144702" }
+      ]
+    },
+    {
+      id: "la-siet-phat-xe-qua-tai-2026",
+      nuoc: "la",
+      tieuDe: "Lào siết phạt xe chở quá tải: phạt tới hơn 154 triệu kíp, tù tới 2 năm",
+      tomTat: "Bộ Công chính và Vận tải Lào vừa ban hành văn bản số 30770/MPWT ngày 04/12/2026: xe chở quá tải từ 0,5 tấn đã bị phạt tiền tính theo km, quá tải từ 10 tấn bị thu hồi bằng lái và giấy phép kinh doanh, vi phạm nghiêm trọng có thể lĩnh 2 năm tù. Toàn bộ mức phạt mới theo hãng thông tấn nhà nước Lào KPL và Vientiane Post.",
+      ngay: "12/12/2026",
+      anh: "https://upload.wikimedia.org/wikipedia/commons/5/59/HOWO_truck_in_Bokeo.jpg",
+      muc: [
+        {
+          h: "Văn bản mới là gì",
+          p: [
+            "Bộ Công chính và Vận tải Lào (Ministry of Public Works and Transport, viết tắt MPWT) đã ban hành văn bản số 30770/MPWT ngày 04/12/2026 về tiền phạt và biện pháp xử lý vi phạm giới hạn tải trọng xe. Hãng thông tấn nhà nước Lào KPL đưa tin ngày 07/12/2026. Mục đích của văn bản là tăng cường quản lý tải trọng xe, bảo vệ quốc lộ khỏi hư hỏng sớm và giảm nguy cơ tai nạn giao thông.",
+            "Lưu ý về tên gọi: KPL gọi văn bản này là \"Agreement No. 30770/MPWT\", còn Vientiane Post gọi là \"Decision No. 30770/MPWT\" — cùng số hiệu và cùng ngày 04/12/2026. Bài viết này dùng cách gọi trung tính là \"văn bản số 30770/MPWT\" để tránh dịch sai tên gọi hành chính của Lào."
+          ]
+        },
+        {
+          h: "Ngưỡng phạt: quá tải từ 0,5 tấn đã bị phạt",
+          p: [
+            "Theo văn bản mới, xe vượt tải trọng cho phép từ 0,5 tấn trở lên đã bị phạt tiền. Mức phạt được tính theo khối lượng vượt giới hạn và quãng đường xe đã đi trong tình trạng quá tải — càng chở quá nặng và đi càng xa thì tiền phạt càng cao.",
+            "Quy định này siết chặt hơn hẳn cách xử lý trước đây, khi việc chở quá tải trên các tuyến quốc lộ của Lào khá phổ biến và được coi là một trong những nguyên nhân chính khiến mặt đường xuống cấp nhanh."
+          ]
+        },
+        {
+          h: "Phạt tiền tính theo km: ví dụ 50 km phạt tới 154.525.000 kíp",
+          p: [
+            "Vientiane Post dẫn ví dụ cụ thể từ văn bản: với trường hợp vượt giới hạn 20 tấn, mức phạt là 3.090.500 kíp cho mỗi km đã đi. Như vậy, một xe quá tải 20 tấn đi 50 km có thể bị phạt tới 154.525.000 kíp — tương đương khoảng 7.000 đô la Mỹ theo tỉ giá hiện tại.",
+            "Đây là mức phạt hành chính rất nặng so với thu nhập ở Lào, và là thông điệp rõ ràng của chính quyền: chở quá tải không còn là vi phạm \"rẻ\" như trước nữa."
+          ],
+          anh: "https://upload.wikimedia.org/wikipedia/commons/8/81/Patuxai_Vientiane_from_above.jpg"
+        },
+        {
+          h: "Quá tải từ 10 tấn: thu hồi bằng lái và giấy phép kinh doanh",
+          p: [
+            "Với xe quá tải từ 10 tấn trở lên, ngoài phạt tiền, tài xế còn bị thu hồi bằng lái xe và chủ xe bị thu hồi giấy phép kinh doanh vận tải. Vientiane Post ghi rõ việc thu hồi này là vĩnh viễn, kèm lập biên bản chung giữa trạm cân và người vi phạm. KPL chỉ ghi \"có thể bị thu hồi\" mà không nêu rõ thời hạn, nên khi đọc quy định này du khách cần hiểu theo hướng nghiêm khắc nhất.",
+            "Biện pháp này đánh trực tiếp vào sinh kế của tài xế và doanh nghiệp vận tải — mất bằng lái vĩnh viễn đồng nghĩa với mất nghề, mất giấy phép kinh doanh đồng nghĩa với không được tiếp tục hoạt động vận tải."
+          ]
+        },
+        {
+          h: "Truy cứu hình sự: tù 2 năm và phạt thêm 10 triệu kíp",
+          p: [
+            "Vi phạm nghiêm trọng có thể bị truy tố hình sự theo Điều 143 Bộ luật Hình sự Lào: phạt tù tới 2 năm và phạt tiền thêm 10.000.000 kíp, ngoài tiền phạt hành chính và việc thu hồi bằng lái, giấy phép. KPL xác nhận khung hình phạt tù tới 2 năm.",
+            "Với du khách Việt lái xe qua Lào hoặc thuê xe tự lái, cần đặc biệt lưu ý: xe thuê chở quá tải hoặc xe tải chở hàng quá tải đều nằm trong diện xử lý này, và người lái xe là người chịu trách nhiệm đầu tiên trước pháp luật Lào."
+          ]
+        },
+        {
+          h: "Bối cảnh: tai nạn giao thông Lào năm 2025",
+          p: [
+            "Theo số liệu KPL đăng tháng 04/2026, trong năm 2025 cả nước Lào xảy ra 6.779 vụ tai nạn giao thông, làm 917 người chết và hơn 10.000 người bị thương. Chính quyền Viêng Chăn đã phải huy động hơn 90 cảnh sát giao thông tăng cường tuần tra, xử lý vi phạm.",
+            "Giới hạn tốc độ ở Lào mà du khách cần nhớ: đường cao tốc 80–120 km/h, khu vực đô thị không quá 30–40 km/h, xe buýt chở khách trên quốc lộ nông thôn không quá 70 km/h. Kết hợp với quy định siết tải trọng mới, có thể thấy Lào đang trong đợt thắt chặt an toàn giao thông toàn diện."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "KPL (Lao News Agency) — Laos Introduces Stricter Penalties for Overloaded Vehicles, Including Up to Two Years in Prison (07/12/2026)", link: "https://kpl.gov.la/En/detail.aspx?id=112168" },
+        { ten: "Vientiane Post — Laos Imposes Jail and Heavy Fines for Overweight Trucks (07/12/2026)", link: "https://vientianepost.com/laos-imposes-jail-and-heavy-fines-for-overweight-trucks/" },
+        { ten: "KPL — Authorities in Vientiane deploy more than 90 traffic police officers (08/04/2026; số liệu tai nạn 2025 và giới hạn tốc độ)", link: "https://kpl.gov.la/asean2024/en/detail.aspx?id=97761" }
+      ]
+    },
+    {
+      id: "vn-bo-an-tu-hinh-8-toi-danh",
+      nuoc: "vn",
+      tieuDe: "Việt Nam bỏ án tử hình với 8 tội danh từ 01/07/2025 — du khách cần biết gì?",
+      tomTat: "Quốc hội Việt Nam thông qua Luật số 86/2025/QH15 ngày 25/06/2025, bỏ án tử hình với 8 tội danh, số tội có thể bị tử hình giảm từ 18 xuống còn 10, có hiệu lực từ 01/07/2025. Nhưng lưu ý quan trọng với du khách: chỉ tội vận chuyển ma túy được bỏ án tử, tội buôn bán ma túy vẫn có thể bị tử hình. Tổng hợp từ Reuters, AP, Lexology và Death Penalty Information Center.",
+      ngay: "12/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/National_Assembly_of_Vietnam.JPG/1280px-National_Assembly_of_Vietnam.JPG",
+      muc: [
+        {
+          h: "Thay đổi chính: 8 tội danh không còn án tử hình",
+          p: [
+            "Quốc hội Việt Nam thông qua Luật số 86/2025/QH15 sửa đổi, bổ sung Bộ luật Hình sự 2015 ngày 25/06/2025, có hiệu lực từ 01/07/2025. Luật bỏ án tử hình với 8 tội danh, qua đó số tội có thể bị tuyên tử hình giảm từ 18 xuống còn 10. Kết quả biểu quyết: 429 trên 439 đại biểu tán thành.",
+            "Tám tội danh được bỏ án tử hình là: (1) hoạt động nhằm lật đổ chính quyền nhân dân, (2) phá hoại cơ sở vật chất — kỹ thuật của Nhà nước, (3) sản xuất, buôn bán thuốc chữa bệnh giả, (4) vận chuyển trái phép chất ma túy, (5) phá hoại hòa bình, gây chiến tranh xâm lược, (6) gián điệp, (7) tham ô tài sản và (8) nhận hối lộ. Mức hình phạt cao nhất với 8 tội này nay là tù chung thân."
+          ]
+        },
+        {
+          h: "Vì sao Việt Nam sửa luật",
+          p: [
+            "Bộ trưởng Công an Lương Tam Quang cho rằng cơ cấu hình phạt tử hình hiện hành \"có vấn đề\", không còn phù hợp với điều kiện kinh tế — xã hội và thực tiễn phòng chống tội phạm. Một lý do thực tế khác: một số nước từ chối dẫn độ tội phạm về Việt Nam khi tội danh bị truy nã có thể lĩnh án tử hình, nên việc thu hẹp án tử hình giúp Việt Nam hợp tác quốc tế và dẫn độ thuận lợi hơn.",
+            "Bộ trưởng Tư pháp Nguyễn Hải Ninh cho biết trong đa số trường hợp, người bị tuyên tử hình với các tội này thực tế không bị thi hành án. Văn phòng Cao ủy Nhân quyền Liên Hợp Quốc hoan nghênh thay đổi này và kêu gọi Việt Nam tiến tới bãi bỏ hoàn toàn án tử hình; Tổ chức Ân xá Quốc tế gọi đây là \"bước tiến tích cực\" nhưng \"chưa đủ\"."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Flag_Tower_of_Hanoi_1.jpg/1280px-Flag_Tower_of_Hanoi_1.jpg"
+        },
+        {
+          h: "Án tử đã tuyên trước 01/07/2025 xử lý ra sao",
+          p: [
+            "Người bị tuyên án tử hình trước ngày 01/07/2025 với 8 tội danh trên mà chưa thi hành án sẽ được chuyển thành tù chung thân theo quyết định của Chánh án Tòa án nhân dân tối cao.",
+            "Trường hợp được báo chí quốc tế nhắc tới nhiều nhất là bà Trương Mỹ Lan, 67 tuổi, Chủ tịch Tập đoàn Vạn Thịnh Phát, bị tuyên tử hình tháng 04/2024 vì tham ô trong vụ gian lận 12,5 tỉ đô la Mỹ — tương đương gần 3% GDP năm 2022 của Việt Nam. Với luật sửa đổi, bà Lan đủ điều kiện được miễn án tử hình và chuyển sang tù chung thân."
+          ]
+        },
+        {
+          h: "Điều du khách cần nhớ: ma túy vẫn có thể tử hình",
+          p: [
+            "Đây là điểm dễ gây hiểu lầm nhất: luật mới chỉ bỏ án tử hình với tội vận chuyển trái phép chất ma túy. Tội buôn bán ma túy vẫn nằm trong 10 tội còn án tử hình. Ranh giới giữa \"vận chuyển\" và \"buôn bán\" do cơ quan tố tụng xác định theo hành vi và chứng cứ, không phải do người vi phạm tự khai.",
+            "Mười tội còn án tử hình gồm giết người, phản quốc, khủng bố, xâm hại tình dục trẻ em, buôn bán ma túy và một số tội khác. Phương thức thi hành án duy nhất ở Việt Nam hiện nay là tiêm thuốc độc; hình thức xử bắn đã bãi bỏ từ năm 2011. Số liệu về án tử hình là bí mật nhà nước, không rõ hiện có bao nhiêu người đang chờ thi hành án."
+          ]
+        },
+        {
+          h: "Quy định mới với tội tham nhũng",
+          p: [
+            "Với tội tham ô và nhận hối lộ: trường hợp tham ô hoặc nhận hối lộ từ 1 tỉ đồng (khoảng 38.286 đô la Mỹ) trở lên, hoặc gây thiệt hại từ 5 tỉ đồng (khoảng 191.432 đô la Mỹ) trở lên, mức cao nhất nay là từ 20 năm tù đến tù chung thân thay cho án tử hình; mức phạt tiền tăng lên 60–200 triệu đồng.",
+            "Người bị tuyên chung thân vì tham ô hoặc nhận hối lộ từ 01/07/2025 chỉ được xét giảm án khi đã tự nguyện nộp lại ít nhất 75% tài sản tham ô hoặc nhận hối lộ và tích cực hợp tác với cơ quan chức năng hoặc lập công lớn. Người được chuyển từ án tử sang tù chung thân phải chấp hành tối thiểu 25 năm mới được xét giảm lần đầu, và tổng thời gian chấp hành thực tế không dưới 30 năm."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "Reuters — Vietnam to remove death penalty for embezzlement, sparing tycoon's life (25/06/2025)", link: "https://www.koreatimes.co.kr/amp/world/20250625/vietnam-to-remove-death-penalty-for-embezzlement-sparing-tycoons-life" },
+        { ten: "AP — Vietnam ends death penalty for 8 crimes, may spare real estate tycoon (26/06/2025)", link: "https://gmg-wkmg-prod.cdn.arcpublishing.com/news/world/2025/06/26/vietnam-ends-death-penalty-for-8-crimes-may-spare-real-estate-tycoon/" },
+        { ten: "Lexology — Vietnam: Amendments to Vietnam's Penal Code — key updates on corruption-related crimes effective 1 July 2025 (21/07/2025)", link: "https://www.lexology.com/library/detail.aspx?g=9aba787e-8f71-4841-9ef2-2a3a80ac7f39" },
+        { ten: "Death Penalty Information Center — Vietnam Eliminates Death Penalty for Eight Offenses (01/07/2025)", link: "https://deathpenaltyinfo.org/vietnam-eliminates-death-penalty-for-eight-offenses" }
+      ]
+    },
+    {
+      id: "af-cam-thuoc-phien-2022-2026",
+      nuoc: "af",
+      tieuDe: "Afghanistan: lệnh cấm thuốc phiện của Taliban và bộ luật hình sự mới 2026 — trồng, bán, dùng thì bị phạt thế nào?",
+      tomTat: "Sắc lệnh ngày 03/04/2022 của lãnh tụ tối cao Taliban cấm trồng cây thuốc phiện đã kéo diện tích trồng từ 232.000 ha xuống chỉ còn 10.200 ha năm 2025, nhưng ma túy đá lại lên ngôi. Tháng 01/2026, bộ luật hình sự mới lần đầu quy định khung tù cụ thể cho ma túy: dùng tới 6 tháng tù, bán 1–7 năm, trồng từ 6 tháng trở lên, kèm đánh roi công khai. Tổng hợp từ UNODC, UN News, Al Jazeera và ICWA.",
+      ngay: "12/12/2026",
+      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Afghanistan_-_Helmand_Province%2C_Poppy_Fields_6.jpg/960px-Afghanistan_-_Helmand_Province%2C_Poppy_Fields_6.jpg",
+      muc: [
+        {
+          h: "Sắc lệnh cấm 03/04/2022: nội dung và cách thi hành",
+          p: [
+            "Ngày 03/04/2022, lãnh tụ tối cao Taliban Haibatullah Akhundzada ban sắc lệnh cấm trồng cây thuốc phiện trên toàn quốc, đồng thời cấm sản xuất, sử dụng và vận chuyển mọi loại ma túy khác. Sắc lệnh quy định cây trồng vi phạm sẽ bị phá hủy ngay lập tức và người vi phạm bị xử lý theo luật Sharia — sắc lệnh không ghi khung tù cố định mà giao cho hình phạt ta'zir do thẩm phán quyết định theo luật Hồi giáo.",
+            "Sắc lệnh cho nông dân ân hạn 2 tháng để thu hoạch vụ đã trồng trước đó, vì vậy vụ mùa năm 2022 vẫn rất lớn. Đây không phải lần đầu Taliban cấm thuốc phiện: dưới thời Mullah Omar, Taliban cũng từng ban lệnh cấm tương tự vào năm 2000."
+          ]
+        },
+        {
+          h: "Kết quả sau 3 năm: diện tích và sản lượng lao dốc",
+          p: [
+            "Theo khảo sát thuốc phiện của Văn phòng Liên Hợp Quốc về Ma túy và Tội phạm (UNODC), năm 2022 — trước lệnh cấm — Afghanistan trồng 232.000 ha cây thuốc phiện, sản lượng 6.200 tấn. Năm 2023, diện tích chỉ còn 10.800 ha và sản lượng 333 tấn, giảm 95% cả diện tích lẫn sản lượng so với năm 2022.",
+            "Năm 2024 diện tích tăng nhẹ lên 12.800 ha, rồi năm 2025 giảm 20% xuống còn 10.200 ha, sản lượng 296 tấn, giảm 32% so với năm 2024. Quy đổi ra heroin xuất khẩu, sản lượng năm 2025 tương đương 22–34 tấn, so với 350–580 tấn năm 2022 và 32–50 tấn năm 2023. Chính quyền Taliban báo cáo đã phá hơn 4.000 ha cây thuốc phiện trong năm 2025, nhưng UNODC ghi rõ con số này chưa được xác minh độc lập; năm 2024 diện tích bị phá là 16.000 ha."
+          ],
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Opium_poppies_in_Helmand_-a.jpg/960px-Opium_poppies_in_Helmand_-a.jpg"
+        },
+        {
+          h: "Bộ luật hình sự mới 2026: lần đầu có khung tù cụ thể cho ma túy",
+          p: [
+            "Tháng 01/2026, lãnh tụ Akhundzada ký ban hành \"Bộ luật Tố tụng Hình sự cho Tòa án\", gồm 119 điều, hợp nhất hệ thống tư pháp của Taliban. Cốt lõi của bộ luật là luật Sharia theo trường phái Hanafi, hình phạt ta'zir do thẩm phán quyết định; Điều 9 phân biệt mức phạt theo tầng lớp xã hội của người vi phạm.",
+            "Về ma túy, bộ luật lần đầu quy định khung tù cụ thể: người dùng ma túy bị tù tới 6 tháng tùy tình trạng (Điều 102, áp cho người nghiện); người bán bị tù 1–7 năm, tăng theo lượng thu giữ (Điều 101; bán lẻ cần sa ở mức thấp nhất là 1 năm tù, tới 7 năm ở mức cao); trồng thuốc phiện hoặc cần sa bị phá cây và tù từ 6 tháng trở lên theo diện tích (Điều 94). Đáng chú ý, vụ án ma túy bị tước quyền kháng cáo — phán quyết của tòa sơ thẩm là chung thẩm trong nhiều trường hợp. Trước đó, tháng 03/2023 Taliban đã có sắc lệnh riêng cấm trồng cần sa và cây gai dầu."
+          ]
+        },
+        {
+          h: "Thi hành thực tế: đánh roi công khai song song với tù",
+          p: [
+            "Ngoài tù giam, hình phạt đánh roi công khai vẫn được áp dụng song song. Ngày 18/09/2026, Tòa án Tối cao Taliban tuyên 21 người ở Kabul vừa bị đánh roi vừa đi tù vì buôn bán ma túy và rượu: mỗi người chịu 10–39 roi, kèm án tù từ 7 tháng tới 4 năm 3 tháng. Ngày 20/05/2025, 12 người ở Kabul bị tù 6–8 tháng và chịu 10–39 roi vì bán viên ma túy Zecap.",
+            "Liên Hợp Quốc ghi nhận ít nhất 215 người bị đánh roi công khai từ 01/08 đến 31/10/2025; riêng giai đoạn 07–09/2025 có 242 vụ đánh roi công khai. UNODC cũng ghi nhận việc phá cây thuốc phiện ở vùng đông bắc từng gây bạo động và biểu tình dẫn tới thương vong."
+          ]
+        },
+        {
+          h: "Cái giá kinh tế và hệ lụy: nông dân thiệt, ma túy đá lên ngôi",
+          p: [
+            "Lệnh cấm khiến thu nhập của nông dân từ bán thuốc phiện giảm từ 260 triệu đô la Mỹ năm 2024 xuống còn 134 triệu đô la Mỹ năm 2025, giảm 48%. Giá thuốc phiện khô giảm 27%, từ 780 đô la Mỹ/kg năm 2024 xuống 570 đô la Mỹ/kg năm 2025, nhưng vẫn gấp 5 lần mức trung bình trước lệnh cấm.",
+            "Một ha thuốc phiện năm 2025 cho thu nhập khoảng 17.000 đô la Mỹ ở tỉnh Helmand (giảm 43%) và khoảng 12.000 đô la Mỹ ở Badakhshan (giảm 35%) — trong khi trồng lúa mì chỉ được khoảng 800 đô la Mỹ/ha và bông khoảng 1.600 đô la Mỹ/ha. Hơn 40% đất nông nghiệp bị bỏ hoang do hạn hán và thiếu cây trồng thay thế có sinh lời, cộng thêm khoảng 4 triệu người Afghanistan hồi hương từ các nước láng giềng gây thêm áp lực việc làm.",
+            "Trong khi thuốc phiện giảm, ma túy tổng hợp tăng mạnh: số vụ thu giữ methamphetamine trong và quanh Afghanistan tăng 50% tính tới cuối năm 2024 so với năm trước, giá meth giảm xuống dưới 600 đô la Mỹ/kg từ cuối năm 2024. Diện tích bị triệt phá thuốc phiện ở hai nước láng giềng tăng từ 5.868 ha năm 2022 lên 13.200 ha năm 2023 — dấu hiệu cho thấy trồng trọt đang dịch chuyển ra ngoài biên giới Afghanistan."
+          ]
+        }
+      ],
+      nguon: [
+        { ten: "UNODC — Afghanistan Opium Survey 2025 (11/2025)", link: "https://www.unodc.org/documents/crop-monitoring/Afghanistan/Afghanistan_Opium_Survey_2025.pdf" },
+        { ten: "UN News — Afghanistan: Opium cultivation drops sharply, but regional trafficking rises (06/11/2025)", link: "https://news.un.org/en/story/2025/11/1166286" },
+        { ten: "Al Jazeera — Taliban chief orders 'strict' ban on opium poppy cultivation (03/04/2022)", link: "https://www.aljazeera.com/news/2022/4/3/taliban-bans-drug-cultivation-including-lucrative-opium" },
+        { ten: "ICWA — Reassessing Afghanistan's New Penal Code", link: "https://icwa.in/show_content.php?lang=1&level=1&ls_id=14512&lid=8907" },
+        { ten: "Khaama Press — New Penal Code Introduces Prison Terms for Drug Use and Trafficking in Afghanistan (09/02/2026)", link: "https://www.khaama.com/new-penal-code-introduces-prison-terms-for-drug-use-and-trafficking-in-afghanistan/" }
       ]
     }
   ]
