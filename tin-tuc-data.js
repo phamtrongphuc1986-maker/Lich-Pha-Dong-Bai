@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Chủ Nhật 13/12/2026 — bản tin sáng",
+  capNhat: "Chủ Nhật 13/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Nổ nhà máy thuốc nổ ở Serbia: ít nhất 11 người chết, hơn 1.770 người bị thương — chính phủ không loại trừ khả năng phá hoại",
+          baiViet: [
+            "Rạng sáng thứ Bảy 12/12, chuỗi vụ nổ lớn đã xé toạc nhà máy thuốc nổ Prva Iskra ở Barič, thị trấn cách thủ đô Belgrade của Serbia khoảng 20–30 km về phía tây nam. Vụ nổ đầu tiên xảy ra khoảng 3 giờ sáng (giờ địa phương) tại khu nhà sấy thuốc nổ, rồi kích hoạt phản ứng dây chuyền; Viện địa chấn Serbia ghi nhận rung chấn mạnh 2,8 độ Richter cùng hơn 10 vụ nổ liên tiếp trong vòng 15 phút, ánh sáng vụ nổ soi rõ cả bầu trời Belgrade. Ít nhất 11 người thiệt mạng, trong đó có một lính cứu hỏa 42 tuổi — người cha của hai con — có mặt trong nhóm đầu tiên tới hiện trường; 1.772 người đã phải tới bệnh viện trên khắp Serbia, hơn 100 người phải nhập viện, phần lớn bị thương ở đầu và tay chân.",
+            "Chính quyền đã ban bố tình trạng khẩn cấp tại khu vực Obrenovac, ra lệnh sơ tán toàn bộ thị trấn Barič với khoảng 6.600 dân vì lo ngại các vụ nổ tiếp theo, đồng thời tuyên bố ba ngày quốc tang bắt đầu từ Chủ nhật. Nhà máy Prva Iskra thành lập từ năm 1938, chuyên sản xuất thuốc nổ mạnh dùng cho cả quân sự và dân sự; giám đốc nhà máy cho biết vụ nổ đầu tiên xảy ra đúng nơi chứa lượng lớn thuốc nổ. Văn phòng công tố tội phạm có tổ chức đã tiếp quản điều tra cùng cảnh sát và quân đội; Bộ trưởng Quốc phòng Bratislav Gasic tuyên bố “không loại trừ bất kỳ khả năng nào, kể cả phá hoại”. Cùng buổi sáng, một đám cháy khác bùng lên tại nhà máy xe quân sự Zastava TERVO ở Kragujevac, cách đó khoảng 100 km.",
+            "Thảm họa xảy ra đúng lúc Serbia đang trong giai đoạn chuyển giao chính trị nhạy cảm: phong trào sinh viên đã đánh bại chính quyền lâu năm của cựu tổng thống Aleksandar Vucic trong cuộc bầu cử tháng 10 nhưng chính phủ mới vẫn chưa thành lập, quyền thủ tướng Djuro Macut đang điều hành đất nước. Người dân Belgrade đã xếp hàng hiến máu suốt cuối tuần trong khi các đội cứu hộ vẫn đào bới đống đổ nát tìm người mất tích. Nguyên nhân chính thức vẫn chưa được xác định; với một nhà máy mà một số sản phẩm được cho là đã xuất hiện trong đạn dược xuất khẩu sang Ukraine, mọi giả thuyết — từ lỗi con người, sự cố kỹ thuật tới phá hoại — đều đang được đặt lên bàn."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents" },
+            { ten: "Associated Press", link: "https://www.wrur.org/npr-news/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700" }
+          ],
+          gio: "Chiều, Dec 13"
+        },
         {
           tieuDe: "Thượng viện Mỹ thông qua dự luật ngân sách 82–14, Trump ký luật ngay trong đêm — tránh đóng cửa chính phủ trước Giáng sinh",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 12"
         },
-        {
-          tieuDe: "Trump thông báo Putin đồng ý ngừng bắn dịp lễ ở Ukraine: 31/12–2/1 và 6–8/1, kèm trao đổi 3.404 tù binh",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump ngày 11/12 thông báo Tổng thống Nga Vladimir Putin đã đồng ý ngừng bắn dịp lễ trong chiến tranh Ukraine, sau cuộc điện đàm mà ông Trump gọi là 'rất hiệu quả', theo Reuters. Hai đợt ngừng bắn dự kiến từ 31/12 đến 2/1 nhân dịp Năm mới và từ 6/1 đến 8/1 nhân dịp Giáng sinh Chính thống giáo, mỗi đợt bắt đầu lúc 0h01. Ông Trump cho biết Mỹ đã đề nghị thêm ba ngày 24–26/12 và hai bên đang xem xét. Tổng thống Ukraine Volodymyr Zelenskyy sau cuộc gọi riêng kéo dài hơn 50 phút với ông Trump cũng tuyên bố Kyiv ủng hộ đề xuất, gọi đó là 'chín ngày có thể giúp người dân thực sự cảm nhận ngoại giao và lãnh đạo có tác dụng'.",
-            "Cùng với ngừng bắn, ông Trump thông báo hai nước đã chốt xong đợt trao đổi tù binh thỏa thuận trong đàm phán do Mỹ làm trung gian tại Abu Dhabi tháng trước: 3.404 tù binh, mỗi bên 1.702 người, sẽ được về với gia đình trong tuần tới — đợt trao đổi lớn nhất kể từ khi chiến tranh bắt đầu, theo hãng tin Anadolu. Trợ lý của ông Putin, Yury Ushakov, xác nhận phía Nga đề xuất ngừng bắn dọc toàn bộ tiền tuyến và ông Trump 'ủng hộ ngay lập tức'. Diễn biến này trái ngược với lập trường trước đó của Điện Kremlin: tháng 12/2025 Nga từng bác đề xuất ngừng bắn Giáng sinh–Năm mới, và tháng 11/2026 người phát ngôn Dmitry Peskov còn nói Moscow sẽ không đồng ý bất kỳ lệnh ngừng bắn nào.",
-            "Dù vậy, vẫn còn nhiều dấu hỏi trước khi tiếng súng thực sự im lặng. Thời điểm ông Trump công bố, phía Ukraine chưa chính thức xác nhận chi tiết ngừng bắn, và đặc phái viên Jared Kushner thừa nhận 'còn rất nhiều việc phải làm' để chấm dứt chiến tranh. Các đợt ngừng bắn trước đây từng mong manh, và giao tranh vẫn tiếp diễn cho tới ngày 31/12. Giới quan sát sẽ theo dõi sát xem lệnh ngừng bắn có được cả hai bên tôn trọng trên toàn tuyến hay không — và liệu chín ngày yên tĩnh có mở đường cho một thỏa thuận dài hơi hơn sau dịp lễ."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire" },
-            { ten: "Associated Press", link: "https://www.military.com/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange" }
-          ],
-          gio: "Sáng, Dec 12"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Thủ tướng Anh Burnham mang dự thảo chuẩn an toàn AI tới G20 Miami: con người phải luôn kiểm soát được trí tuệ nhân tạo",
+          baiViet: [
+            "Thủ tướng Anh Andy Burnham lên đường tới Miami vào Chủ nhật 13/12 với tham vọng giành cho nước Anh vai trò dẫn dắt trong việc thuyết phục các nước G20 thống nhất quy tắc kiểm soát trí tuệ nhân tạo, theo Reuters. Ông mang theo bản dự thảo tiêu chuẩn an toàn cho AI tiên tiến do Viện An toàn AI của Anh công bố ngày 10/12 — ba tài liệu kỹ thuật xoay quanh ba nguyên tắc: phát hiện kịp thời khi AI đi chệch hướng và can thiệp được, minh bạch về tốc độ phát triển của AI, kiểm tra và ghi chép đầy đủ rủi ro trước các hoạt động có mức rủi ro cao như huấn luyện mô hình lớn. Các tiêu chuẩn này hoàn toàn tự nguyện, không tạo nghĩa vụ pháp lý mới và cũng không chứng nhận nhà phát triển nào là an toàn.",
+            "Burnham muốn cuộc tranh luận xoay quanh bốn nguyên tắc: con người kiểm soát ở mọi cấp độ, nhà phát triển minh bạch, kiểm chứng độc lập và dùng AI vì mục đích tốt. Mục tiêu của ông là khởi động đối thoại tại Miami để tới hội nghị G20 tiếp theo — do chính Anh làm chủ tịch và tổ chức tại Manchester vào tháng 11/2027 — các lãnh đạo có thể ký một thỏa thuận chung. Viện An toàn AI, thành lập năm 2023 dưới thời cựu thủ tướng Rishi Sunak, được London xem là công cụ để giữ vai trò trung tâm trong cuộc tranh luận toàn cầu về AI. Thách thức lớn nhất của Burnham là Tổng thống Mỹ Donald Trump — chủ nhà G20 năm nay — vốn ít mặn mà với quy định, nên London sẽ phải vận động thận trọng để giữ được sự ủng hộ của Washington.",
+            "Ngoài AI, Burnham cho biết ông cũng sẽ nêu vấn đề Ukraine tại Miami. Thượng đỉnh G20 lần này diễn ra trong bối cảnh công nghệ AI đang phát triển với tốc độ khiến chính các nhà quản lý cũng khó theo kịp — và London muốn biến nỗi lo đó thành một chương trình nghị sự chung thay vì để mỗi nước tự xoay xở. Liệu các nước G20 có chấp nhận đặt “con người phải luôn kiểm soát” làm nguyên tắc chung hay không sẽ là thước đo đầu tiên cho tham vọng của Anh; nếu Miami chỉ dừng ở vài câu chung chung về hợp tác, thỏa thuận Manchester năm sau sẽ khó thành hình."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/" },
+            { ten: "Moneycontrol", link: "https://www.moneycontrol.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-article-14101325.html/amp" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims" }
+          ],
+          gio: "Chiều, Dec 13"
+        },
         {
           tieuDe: "Canada và Ấn Độ chốt đàm phán hiệp định thương mại tự do CEPA: giảm hoặc xóa thuế với hơn 95% hàng hóa, mục tiêu thương mại 70 tỷ CAD vào 2030",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Chiều, Dec 12"
         },
-        {
-          tieuDe: "Hạ viện Mỹ thông qua dự luật cấm xe Trung Quốc tới 2042, Thượng viện kẹt vì một phiếu phản đối của Rand Paul",
-          baiViet: [
-            "Hạ viện Mỹ ngày 9/12 đã thông qua bằng biểu quyết miệng dự luật Connected Vehicle Security Act (H.R. 8730), cấm nhập khẩu, sản xuất và bán xe — cùng phần mềm và phần cứng xe kết nối — có liên hệ với Trung Quốc, Nga, Iran và Triều Tiên, theo Wall Street Journal và Kelley Blue Book. Lệnh cấm xe có hiệu lực từ 1/1/2027, quy định về phần mềm áp dụng cho xe đời 2027 trở đi, phần cứng xe kết nối từ 1/1/2030, và kéo dài ít nhất tới năm 2042, Bộ Thương mại có thể gia hạn từng đợt 5 năm. Mức phạt vi phạm tối thiểu 1,5 triệu USD, hoặc gấp 5 lần giá trị giao dịch, cho mỗi xe bán trái phép.",
-            "Dự luật đang kẹt ở Thượng viện sau khi Thượng nghị sĩ Rand Paul (Cộng hòa, Kentucky) phản đối thủ tục thông qua nhanh bằng đồng thuận nhất trí ngày 10/12, theo USA Today. Ông Paul cho rằng điều khoản đặt ngưỡng sở hữu 15% có thể khiến Mercedes-Benz bị cấm bán xe từ năm 2030, do hãng có cổ đông Trung Quốc nắm tỷ lệ đáng kể — và ông phản đối về nguyên tắc các lệnh cấm thương mại. Một phiếu phản đối là đủ chặn thủ tục đồng thuận, buộc các nhà bảo trợ Bernie Moreno và Elissa Slotkin phải tìm con đường chậm hơn, trong khi Quốc hội khóa hiện tại kết thúc ngày 3/1/2027.",
-            "Các nhà bảo trợ vẫn còn một đường dự phòng: đưa nguyên văn dự luật vào dự luật ngân sách quốc phòng hằng năm (NDAA) mà hai viện đang phải thống nhất trước khi nghỉ. Bối cảnh là xe Trung Quốc vốn đã gần như không thể vào Mỹ vì thuế quan cao và quy định của Bộ Thương mại về công nghệ xe kết nối — dự luật này sẽ biến các rào cản tạm thời thành luật cứng trong 15 năm trở lên. Phe ủng hộ viện lý do an ninh quốc gia và nguy cơ thu thập dữ liệu qua xe kết nối; phe phản đối cảnh báo lệnh cấm lan quá rộng, chạm cả hãng xe phương Tây có cổ đông Trung Quốc."
-          ],
-          nguon: [
-            { ten: "USA Today", link: "https://www.usatoday.com/story/cars/news/2026/12/11/chinese-car-ban-senate-rand-paul-mercedes/93194055007/" },
-            { ten: "The Wall Street Journal", link: "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046" },
-            { ten: "Kelley Blue Book", link: "https://www.kbb.com/car-news/bill-to-ban-chinese-cars-passes-house-faces-uncertain-future/" }
-          ],
-          gio: "Sáng, Dec 12"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Tập đoàn Kingdom Holding của Hoàng tử Alwaleed muốn mua 17% ngân hàng Riyad với giá 3,8 tỷ USD từ quỹ đầu tư Saudi",
+          baiViet: [
+            "Kingdom Holding Company — tập đoàn đầu tư do tỷ phú Hoàng tử Alwaleed bin Talal làm chủ tịch — đã ký biên bản ghi nhớ không ràng buộc với Quỹ Đầu tư Công (PIF) của Saudi Arabia để mua 17% cổ phần ngân hàng Riyad Bank với giá 14,28 tỷ riyal (khoảng 3,8 tỷ USD), theo hồ sơ công bố trên sàn chứng khoán Saudi (Tadawul) ngày Chủ nhật 13/12. Thỏa thuận bao gồm 680 triệu cổ phiếu phổ thông với giá đề xuất 21 riyal/cổ phiếu, thực hiện qua giao dịch thỏa thuận riêng thay vì mua trên thị trường mở. Nếu hoàn tất, Kingdom Holding sẽ trở thành cổ đông lớn nhất của Riyad Bank — một trong những ngân hàng cho vay chủ lực của Saudi Arabia — trong khi tỷ lệ sở hữu của PIF giảm từ 21,75% xuống còn khoảng 4,75%.",
+            "Biên bản có hiệu lực ba tháng kể từ ngày ký 12/12, trong thời gian đó hai bên sẽ đàm phán thỏa thuận mua bán chính thức; nếu không ký được hợp đồng cuối cùng hoặc hai bên cùng đồng ý dừng lại, biên bản sẽ tự hết hiệu lực. Cả hai bên đều chưa bổ nhiệm cố vấn tài chính, và việc hoàn tất vẫn cần phê duyệt nội bộ lẫn phê duyệt của cơ quan quản lý. Kingdom Holding cho biết đang cân nhắc nhiều phương án tài trợ, trong đó có việc bán bớt một số khoản đầu tư quốc tế tại Mỹ, Canada, Trung Quốc, Pháp, Tây Ban Nha, Anh và Australia. Công ty cũng nhấn mạnh biên bản hiện không gây tác động tài chính đáng kể nào và chưa có gì chắc chắn rằng thương vụ sẽ đi tới cùng.",
+            "Điểm đáng chú ý là đây là giao dịch giữa các bên liên quan: PIF hiện nắm 16,865% cổ phần của chính Kingdom Holding, đồng thời một thành viên hội đồng quản trị của Kingdom Holding giữ vai trò điều hành tại PIF. Thương vụ phản ánh xu hướng lớn hơn ở Saudi Arabia — chuyển dần tài sản ngân hàng từ tay quỹ đầu tư nhà nước sang khu vực tư nhân, trong lúc PIF tiếp tục tái cơ cấu danh mục để dồn vốn cho các dự án trọng điểm của tầm nhìn kinh tế 2030. Thị trường sẽ theo dõi sát ba tháng tới: một thỏa thuận chính thức sẽ là tín hiệu mạnh về niềm tin của giới đầu tư tư nhân Saudi vào hệ thống ngân hàng trong nước."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/saudi-firm-kingdom-holding-plans-buy-17-stake-riyad-bank-38-billion-2026-12-13/" },
+            { ten: "Arab News", link: "https://www.arabnews.com/finance/kingdom-holding-explores-381bn-purchase-of-riyad-bank-stake-from-pif-3016291" },
+            { ten: "The National", link: "https://thenational.ae/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/" }
+          ],
+          gio: "Chiều, Dec 13"
+        },
         {
           tieuDe: "Trump mời Tập Cận Bình ăn tối riêng sau thượng đỉnh G20, sẽ ký thỏa thuận thương mại với Việt Nam bên lề hội nghị",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "Palm Beach Post", link: "https://www.palmbeachpost.com/story/news/trump/2026/12/11/trump-g20-in-miami-as-ai-wars-nvidia-scandal-unsettle-world/93158012007/" }
           ],
           gio: "Chiều, Dec 12"
-        },
-        {
-          tieuDe: "Nhập khẩu dầu thô Trung Quốc tháng 11 bật tăng 24% lên 12,24 triệu thùng/ngày — cao nhất 9 tháng, nhưng có thể hụt hơi từ tháng 1",
-          baiViet: [
-            "Nhập khẩu dầu thô của Trung Quốc tháng 11 đã bật tăng mạnh lên 12,24 triệu thùng/ngày, tăng 24% so với 9,88 triệu thùng/ngày của tháng 10, theo số liệu hải quan công bố ngày 8/12 mà Reuters dẫn lại. Tổng lượng nhập đạt 50,31 triệu tấn — mức cao nhất kể từ tháng 2 (12,53 triệu thùng/ngày) và cao thứ sáu trong lịch sử. Với tư cách nước nhập khẩu dầu lớn nhất thế giới, Trung Quốc đang trở lại mức nhập khẩu trước chiến tranh, đưa tổng 11 tháng đầu năm lên 450,12 triệu tấn.",
-            "Tuy nhiên, con số kỷ lục không phản ánh nhu cầu tiêu thụ đang hồi phục. Giới phân tích cho rằng các nhà máy lọc dầu đang tranh thủ bổ sung kho dự trữ đã cạn và dùng nốt hạn ngạch nhập khẩu cuối năm trước khi hết hạn, trong lúc dòng dầu Trung Đông qua eo biển Hormuz phục hồi từ cuối hè và giá dầu thời điểm chốt đơn hàng tháng 11 (khoảng tháng 8) còn thấp. Nhu cầu nhiên liệu nội địa Trung Quốc thực tế đang hướng tới mức giảm kỷ lục trong năm 2026 — tập đoàn Sinopec dự báo nhu cầu dầu cả năm giảm tới 8%.",
-            "Đà tăng này vì vậy có thể chỉ thoáng qua. Hãng phân tích Kpler ước tính xuất khẩu dầu Trung Đông tháng 11 chỉ đạt 17,03 triệu thùng/ngày, giảm so với 19,15 triệu thùng/ngày của tháng 10, nên lượng dầu cập cảng Trung Quốc có thể hụt hơi ngay từ tháng 1. Với thị trường dầu toàn cầu, thông điệp là hai mặt: nguồn cung qua Hormuz đã nối lại đủ để Trung Quốc tích trữ, nhưng đợt mua sắm này không đồng nghĩa nhu cầu châu Á đang tăng — và giá dầu thế giới vừa lao dốc xuống đáy 4 tháng càng củng cố nhận định đó."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J07O:0-china-s-crude-oil-imports-roar-in-november-but-may-whimper-by-january-russell/" },
-            { ten: "OilPrice", link: "https://oilprice.com/Energy/Crude-Oil/Chinas-Crude-Buying-Spree-May-Be-Short-Lived.amp.html" },
-            { ten: "TipRanks", link: "https://www.tipranks.com/news/the-fly-commod/chinese-crude-imports-reach-fastest-daily-pace-since-february" }
-          ],
-          gio: "Sáng, Dec 12"
         },
 
 
