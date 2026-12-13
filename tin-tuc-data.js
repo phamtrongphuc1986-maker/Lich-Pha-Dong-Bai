@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Bảy 12/12/2026 — bản tin chiều",
+  capNhat: "Chủ Nhật 13/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Thượng viện Mỹ thông qua dự luật ngân sách 82–14, Trump ký luật ngay trong đêm — tránh đóng cửa chính phủ trước Giáng sinh",
+          baiViet: [
+            "Thượng viện Mỹ đã thông qua dự luật ngân sách tạm thời với 82 phiếu thuận, 14 phiếu chống vào tối thứ Sáu 11/12, chỉ vài giờ trước thời hạn nửa đêm — và Tổng thống Donald Trump ký ban hành ngay trong ngày thứ Bảy, theo AP và Al Jazeera. Dự luật giữ hầu hết cơ quan liên bang hoạt động ở mức chi hiện tại tới ngày 19/3/2027, đồng thời cấp đủ ngân sách cả năm tài khóa 2027 cho Bộ Cựu chiến binh, các dự án xây dựng quân sự và cơ quan lập pháp. Hạ viện đã thông qua dự luật này từ thứ Tư với tỷ lệ 344–74.",
+            "Cuộc bỏ phiếu bị kéo dài nhiều giờ vì Thượng nghị sĩ Cộng hòa Rick Scott (Florida) đòi gắn kèm dự luật biến giờ tiết kiệm ánh sáng ban ngày thành vĩnh viễn — yêu cầu cuối cùng không được chấp nhận. Việc Thượng viện phải quay sang dùng bản dự luật hẹp của Hạ viện diễn ra sau khi nỗ lực gói thỏa thuận lưỡng đảng rộng hơn đổ vỡ, và các ưu tiên cuối năm khác như quốc phòng, nông nghiệp và kiểm soát xuất khẩu sẽ phải chờ tới năm mới. Đáng chú ý, thời hạn mới 19/3 rơi đúng lúc đảng Dân chủ nắm cả hai viện Quốc hội sau bầu cử giữa kỳ, nên một cuộc đối đầu ngân sách khác gần như chắc chắn sẽ nổ ra vào đầu năm.",
+            "Ngoài việc giữ chính phủ mở cửa, dự luật còn kèm thêm kinh phí đóng tàu hải quân và chương trình trí tuệ nhân tạo, an ninh mạng của Bộ Quốc phòng, cùng điều khoản trao cho Tổng thống quyền kiểm soát Văn phòng Bản quyền Mỹ — một điểm được các công ty AI đặc biệt quan tâm vì liên quan tới chính sách sở hữu trí tuệ. Với người dân Mỹ, kết quả trước mắt rất cụ thể: không còn cảnh hàng trăm nghìn công chức liên bang bị cho nghỉ không lương và nguy cơ ùn tắc tại sân bay ngay trước kỳ nghỉ lễ cuối năm."
+          ],
+          nguon: [
+            { ten: "Associated Press", link: "https://www.theweek.in/wire-updates/international/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trump-s-desk-for-signature.html" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump" },
+            { ten: "CNN", link: "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?cid=external-feeds_iluminar_meta" }
+          ],
+          gio: "Sáng, Dec 13"
+        },
         {
           tieuDe: "FIA yêu cầu Liên đoàn Ô tô Nga đóng cửa văn phòng tại Ukraine trong 3 tháng — vi phạm điều lệ sau khiếu nại từ tháng 8",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 12"
         },
-        {
-          tieuDe: "Hạ viện Mỹ bỏ phiếu 213–208 hạn chế chiến tranh Iran, Netanyahu bị lật đổ khỏi ghế thủ tướng Israel",
-          baiViet: [
-            "Hạ viện Mỹ ngày 10/12 đã bỏ phiếu sít sao 213–208 thông qua nghị quyết yêu cầu Tổng thống Donald Trump rút lực lượng Mỹ khỏi các hoạt động thù địch với Iran, trừ khi Quốc hội chính thức cho phép, theo Reuters. Toàn bộ 209 nghị sĩ Dân chủ cùng 4 nghị sĩ Cộng hòa bỏ phiếu thuận — đây là lần thứ tư Hạ viện ra nghị quyết quyền chiến tranh kể từ khi Mỹ và Israel tấn công Iran hồi tháng 2, và diễn ra chỉ vài tuần sau thất bại nặng của đảng Cộng hòa trong bầu cử giữa kỳ, khi cử tri bày tỏ bức xúc với cuộc chiến kéo dài hơn 9 tháng.",
-            "Cùng ngày ở Israel, cựu Tổng tham mưu trưởng Gadi Eisenkot đã lật đổ Thủ tướng Benjamin Netanyahu khi Quốc hội bỏ phiếu phê chuẩn chính phủ thiểu số mong manh của ông với tỷ lệ 58–50, 11 phiếu trắng trong Quốc hội 120 ghế, theo Reuters. Chiến thắng này chấm dứt quyền lực kéo dài của ông Netanyahu, người từng nhiều lần kêu gọi nối lại các cuộc không kích vào Iran; các nhà phân tích nhận định chính phủ Eisenkot có thể sẽ lùi bước khỏi những lời kêu gọi đó, dù vẫn tập trung đối phó các mối đe dọa chiến lược từ Tehran.",
-            "Thị trường phản ứng ngay lập tức: giá dầu Brent rơi hơn 3% trong phiên 11/12 xuống mức thấp nhất kể từ tháng 8, khi giới giao dịch cho rằng nguy cơ địa chính trị từng nâng đỡ giá dầu từ tháng 3 đang tan dần. Tuy vậy, nghị quyết của Hạ viện vẫn còn con đường khó khăn phía trước: Thượng viện chưa rõ có xem xét trước cuối năm hay không, còn chính phủ thiểu số của ông Eisenkot đối mặt nhiều thách thức cả trong nước lẫn quốc tế."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/" },
-            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321" },
-            { ten: "The National", link: "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/" }
-          ],
-          gio: "Chiều, Dec 11"
-        },
 
 
 
@@ -66,6 +66,20 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Canada và Ấn Độ chốt đàm phán hiệp định thương mại tự do CEPA: giảm hoặc xóa thuế với hơn 95% hàng hóa, mục tiêu thương mại 70 tỷ CAD vào 2030",
+          baiViet: [
+            "Canada và Ấn Độ đã kết thúc đàm phán hiệp định Đối tác Kinh tế Toàn diện (CEPA), Thủ tướng Canada Mark Carney tuyên bố ngày thứ Bảy 12/12 tại Ottawa trong chuyến thăm của Thủ tướng Ấn Độ Narendra Modi — chuyến thăm song phương đầu tiên của ông Modi tới Canada sau hơn một thập kỷ, theo Reuters. Hiệp định sẽ giảm hoặc xóa thuế quan với hơn 95% hàng hóa thương mại song phương, và hai bên đặt mục tiêu tăng gấp đôi kim ngạch lên 70 tỷ đô la Canada vào năm 2030. Ông Carney gọi đây là một trong những hiệp định toàn diện nhất mà Ấn Độ từng đàm phán.",
+            "Đàm phán được khởi động lại từ tháng 11/2025 và trải qua 6 vòng, vòng cuối diễn ra từ 1–5/12, sau khi quan hệ hai nước được nối lại từ cuộc gặp tại thượng đỉnh G7 ở Kananaskis cách đây 18 tháng. Hai thủ tướng đã chứng kiến lễ trao đổi tuyên bố chính trị xác nhận kết thúc đàm phán, và hai bên đặt mục tiêu ký kết chính thức trong năm 2027. Hiệp định bao phủ thương mại hàng hóa và dịch vụ, đầu tư, di chuyển lao động chuyên môn và nhiều lĩnh vực hợp tác khác.",
+            "Bối cảnh của thỏa thuận là cả hai nước đều đang tìm cách đa dạng hóa thương mại ra khỏi nước Mỹ: Canada đối mặt thuế quan từ chính quyền Trump, còn Ấn Độ cũng đang đàm phán căng thẳng với Washington. Với Canada, CEPA mở cửa thị trường 1,4 tỷ dân đang tăng trưởng nhanh nhất trong nhóm G20; với Ấn Độ, đây là bước đi khẳng định vị thế sau khi New Delhi liên tiếp ký các thỏa thuận lớn với Anh và Liên minh châu Âu. Giới quan sát nhận định tốc độ chốt đàm phán trong vòng một năm là chưa từng có với hai nền kinh tế lớn và phức tạp như vậy."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/" },
+            { ten: "Associated Press", link: "https://www.burytimes.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/" },
+            { ten: "NDTV Profit", link: "https://www.ndtvprofit.com/world/when-pm-carney-speaks-the-world-listens-pm-modi-hails-canada-ties-at-toronto-rally-12452751" }
+          ],
+          gio: "Sáng, Dec 13"
+        },
         {
           tieuDe: "Trump ký chỉ thị an ninh mạng NSPM-19: cơ quan liên bang có 90 ngày rà soát rủi ro hệ thống, dùng AI tìm lỗ hổng",
           baiViet: [
@@ -94,20 +108,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 12"
         },
-        {
-          tieuDe: "Nhật Bản triển khai tên lửa tầm xa Type-25 tại Hokkaido, cách lãnh thổ Nga khoảng 250 km — Moscow dọa đáp trả",
-          baiViet: [
-            "Nhật Bản ngày 11/12 đã đưa hệ thống tên lửa siêu vượt âm Type-25 Hyper Velocity Gliding Projectile (HVGP) vào hoạt động tại căn cứ Kamifurano ở Hokkaido, đảo cực bắc gần Nga, theo Bộ Quốc phòng Nhật Bản nói với AFP. Đây là bộ tên lửa phản công mặt đất thứ ba của Nhật Bản và là căn cứ thứ hai có khả năng phản công mặt đất–mặt đất, sau Camp Fuji hồi tháng 3. Tên lửa bay với tốc độ trên Mach 5, tầm bắn vài trăm km — đủ vươn tới đảo Sakhalin của Nga — và Tokyo đang nâng cấp tầm bắn lên khoảng 2.000 km.",
-            "Nga đã phản đối mạnh mẽ từ trước: ngày 8/12, Bộ Ngoại giao Nga gửi công hàm phản đối tới Đại sứ quán Nhật Bản, gọi kế hoạch triển khai là hoàn toàn không thể chấp nhận được vì căn cứ Kamifurano chỉ cách đảo Kunashir trong quần đảo Kuril tranh chấp khoảng 200–250 km, và cảnh báo Moscow sẽ buộc phải có biện pháp đối phó để bảo vệ chủ quyền. Bộ trưởng Quốc phòng Nhật Bản Shinjiro Koizumi đáp lại rằng lo ngại của Moscow là vô căn cứ. Người dân địa phương cũng đã biểu tình phản đối hôm 5/12, lo sợ thị trấn trở thành mục tiêu trong xung đột.",
-            "Việc triển khai là một phần của cuộc cải tổ quân sự lớn mà Tokyo công bố tháng 12/2022, lần đầu cho Nhật Bản khả năng đáp trả bằng cách tấn công mục tiêu trên đất nước khác. Hệ thống Type-25 đầu tiên vào biên chế ngày 31/3 tại Camp Fuji, tỉnh Shizuoka. Giới phân tích cảnh báo động thái tại Hokkaido có thể làm tăng hoạt động quân sự của Nga gần lãnh thổ Nhật Bản, trong lúc quan hệ hai nước vốn đã căng thẳng vì tranh chấp lãnh thổ kéo dài từ sau Thế chiến II."
-          ],
-          nguon: [
-            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856" },
-            { ten: "South China Morning Post", link: "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures" },
-            { ten: "Anadolu Agency", link: "https://www.aa.com.tr/en/asia-pacific/russia-protests-japan-s-planned-deployment-of-hypersonic-missile-systems-on-hokkaido/4152177" }
-          ],
-          gio: "Chiều, Dec 11"
-        },
 
 
 
@@ -121,6 +121,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Trump mời Tập Cận Bình ăn tối riêng sau thượng đỉnh G20, sẽ ký thỏa thuận thương mại với Việt Nam bên lề hội nghị",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump sẽ mời Chủ tịch Trung Quốc Tập Cận Bình dự bữa tối song phương nhỏ vào tối thứ Ba 15/12, ngay sau khi thượng đỉnh G20 tại Miami kết thúc — một quan chức Nhà Trắng cho Reuters biết ngày thứ Bảy. Bữa tối tại khu nghỉ dưỡng Trump National Doral được mô tả là để đáp lại bữa trưa thân mật mà ông Tập đã dành cho ông Trump hồi tháng 11 tại Thâm Quyến, và sẽ là lần gặp thứ tư của hai nhà lãnh đạo trong năm nay. Tuy nhiên, Nhà Trắng cho biết không dự kiến có thông báo nào về quan hệ Mỹ–Trung sau bữa tối, dù thỏa thuận đình chiến thương mại giữa hai nước sẽ hết hạn vào 10/1/2027.",
+            "Bên lề thượng đỉnh, ông Trump dự kiến ký một thỏa thuận thương mại với Việt Nam, theo các quan chức Mỹ nói với Reuters — thỏa thuận này sẽ khép lại hơn một năm đàm phán song phương đầy căng thẳng về thuế quan. Ông Trump cũng sẽ gặp riêng Tổng thống Thổ Nhĩ Kỳ Tayyip Erdogan, và cùng gặp các lãnh đạo Armenia, Azerbaijan, Uzbekistan và Kazakhstan để ký tuyên bố chung về hòa bình và thịnh vượng lâu dài ở Trung Á và Nam Caucasus. Trong khi đó, Ngoại trưởng Marco Rubio cho biết không có thông báo nào về thỏa thuận thương mại Mỹ–Ấn được lên lịch tại hội nghị, dù đàm phán hai bên đã tiến triển đáng kể.",
+            "Thượng đỉnh G20 lần thứ 21 khai mạc ngày 14–15/12, khép lại nhiệm kỳ chủ tịch luân phiên của Mỹ — Anh sẽ tiếp quản ghế chủ tịch vào năm sau. Ông Trump đã thu gọn chương trình nghị sự xuống ba trụ cột là tăng trưởng thông qua bãi bỏ quy định, năng lượng giá phải chăng và công nghệ mới dẫn đầu bởi AI. Với bữa tối cùng ông Tập và thỏa thuận với Việt Nam, chủ nhà đang biến Doral thành sân khấu song phương nhiều hơn là một hội nghị đa phương truyền thống — và giới quan sát sẽ đo thành công của thượng đỉnh bằng việc liệu có tuyên bố chung thực chất nào được thông qua hay không."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/" },
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/" },
+            { ten: "The Statesman", link: "https://www.thestatesman.com/world/g20-summit-2026-in-miami-pm-modi-trump-xi-to-attend-india-us-trade-deal-in-focus-1503673672.html" }
+          ],
+          gio: "Sáng, Dec 13"
+        },
         {
           tieuDe: "Thượng đỉnh G20 khai mạc 14–15/12 tại khu nghỉ dưỡng Doral của Trump ở Miami: chương trình gọn 3 trụ cột, Putin vắng mặt",
           baiViet: [
@@ -148,20 +162,6 @@ window.TIN_TUC = {
             { ten: "TipRanks", link: "https://www.tipranks.com/news/the-fly-commod/chinese-crude-imports-reach-fastest-daily-pace-since-february" }
           ],
           gio: "Sáng, Dec 12"
-        },
-        {
-          tieuDe: "Chứng khoán châu Á lao dốc ngày 11/12: Kospi mất 5,4%, Taiex giảm 5,3% — nỗi lo vốn AI và Fed diều hâu lan khắp khu vực",
-          baiViet: [
-            "Chứng khoán châu Á đồng loạt lao dốc trong phiên thứ Sáu 11/12 khi nhà đầu tư lo ngại về tính bền vững của cơn sốt trí tuệ nhân tạo và triển vọng lãi suất cao kéo dài, theo Al Jazeera. Hàn Quốc và Đài Loan — hai thị trường gắn chặt nhất với AI — dẫn đầu đà giảm: chỉ số Kospi mất 5,4%, Taiex giảm 5,3%; Nikkei 225 của Nhật Bản mất 3,8%, còn S&P/ASX 200 của Australia giảm 2,4%. Hai nhà sản xuất chip nhớ lớn nhất thế giới là SK Hynix và Samsung Electronics mất lần lượt 8,1% và 5,9%; TSMC — hãng đúc chip theo hợp đồng lớn nhất thế giới — giảm 4,7%.",
-            "Cú sốc lan từ Phố Wall: Nasdaq mất hơn 3% và S&P 500 giảm 2,9% trong phiên 10/12, sau khi Fed tăng lãi suất lên 4–4,25% và dự báo còn tăng thêm hai lần trong năm 2027, đồng thời số liệu lạm phát tháng 11 của Mỹ tăng 3,7% so với cùng kỳ. Ngòi nổ trực tiếp là tin công ty Nscale — được Nvidia hậu thuẫn — tạm dừng xây trung tâm dữ liệu 45 tỷ USD ở West Virginia trong lúc tìm vốn, làm dấy lên nghi ngờ về khả năng chi trả của các dự án hạ tầng AI vốn vay nợ khổng lồ, theo Reuters.",
-            "Đồng USD mạnh lên nhờ dòng tiền tìm nơi trú ẩn, đẩy yen Nhật xuống quanh 161,5 đổi 1 USD và làm dấy lên lo ngại Tokyo có thể can thiệp. Giới phân tích nhận định cuộc tranh luận về tài chính AI đã vượt khỏi câu hỏi chi phí vốn để chạm tới chính khả năng huy động vốn — và nếu các dự án hạ tầng AI khác cũng gặp khó như Nscale, đợt bán tháo có thể còn lan rộng. Các thị trường mới nổi, trong đó có Ấn Độ, cũng được dự báo chịu sức ép khi dòng vốn có thể rút khỏi khu vực."
-          ],
-          nguon: [
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/amp/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors" },
-            { ten: "Reuters", link: "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/" },
-            { ten: "FXStreet", link: "https://www.fxstreet.com/analysis/tech-rout-drives-bid-for-government-bonds-202612110728" }
-          ],
-          gio: "Chiều, Dec 11"
         },
 
 
