@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "12/12/2026",
+  capNhat: "14/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -2830,6 +2830,190 @@ window.LUAT_QUOC_TE = {
         { ten: "ICWA — Reassessing Afghanistan's New Penal Code", link: "https://icwa.in/show_content.php?lang=1&level=1&ls_id=14512&lid=8907" },
         { ten: "Khaama Press — New Penal Code Introduces Prison Terms for Drug Use and Trafficking in Afghanistan (09/02/2026)", link: "https://www.khaama.com/new-penal-code-introduces-prison-terms-for-drug-use-and-trafficking-in-afghanistan/" }
       ]
+    },
+    {
+          id: "al-can-sa-y-te-xuat-khau-2023",
+          nuoc: "al",
+          tieuDe: "Albania hợp pháp hóa trồng cần sa y tế chỉ để xuất khẩu, cầm trong nước vẫn có thể 5–10 năm tù",
+          tomTat: "Luật số 61/2023 của Albania cho phép doanh nghiệp được cấp phép trồng, chế biến cần sa y tế và công nghiệp, nhưng toàn bộ sản phẩm chỉ được xuất khẩu. Người dân và du khách trong nước không được mua, bán hay dùng; tàng trữ ma túy trái phép có thể bị 5–10 năm tù, cung cấp tới 15 năm.",
+          ngay: "14/12/2026",
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg/960px-Skanderbeg_square_from_the_Municipality_building_rooftop.jpeg",
+          muc: [
+                {
+                      h: "Luật 61/2023: thông qua sau nửa đêm với tỉ lệ 69–23",
+                      p: [
+                            "Ngày 21/07/2023, Quốc hội Albania thông qua Luật số 61/2023 về kiểm soát việc trồng, chế biến cây cần sa và sản xuất các sản phẩm phụ cho mục đích y tế và công nghiệp, sau khoảng ba giờ tranh luận kéo dài qua nửa đêm. Kết quả biểu quyết là 69 phiếu thuận, 23 phiếu chống và 3 phiếu trắng.",
+                            "Chính phủ Albania cho biết luật nhằm quản lý, giám sát việc trồng, chế biến, lưu thông và xuất khẩu cây cần sa, sản phẩm phụ và thành phẩm y tế, công nghiệp, đồng thời tạo việc làm và nguồn thu. Phe đối lập phản đối gay gắt, cho rằng luật mâu thuẫn với Bộ luật Hình sự và có nguy cơ hợp thức hóa hoạt động của các nhóm tội phạm; một nghị sĩ đối lập gọi đây là bước đi biến Albania thành “cộng hòa cần sa”."
+                      ]
+                },
+                {
+                      h: "Chỉ để xuất khẩu: trong nước cấm bán, cấm mua, cấm dùng",
+                      p: [
+                            "Điểm đặc biệt nhất của mô hình Albania là sản phẩm cần sa y tế sản xuất trong nước chỉ dành cho xuất khẩu. Luật cấm bán lẻ, bán buôn, phân phối, mua và tiêu thụ các sản phẩm phụ hay thành phẩm cần sa y tế ngay tại Albania. Nước này không lập hệ thống kê đơn, nhà thuốc hay cửa hàng để bệnh nhân và du khách mua cần sa y tế.",
+                            "Nói cách khác, đây là chính sách công nghiệp và xuất khẩu, không phải hợp pháp hóa cho người dùng. Việc một trang trại có giấy phép trồng cần sa không làm cho việc cá nhân tàng trữ hay hút cần sa trong nước trở thành hợp pháp."
+                      ],
+                      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cannabis_sativa_2.jpg/960px-Cannabis_sativa_2.jpg"
+                },
+                {
+                      h: "Giấy phép 15 năm, trần toàn quốc 200 ha, ưu tiên doanh nghiệp nước ngoài có kinh nghiệm",
+                      p: [
+                            "Tổng diện tích trồng cần sa y tế được cấp phép trên toàn Albania bị giới hạn ở mức 200 ha. Giấy phép y tế có thời hạn 15 năm, được gia hạn, và điều kiện giấy phép được kiểm tra lại mỗi 3 năm. Một cơ quan chuyên trách là Cơ quan Kiểm soát Cần sa Quốc gia (NACC), trực thuộc Bộ trưởng Y tế, phụ trách cấp phép, thanh tra và cho phép xuất khẩu.",
+                            "Điều kiện cấp phép rất chặt: doanh nghiệp hoặc cổ đông nắm ít nhất 51% vốn phải có tối thiểu 3 năm kinh nghiệm trồng, sản xuất cần sa y tế, và từng sản xuất sản phẩm phụ từ cần sa ở một nước thuộc Tổ chức Hợp tác và Phát triển Kinh tế (OECD) trong ít nhất 5 năm; vốn tối thiểu khoảng 100 triệu lek. Vì trong nước chưa có doanh nghiệp trồng cần sa y tế hợp pháp, thiết kế này trên thực tế hướng tới nhà đầu tư nước ngoài đã có thị trường xuất khẩu. Cần sa công nghiệp được định nghĩa là cây có hàm lượng THC không quá 0,8% khi trồng ngoài đồng, cao hơn ngưỡng 0,2–0,3% phổ biến ở Liên minh châu Âu và Hoa Kỳ."
+                      ]
+                },
+                {
+                      h: "Phía người dùng: “liều nhỏ” không có ngưỡng gam, khung tù vẫn rất nặng",
+                      p: [
+                            "Bộ luật Hình sự Albania, Điều 283, loại trừ trường hợp tàng trữ “liều nhỏ” cho bản thân khỏi tội tàng trữ, nhưng không văn bản nào ấn định ngưỡng tính bằng gam. Tòa án Tối cao Albania năm 2008 giải thích “lượng nhỏ” là một liều dùng duy nhất của chính người đó, nên tòa xét từng vụ theo lượng chất, mục đích và tiền sử của người bị bắt. Trên ngưỡng mơ hồ đó, hành vi có thể bị xử như buôn bán.",
+                            "Khuyến cáo du lịch của Chính phủ Anh, cập nhật 01/12/2026, cảnh báo tàng trữ ma túy trái phép ở Albania có thể bị 5–10 năm tù, cung cấp ma túy tới 15 năm tù, kèm phạt tiền nặng. Theo Bộ luật Hình sự, bán, phân phối, vận chuyển, lưu trữ ma túy trái phép (Điều 283) bị 5–10 năm tù; tổ chức, điều hành hoặc tài trợ hoạt động này bị 10–20 năm. Trồng cây ma túy không phép (Điều 284) bị 3–7 năm, tăng lên 5–10 năm nếu có đồng phạm hoặc tái phạm. Nhập khẩu, xuất khẩu, quá cảnh ma túy trái phép (Điều 283/a) bị 7–15 năm ở khung cơ bản."
+                      ]
+                },
+                {
+                      h: "Du khách cần nhớ: sân bay quét cả hành lý quá cảnh, CBD cũng rủi ro",
+                      p: [
+                            "Chính phủ Anh lưu ý sân bay Albania có công nghệ phát hiện ma túy, kể cả cần sa, và dùng để quét cả hành lý của khách quá cảnh; việc tàng trữ, sử dụng hay buôn lậu đều có thể dẫn tới án tù dài và phạt nặng ngay cả khi chỉ transit. Mang sản phẩm cần sa hay CBD từ nước nơi chúng hợp pháp vào Albania vẫn bị coi là nhập khẩu chất ma túy.",
+                            "CBD ở Albania chưa có khung pháp lý riêng và chưa được phê duyệt cho thực phẩm hay mỹ phẩm, nên vẫn là vùng xám pháp lý. Kết luận thực tế: Albania mở cửa cho vài doanh nghiệp trồng cần sa xuất khẩu, nhưng với người dân và du khách, cần sa vẫn là chất bị cấm với khung tù thuộc nhóm nặng ở châu Âu."
+                      ]
+                }
+          ],
+          nguon: [
+                {
+                      ten: "Euronews Albania — Albanian Parliament officially legalizes controlled cultivation of cannabis (21/07/2023)",
+                      link: "https://euronews.al/en/albanian-parliament-officially-legalizes-controlled-cultivation-of-cannabis/"
+                },
+                {
+                      ten: "GOV.UK — Albania travel advice: Safety and security (cập nhật 01/12/2026)",
+                      link: "https://www.gov.uk/foreign-travel-advice/albania/safety-and-security"
+                },
+                {
+                      ten: "LegalClarity — Is Weed Legal in Albania? Laws, Penalties, and Travel",
+                      link: "https://legalclarity.org/is-weed-legal-in-albania-medical-and-recreational-laws/"
+                },
+                {
+                      ten: "The Cannigma — Is Weed Legal in Albania? 2026 Laws, Rules and Penalties (rà soát 04/09/2026)",
+                      link: "https://cannigma.com/regulation/cannabis-laws-albania/"
+                }
+          ]
+    },
+    {
+          id: "dz-luat-ma-tuy-2025-an-tu-hinh",
+          nuoc: "dz",
+          tieuDe: "Algeria đưa án tử hình vào luật ma túy 2025 và đã tuyên những bản án đầu tiên",
+          tomTat: "Luật số 25-03 ngày 01/07/2025 sửa đổi luật ma túy Algeria theo hướng nặng nhất từ trước tới nay: buôn bán trong trường hợp tăng nặng có thể bị tử hình, nhập khẩu bị chung thân, dùng cho bản thân bị 2 tháng–2 năm tù. Tháng 10/2026, tòa án Algiers đã tuyên 11 án tử hình đầu tiên theo luật mới, dù Algeria chưa thi hành án tử nào từ năm 1993.",
+          ngay: "14/12/2026",
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/La_baie_d%27Alger_%28cropped%29.jpg/960px-La_baie_d%27Alger_%28cropped%29.jpg",
+          muc: [
+                {
+                      h: "Luật gốc 2004, siết hai lần vào 2023 và 2025",
+                      p: [
+                            "Văn bản gốc là Luật số 04-18 ngày 25/12/2004 về phòng ngừa, trấn áp việc sử dụng và buôn bán trái phép chất ma túy, chất hướng thần. Luật này được sửa đổi lần đầu bằng Luật số 23-05 ngày 07/05/2023, nâng nhiều khung phạt và tạo thêm tội danh mới, rồi sửa đổi lần nữa bằng Luật số 25-03 ngày 01/07/2025, đăng Công báo số 43 ngày 13/07/2025.",
+                            "Đợt sửa đổi 2025 rộng hơn hẳn: đưa án tử hình vào một số trường hợp buôn bán ma túy, siết hình phạt tái phạm, bắt buộc cấm nhập cảnh vĩnh viễn đối với người nước ngoài phạm tội nghiêm trọng, và tạo nghĩa vụ xét nghiệm ma túy. Amnesty International ghi nhận từ tháng 07/2025 Algeria đã mở rộng án tử hình sang một số tội liên quan tới ma túy."
+                      ]
+                },
+                {
+                      h: "Thang phạt: dùng 2 tháng–2 năm, buôn bán 10–20 năm, nhập khẩu chung thân",
+                      p: [
+                            "Dùng, mua hoặc tàng trữ ma túy cho bản thân (Điều 12) bị 2 tháng đến 2 năm tù và phạt 20.000–50.000 dinar Algeria, không có ngưỡng số lượng tối thiểu. Cho hoặc mời người khác dùng cho bản thân (Điều 13) bị 2–10 năm tù và phạt 100.000–500.000 dinar, mức tối đa tăng gấp đôi nếu người nhận là trẻ vị thành niên hoặc việc xảy ra ở trường học, cơ sở y tế. Tuyên truyền, quảng bá ma túy (Điều 16 bis 1, thêm năm 2023) bị 5–10 năm tù và phạt 500.000–1.000.000 dinar.",
+                            "Tàng trữ ngoài mục đích dùng, vận chuyển, bán, lưu trữ (Điều 17) bị 10–20 năm tù và phạt 5–50 triệu dinar; nếu do băng nhóm có tổ chức thực hiện thì bị chung thân. Nhập khẩu hoặc xuất khẩu ma túy (Điều 19) bị chung thân. Trồng cần sa bị chung thân, trừ trồng cho bản thân dùng thì bị 2–5 năm tù và phạt 200.000–500.000 dinar theo sửa đổi 2023. Phạm tội trong tình trạng chịu ảnh hưởng của ma túy thì bị áp mức phạt tối đa của khung."
+                      ],
+                      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/AlgerCasbah.jpg/960px-AlgerCasbah.jpg"
+                },
+                {
+                      h: "Khi nào bị tử hình theo luật 2025?",
+                      p: [
+                            "Án tử hình không áp cho người dùng đơn thuần mà dành cho các trường hợp tăng nặng, như lôi kéo hoặc sử dụng trẻ vị thành niên vào buôn bán trong hay gần trường học, buôn bán trực tiếp gây chết người, hoặc tái phạm một tội vốn đã bị chung thân (các Điều 16 bis 2, 21 bis 2 và 27 theo Luật 25-03). Các trường hợp tăng nặng khác được nêu gồm tội ma túy tổng hợp vốn bị chung thân, buôn bán gây chết người hoặc hại nghiêm trọng cho sức khỏe cộng đồng, buôn bán do nhóm tội phạm xuyên quốc gia thực hiện, nhằm vào an ninh quốc gia, hoặc có dùng hay đe dọa dùng súng.",
+                            "Luật 2025 còn cho phép công bố tên và ảnh nghi phạm bị truy nã trong các vụ buôn bán ma túy, và cơ quan công tố Algiers đã áp dụng. Từ chối xét nghiệm sinh học hoặc y tế do cảnh sát tư pháp yêu cầu cũng khiến người bị tình nghi đối mặt mức phạt tối đa của tội danh."
+                      ]
+                },
+                {
+                      h: "Tháng 10/2026: 11 án tử hình đầu tiên, nhưng chưa thi hành án nào từ 1993",
+                      p: [
+                            "Ngày 22/09/2026 tại Oran, Bộ trưởng Tư pháp Lotfi Boudjemaa tuyên bố án tử hình sẽ được áp dụng với kẻ buôn bán ma túy. Ngày 05/10/2026, tòa hình sự thuộc Tòa phúc thẩm Algiers tuyên án tử hình 9 người, trong đó 6 người bị xử vắng mặt, vì nhập khẩu, vận chuyển, lưu trữ ma túy để bán theo nhóm có tổ chức: vụ án liên quan 113 kg cocaine và 225.030 viên pregabalin bị thu giữ ở tỉnh M'sila, cách Algiers khoảng 230 km về phía đông nam. Ngày 18/10/2026, cùng tòa tuyên thêm 2 án tử hình vì nhập khẩu 144 kg ma túy tổng hợp.",
+                            "Các bản án này vẫn có thể kháng cáo. Algeria chưa thi hành án tử hình nào từ tháng 09/1993 và được coi là nước trên thực tế tạm dừng thi hành án, dù tòa vẫn tuyên án tử, chủ yếu cho tội giết người. Vì vậy án tử theo luật ma túy 2025 hiện là án tuyên trên giấy, nhưng giới chức đã phát tín hiệu muốn kích hoạt lại việc thi hành, và tháng 10/2026 quốc hội còn mở rộng án tử hình sang tội đốt rừng, đồng ruộng và bắt cóc trẻ em trong trường hợp tăng nặng."
+                      ]
+                },
+                {
+                      h: "CBD, xét nghiệm và cấm nhập cảnh: những điểm du khách hay vấp",
+                      p: [
+                            "Algeria không đặt ngưỡng THC nào: định nghĩa cần sa bao gồm ngọn hoa, ngọn quả của cây và mọi cây thuộc chi Cannabis bất kể giống hay hàm lượng THC. Hoa CBD, nhựa CBD hay dầu CBD hợp pháp ở nước khác vẫn bị coi là ma túy tại Algeria; không có cửa hàng CBD hợp pháp và cũng không có chương trình cần sa y tế nào được lập, dù luật cho phép cấp phép vì mục đích y tế, khoa học với sự cho phép của Bộ trưởng Y tế.",
+                            "Luật 2025 bổ sung khả năng xét nghiệm ma túy trong khám sức khỏe học đường (học sinh không bị truy tố) và yêu cầu xét nghiệm âm tính đối với người xin việc trong cơ quan nhà nước cũng như doanh nghiệp công và tư. Người nước ngoài bị kết án theo Luật 04-18 có thể bị cấm lưu trú ít nhất 10 năm hoặc vĩnh viễn; từ 2025, cấm vĩnh viễn là bắt buộc sau khi bị kết án tội nghiêm trọng, kèm trục xuất khi mãn hạn tù."
+                      ]
+                }
+          ],
+          nguon: [
+                {
+                      ten: "Afrikactus — Algeria: nine death sentences revive debate on drug trafficking and execution moratorium (06/10/2026)",
+                      link: "https://afrikactus.com/en/algeria-death-sentences-drug-trafficking-26539/"
+                },
+                {
+                      ten: "Amnesty International — Algeria: Upper house of parliament must reject regressive legislation expanding the death penalty (01/10/2026)",
+                      link: "https://www.amnesty.org/en/latest/news/2026/10/algeria-parliament-must-reject-regressive-legislation-expanding-death-penalty/"
+                },
+                {
+                      ten: "Jungle Kush — Is Weed Legal in Algeria? Up to 2 Years in Prison for Use",
+                      link: "https://junglekush.fr/en/is-weed-legal-in-algeria/"
+                }
+          ]
+    },
+    {
+          id: "ad-bo-luat-hinh-su-moi-2026",
+          nuoc: "ad",
+          tieuDe: "Andorra có Bộ luật Hình sự mới từ 13/12/2026: công ty cũng bị truy cứu, tuổi đồng ý tăng lên 16",
+          tomTat: "Luật đủ điều kiện 18/2026 ngày 15/07/2026, đăng Công báo BOPA ngày 13/08/2026, thay thế Bộ luật Hình sự 2005 và có hiệu lực chung từ 13/12/2026. Lần đầu tiên doanh nghiệp ở Andorra phải chịu trách nhiệm hình sự, với phạt tới 5 lần mức của cá nhân, đình chỉ hoạt động tới 6 năm hoặc giải thể; riêng chế độ trách nhiệm của pháp nhân áp dụng từ 13/08/2027. Tuổi đồng ý tình dục tăng từ 14 lên 16.",
+          ngay: "14/12/2026",
+          anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Casa_de_la_Vall_2015-10.JPG/960px-Casa_de_la_Vall_2015-10.JPG",
+          muc: [
+                {
+                      h: "Bộ luật mới thay thế luật 2005, hiệu lực theo giai đoạn",
+                      p: [
+                            "Hội đồng Chung (Consell General), quốc hội của Andorra, thông qua Bộ luật Hình sự mới ngày 15/07/2026 dưới dạng Luật đủ điều kiện 18/2026. Luật được đăng trên Công báo của Công quốc Andorra (BOPA) số 92 ngày 13/08/2026 và có hiệu lực chung bốn tháng sau khi đăng, tức 13/12/2026, bãi bỏ Luật 9/2005. Một số quy định có mốc riêng muộn hơn, đáng chú ý nhất là chế độ trách nhiệm hình sự của pháp nhân áp dụng từ 13/08/2027, một năm sau khi đăng công báo.",
+                            "Đây là đợt viết lại toàn diện đầu tiên sau hơn hai thập kỷ. Ngay trước ngày hiệu lực, Hội đồng Chung còn phải đăng đính chính ngày 11/12/2026 trên BOPA số 148 để sửa sáu lỗi vật chất về tham chiếu chéo giữa các điều trong bản in tháng 08/2026."
+                      ]
+                },
+                {
+                      h: "Lần đầu tiên công ty bị truy cứu hình sự, không chỉ giám đốc",
+                      p: [
+                            "Trước đây trách nhiệm hình sự ở Andorra chỉ áp cho cá nhân. Theo Điều 26 của bộ luật mới, pháp nhân có thể bị truy cứu trong hai trường hợp: tội do người có quyền quyết định, kiểm soát như giám đốc hay người đại diện hợp pháp thực hiện vì lợi ích trực tiếp hoặc gián tiếp của công ty; hoặc tội do nhân viên dưới quyền thực hiện vì công ty thiếu nghiêm trọng việc giám sát, theo dõi, kiểm soát. Chế độ này áp cho mọi pháp nhân, kể cả công ty cổ phần (SA) và công ty trách nhiệm hữu hạn (SL), quy mô nhỏ không được miễn.",
+                            "Danh mục tội có thể kéo theo trách nhiệm của công ty tại Điều 27 rất rộng: buôn người, bóc lột tình dục, tội kinh tế, tài chính, tham nhũng, rửa tiền, khủng bố và tài trợ khủng bố, tội chống sức khỏe cộng đồng, môi trường, an toàn công cộng và con người. Tham nhũng trong khu vực tư nhân cũng trở thành tội danh riêng."
+                      ],
+                      anh: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Interior_Casa_de_la_Vall_01.jpg/960px-Interior_Casa_de_la_Vall_01.jpg"
+                },
+                {
+                      h: "Phạt tới 5 lần mức cá nhân, đình chỉ 6 năm, nặng nhất là giải thể",
+                      p: [
+                            "Với pháp nhân, tiền phạt có thể lên tới 5 lần mức phạt dành cho cá nhân đối với cùng tội danh. Khi tội danh không quy định mức phạt riêng cho pháp nhân, tội nghiêm trọng có thể bị phạt tới 300.000 euro, hoặc tới 4 lần thiệt hại gây ra hay lợi nhuận thu được, dự định thu được, lấy mức nào cao hơn.",
+                            "Ngoài tiền phạt, tòa có thể cấm công ty ký hợp đồng với cơ quan nhà nước, tước quyền hoạt động trong một số lĩnh vực, đình chỉ hoạt động tới 6 năm, và với tội nghiêm trọng, ra lệnh giải thể pháp nhân. Tám tình huống được Phòng Thương mại Andorra nêu làm ví dụ gồm hối lộ để lấy giấy phép, gian lận thuế bán lẻ, không nộp bảo hiểm xã hội, làm việc không có biện pháp an toàn, bán thực phẩm gây nguy hiểm nghiêm trọng cho sức khỏe, đổ chất thải trái phép và rửa tiền qua bất động sản."
+                      ]
+                },
+                {
+                      h: "Có chương trình tuân thủ hiệu quả từ trước thì được miễn trách nhiệm",
+                      p: [
+                            "Điểm then chốt là điều khoản miễn trách nhiệm: công ty được miễn trách nhiệm hình sự nếu trước khi tội xảy ra đã triển khai hiệu quả một hệ thống tổ chức, quản lý phù hợp để giảm đáng kể nguy cơ phạm tội cùng loại. Chỉ có bộ quy tắc đạo đức hay sổ tay cất trong tủ là không đủ; luật đòi hỏi đánh giá rủi ro hình sự, quy trình kiểm soát nội bộ, quản lý tài chính, kênh tố giác, đào tạo nhân viên, khung kỷ luật, rà soát định kỳ và một cơ quan giám sát độc lập có quyền tiếp cận trực tiếp hội đồng quản trị.",
+                            "Doanh nghiệp nhỏ được nộp báo cáo tài chính rút gọn hưởng chế độ giản lược: hội đồng quản trị có thể trực tiếp giám sát chương trình tuân thủ và không bắt buộc có khung kỷ luật riêng. Chương trình lập sau khi tội đã xảy ra không giúp miễn trách nhiệm, nhưng công ty vẫn có thể được giảm nhẹ nếu tự thú, cung cấp chứng cứ quyết định, bồi thường thiệt hại hoặc triển khai chương trình hiệu quả trước khi phiên tòa miệng bắt đầu."
+                      ]
+                },
+                {
+                      h: "Tuổi đồng ý tăng 14 lên 16, thêm tội môi giới dịch vụ tình dục trực tuyến",
+                      p: [
+                            "Bộ luật mới nâng tuổi đồng ý tình dục từ 14 lên 16, sau khi đa số nghị viện rút lại đề xuất ban đầu là 18 vì cho rằng không phù hợp thực tế giới trẻ và thiếu đồng thuận xã hội. Ngoại lệ gần tuổi vẫn giữ: quan hệ không bị phạt nếu chênh lệch tuổi không quá 3 năm và người nhỏ tuổi ít nhất 14 tuổi.",
+                            "Luật cũng tạo tội danh mới về môi giới, tạo điều kiện cho dịch vụ tình dục trong môi trường số (Điều 173), với khung 6 tháng đến 3 năm tù, nhắm vào dịch vụ trực tuyến tương tác đồng thời giữa người cung cấp và khách; người mua chỉ bị phạt khi người biểu diễn là trẻ vị thành niên hoặc người khuyết tật. Hành vi ép thay đổi xu hướng tính dục hay bản dạng giới bằng bạo lực, đe dọa, cưỡng ép bị phạt 3 tháng đến 3 năm tù, nặng hơn nếu nạn nhân dễ bị tổn thương, và quảng bá các thực hành này bị cấm."
+                      ]
+                }
+          ],
+          nguon: [
+                {
+                      ten: "All Andorra — Andorran companies could face criminal liability starting in 2027 (25/11/2026)",
+                      link: "https://all-andorra.com/andorran-companies-could-face-criminal-liability-starting-in-2027/"
+                },
+                {
+                      ten: "World Compliance Association — Law 18/2026 of 15 July, amending the Criminal Code (Andorra)",
+                      link: "https://www.worldcomplianceassociation.com/noticias2026.php?e=qb52i3984&language=en"
+                },
+                {
+                      ten: "Alto — Andorra Sets Consent Age at 16 in Penal Code Reform, Bans Conversion Therapy (06/2026)",
+                      link: "https://www.alto.ad/politics/2026/06/andorra-sets-age-of-consent-at-16-after-democrat"
+                }
+          ]
     }
   ]
 };
