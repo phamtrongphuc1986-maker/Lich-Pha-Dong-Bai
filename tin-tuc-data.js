@@ -5,12 +5,26 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Hai 14/12/2026 — bản tin chiều",
+  capNhat: "Thứ Ba 15/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Iran ra lệnh sẵn sàng nổ súng vào tàu chiến Mỹ nếu tiến quá gần: phong tỏa hải quân bước vào giai đoạn đối đầu trực tiếp",
+          baiViet: [
+            "Tehran đã phát lệnh cho các lực lượng vũ trang sẵn sàng tấn công tàu chiến Mỹ nếu các tàu này tiến lại gần hơn một khoảng cách nhất định để kiểm soát tàu Iran, quan chức an ninh cấp cao Mohsen Rezaei tuyên bố trong cuộc phỏng vấn phát trên truyền hình nhà nước tối thứ Hai 14/12. Rezaei, thư ký Hội đồng An ninh Quốc gia Tối cao Iran, nói đây là mệnh lệnh đầu tiên nhằm phá vỡ vòng phong tỏa hải quân của Mỹ do Bộ Tổng tham mưu ban hành và sẽ còn các giai đoạn tiếp theo, dù ông không nêu rõ khoảng cách kích hoạt việc nổ súng. Washington đã tái áp đặt phong tỏa hải quân đối với Iran từ tháng 7, sau khi thỏa thuận tạm thời chấm dứt chiến tranh bị đình trệ, rồi bổ sung thêm các hạn chế hàng không và vận tải đường bộ qua các gói trừng phạt tiếp theo.",
+            "Trong cùng ngày, một kênh ngoại giao hiếm hoi được mở ra: Hồng y Pietro Parolin, Quốc vụ khanh Vatican — quan chức cấp cao thứ hai sau Giáo hoàng Leo XIV — đã điện đàm với Tổng thống Iran Masoud Pezeshkian vào chiều thứ Hai. Vatican cho biết Hồng y Parolin bày tỏ sự gần gũi của Giáo hoàng với người dân Iran và nhấn mạnh chỉ đối thoại, đàm phán mới dẫn tới hòa bình công bằng, lâu dài ở Trung Đông, đồng thời hy vọng dân thường được bảo vệ. Tuần trước, Parolin đã gặp trực tiếp Bộ trưởng Văn hóa Iran tại Italy, và phía Iran khi đó đã đề nghị Vatican can thiệp giúp chấm dứt cuộc chiến mà Tehran gọi là bị áp đặt. Cuộc gọi trực tiếp ở cấp này giữa Vatican và Tehran được mô tả là bất thường và Vatican không nêu lý do cụ thể của cuộc điện đàm.",
+            "Hai diễn biến trong cùng một ngày cho thấy cục diện đang bị kéo theo hai hướng ngược nhau: mệnh lệnh nổ súng biến vòng phong tỏa từ một hoạt động thực thi thành tình huống mà một lần tiếp cận gần cũng có thể châm ngòi đối đầu trực tiếp với hải quân Mỹ, trong khi Vatican cố mở đường đàm phán. Iran tuyên bố kiểm soát việc qua lại eo biển Hormuz và chỉ mở lại khi Washington chấm dứt hành động thù địch, dỡ phong tỏa và miễn trừng phạt. Tới tối thứ Hai chưa có thông tin về vụ tấn công nào vào tàu chiến Mỹ, và phía Mỹ chưa công bố phản ứng chính thức trước tuyên bố của Rezaei."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/" },
+            { ten: "Reuters (Vatican)", link: "https://www.reuters.com/world/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-peace-2026-12-14/" },
+            { ten: "Vatican News", link: "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html" }
+          ],
+          gio: "Sáng, Dec 15"
+        },
         {
           tieuDe: "Động đất rạng sáng ở Cam Túc, Trung Quốc: ít nhất 61 người chết, hơn 100 người bị thương, hàng nghìn ngôi nhà hư hại",
           baiViet: [
@@ -39,20 +53,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 14"
         },
-        {
-          tieuDe: "Nổ nhà máy thuốc nổ ở Serbia: ít nhất 11 người chết, hơn 1.770 người bị thương — chính phủ không loại trừ khả năng phá hoại",
-          baiViet: [
-            "Rạng sáng thứ Bảy 12/12, chuỗi vụ nổ lớn đã xé toạc nhà máy thuốc nổ Prva Iskra ở Barič, thị trấn cách thủ đô Belgrade của Serbia khoảng 20–30 km về phía tây nam. Vụ nổ đầu tiên xảy ra khoảng 3 giờ sáng (giờ địa phương) tại khu nhà sấy thuốc nổ, rồi kích hoạt phản ứng dây chuyền; Viện địa chấn Serbia ghi nhận rung chấn mạnh 2,8 độ Richter cùng hơn 10 vụ nổ liên tiếp trong vòng 15 phút, ánh sáng vụ nổ soi rõ cả bầu trời Belgrade. Ít nhất 11 người thiệt mạng, trong đó có một lính cứu hỏa 42 tuổi — người cha của hai con — có mặt trong nhóm đầu tiên tới hiện trường; 1.772 người đã phải tới bệnh viện trên khắp Serbia, hơn 100 người phải nhập viện, phần lớn bị thương ở đầu và tay chân.",
-            "Chính quyền đã ban bố tình trạng khẩn cấp tại khu vực Obrenovac, ra lệnh sơ tán toàn bộ thị trấn Barič với khoảng 6.600 dân vì lo ngại các vụ nổ tiếp theo, đồng thời tuyên bố ba ngày quốc tang bắt đầu từ Chủ nhật. Nhà máy Prva Iskra thành lập từ năm 1938, chuyên sản xuất thuốc nổ mạnh dùng cho cả quân sự và dân sự; giám đốc nhà máy cho biết vụ nổ đầu tiên xảy ra đúng nơi chứa lượng lớn thuốc nổ. Văn phòng công tố tội phạm có tổ chức đã tiếp quản điều tra cùng cảnh sát và quân đội; Bộ trưởng Quốc phòng Bratislav Gasic tuyên bố “không loại trừ bất kỳ khả năng nào, kể cả phá hoại”. Cùng buổi sáng, một đám cháy khác bùng lên tại nhà máy xe quân sự Zastava TERVO ở Kragujevac, cách đó khoảng 100 km.",
-            "Thảm họa xảy ra đúng lúc Serbia đang trong giai đoạn chuyển giao chính trị nhạy cảm: phong trào sinh viên đã đánh bại chính quyền lâu năm của cựu tổng thống Aleksandar Vucic trong cuộc bầu cử tháng 10 nhưng chính phủ mới vẫn chưa thành lập, quyền thủ tướng Djuro Macut đang điều hành đất nước. Người dân Belgrade đã xếp hàng hiến máu suốt cuối tuần trong khi các đội cứu hộ vẫn đào bới đống đổ nát tìm người mất tích. Nguyên nhân chính thức vẫn chưa được xác định; với một nhà máy mà một số sản phẩm được cho là đã xuất hiện trong đạn dược xuất khẩu sang Ukraine, mọi giả thuyết — từ lỗi con người, sự cố kỹ thuật tới phá hoại — đều đang được đặt lên bàn."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents" },
-            { ten: "Associated Press", link: "https://www.wrur.org/npr-news/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700" }
-          ],
-          gio: "Chiều, Dec 13"
-        },
 
 
 
@@ -66,6 +66,19 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Tâm lý doanh nghiệp Nhật Bản cao nhất trong 35 năm: Ngân hàng Trung ương Nhật Bản gần như chắc chắn nâng lãi suất lên 1,5% vào thứ Sáu",
+          baiViet: [
+            "Chỉ số tâm lý kinh doanh của các nhà sản xuất lớn Nhật Bản đã tăng lên +27 trong quý 12, từ mức +24 của quý 9, cải thiện quý thứ bảy liên tiếp và chạm mức cao nhất kể từ tháng 5/1991, theo khảo sát tankan của Ngân hàng Trung ương Nhật Bản (BOJ) công bố thứ Hai 14/12. Nhóm doanh nghiệp phi sản xuất lớn cũng tăng từ +35 lên +36, cao hơn dự báo trung vị +35 của thị trường, trong cuộc khảo sát với 9.067 công ty thực hiện từ 10/11 đến 11/12. Các doanh nghiệp đánh giá điều kiện tài chính vẫn nới lỏng, không gặp khó khăn khi huy động vốn kể cả vay ngân hàng, cho thấy tác động của chu kỳ thắt chặt tiền tệ tới nay còn hạn chế.",
+            "Kết quả tankan củng cố lập luận cho đợt tăng lãi suất tiếp theo: BOJ họp hai ngày kết thúc vào thứ Sáu 18/12 và được kỳ vọng nâng lãi suất chính sách thêm 0,25 điểm phần trăm lên 1,5%, mức cao nhất trong ba thập kỷ. Trước đó, ngày 18/9, BOJ đã nâng lãi suất qua đêm lên 1,25% từ 1%, đưa chi phí vay của Nhật Bản lên cao nhất kể từ năm 1995. Kỳ vọng lạm phát của doanh nghiệp vẫn ở mức cao, giữ áp lực buộc ngân hàng trung ương tiếp tục tăng lãi suất để ngăn lạm phát vượt quá mức. Thị trường gần như đã định giá chắc chắn quyết định này, với xác suất tăng lãi suất được giao dịch ở mức 98% vào sáng thứ Hai theo dữ liệu Totan ICAP.",
+            "Khảo sát ý kiến các nhà kinh tế của Reuters cho thấy sau đợt tăng lên 1,5% vào thứ Sáu, BOJ có thể tăng tiếp lên 1,75% vào cuối tháng 3/2027. Với một nền kinh tế từng quen với lãi suất gần 0 trong nhiều thập kỷ, tâm lý doanh nghiệp ở đỉnh 35 năm vừa là tín hiệu phục hồi, vừa là lý do để BOJ không thể dừng lại: nếu doanh nghiệp vẫn vay vốn dễ dàng và kỳ vọng giá cả tiếp tục tăng, chính sách tiền tệ hiện tại vẫn bị coi là quá nới lỏng. Quyết định thứ Sáu sẽ là phép thử xem BOJ tăng lãi suất theo lộ trình đã báo trước hay phát tín hiệu cứng rắn hơn cho năm 2027."
+          ],
+          nguon: [
+            { ten: "Reuters qua Channel News Asia", link: "https://www.channelnewsasia.com/business/japan-business-mood-hits-35-year-high-cementing-case-higher-boj-rates-6713901" },
+            { ten: "The Japan Times", link: "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/" }
+          ],
+          gio: "Sáng, Dec 15"
+        },
         {
           tieuDe: "Ngân hàng Trung ương Anh nhiều khả năng tăng lãi suất lần thứ hai trong hơn một tháng: lạm phát 3,6% sắp vượt gấp đôi mục tiêu",
           baiViet: [
@@ -92,20 +105,6 @@ window.TIN_TUC = {
           ],
           gio: "Sáng, Dec 14"
         },
-        {
-          tieuDe: "Thủ tướng Anh Burnham mang dự thảo chuẩn an toàn AI tới G20 Miami: con người phải luôn kiểm soát được trí tuệ nhân tạo",
-          baiViet: [
-            "Thủ tướng Anh Andy Burnham lên đường tới Miami vào Chủ nhật 13/12 với tham vọng giành cho nước Anh vai trò dẫn dắt trong việc thuyết phục các nước G20 thống nhất quy tắc kiểm soát trí tuệ nhân tạo, theo Reuters. Ông mang theo bản dự thảo tiêu chuẩn an toàn cho AI tiên tiến do Viện An toàn AI của Anh công bố ngày 10/12 — ba tài liệu kỹ thuật xoay quanh ba nguyên tắc: phát hiện kịp thời khi AI đi chệch hướng và can thiệp được, minh bạch về tốc độ phát triển của AI, kiểm tra và ghi chép đầy đủ rủi ro trước các hoạt động có mức rủi ro cao như huấn luyện mô hình lớn. Các tiêu chuẩn này hoàn toàn tự nguyện, không tạo nghĩa vụ pháp lý mới và cũng không chứng nhận nhà phát triển nào là an toàn.",
-            "Burnham muốn cuộc tranh luận xoay quanh bốn nguyên tắc: con người kiểm soát ở mọi cấp độ, nhà phát triển minh bạch, kiểm chứng độc lập và dùng AI vì mục đích tốt. Mục tiêu của ông là khởi động đối thoại tại Miami để tới hội nghị G20 tiếp theo — do chính Anh làm chủ tịch và tổ chức tại Manchester vào tháng 11/2027 — các lãnh đạo có thể ký một thỏa thuận chung. Viện An toàn AI, thành lập năm 2023 dưới thời cựu thủ tướng Rishi Sunak, được London xem là công cụ để giữ vai trò trung tâm trong cuộc tranh luận toàn cầu về AI. Thách thức lớn nhất của Burnham là Tổng thống Mỹ Donald Trump — chủ nhà G20 năm nay — vốn ít mặn mà với quy định, nên London sẽ phải vận động thận trọng để giữ được sự ủng hộ của Washington.",
-            "Ngoài AI, Burnham cho biết ông cũng sẽ nêu vấn đề Ukraine tại Miami. Thượng đỉnh G20 lần này diễn ra trong bối cảnh công nghệ AI đang phát triển với tốc độ khiến chính các nhà quản lý cũng khó theo kịp — và London muốn biến nỗi lo đó thành một chương trình nghị sự chung thay vì để mỗi nước tự xoay xở. Liệu các nước G20 có chấp nhận đặt “con người phải luôn kiểm soát” làm nguyên tắc chung hay không sẽ là thước đo đầu tiên cho tham vọng của Anh; nếu Miami chỉ dừng ở vài câu chung chung về hợp tác, thỏa thuận Manchester năm sau sẽ khó thành hình."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/" },
-            { ten: "Moneycontrol", link: "https://www.moneycontrol.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-article-14101325.html/amp" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims" }
-          ],
-          gio: "Chiều, Dec 13"
-        },
 
 
 
@@ -119,6 +118,20 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Tại G20 Miami, Tổng thống Brazil Lula cảnh báo 'vũ khí hóa thương mại' bằng thuế quan phân biệt và chỉ trích việc loại Nam Phi",
+          baiViet: [
+            "Tổng thống Brazil Luiz Inacio Lula da Silva đã dùng phiên toàn thể đầu tiên của thượng đỉnh G20 tại Miami ngày thứ Hai 14/12 để cảnh báo rằng chấp nhận phân biệt đối xử về thuế quan giữa các nước cũng tương đương với vũ khí hóa thương mại, và quan hệ thương mại phải dựa trên lợi ích chung chứ không phải tranh chấp địa chính trị. Ông lập luận tăng trưởng kinh tế cần ổn định, khả năng dự đoán và lòng tin, trong khi chiến tranh và các đợt tăng thuế diện rộng đi ngược lại cả ba yếu tố đó. Các hành động thương mại đơn phương, theo Lula, đáng lên án vì gây hậu quả thực tế như thiếu hụt nguồn cung, lạm phát và thất nghiệp, đồng thời vi phạm các quy tắc quốc tế.",
+            "Lula cũng chỉ trích quyết định của Mỹ loại Nam Phi — nền kinh tế lớn nhất châu Phi và thành viên sáng lập G20 — khỏi thượng đỉnh lần này, đồng thời ủng hộ Ba Lan trở thành thành viên thường trực. Ông nói bãi bỏ quy định và tình trạng dư thừa công suất không phải đáp án cho các mối lo của G20, gọi bãi bỏ quy định là công thức dẫn tới thảm họa, và ví G20 hiện nay như người đánh mất chìa khóa ở chỗ tối nhưng lại đi tìm dưới cột đèn đường. Brazil và Mỹ được cho là đang hướng tới một cuộc đối đầu nữa tại hội nghị vì bất đồng với ít nhất hai sáng kiến của Mỹ về dồi dào năng lượng và bãi bỏ quy định thương mại, điều có thể đe dọa đồng thuận về tuyên bố chung cuối cùng.",
+            "Phát biểu của Lula diễn ra trong bối cảnh Brazil đã trải qua nhiều vòng thuế quan kể từ khi Tổng thống Donald Trump nhậm chức năm ngoái, và ông nổi lên như một trong những tiếng nói bảo vệ hệ thống thương mại đa phương mạnh nhất tại hội nghị. Ngày đầu tiên của thượng đỉnh khép lại với nhiều lãnh đạo vắng mặt và các thỏa thuận song phương còn dang dở: Mexico tuyên bố sẽ không ký hiệp định thương mại với Mỹ tại G20 lần này. Liệu tuyên bố chung của hội nghị hai ngày có giữ được ngôn ngữ về thương mại tự do hay không sẽ là thước đo mức độ rạn nứt mà Lula cảnh báo."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/americas/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-2026-12-14/" },
+            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5244937" },
+            { ten: "Arab News", link: "https://www.arabnews.com/world/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-3016485" }
+          ],
+          gio: "Sáng, Dec 15"
+        },
         {
           tieuDe: "G20 khai mạc tại sân golf Doral của Trump ở Miami: ký thỏa thuận thương mại với Việt Nam trong ngày đầu, kỳ vọng đột phá thấp",
           baiViet: [
@@ -144,20 +157,6 @@ window.TIN_TUC = {
             { ten: "PR Newswire (thông cáo của BP)", link: "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html" }
           ],
           gio: "Sáng, Dec 14"
-        },
-        {
-          tieuDe: "Tập đoàn Kingdom Holding của Hoàng tử Alwaleed muốn mua 17% ngân hàng Riyad với giá 3,8 tỷ USD từ quỹ đầu tư Saudi",
-          baiViet: [
-            "Kingdom Holding Company — tập đoàn đầu tư do tỷ phú Hoàng tử Alwaleed bin Talal làm chủ tịch — đã ký biên bản ghi nhớ không ràng buộc với Quỹ Đầu tư Công (PIF) của Saudi Arabia để mua 17% cổ phần ngân hàng Riyad Bank với giá 14,28 tỷ riyal (khoảng 3,8 tỷ USD), theo hồ sơ công bố trên sàn chứng khoán Saudi (Tadawul) ngày Chủ nhật 13/12. Thỏa thuận bao gồm 680 triệu cổ phiếu phổ thông với giá đề xuất 21 riyal/cổ phiếu, thực hiện qua giao dịch thỏa thuận riêng thay vì mua trên thị trường mở. Nếu hoàn tất, Kingdom Holding sẽ trở thành cổ đông lớn nhất của Riyad Bank — một trong những ngân hàng cho vay chủ lực của Saudi Arabia — trong khi tỷ lệ sở hữu của PIF giảm từ 21,75% xuống còn khoảng 4,75%.",
-            "Biên bản có hiệu lực ba tháng kể từ ngày ký 12/12, trong thời gian đó hai bên sẽ đàm phán thỏa thuận mua bán chính thức; nếu không ký được hợp đồng cuối cùng hoặc hai bên cùng đồng ý dừng lại, biên bản sẽ tự hết hiệu lực. Cả hai bên đều chưa bổ nhiệm cố vấn tài chính, và việc hoàn tất vẫn cần phê duyệt nội bộ lẫn phê duyệt của cơ quan quản lý. Kingdom Holding cho biết đang cân nhắc nhiều phương án tài trợ, trong đó có việc bán bớt một số khoản đầu tư quốc tế tại Mỹ, Canada, Trung Quốc, Pháp, Tây Ban Nha, Anh và Australia. Công ty cũng nhấn mạnh biên bản hiện không gây tác động tài chính đáng kể nào và chưa có gì chắc chắn rằng thương vụ sẽ đi tới cùng.",
-            "Điểm đáng chú ý là đây là giao dịch giữa các bên liên quan: PIF hiện nắm 16,865% cổ phần của chính Kingdom Holding, đồng thời một thành viên hội đồng quản trị của Kingdom Holding giữ vai trò điều hành tại PIF. Thương vụ phản ánh xu hướng lớn hơn ở Saudi Arabia — chuyển dần tài sản ngân hàng từ tay quỹ đầu tư nhà nước sang khu vực tư nhân, trong lúc PIF tiếp tục tái cơ cấu danh mục để dồn vốn cho các dự án trọng điểm của tầm nhìn kinh tế 2030. Thị trường sẽ theo dõi sát ba tháng tới: một thỏa thuận chính thức sẽ là tín hiệu mạnh về niềm tin của giới đầu tư tư nhân Saudi vào hệ thống ngân hàng trong nước."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/saudi-firm-kingdom-holding-plans-buy-17-stake-riyad-bank-38-billion-2026-12-13/" },
-            { ten: "Arab News", link: "https://www.arabnews.com/finance/kingdom-holding-explores-381bn-purchase-of-riyad-bank-stake-from-pif-3016291" },
-            { ten: "The National", link: "https://thenational.ae/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/" }
-          ],
-          gio: "Chiều, Dec 13"
         },
 
 
