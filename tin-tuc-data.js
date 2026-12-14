@@ -5,12 +5,40 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Chủ Nhật 13/12/2026 — bản tin chiều",
+  capNhat: "Thứ Hai 14/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Động đất rạng sáng ở Cam Túc, Trung Quốc: ít nhất 61 người chết, hơn 100 người bị thương, hàng nghìn ngôi nhà hư hại",
+          baiViet: [
+            "Một trận động đất mạnh đã làm rung chuyển vùng nông thôn đồi núi của tỉnh Cam Túc, tây bắc Trung Quốc, vào 5 giờ 13 phút sáng thứ Hai 14/12 theo giờ địa phương, gần ranh giới với khu tự trị Ninh Hạ. Trung tâm Mạng lưới Động đất Trung Quốc ghi nhận độ lớn 5,8 ở độ sâu 10 km tại huyện Hội Ninh thuộc thành phố Bạch Ngân, trong khi Cơ quan Khảo sát Địa chất Mỹ (USGS) ước tính độ lớn 5,4. Con số thương vong tăng nhanh trong ngày: từ 14 người chết và 66 người bị thương được công bố buổi sáng, tới trưa chính quyền địa phương cho biết riêng Cam Túc đã có ít nhất 59 người thiệt mạng và 116 người bị thương, cộng thêm 2 người chết và 5 người bị thương ở huyện Tây Cát của Ninh Hạ — nâng tổng số lên ít nhất 61 người chết.",
+            "Tâm chấn nằm trong vùng bán khô hạn với đồi dốc, khe sâu và các cộng đồng nông thôn nằm rải rác, nơi nhiều nhà ở nông thôn gần tâm chấn bị sập hoặc hư hại nặng. Truyền thông nhà nước Trung Quốc cho biết hàng nghìn ngôi nhà bị hư hại, một phần siêu thị và khách sạn bị sập khiến người dân mắc kẹt dưới đống đổ nát, và công tác tìm kiếm cứu nạn ở Cam Túc về cơ bản đã kết thúc vào buổi trưa theo Tân Hoa Xã. Chấn động cảm nhận được tại nhiều thành phố trong tỉnh, gồm Bạch Ngân, Lan Châu và Định Tây. Ủy ban Động đất Trung Quốc đã kích hoạt ứng phó khẩn cấp cấp III, tăng cường giám sát địa chấn và chia sẻ thông tin thiên tai.",
+            "Trận động đất xảy ra khi người dân còn đang ngủ, trong cái lạnh đầu đông ở vùng cao nguyên hoàng thổ — yếu tố khiến các ngôi nhà nông thôn xây bằng vật liệu yếu trở thành rủi ro lớn nhất, như nhiều trận động đất trước đây ở tây bắc Trung Quốc từng cho thấy. Việc con số thương vong tăng gấp hơn bốn lần chỉ trong vài giờ cho thấy mức độ thiệt hại ban đầu bị đánh giá thấp do địa hình chia cắt và các thôn xóm nằm xa nhau. Trọng tâm những ngày tới sẽ là chỗ ở tạm cho các hộ mất nhà, kiểm tra dư chấn và rà soát an toàn các công trình công cộng trong vùng."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/" },
+            { ten: "Arab News (AFP)", link: "https://www.arabnews.com/world/14-dead-in-earthquake-in-northwest-china-state-media-3016378" },
+            { ten: "The Express Tribune (Reuters)", link: "https://tribune.com.pk/story/2645511/earthquake-in-northwest-china-kills-at-least-61-damages-thousands-of-houses" }
+          ],
+          gio: "Chiều, Dec 14"
+        },
+        {
+          tieuDe: "Giao tranh tràn vào trạm y tế của Bác sĩ Không Biên Giới ở Congo: 18 người chết trong 4 ngày, 76.000 người tị nạn mất chỗ khám bệnh",
+          baiViet: [
+            "Ngày Chủ nhật 13/12, tổ chức Bác sĩ Không Biên Giới (MSF) lên tiếng tố cáo các nhóm vũ trang đã giao tranh ngay trong khuôn viên trạm y tế của tổ chức tại trại tị nạn Plaine Savo, tỉnh Ituri ở đông bắc Cộng hòa Dân chủ Congo. Trận đánh diễn ra hôm thứ Sáu 11/12 tại vùng Djugu: vũ khí nổ làm hư hại nhà thuốc và phòng tiêm chủng, buộc bệnh nhân cùng nhân viên y tế phải bỏ chạy. Hai bệnh nhân của MSF đã chết vì thương tích do giao tranh ngăn không cho chuyển họ tới bệnh viện bên ngoài. Trước đó, đụng độ trong và quanh trại suốt bốn ngày đã khiến ít nhất 18 người thiệt mạng và 30 người bị thương, theo con số tạm thời MSF công bố.",
+            "Plaine Savo đang chứa khoảng 76.000 người phải rời bỏ nhà cửa vì bạo lực vũ trang, trong điều kiện nước sạch cực kỳ hạn chế và đã nhiều tháng không có đợt phát lương thực nào. MSF có mặt tại đây từ tháng 2/2026 và là một trong số rất ít tổ chức nhân đạo còn hoạt động; tổ chức này cũng là bên duy nhất cấp nước cho trại bằng xe bồn và khử trùng. Trưởng phái bộ MSF tại Ituri, Frédéric Lai Manantsoa, nhấn mạnh trạm y tế được đánh dấu rõ ràng và mọi nhóm vũ trang trong vùng đều biết, đồng thời lên án việc giao tranh tràn vào cơ sở y tế là coi thường sự bảo vệ dành cho dân thường, bệnh nhân và nhân viên y tế.",
+            "Bạo lực chưa dừng ở Plaine Savo: hôm thứ Bảy 12/12, giao tranh ở ngoại ô thị trấn Drodro — nơi MSF cũng có mặt — buộc tổ chức phải tạm dừng hoạt động tại đó. Ituri đồng thời là tâm điểm của đợt bùng phát Ebola đang lan nhanh, và MSF cảnh báo các trận đánh đang cản trở cả đội ứng phó Ebola. Khi một trại 76.000 người chỉ còn vài tổ chức nhân đạo bám trụ mà trạm y tế cũng không còn là vùng an toàn, cái giá không chỉ là hai bệnh nhân không kịp chuyển viện — mà là nguy cơ cả một cộng đồng tị nạn bị cắt khỏi chăm sóc y tế, nước sạch và khả năng kiểm soát dịch bệnh."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/africa/armed-clashes-disrupt-msf-operations-congo-displacement-camp-2026-12-13/" },
+            { ten: "Associated Press", link: "https://www.reflector.com/news/national/fighting-among-armed-groups-reaches-doctors-without-borders-health-post-group-says/article_26156ef7-29b3-573d-bb16-ebd745593609.html" },
+            { ten: "Médecins Sans Frontières (MSF)", link: "https://www.msf.org/drc-%E2%80%93-msf-condemns-attack-struck-its-health-post-plaine-savo-displacement-camp-ituri-province" }
+          ],
+          gio: "Sáng, Dec 14"
+        },
         {
           tieuDe: "Nổ nhà máy thuốc nổ ở Serbia: ít nhất 11 người chết, hơn 1.770 người bị thương — chính phủ không loại trừ khả năng phá hoại",
           baiViet: [
@@ -24,34 +52,6 @@ window.TIN_TUC = {
             { ten: "Associated Press", link: "https://www.wrur.org/npr-news/2026-12-12/huge-blast-at-serbian-explosives-factory-kills-at-least-11-and-injures-over-1-700" }
           ],
           gio: "Chiều, Dec 13"
-        },
-        {
-          tieuDe: "Thượng viện Mỹ thông qua dự luật ngân sách 82–14, Trump ký luật ngay trong đêm — tránh đóng cửa chính phủ trước Giáng sinh",
-          baiViet: [
-            "Thượng viện Mỹ đã thông qua dự luật ngân sách tạm thời với 82 phiếu thuận, 14 phiếu chống vào tối thứ Sáu 11/12, chỉ vài giờ trước thời hạn nửa đêm — và Tổng thống Donald Trump ký ban hành ngay trong ngày thứ Bảy, theo AP và Al Jazeera. Dự luật giữ hầu hết cơ quan liên bang hoạt động ở mức chi hiện tại tới ngày 19/3/2027, đồng thời cấp đủ ngân sách cả năm tài khóa 2027 cho Bộ Cựu chiến binh, các dự án xây dựng quân sự và cơ quan lập pháp. Hạ viện đã thông qua dự luật này từ thứ Tư với tỷ lệ 344–74.",
-            "Cuộc bỏ phiếu bị kéo dài nhiều giờ vì Thượng nghị sĩ Cộng hòa Rick Scott (Florida) đòi gắn kèm dự luật biến giờ tiết kiệm ánh sáng ban ngày thành vĩnh viễn — yêu cầu cuối cùng không được chấp nhận. Việc Thượng viện phải quay sang dùng bản dự luật hẹp của Hạ viện diễn ra sau khi nỗ lực gói thỏa thuận lưỡng đảng rộng hơn đổ vỡ, và các ưu tiên cuối năm khác như quốc phòng, nông nghiệp và kiểm soát xuất khẩu sẽ phải chờ tới năm mới. Đáng chú ý, thời hạn mới 19/3 rơi đúng lúc đảng Dân chủ nắm cả hai viện Quốc hội sau bầu cử giữa kỳ, nên một cuộc đối đầu ngân sách khác gần như chắc chắn sẽ nổ ra vào đầu năm.",
-            "Ngoài việc giữ chính phủ mở cửa, dự luật còn kèm thêm kinh phí đóng tàu hải quân và chương trình trí tuệ nhân tạo, an ninh mạng của Bộ Quốc phòng, cùng điều khoản trao cho Tổng thống quyền kiểm soát Văn phòng Bản quyền Mỹ — một điểm được các công ty AI đặc biệt quan tâm vì liên quan tới chính sách sở hữu trí tuệ. Với người dân Mỹ, kết quả trước mắt rất cụ thể: không còn cảnh hàng trăm nghìn công chức liên bang bị cho nghỉ không lương và nguy cơ ùn tắc tại sân bay ngay trước kỳ nghỉ lễ cuối năm."
-          ],
-          nguon: [
-            { ten: "Associated Press", link: "https://www.theweek.in/wire-updates/international/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trump-s-desk-for-signature.html" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump" },
-            { ten: "CNN", link: "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?cid=external-feeds_iluminar_meta" }
-          ],
-          gio: "Sáng, Dec 13"
-        },
-        {
-          tieuDe: "FIA yêu cầu Liên đoàn Ô tô Nga đóng cửa văn phòng tại Ukraine trong 3 tháng — vi phạm điều lệ sau khiếu nại từ tháng 8",
-          baiViet: [
-            "Liên đoàn Ô tô Quốc tế (FIA) đã yêu cầu Liên đoàn Ô tô Nga (RAF) đóng cửa mọi văn phòng và chi nhánh đang hoạt động trên lãnh thổ Ukraine trong vòng ba tháng, sau cuộc bỏ phiếu của Hội đồng Thể thao Mô tô Thế giới ngày 10/12 tại Thượng Hải, theo Reuters. FIA xác nhận sự hiện diện của RAF tại Ukraine vi phạm điều lệ của FIA và bộ quy tắc thể thao quốc tế. Các văn phòng bị ảnh hưởng nằm ở Crimea, thành phố Sevastopol cùng các tỉnh Donetsk và Zaporizhzhia — những vùng lãnh thổ được Liên hợp quốc công nhận là thuộc chủ quyền Ukraine.",
-            "Vụ việc bắt đầu từ khiếu nại chính thức mà Liên đoàn Ô tô Ukraine (FAU) gửi lên FIA hồi tháng 8, cho rằng phía Nga đã mở rộng hoạt động sang các vùng lãnh thổ bị chiếm đóng. Trước cuộc bỏ phiếu, FAU vận động ráo riết bằng thư từ và điện thoại tới các thành viên FIA để giành ủng hộ. Người phát ngôn FIA cho biết RAF đã được thông báo chính thức về yêu cầu đóng cửa, và hạn chót rơi vào khoảng giữa tháng 3/2027. Đây là lần hiếm hoi một liên đoàn thể thao quốc tế ra phán quyết trực tiếp về hoạt động của Nga tại các vùng lãnh thổ Ukraine kể từ khi chiến tranh toàn diện nổ ra tháng 2/2022.",
-            "Quyết định này cho thấy thể thao quốc tế vẫn là một mặt trận ngoại giao song song với chiến trường và bàn đàm phán. Trong khi Tổng thống Mỹ Donald Trump vừa thông báo Nga đồng ý ngừng bắn dịp lễ ở Ukraine, FIA chọn cách siết kỷ luật nội bộ: không cấm vận vận động viên, mà gỡ bỏ bộ máy tổ chức của Nga khỏi lãnh thổ Ukraine. Giới quan sát sẽ theo dõi xem RAF có tuân thủ hạn ba tháng hay không — và liệu các liên đoàn thể thao khác có noi theo tiền lệ này trong những tháng tới."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/sports/formula1/fia-orders-russian-automobile-federation-close-offices-ukraine-2026-12-12/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/sport/formula-one/fia-orders-russian-automobile-federation-to-close-offices-in-ukraine" },
-            { ten: "LIGA.net", link: "https://news.liga.net/en/war/news/the-fia-has-ordered-the-russian-automobile-federation-to-close-its-branches-in-the-occupied-territories-of-ukraine" }
-          ],
-          gio: "Chiều, Dec 12"
         },
 
 
@@ -67,6 +67,32 @@ window.TIN_TUC = {
       ten: "🔷 Tin G7",
       tin: [
         {
+          tieuDe: "Ngân hàng Trung ương Anh nhiều khả năng tăng lãi suất lần thứ hai trong hơn một tháng: lạm phát 3,6% sắp vượt gấp đôi mục tiêu",
+          baiViet: [
+            "Ngân hàng Trung ương Anh (BoE) nhiều khả năng sẽ tăng lãi suất trong tuần này — lần tăng thứ hai chỉ trong hơn một tháng — khi lạm phát do chiến tranh Iran tiếp tục đe dọa. BoE từng giữ nguyên chi phí vay lâu hơn Cục Dự trữ Liên bang Mỹ và Ngân hàng Trung ương châu Âu khi giá năng lượng tăng vọt trong năm nay, trước khi tăng 0,25 điểm phần trăm lên 4% vào tháng 11. Lạm phát hiện ở mức 3,6% và được dự báo sớm vượt gấp đôi mục tiêu 2%, khiến giới đầu tư tin rằng Ủy ban Chính sách Tiền tệ sẽ phê duyệt một đợt tăng nữa vào thứ Năm, cùng ngày ECB cũng được kỳ vọng nối tiếp đợt tăng của Fed tuần trước. Thống đốc Andrew Bailey đã nói đợt tăng tháng 11 khó là đợt cuối nếu xung đột Iran chưa được giải quyết.",
+            "Quyết định tuần này có thể sít sao hơn tháng 11, khi cả chín thành viên ủy ban đều ủng hộ tăng lãi suất. Các hộ gia đình Anh đang đối mặt hóa đơn năng lượng tăng 26% vào tháng 1, trong khi chính phủ của Thủ tướng Andy Burnham chỉ đủ khả năng chi một gói hỗ trợ nhỏ. Ngay cả khi BoE giữ nguyên lãi suất vào thứ Năm, đó có thể chỉ là một quãng nghỉ ngắn, với tháng 2 vẫn là thời điểm khả thi cho đợt thắt chặt tiếp theo; ngược lại, tăng ngay trong tháng 12 sẽ làm giảm khả năng phải tăng thêm trong năm tới. Dữ liệu lao động và lạm phát công bố thứ Ba và thứ Tư — nếu yếu hơn dự kiến — vẫn có thể thay đổi kỳ vọng.",
+            "Giới phân tích chia rẽ về đỉnh lãi suất: Capital Economics cho rằng lạm phát sẽ giảm nhanh, trở lại mục tiêu 2% vào năm 2028, lãi suất cơ bản đạt đỉnh khoảng 4,25% rồi được cắt giảm cuối năm 2027; trong khi hợp đồng tương lai lãi suất cho thấy nhà đầu tư đặt cược thêm hai đợt tăng nữa ngay giữa năm 2027, và Nomura dự báo tới ba đợt tăng, đỉnh 4,75%, đợt cắt giảm đầu tiên chỉ vào nửa cuối năm 2028. Kinh tế Anh tăng trưởng mạnh hơn dự kiến trước cú sốc Iran nhưng được dự báo chậm lại trong năm 2027 — BoE đang phải cân bằng giữa việc dập lạm phát năng lượng và không bóp nghẹt đà phục hồi mong manh đó."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/" },
+            { ten: "Reuters (khảo sát kinh tế gia)", link: "https://www.reuters.com/world/uk/bank-england-wait-until-february-next-raise-rates-say-economists-2026-11-13/" }
+          ],
+          gio: "Chiều, Dec 14"
+        },
+        {
+          tieuDe: "Thủ tướng Anh Burnham bác bỏ 'thuế Netflix' nuôi BBC: không ai phải trả thêm ngoài phí truyền hình 180 bảng",
+          baiViet: [
+            "Trên chuyến bay tới hội nghị G20 ở Miami hôm Chủ nhật 13/12, Thủ tướng Anh Andy Burnham tuyên bố loại trừ dứt khoát ý tưởng đánh thêm một khoản phụ thu lên các hộ dùng dịch vụ xem theo yêu cầu để tài trợ BBC. 'Chúng ta sẽ không có khoản thu nào chồng lên phí truyền hình. Điều đó sẽ không xảy ra và đã bị loại trừ một cách chắc chắn', ông nói với báo giới, khẳng định người dân sẽ không phải trả nhiều hơn mức phí truyền hình, bất kể mức đó là bao nhiêu. Ông gọi tin đồn về một 'thuế Netflix' là câu chuyện dọa nạt do các đối thủ của BBC dựng lên, đồng thời nói mình sẵn sàng chịu mất lòng dân để bảo vệ nguồn tài trợ của đài truyền hình công.",
+            "Tranh cãi bùng lên vì chính phủ Anh sắp công bố trong tuần này cải cách cách BBC được trả tiền trong thập kỷ tới. Mô hình hiện tại dựa trên phí truyền hình 180 bảng mỗi năm, chỉ áp cho hộ xem hoặc ghi hình truyền hình trực tiếp trên bất kỳ kênh nào và người dùng iPlayer của BBC — ai chỉ xem nội dung theo yêu cầu trên Netflix, Amazon Prime Video hay Disney+ thì không phải đóng. Khi khán giả chuyển mạnh sang streaming và mạng xã hội, nền tảng đóng phí thu hẹp dần: theo phân tích của BBC được ông Burnham dẫn lại, 95% người dân dùng dịch vụ BBC nhưng chỉ 80% đóng phí.",
+            "Điều ông Burnham chưa trả lời là câu hỏi cốt lõi: có mở rộng diện đóng phí sang người chỉ xem streaming hay không, và thu bằng cách nào. Các bộ trưởng được cho là cân nhắc việc mở rộng diện đóng để có thể hạ phí từ 180 bảng xuống khoảng 150 bảng; BBC muốn một khoản thu theo hộ gần như áp cho mọi nhà, thu qua hóa đơn thuế địa phương — nhưng chính Tổng giám đốc BBC Matt Brittin hôm Chủ nhật thừa nhận cơ chế thu qua thuế địa phương 'không hay lắm'. Văn phòng Thủ tướng nói chưa quyết định cả hai vấn đề. Với một nước G7 mà đài công là trụ cột văn hóa, bài toán không còn là có giữ phí truyền hình hay không — ông Burnham đã chốt là giữ — mà là ai phải đóng trong thời đại streaming."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/uk/uks-burnham-rules-out-funding-bbc-with-licence-fee-top-up-on-demand-tv-users-2026-12-13/" },
+            { ten: "The Times", link: "https://www.thetimes.com/uk/media/article/council-tax-bbc-licence-fee-matt-brittin-cjk6hxlt5" }
+          ],
+          gio: "Sáng, Dec 14"
+        },
+        {
           tieuDe: "Thủ tướng Anh Burnham mang dự thảo chuẩn an toàn AI tới G20 Miami: con người phải luôn kiểm soát được trí tuệ nhân tạo",
           baiViet: [
             "Thủ tướng Anh Andy Burnham lên đường tới Miami vào Chủ nhật 13/12 với tham vọng giành cho nước Anh vai trò dẫn dắt trong việc thuyết phục các nước G20 thống nhất quy tắc kiểm soát trí tuệ nhân tạo, theo Reuters. Ông mang theo bản dự thảo tiêu chuẩn an toàn cho AI tiên tiến do Viện An toàn AI của Anh công bố ngày 10/12 — ba tài liệu kỹ thuật xoay quanh ba nguyên tắc: phát hiện kịp thời khi AI đi chệch hướng và can thiệp được, minh bạch về tốc độ phát triển của AI, kiểm tra và ghi chép đầy đủ rủi ro trước các hoạt động có mức rủi ro cao như huấn luyện mô hình lớn. Các tiêu chuẩn này hoàn toàn tự nguyện, không tạo nghĩa vụ pháp lý mới và cũng không chứng nhận nhà phát triển nào là an toàn.",
@@ -79,34 +105,6 @@ window.TIN_TUC = {
             { ten: "The Straits Times", link: "https://www.straitstimes.com/world/europe/britains-burnham-heads-to-g20-with-ambitious-ai-aims" }
           ],
           gio: "Chiều, Dec 13"
-        },
-        {
-          tieuDe: "Canada và Ấn Độ chốt đàm phán hiệp định thương mại tự do CEPA: giảm hoặc xóa thuế với hơn 95% hàng hóa, mục tiêu thương mại 70 tỷ CAD vào 2030",
-          baiViet: [
-            "Canada và Ấn Độ đã kết thúc đàm phán hiệp định Đối tác Kinh tế Toàn diện (CEPA), Thủ tướng Canada Mark Carney tuyên bố ngày thứ Bảy 12/12 tại Ottawa trong chuyến thăm của Thủ tướng Ấn Độ Narendra Modi — chuyến thăm song phương đầu tiên của ông Modi tới Canada sau hơn một thập kỷ, theo Reuters. Hiệp định sẽ giảm hoặc xóa thuế quan với hơn 95% hàng hóa thương mại song phương, và hai bên đặt mục tiêu tăng gấp đôi kim ngạch lên 70 tỷ đô la Canada vào năm 2030. Ông Carney gọi đây là một trong những hiệp định toàn diện nhất mà Ấn Độ từng đàm phán.",
-            "Đàm phán được khởi động lại từ tháng 11/2025 và trải qua 6 vòng, vòng cuối diễn ra từ 1–5/12, sau khi quan hệ hai nước được nối lại từ cuộc gặp tại thượng đỉnh G7 ở Kananaskis cách đây 18 tháng. Hai thủ tướng đã chứng kiến lễ trao đổi tuyên bố chính trị xác nhận kết thúc đàm phán, và hai bên đặt mục tiêu ký kết chính thức trong năm 2027. Hiệp định bao phủ thương mại hàng hóa và dịch vụ, đầu tư, di chuyển lao động chuyên môn và nhiều lĩnh vực hợp tác khác.",
-            "Bối cảnh của thỏa thuận là cả hai nước đều đang tìm cách đa dạng hóa thương mại ra khỏi nước Mỹ: Canada đối mặt thuế quan từ chính quyền Trump, còn Ấn Độ cũng đang đàm phán căng thẳng với Washington. Với Canada, CEPA mở cửa thị trường 1,4 tỷ dân đang tăng trưởng nhanh nhất trong nhóm G20; với Ấn Độ, đây là bước đi khẳng định vị thế sau khi New Delhi liên tiếp ký các thỏa thuận lớn với Anh và Liên minh châu Âu. Giới quan sát nhận định tốc độ chốt đàm phán trong vòng một năm là chưa từng có với hai nền kinh tế lớn và phức tạp như vậy."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/" },
-            { ten: "Associated Press", link: "https://www.burytimes.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/" },
-            { ten: "NDTV Profit", link: "https://www.ndtvprofit.com/world/when-pm-carney-speaks-the-world-listens-pm-modi-hails-canada-ties-at-toronto-rally-12452751" }
-          ],
-          gio: "Sáng, Dec 13"
-        },
-        {
-          tieuDe: "Trump ký chỉ thị an ninh mạng NSPM-19: cơ quan liên bang có 90 ngày rà soát rủi ro hệ thống, dùng AI tìm lỗ hổng",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump ngày 11/12 đã ký bản ghi nhớ an ninh quốc gia NSPM-19 mang tên 'Tăng cường an ninh mạng Mỹ trong kỷ nguyên siêu trí tuệ', yêu cầu các cơ quan dân sự liên bang rà soát toàn diện hệ thống công nghệ của mình trước các mối đe dọa mạng ngày càng tinh vi, theo AFP. Mỗi cơ quan phải lập danh mục đầy đủ các hệ thống công nghệ thông tin và công nghệ vận hành có kết nối internet trong vòng 30 ngày, rồi hoàn thành đánh giá rủi ro toàn diện cho từng hệ thống trong vòng 90 ngày. Các hệ thống trọng yếu phải được xác định trong 60 ngày và đánh giá sâu trong 60 ngày tiếp theo.",
-            "Điểm đáng chú ý là chỉ thị yêu cầu các cơ quan dùng trí tuệ nhân tạo — mà chính quyền gọi là 'siêu trí tuệ' — để phát hiện và vá lỗ hổng ở những nơi 'được phép, phù hợp và hiệu quả', đồng thời lập lộ trình loại bỏ hoặc thay thế các hệ thống cũ, hết hạn hỗ trợ trong vòng 12 tháng, tùy ngân sách được cấp. Văn bản cũng giao Nhà Trắng xem xét việc đặt tiêu chuẩn an ninh mạng tối thiểu làm điều kiện nhận một số khoản tài trợ liên bang, và yêu cầu Cơ quan An ninh mạng và Cơ sở hạ tầng (CISA) đẩy mạnh các công cụ phòng thủ dùng AI. AFP lưu ý chỉ thị không kèm thêm ngân sách mới cho nỗ lực này.",
-            "NSPM-19 nối tiếp sắc lệnh hành pháp tháng 6/2026 về đổi mới và an ninh AI, cho thấy an ninh mạng đã trở thành một trụ cột trong chương trình nghị sự công nghệ của chính quyền Trump — cùng lúc Nhà Trắng chuẩn bị đăng cai thượng đỉnh G20 với trí tuệ nhân tạo là một trong ba chủ đề chính. Với các cơ quan liên bang, đồng hồ đã bắt đầu chạy: danh mục hệ thống phải xong trước giữa tháng 1/2027, còn bản đánh giá rủi ro đầy đủ phải hoàn thành trong quý đầu năm sau."
-          ],
-          nguon: [
-            { ten: "AFP", link: "https://www.malaymail.com/amp/news/world/2026/12/12/trump-gives-us-agencies-90-days-to-find-cyber-flaws-as-ai-threats-grow/246909" },
-            { ten: "Nextgov", link: "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/" },
-            { ten: "The White House", link: "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/" }
-          ],
-          gio: "Chiều, Dec 12"
         },
 
 
@@ -122,6 +120,32 @@ window.TIN_TUC = {
       ten: "🟠 Tin G20",
       tin: [
         {
+          tieuDe: "G20 khai mạc tại sân golf Doral của Trump ở Miami: ký thỏa thuận thương mại với Việt Nam trong ngày đầu, kỳ vọng đột phá thấp",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump bước ra trung tâm sân khấu vào thứ Hai 14/12 khi chủ trì hội nghị thượng đỉnh G20 hai ngày tại câu lạc bộ golf Trump National Doral Miami ở miền nam Florida, với chương trình tập trung vào thương mại và xây dựng quan hệ. Sau thất bại của đảng Cộng hòa trong bầu cử giữa kỳ tháng trước, vị thế chính trị của ông Trump suy yếu và hy vọng về một bước đột phá lớn được đánh giá thấp, giữa căng thẳng về chính sách thuế quan của Mỹ với nhiều nơi trên thế giới. Lịch trình ngày đầu dày đặc: ký thỏa thuận thương mại với Việt Nam, hội đàm với Tổng thống Thổ Nhĩ Kỳ Tayyip Erdogan, gặp lãnh đạo các nước Trung Á, cùng lãnh đạo Pháp và Italy; tối thứ Hai ông chủ trì bữa tối cho toàn thể lãnh đạo G20 tại dinh thự Mar-a-Lago ở Palm Beach, cách Doral khoảng 105 km về phía bắc.",
+            "Điểm nhấn được chờ đợi nhất là bữa tối tối thứ Ba tại Doral với Chủ tịch Trung Quốc Tập Cận Bình — cuộc gặp thứ tư của hai nhà lãnh đạo trong năm nay — bàn về trí tuệ nhân tạo, kinh tế và địa chính trị, đồng thời rà soát thỏa thuận thương mại hiện tại. Ông Trump nói kỳ vọng gia hạn thỏa thuận đình chiến giữ thuế Mỹ–Trung ở mức 20%, trong khi hai bên đã thảo luận cắt giảm thuế trên 30 tỷ USD hàng hóa của mỗi phía nhưng tiến triển ít từ tháng 9. Bối cảnh thêm phức tạp bởi vụ bê bối liên quan tới CEO Nvidia Jensen Huang, kéo theo các hạn chế cấp phép mới của Mỹ đối với việc truy cập từ xa chip AI mạnh của Nvidia và đe dọa đáp trả từ Bắc Kinh.",
+            "G20 gồm 19 nền kinh tế lớn nhất thế giới cộng Liên minh châu Âu và Liên minh châu Phi, chiếm 85% GDP toàn cầu, 75% thương mại quốc tế và hai phần ba dân số thế giới. Hội nghị lần này khép lại nhiệm kỳ chủ tịch luân phiên của Mỹ, với Anh tiếp nhận vào năm tới. Không kỳ vọng có giải pháp cho cuộc chiến của Nga ở Ukraine: cả Tổng thống Nga Vladimir Putin — người được mời — lẫn Tổng thống Ukraine Volodymyr Zelenskiy — người không được mời vì Ukraine không phải thành viên G20 — đều vắng mặt tại Doral. Một số nước đang tìm thỏa thuận giới hạn thuế suất của Mỹ trước hội nghị, với Ấn Độ và Việt Nam được các chuyên gia thương mại nêu là ứng viên cho lễ ký cấp lãnh đạo."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/" },
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/" }
+          ],
+          gio: "Chiều, Dec 14"
+        },
+        {
+          tieuDe: "Bên lề G20 Miami, BP bắt tay SOCAR của Azerbaijan khai thác khí đốt tại Mỹ — khoản đầu tư đầu tiên của SOCAR vào mảng thượng nguồn Mỹ của BP",
+          baiViet: [
+            "Ngày Chủ nhật 13/12, bên lề thượng đỉnh G20 tại Miami, BP thông báo mảng dầu khí trên bờ tại Mỹ của tập đoàn — BPX Energy — đã đạt thỏa thuận với SOCAR Haynesville Energy, công ty con tại Mỹ của tập đoàn dầu khí quốc gia Azerbaijan SOCAR, về các tài sản khí đốt tự nhiên ở bắc Louisiana và đông Texas. Theo thỏa thuận chính thức, SOCAR sẽ mua một phần lợi ích không điều hành trong một dự án phát triển khí đốt ở bắc Louisiana, trong khi BPX Energy giữ vai trò nhà điều hành; việc khoan dự kiến hoàn thành trong năm 2027. Đây là khoản đầu tư đầu tiên của SOCAR vào mảng kinh doanh trên bờ tại Mỹ của BP.",
+            "Hai bên đồng thời ký một thỏa thuận khung về khả năng BPX Energy bán một số lợi ích làm việc không điều hành khác ở bắc Louisiana, cùng khả năng phát triển tiếp khoảng 12.000 acre (gần 49 km²) ở đông Texas. Bất kỳ giao dịch nào theo thỏa thuận khung cũng cần các thỏa thuận chính thức riêng và phê duyệt thông thường; điều khoản tài chính của cả hai thỏa thuận đều không được công bố. Lễ ký diễn ra tại cuộc gặp song phương bên lề G20 với sự chứng kiến của Tổng thống Azerbaijan Ilham Aliyev và Tổng giám đốc BP Meg O'Neill.",
+            "Thương vụ cho thấy G20 không chỉ là nơi các nhà lãnh đạo bàn chính sách: hành lang hội nghị ở Miami đang trở thành sàn ký kết năng lượng, nơi một tập đoàn Anh đưa vốn nhà nước Azerbaijan vào các mỏ khí đá phiến của Mỹ. Với BP, việc chia sẻ lợi ích không điều hành giúp san sẻ vốn đầu tư khoan trong lúc tập đoàn tái cấu trúc danh mục; với SOCAR, đây là bước chân đầu tiên vào vùng khí Haynesville — một trong những bể khí lớn của Mỹ — đúng lúc khí đốt tự nhiên Mỹ được săn đón cho xuất khẩu LNG. Cả hai đều chưa công bố giá trị, nên quy mô thật của cái bắt tay này sẽ chỉ rõ khi các giếng khoan năm 2027 thành hình."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/" },
+            { ten: "PR Newswire (thông cáo của BP)", link: "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html" }
+          ],
+          gio: "Sáng, Dec 14"
+        },
+        {
           tieuDe: "Tập đoàn Kingdom Holding của Hoàng tử Alwaleed muốn mua 17% ngân hàng Riyad với giá 3,8 tỷ USD từ quỹ đầu tư Saudi",
           baiViet: [
             "Kingdom Holding Company — tập đoàn đầu tư do tỷ phú Hoàng tử Alwaleed bin Talal làm chủ tịch — đã ký biên bản ghi nhớ không ràng buộc với Quỹ Đầu tư Công (PIF) của Saudi Arabia để mua 17% cổ phần ngân hàng Riyad Bank với giá 14,28 tỷ riyal (khoảng 3,8 tỷ USD), theo hồ sơ công bố trên sàn chứng khoán Saudi (Tadawul) ngày Chủ nhật 13/12. Thỏa thuận bao gồm 680 triệu cổ phiếu phổ thông với giá đề xuất 21 riyal/cổ phiếu, thực hiện qua giao dịch thỏa thuận riêng thay vì mua trên thị trường mở. Nếu hoàn tất, Kingdom Holding sẽ trở thành cổ đông lớn nhất của Riyad Bank — một trong những ngân hàng cho vay chủ lực của Saudi Arabia — trong khi tỷ lệ sở hữu của PIF giảm từ 21,75% xuống còn khoảng 4,75%.",
@@ -134,34 +158,6 @@ window.TIN_TUC = {
             { ten: "The National", link: "https://thenational.ae/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/" }
           ],
           gio: "Chiều, Dec 13"
-        },
-        {
-          tieuDe: "Trump mời Tập Cận Bình ăn tối riêng sau thượng đỉnh G20, sẽ ký thỏa thuận thương mại với Việt Nam bên lề hội nghị",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump sẽ mời Chủ tịch Trung Quốc Tập Cận Bình dự bữa tối song phương nhỏ vào tối thứ Ba 15/12, ngay sau khi thượng đỉnh G20 tại Miami kết thúc — một quan chức Nhà Trắng cho Reuters biết ngày thứ Bảy. Bữa tối tại khu nghỉ dưỡng Trump National Doral được mô tả là để đáp lại bữa trưa thân mật mà ông Tập đã dành cho ông Trump hồi tháng 11 tại Thâm Quyến, và sẽ là lần gặp thứ tư của hai nhà lãnh đạo trong năm nay. Tuy nhiên, Nhà Trắng cho biết không dự kiến có thông báo nào về quan hệ Mỹ–Trung sau bữa tối, dù thỏa thuận đình chiến thương mại giữa hai nước sẽ hết hạn vào 10/1/2027.",
-            "Bên lề thượng đỉnh, ông Trump dự kiến ký một thỏa thuận thương mại với Việt Nam, theo các quan chức Mỹ nói với Reuters — thỏa thuận này sẽ khép lại hơn một năm đàm phán song phương đầy căng thẳng về thuế quan. Ông Trump cũng sẽ gặp riêng Tổng thống Thổ Nhĩ Kỳ Tayyip Erdogan, và cùng gặp các lãnh đạo Armenia, Azerbaijan, Uzbekistan và Kazakhstan để ký tuyên bố chung về hòa bình và thịnh vượng lâu dài ở Trung Á và Nam Caucasus. Trong khi đó, Ngoại trưởng Marco Rubio cho biết không có thông báo nào về thỏa thuận thương mại Mỹ–Ấn được lên lịch tại hội nghị, dù đàm phán hai bên đã tiến triển đáng kể.",
-            "Thượng đỉnh G20 lần thứ 21 khai mạc ngày 14–15/12, khép lại nhiệm kỳ chủ tịch luân phiên của Mỹ — Anh sẽ tiếp quản ghế chủ tịch vào năm sau. Ông Trump đã thu gọn chương trình nghị sự xuống ba trụ cột là tăng trưởng thông qua bãi bỏ quy định, năng lượng giá phải chăng và công nghệ mới dẫn đầu bởi AI. Với bữa tối cùng ông Tập và thỏa thuận với Việt Nam, chủ nhà đang biến Doral thành sân khấu song phương nhiều hơn là một hội nghị đa phương truyền thống — và giới quan sát sẽ đo thành công của thượng đỉnh bằng việc liệu có tuyên bố chung thực chất nào được thông qua hay không."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/" },
-            { ten: "Reuters", link: "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/" },
-            { ten: "The Statesman", link: "https://www.thestatesman.com/world/g20-summit-2026-in-miami-pm-modi-trump-xi-to-attend-india-us-trade-deal-in-focus-1503673672.html" }
-          ],
-          gio: "Sáng, Dec 13"
-        },
-        {
-          tieuDe: "Thượng đỉnh G20 khai mạc 14–15/12 tại khu nghỉ dưỡng Doral của Trump ở Miami: chương trình gọn 3 trụ cột, Putin vắng mặt",
-          baiViet: [
-            "Thượng đỉnh lãnh đạo G20 lần thứ 21 sẽ khai mạc ngày 14–15/12 tại khu nghỉ dưỡng Trump National Doral ở Miami, bang Florida — lần đầu tiên Mỹ đăng cai sự kiện này kể từ năm 2009, theo Reuters. Với tư cách chủ tịch G20 năm 2026, Tổng thống Donald Trump đã thu gọn chương trình nghị sự truyền thống xuống còn ba trụ cột: tăng trưởng thông qua bãi bỏ quy định, năng lượng giá phải chăng và an toàn, cùng công nghệ mới dẫn đầu bởi trí tuệ nhân tạo. Các quan chức cấp cao (sherpa) đã họp tại Miami từ 10–12/12 để chốt văn bản cuối cùng, và ông Trump dự kiến mời các lãnh đạo dự tiệc tối tại khu nghỉ Mar-a-Lago ngày 14/12.",
-            "Danh sách khách mời phản ánh rõ dấu ấn của chủ nhà: Tổng thống Nga Vladimir Putin không tham dự — Nga cử Ngoại trưởng Sergey Lavrov thay thế; Tổng thống Ukraine Volodymyr Zelenskyy không được mời; Nam Phi cũng vắng mặt sau khi Mỹ tẩy chay thượng đỉnh năm ngoái ở Johannesburg. Bù lại, ông Trump mời 14–15 lãnh đạo ngoài G20, trong đó có Việt Nam, và dự kiến gặp riêng Chủ tịch Trung Quốc Tập Cận Bình bên lề để bàn thương mại — trong khi đàm phán thương mại Mỹ–Ấn và Mỹ–Trung vẫn chưa ngã ngũ. Thủ tướng Ấn Độ Narendra Modi cũng sẽ có mặt, với thỏa thuận thương mại Ấn–Mỹ là tâm điểm song phương.",
-            "Reuters nhận định thượng đỉnh diễn ra trong bối cảnh ông Trump vừa hứng chịu thất bại nặng nề ở bầu cử giữa kỳ, nên Doral vừa là sân khấu phô diễn vừa là phép thử ngoại giao. An ninh được đặt ở mức cao nhất với quy chế sự kiện an ninh đặc biệt quốc gia, Sở Mật vụ phụ trách toàn bộ. Nếu chương trình gọn nhẹ này đạt được tuyên bố chung thực chất về năng lượng và AI, đó sẽ là thắng lợi mà chủ nhà cần; ngược lại, một thượng đỉnh không tuyên bố chung sẽ củng cố nhận định rằng G20 đang mất dần vai trò điều phối kinh tế toàn cầu."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/podcasts/g20-trumps-lame-duck-era-2026-12-12/" },
-            { ten: "Diplomatic Courier", link: "https://www.diplomaticourier.com/posts/in-miami-a-slimmer-g20-tests-whether-less-can-deliver-more" },
-            { ten: "Palm Beach Post", link: "https://www.palmbeachpost.com/story/news/trump/2026/12/11/trump-g20-in-miami-as-ai-wars-nvidia-scandal-unsettle-world/93158012007/" }
-          ],
-          gio: "Chiều, Dec 12"
         },
 
 
