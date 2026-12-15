@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "14/12/2026",
+  capNhat: "15/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -3014,6 +3014,186 @@ window.LUAT_QUOC_TE = {
                       link: "https://www.alto.ad/politics/2026/06/andorra-sets-age-of-consent-at-16-after-democrat"
                 }
           ]
+    },
+    {
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Luanda_feb09_ost01.jpg/960px-Luanda_feb09_ost01.jpg",
+          "id": "ao-bo-luat-hinh-su-2020",
+          "muc": [
+                {
+                      "h": "Từ bộ luật 1886 đến Luật 38/20",
+                      "p": [
+                            "Theo hãng thông tấn nhà nước Angola ANGOP, Bộ luật Hình sự mới (CPA) cùng Bộ luật Tố tụng Hình sự mới được đăng Công báo số 179 ngày 11/11/2020, thay thế Bộ luật Hình sự Bồ Đào Nha năm 1886 và Bộ luật Tố tụng Hình sự tháng 2/1929 còn hiệu lực từ thời thuộc địa. Quốc hội Angola thông qua bản tố tụng ngày 22/7/2020 và bản hình sự ngày 4/11/2020, sau khi rà soát lại bản đầu tiên được thông qua tháng 1/2019. Công việc soạn thảo bắt đầu từ Ủy ban Cải cách Tư pháp và Pháp luật đầu tiên (CRJD) thành lập năm 2009, tức hơn một thập kỷ chuẩn bị.",
+                            "Tổng thống João Lourenço từng không ban hành bản đầu vì cho rằng một số hành vi nghiêm trọng bị phạt quá nhẹ, thậm chí nhẹ hơn luật cũ, và yêu cầu tăng nặng tội phạm liên quan chức vụ công, môi trường và tài sản. Hãng luật Miranda xác nhận hai bộ luật được phê chuẩn lần lượt bằng Luật số 38/20 và 39/20, cùng ngày 11/11/2020, và dự kiến có hiệu lực ngày 9/2/2021, tức 90 ngày sau công bố. Cần lưu ý nguồn ANGOP về sau lại ghi hai bộ luật có hiệu lực ngày 11/2/2021, nên mốc hiệu lực thực tế có chênh lệch 9/2 và 11/2 giữa các nguồn; bài này ghi rõ cả hai thay vì chọn một mốc duy nhất."
+                      ]
+                },
+                {
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bay_of_Luanda.jpg/960px-Bay_of_Luanda.jpg",
+                      "h": "Bỏ tội đồng tính, phạt kỳ thị tới 2 năm tù",
+                      "p": [
+                            "Human Rights Watch (HRW) cho biết ngày 23/1/2019 Quốc hội Angola thông qua bộ luật hình sự đầu tiên kể từ khi giành độc lập khỏi Bồ Đào Nha năm 1975, loại bỏ quy định \"tệ nạn trái tự nhiên\" thừa hưởng từ thời thuộc địa và từng được hiểu là cấm quan hệ đồng tính. HRW đính chính rõ: tổng thống chỉ ký ban hành vào tháng 11/2020 và luật có hiệu lực tháng 2/2021, nên mốc phi hình sự hóa chính thức là năm 2021 chứ không phải 2019. Trước đó không ghi nhận vụ truy tố nào theo quy định cũ, nhưng HRW đánh giá nó vẫn tạo cơ sở cho kỳ thị trong y tế và giáo dục.",
+                            "Đi xa hơn việc bỏ tội, luật mới cấm kỳ thị dựa trên xu hướng tình dục: người từ chối tuyển dụng hoặc từ chối cung cấp dịch vụ vì lý do này có thể đối mặt án tù tới 2 năm, theo HRW. Tổ chức Iris Angola, thành lập năm 2013 và được cấp tư cách pháp lý năm 2018, gọi đây là \"thời khắc lịch sử\" để bảo vệ quyền của người thiểu số tình dục. Để so sánh, Mozambique — một cựu thuộc địa Bồ Đào Nha khác — đã phi hình sự hóa đồng tính năm 2015 khi ban hành bộ luật hình sự mới của nước này."
+                      ]
+                },
+                {
+                      "h": "Phá thai: chỉ được phép trong các trường hợp hẹp",
+                      "p": [
+                            "ANGOP cho biết bộ luật mới quy định chi tiết tội chấm dứt thai kỳ, đồng thời mở rộng khái niệm tội phạm tình dục không còn giới hạn ở hiếp dâm như luật cũ, mà gồm quấy rối, gian dối, lạm dụng, tấn công tình dục, khiêu dâm trẻ em và buôn bán tình dục. Khái niệm \"xâm nhập tình dục\" cũng được mở rộng bao gồm quan hệ qua đường hậu môn hoặc miệng, kể cả bằng bộ phận cơ thể hay vật thể trong bối cảnh tình dục. Đây là phần thay đổi gây tranh luận nhiều nhất trong suốt quá trình soạn thảo kéo dài từ năm 2009.",
+                            "Theo thông tin Angola cung cấp cho Ủy ban Nhân quyền Liên Hợp Quốc, được trích trong báo cáo của Văn phòng Cao ủy Nhân quyền (OHCHR), phá thai là tội phạm với khung 2 đến 8 năm tù, trừ các trường hợp tại Điều 156: tính mạng người phụ nữ bị đe dọa hoặc nguy cơ tổn hại nghiêm trọng, không thể đảo ngược về thể chất hay tinh thần với sự đồng ý của thai phụ; thai nhi được chứng nhận y tế là không thể sống; hoặc thai kỳ là kết quả của tội xâm phạm tự do tình dục và việc chấm dứt thực hiện trong 16 tuần đầu. Ủy ban Nhân quyền bày tỏ tiếc nuối vì Angola vẫn giữ chế tài hình sự ngoài các trường hợp này. Một số nguồn thứ cấp khác ghi khung phạt khác nhau, nên con số 2–8 năm ở đây lấy theo văn bản Angola gửi Liên Hợp Quốc."
+                      ]
+                },
+                {
+                      "h": "Tăng nặng tham nhũng, môi trường và tội tài sản",
+                      "p": [
+                            "Sau rà soát theo yêu cầu của tổng thống, án cho tội biển thủ tăng lên khoảng 19 năm tù, so với 16 năm trong Bộ luật Hình sự trước đó, theo ANGOP. Tội môi trường bị tăng mạnh: mức cao nhất từ 3 năm lên 12 năm tù đối với hành vi mua bán, vận chuyển động thực vật được pháp luật bảo vệ; gây \"nguy cơ tuyệt chủng\", tiêu diệt cá thể hoặc phá hủy môi trường sống bị phạt 3 đến 5 năm; ô nhiễm nước, đất hoặc không khí bị phạt tối đa 7 năm, tăng từ 5 năm ở bản trước, nhất là khi gây nguy hiểm tính mạng hoặc tài sản người khác.",
+                            "Với tội xâm phạm tài sản, trộm cắp tài sản giá trị \"đặc biệt cao\" bị phạt tối đa 8 năm tù, so với 7 năm ở bản dự thảo đầu và 12 năm ở luật cũ; luật cũ áp khung nặng nhất cho tài sản trên 600.000 kwanza. Luật mới cũng cấm thanh toán tiền mặt vượt giới hạn pháp lý, giữ lượng tiền lớn ngoài hệ thống tài chính và mua bán ngoại tệ trái phép, nhằm ngăn tiền bị cất giữ trong kho bãi, container ngoài vòng tuần hoàn ngân hàng. Miranda bổ sung các nhóm tội mới về hối lộ khu vực tư nhân, tội phạm mạng, vi phạm bảo vệ dữ liệu và vi phạm quy định ngoại hối."
+                      ]
+                },
+                {
+                      "h": "Lần đầu truy cứu pháp nhân và thi hành án cuối tuần",
+                      "p": [
+                            "Một trong những đổi mới chính, theo cả ANGOP và Miranda, là trách nhiệm hình sự của pháp nhân: doanh nghiệp, tổ chức có thể bị khiển trách, phạt tiền hoặc giải thể, kèm các hình phạt bổ sung có thể gồm đóng cửa cơ sở kinh doanh. Miranda nhấn mạnh trách nhiệm này áp dụng nói chung cho các tội phạm, đặc biệt là tội tham nhũng, thay vì chỉ xử lý cá nhân như trước. Bộ luật cũng hợp nhất khung hình sự trước đây nằm rải rác ở nhiều đạo luật thành một bộ luật thống nhất, tiệm cận nguyên tắc và chuẩn mực quốc tế về tội phạm kinh tế.",
+                            "Ở chiều nhân đạo, người bị kết án tù không quá 5 tháng và không thể thay bằng tiền phạt có thể thi hành án chỉ vào cuối tuần, với điều kiện có sự đồng ý của người bị kết án, theo ANGOP. Luật còn bổ sung các tội như bỏ rơi người khác, lây truyền bệnh, nhân viên y tế từ chối hỗ trợ, kỳ thị, tội phạm máy tính và \"tấn công tự do báo chí\" — phạt hành vi ngăn cản, gây rối phát sóng nội dung báo chí hoặc tịch thu, phá hoại phương tiện tác nghiệp. Nghị sĩ José Semedo, báo cáo viên điều phối luật, gọi đây là đạo luật quan trọng nhất nước, chỉ sau Hiến pháp, và là bộ luật đầu tiên \"do người Angola làm, cho người Angola\"."
+                      ]
+                }
+          ],
+          "ngay": "15/12/2026",
+          "nguon": [
+                {
+                      "link": "https://www.angop.ao/en/noticias/politica/codigo-penal-faz-historia-na-era-joao-lourenco/",
+                      "ten": "ANGOP (hãng thông tấn Angola) — New Penal Code makes history in João Lourenço's era (11/2020)"
+                },
+                {
+                      "link": "https://www.hrw.org/news/2019/01/24/angola-decriminalizes-same-sex-conduct",
+                      "ten": "Human Rights Watch — Angola Decriminalizes Same-Sex Conduct (24/01/2019, đính chính hiệu lực 02/2021)"
+                },
+                {
+                      "link": "https://www.mirandalawfirm.com/en/insights-knowledge/publications/alerts/new-criminal-codes-enacted",
+                      "ten": "Miranda Law Firm — New Criminal Codes Enacted (11/2020)"
+                }
+          ],
+          "nuoc": "ao",
+          "tieuDe": "Angola thay Bộ luật Hình sự thời thuộc địa 1886: bỏ tội đồng tính, siết tham nhũng và môi trường",
+          "tomTat": "Bộ luật Hình sự mới của Angola (Luật số 38/20, công bố 11/11/2020) thay thế bộ luật Bồ Đào Nha năm 1886 còn dùng từ thời thuộc địa. Luật bỏ quy định \"tệ nạn trái tự nhiên\" từng dùng để hình sự hóa quan hệ đồng tính, đồng thời tăng nặng án tham nhũng, tội môi trường và lần đầu truy cứu trách nhiệm hình sự của pháp nhân."
+    },
+    {
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Antigua_-_St._John%27s_-_Harbor_-_panoramio.jpg/960px-Antigua_-_St._John%27s_-_Harbor_-_panoramio.jpg",
+          "id": "ag-phi-hinh-su-hoa-can-sa-15-gram",
+          "muc": [
+                {
+                      "h": "Ngưỡng 15 gram: không phạt, không án tích",
+                      "p": [
+                            "Đạo luật sửa đổi về lạm dụng ma túy năm 2018 (Misuse of Drugs (Amendment) Act, 2018) chính thức có hiệu lực sau khi được đăng trên Công báo chính thức của Antigua và Barbuda vào đầu tháng 3/2018. Theo quy định mới, người giữ tối đa 15 gram cần sa để sử dụng riêng tư không bị áp dụng bất kỳ hình phạt nào theo đạo luật này. Đây là bước phi hình sự hóa đối với lượng nhỏ dùng cho cá nhân, thay vì hợp pháp hóa hoàn toàn thị trường cần sa.",
+                            "Điểm đáng chú ý là ngưỡng 15 gram được áp dụng như một ranh giới rõ ràng: ở mức bằng hoặc dưới ngưỡng này, hành vi giữ cần sa không bị xử phạt. Việc đăng luật trên trang Công báo điện tử gazette.gov.ag cũng đánh dấu lần đầu tiên một đạo luật của nước này được công bố chính thức qua kênh trực tuyến theo Đạo luật cho phép và công bố Công báo năm 2017. Cách công bố này giúp người dân tiếp cận văn bản luật nhanh hơn so với bản in truyền thống."
+                      ]
+                },
+                {
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Dickinson_bay_beach_antigua.jpg/960px-Dickinson_bay_beach_antigua.jpg",
+                      "h": "Mỗi hộ được trồng tối đa 4 cây, nhưng cấm hút nơi công cộng",
+                      "p": [
+                            "Cùng đạo luật năm 2018 cho phép mỗi hộ gia đình trồng tối đa 4 cây cần sa. Giới hạn này tính theo hộ, không phải theo từng cá nhân, nên một gia đình nhiều người trưởng thành vẫn chỉ được trồng tổng cộng 4 cây. Vượt quá số cây cho phép sẽ không còn nằm trong phạm vi được miễn trừ của quy định phi hình sự hóa.",
+                            "Ngược lại, hút cần sa ở nơi công cộng vẫn bị hạn chế ngay từ đầu. Luật định nghĩa nơi công cộng là bất kỳ công trình, cơ sở hoặc không gian nào dùng để tụ tập, mở cửa cho công chúng hoặc công chúng có thể tiếp cận, bao gồm quán bar, nơi bán đồ uống, nhà hàng và câu lạc bộ. Theo cơ chế ban đầu, lần đầu vi phạm bị cảnh cáo, lần thứ hai bị phạt 500 đô la, còn từ lần thứ ba trở đi bị phạt 1.500 đô la khi bị kết án."
+                      ]
+                },
+                {
+                      "h": "Người dưới 18 tuổi phải tham gia tư vấn cai nghiện",
+                      "p": [
+                            "Đạo luật sửa đổi năm 2018 không chỉ đặt ngưỡng 15 gram mà còn có quy định riêng cho người chưa thành niên. Người dưới 18 tuổi bị phát hiện giữ cần sa phải tham gia chương trình tư vấn về ma túy. Cách tiếp cận này cho thấy chính sách của Antigua và Barbuda hướng tới xử lý bằng giáo dục và hỗ trợ đối với trẻ vị thành niên, thay vì chỉ dựa vào hình phạt.",
+                            "Luật năm 2018 cũng có điều khoản xóa các bản án trước thời điểm luật được thông qua đối với hành vi liên quan đến lượng cần sa nhỏ. Tuy nhiên, các nguồn đưa tin có điểm chưa thống nhất về ngưỡng xóa án: Antigua Observer khi luật mới có hiệu lực ghi ngưỡng này là 10 gram trở xuống, trong khi các thông tin sau này của chính phủ lại nhắc tới mức dưới 15 gram. Sự khác biệt này cho thấy người từng có án tích cần đối chiếu văn bản luật và hồ sơ cụ thể của mình trước khi cho rằng án đã được xóa tự động."
+                      ]
+                },
+                {
+                      "h": "Năm 2024: bỏ cảnh cáo và vé phạt, tăng mức phạt lên 2.000 EC$",
+                      "p": [
+                            "Sau hơn 6 năm áp dụng, chính phủ Antigua và Barbuda quyết định siết chặt việc hút cần sa nơi công cộng trong gói luật chống tội phạm và bạo lực trình Quốc hội năm 2024. Dự luật sửa đổi về lạm dụng ma túy năm 2024 bỏ cơ chế vé vi phạm (violation ticket) từng áp dụng theo từng lần vi phạm. Thay vào đó, mức phạt được nâng lên tối đa 2.000 EC$, tương đương khoảng 740 đô la Mỹ theo tỷ giá 1 EC$ bằng 0,37 đô la Mỹ được nêu trong bản tin thời điểm đó.",
+                            "Chính phủ của Thủ tướng Gaston Browne lý giải việc tăng phạt nhằm nhấn mạnh tính nghiêm trọng của các tội liên quan đến ma túy và giảm sức hấp dẫn, khả năng tiếp cận cần sa, đặc biệt đối với giới trẻ. Như vậy, chính sách của Antigua và Barbuda đi theo hai hướng song song: giữ nguyên việc không xử phạt lượng tối đa 15 gram dùng riêng tư, nhưng xử lý nghiêm hơn hành vi sử dụng công khai gây ảnh hưởng tới cộng đồng."
+                      ]
+                },
+                {
+                      "h": "Năm 2025: đề xuất ân xá và xóa án cho người giữ dưới 15 gram",
+                      "p": [
+                            "Tháng 6/2025, chính phủ Antigua và Barbuda thông báo sẽ trình Quốc hội dự luật xóa án tích và ân xá chính thức cho những người từng bị kết án vì giữ lượng nhỏ cần sa. Tổng chưởng lý kiêm Bộ trưởng Pháp lý Steadroy Cuttie Benjamin được giao soạn thảo văn bản, áp dụng cho người bị kết án vì giữ dưới 15 gram cần sa. Dự luật dự kiến cũng bao gồm cả những người bị kết án theo Đạo luật sửa đổi Y tế công cộng trong thời kỳ đại dịch COVID-19.",
+                            "Theo thông báo của Nội các, việc xóa án tích nhằm cho những người này một khởi đầu mới và cơ hội đóng góp tích cực cho xã hội, phù hợp với cam kết về phục hồi và tái hòa nhập. Điều này cho thấy cải cách năm 2018 chưa khép lại vấn đề án tích cũ, và đến năm 2025 nhà nước vẫn phải tiếp tục hoàn thiện bằng một đạo luật ân xá riêng. Với người dân và du khách, thông điệp thực tế vẫn rõ ràng: tối đa 15 gram dùng riêng tư không bị phạt, mỗi hộ tối đa 4 cây, nhưng hút nơi công cộng có thể bị phạt tới 2.000 EC$."
+                      ]
+                }
+          ],
+          "ngay": "15/12/2026",
+          "nguon": [
+                {
+                      "link": "https://antiguaobserver.com/ganja-amendment-takes-effect/",
+                      "ten": "Antigua Observer — 'Ganja' amendment takes effect (10/03/2018)"
+                },
+                {
+                      "link": "https://www.caribbeantoday.com/sections/politics/antigua-and-barbuda-to-table-a-package-of-anti-crime-and-violence-legislation",
+                      "ten": "Caribbean Today — Antigua and Barbuda to Table a Package of Anti-Crime and Violence Legislation (2024)"
+                },
+                {
+                      "link": "https://www.jamaicaobserver.com/2025/06/05/antigua-expunge-criminal-records-persons-convicted-small-possession-marijuana/",
+                      "ten": "Jamaica Observer (CMC) — Antigua to expunge criminal records of persons convicted for small possession of marijuana (05/06/2025)"
+                }
+          ],
+          "nuoc": "ag",
+          "tieuDe": "Antigua và Barbuda: giữ tối đa 15 gram cần sa không còn là tội, nhưng hút nơi công cộng bị phạt tới 2.000 EC$",
+          "tomTat": "Từ tháng 3/2018, Antigua và Barbuda phi hình sự hóa việc giữ tối đa 15 gram cần sa và cho mỗi hộ trồng tối đa 4 cây. Tuy nhiên, hút nơi công cộng vẫn bị cấm và từ năm 2024 mức phạt đã tăng lên tối đa 2.000 đô la Đông Caribe (EC$), đồng thời chính phủ tiếp tục thúc đẩy xóa án tích cũ cho người từng bị kết án vì giữ lượng nhỏ."
+    },
+    {
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_Ararat_and_the_Yerevan_skyline.jpg/960px-Mount_Ararat_and_the_Yerevan_skyline.jpg",
+          "id": "am-bo-luat-hinh-su-2021",
+          "muc": [
+                {
+                      "h": "Mốc thời gian: thông qua 2021, hiệu lực từ 01/07/2022",
+                      "p": [
+                            "Theo cơ sở dữ liệu WIPO Lex của Tổ chức Sở hữu Trí tuệ Thế giới, Bộ luật Hình sự hiện hành của Armenia mang số hiệu Luật HO-199-N, được thông qua ngày 05/05/2021 và chính thức có hiệu lực từ ngày 01/07/2022. Hội đồng châu Âu cho biết văn bản này được công bố (promulgated) vào ngày 27/05/2021, tức hơn một năm trước khi bắt đầu áp dụng, tạo khoảng đệm để cơ quan tư pháp và người dân làm quen với quy định mới. Bộ luật mới bãi bỏ bộ luật cũ số HO-528-N, vốn được sửa đổi lần cuối tới ngày 16/12/2021 theo ghi nhận của WIPO Lex.",
+                            "Việc ban hành không phải là sửa đổi nhỏ lẻ mà là thay thế toàn bộ một bộ luật, đi kèm Bộ luật Tố tụng Hình sự mới cũng được thông qua năm 2021 và cùng có hiệu lực vào tháng 7/2022. WIPO Lex ghi nhận bản văn hiện hành đã được sửa đổi, bổ sung tới ngày 03/07/2025, cho thấy bộ luật vẫn tiếp tục được điều chỉnh sau khi đi vào cuộc sống. Vì vậy, khi tra cứu một điều khoản cụ thể, người đọc cần đối chiếu bản hợp nhất mới nhất thay vì chỉ dựa vào văn bản gốc năm 2021."
+                      ]
+                },
+                {
+                      "h": "Đổi triết lý: từ trừng phạt sang tái hòa nhập",
+                      "p": [
+                            "Hội đồng châu Âu, tổ chức hỗ trợ Armenia soạn thảo bộ luật trong nhiều năm, đánh giá văn bản mới đã tiếp thu phần lớn khuyến nghị của mình ở giai đoạn dự thảo. Thay đổi cốt lõi nằm ở triết lý: hệ thống chuyển từ chính sách thiên về trừng phạt sang chính sách tái hòa nhập xã hội (re-socialisation) đối với người phạm tội. Theo đó, danh mục hình phạt không giam giữ được mở rộng, còn tù giam được nhìn nhận là biện pháp cuối cùng (ultimate measure) thay vì lựa chọn mặc định.",
+                            "Giám đốc Tổng vụ Nhân quyền và Nhà nước pháp quyền của Hội đồng châu Âu, ông Christos Giakoumopoulos, nhận định bộ luật sẽ làm hệ thống tư pháp nhân văn hơn và qua đó củng cố niềm tin của công dân vào tư pháp. Cách tiếp cận này khác biệt rõ rệt với mô hình cũ vốn bị phê phán là nặng tính trừng trị. Trên thực tế, việc mở rộng án treo, lao động công ích và các biện pháp thay thế giúp giảm áp lực lên hệ thống trại giam, đồng thời giữ người phạm tội tội nhẹ gắn với cộng đồng và việc làm."
+                      ]
+                },
+                {
+                      "h": "Tra tấn không còn thời hiệu truy cứu",
+                      "p": [
+                            "Một điểm mới được Ủy ban Bộ trưởng của Hội đồng châu Âu hoan nghênh trong quyết định ngày 09/03/2022 về nhóm vụ việc Virabyan là việc bộ luật mới xóa bỏ thời hiệu (statute of limitation) đối với hành vi tra tấn. Điều này có nghĩa là tội tra tấn trong hoạt động thực thi pháp luật có thể bị truy cứu bất kể thời gian đã trôi qua bao lâu, thay vì hết hạn sau một số năm như nhiều tội danh thông thường. Quy định này nhằm thực thi các phán quyết của Tòa án Nhân quyền châu Âu (ECHR) về tra tấn, đối xử tàn tệ và giam giữ trái pháp luật tại Armenia.",
+                            "Cùng với đó, gói cải cách bổ sung các bảo đảm tố tụng chống đối xử tệ và giam giữ trái luật, cũng như các bảo đảm xét xử công bằng cho bị can, bị cáo. Hội đồng châu Âu cho biết việc thông qua nhanh chóng hai bộ luật mới từng được Ủy ban Bộ trưởng nhấn mạnh nhiều lần trong các nhóm vụ việc Mushegh Saghatelyan, Virabyan và Muradyan. Đây là ví dụ điển hình cho thấy luật hình sự Armenia được viết lại dưới sức ép và sự hỗ trợ kỹ thuật của hệ thống nhân quyền châu Âu."
+                      ]
+                },
+                {
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_National_Gallery_of_Armenia.jpg/960px-The_National_Gallery_of_Armenia.jpg",
+                      "h": "Bỏ tội \"xúc phạm nghiêm trọng\": từ phạt tù 3 tháng xuống xử lý dân sự",
+                      "p": [
+                            "Thay đổi gây chú ý nhất với giới báo chí là việc Bộ luật Hình sự mới, có hiệu lực từ thứ Sáu đầu tiên của tháng 7/2022, không còn quy định trách nhiệm hình sự đối với hành vi \"xúc phạm nghiêm trọng\" (grave insults). Trước đó, đạo luật thông qua vào mùa hè năm 2021 từng dự kiến phạt tới 500.000 dram (khoảng 1.200 USD theo quy đổi của CivilNet thời điểm đó) đối với hành vi xúc phạm người khác một cách \"cực kỳ khiếm nhã\". Nếu lời xúc phạm liên quan đến hoạt động công của nạn nhân, mức phạt dự kiến lên tới 1–3 triệu dram (khoảng 2.500–7.400 USD) kèm khả năng phạt tù tới 3 tháng.",
+                            "Bộ trưởng Tư pháp Armenia khi đó, ông Karen Andreasyan, xác nhận bộ luật mới \"không còn quy định trách nhiệm đối với xúc phạm nghiêm trọng\" và coi đây là cam kết bảo vệ tự do ngôn luận. Tuy nhiên, hành vi này không hoàn toàn thoát khỏi chế tài: theo luật dân sự Armenia, người xúc phạm vẫn có thể bị phạt tới 3 triệu dram. Các tổ chức xã hội dân sự và Freedom House hoan nghênh việc phi hình sự hóa, bởi trước đó họ cảnh báo rất ít cơ quan truyền thông Armenia đủ khả năng chi trả mức phạt tối đa mà vẫn tiếp tục hoạt động."
+                      ]
+                },
+                {
+                      "h": "Lưu ý khi áp dụng và tra cứu",
+                      "p": [
+                            "Người dân và doanh nghiệp cần phân biệt rõ ranh giới mới giữa hình sự và dân sự: một hành vi như xúc phạm danh dự nay chủ yếu bị xử lý bằng bồi thường dân sự với trần 3 triệu dram, thay vì án hình sự kèm nguy cơ tù 3 tháng như thiết kế năm 2021. Ngược lại, với các tội xâm phạm nhân quyền nghiêm trọng như tra tấn, luật mới siết chặt theo hướng bỏ hẳn thời hiệu truy cứu. Hai chuyển động ngược chiều này phản ánh đúng triết lý chung của cải cách: giảm hình sự hóa hành vi liên quan đến ngôn luận, tăng trách nhiệm với bạo lực của cơ quan công quyền.",
+                            "Về tra cứu, bản văn chính thức tiếng Armenia của Luật HO-199-N được lưu tại WIPO Lex (mã AM060) với ghi chú sửa đổi tới 03/07/2025, còn các mốc thông qua 05/05/2021, công bố 27/05/2021 và hiệu lực 01/07/2022 được đối chiếu chéo giữa WIPO Lex và Hội đồng châu Âu. Do bộ luật tiếp tục được sửa đổi sau năm 2022, mọi khung phạt cụ thể áp dụng cho một vụ việc hiện tại cần kiểm tra trên bản hợp nhất mới nhất và, khi cần, tham vấn luật sư tại Armenia. Bài viết này chỉ mang tính thông tin tổng hợp, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "ngay": "15/12/2026",
+          "nguon": [
+                {
+                      "link": "https://www.wipo.int/wipolex/en/legislation/details/23325",
+                      "ten": "WIPO Lex — Criminal Code, Armenia (Law No. HO-199-N, amended up to July 3, 2025)"
+                },
+                {
+                      "link": "https://www.coe.int/en/web/implementation/-/armenia-enacts-a-criminal-law-reform-in-line-with-the-council-of-europe-standards",
+                      "ten": "Hội đồng châu Âu — Armenia enacts a criminal law reform in line with the Council of Europe standards (10/06/2021)"
+                },
+                {
+                      "link": "https://civilnet.am/en/news/667581",
+                      "ten": "CivilNet — Armenia backtracks on criminalizing 'grave insults' (08/07/2022)"
+                }
+          ],
+          "nuoc": "am",
+          "tieuDe": "Armenia: Bộ luật Hình sự 2021 — bỏ tội xúc phạm nghiêm trọng, tù giam là biện pháp cuối cùng",
+          "tomTat": "Bộ luật Hình sự mới của Armenia (Luật số HO-199-N) được Quốc hội thông qua ngày 05/05/2021, công bố ngày 27/05/2021 và có hiệu lực từ 01/07/2022, thay thế bộ luật cũ HO-528-N. Điểm nhấn của cải cách là chuyển từ tư duy trừng phạt sang tái hòa nhập xã hội, mở rộng hình phạt không giam giữ, đồng thời loại bỏ tội \"xúc phạm nghiêm trọng\" khỏi luật hình sự."
     }
   ]
 };
