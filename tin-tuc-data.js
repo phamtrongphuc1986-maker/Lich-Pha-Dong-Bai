@@ -5,12 +5,40 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Ba 15/12/2026 — bản tin sáng",
+  capNhat: "Thứ Tư 16/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Tay súng ly khai xả súng trên cao tốc ven biển Pakistan: 10 dân thường và 1 binh sĩ thiệt mạng gần cảng Gwadar",
+          baiViet: [
+            "Ít nhất 10 dân thường và một binh sĩ Pakistan thiệt mạng hôm thứ Ba 15/12 trong vụ tấn công tại Pasni, thị trấn ven biển thuộc tỉnh Balochistan ở tây nam Pakistan, gần thành phố cảng Gwadar. Quân đội Pakistan cho biết các tay súng đe dọa cư dân và phương tiện trên cao tốc ven biển, buộc lực lượng an ninh mở chiến dịch truy quét trong và quanh Pasni; trong lúc giao tranh, nhóm tấn công xả súng vào dân thường trên đường, làm 10 người chết, 3 người bị thương, đồng thời phá hoại một ngân hàng và nhiều phương tiện. Sáu tay súng, trong đó có một phụ nữ, bị tiêu diệt; một binh sĩ 25 tuổi thiệt mạng và bốn quân nhân khác, gồm một sĩ quan, bị thương.",
+            "Mặt trận Giải phóng Balochistan (BLF) nhận trách nhiệm và đưa ra phiên bản khác: nhóm này nói các tay súng đã tấn công trụ sở hải quân và lực lượng bảo vệ bờ biển tại Pasni. Đây là vụ tấn công thứ hai trong chưa đầy hai tuần liên quan tới cùng mạng lưới ly khai: hôm 5/12, BLF xông vào khu trại của dự án đồng–vàng Reko Diq do Barrick Mining phát triển, làm tám người chết, trong đó có ba người nước ngoài. Các nhóm ly khai ở Balochistan nói họ đấu tranh cho một quê hương riêng sau nhiều thập kỷ bị chính quyền trung ương tước phần tài nguyên của vùng giàu khoáng sản này.",
+            "Hai vụ tấn công liên tiếp giáng đòn vào tham vọng của Islamabad thu hút đầu tư quốc tế vào khai khoáng tại Balochistan, tỉnh giáp Afghanistan và Iran, nơi cảng Gwadar và các mỏ đồng, vàng được coi là tài sản chiến lược. Quân đội Pakistan cáo buộc Ấn Độ tài trợ cho các tay súng nhưng không đưa ra bằng chứng; tổng thống và thủ tướng Pakistan cùng lên án vụ xả súng vào dân thường. Với các nhà đầu tư nước ngoài, thông điệp từ Pasni rất rõ: rủi ro an ninh quanh các dự án tài nguyên và tuyến cao tốc ven biển vẫn chưa được kiểm soát, dù lực lượng an ninh tuyên bố đã đẩy lùi cuộc tấn công."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/separatist-militants-kill-10-civilians-soldier-pakistan-days-after-barrick-mine-2026-12-15/" },
+            { ten: "Dawn", link: "https://www.dawn.com/news/2051451" },
+            { ten: "Geo TV", link: "https://www.geo.tv/latest/695231-10-civilians-soldier-martyred-six-militants-killed-as-terror-attack-foiled-in-gwadar-ispr" }
+          ],
+          gio: "Sáng, Dec 16"
+        },
+        {
+          tieuDe: "Nvidia dừng giao chip AI cho Trung Quốc dù vẫn hợp lệ theo quy định xuất khẩu của Mỹ: đảo ngược chiến lược bán hàng nhiều năm",
+          baiViet: [
+            "Nvidia đã thông báo với khách hàng Trung Quốc rằng hãng tạm dừng giao một số dòng chip trí tuệ nhân tạo vốn vẫn được phép bán theo quy định kiểm soát xuất khẩu của Mỹ, hai nguồn thạo tin cho biết hôm thứ Ba 15/12. Việc tạm dừng áp dụng với bốn sản phẩm, gồm L20, RTX Pro 5000 và RTX Pro 6000D, đồng thời hủy các lô giao nhỏ dự kiến trong tháng 12 của dòng RTX Pro 5500 mới phát triển — sản phẩm từng được kỳ vọng giao thương mại từ quý I/2027. Các nguồn tin không nêu lý do tạm dừng cũng như thời gian kéo dài, và động thái này chưa từng được công bố trước đó.",
+            "Quyết định đánh dấu bước đảo ngược lớn trong chiến lược tại Trung Quốc của Nvidia: từ năm 2022, khi Washington bắt đầu hạn chế bán các chip tiên tiến nhất, hãng dựa vào các sản phẩm hiệu năng thấp hơn nhưng vẫn đáp ứng quy định để giữ thị trường. Doanh thu từ khách hàng có trụ sở tại Trung Quốc và Hong Kong đã tăng lên 11,05 tỷ USD trong quý kết thúc ngày 25/10/2026, so với 2,97 tỷ USD cùng kỳ năm trước. Việc dừng giao diễn ra khi Nvidia và Tổng giám đốc Jensen Huang chịu sức ép lưỡng đảng tại Mỹ về hoạt động kinh doanh và cáo buộc chip AI mạnh bị chuyển hướng sang Trung Quốc.",
+            "Áp lực chính trị còn tăng thêm trước phiên điều trần dự kiến ngày 17/12 của Bộ trưởng Thương mại Howard Lutnick trước Ủy ban Ngân hàng Thượng viện về Nvidia và kiểm soát xuất khẩu chip AI tiên tiến sang Trung Quốc. Với khách hàng Trung Quốc, việc ngay cả các dòng chip 'hợp lệ' cũng bị dừng cho thấy rủi ro nguồn cung không còn chỉ nằm ở giới hạn kỹ thuật mà ở môi trường chính trị tại Washington. Nếu việc tạm dừng kéo dài, các nhà phát triển AI Trung Quốc sẽ phải đẩy nhanh chuyển sang chip nội địa hoặc các nguồn thay thế, còn Nvidia đối mặt nguy cơ mất một thị trường doanh thu đang tăng rất nhanh."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/" },
+            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say" }
+          ],
+          gio: "Chiều, Dec 15"
+        },
         {
           tieuDe: "Iran ra lệnh sẵn sàng nổ súng vào tàu chiến Mỹ nếu tiến quá gần: phong tỏa hải quân bước vào giai đoạn đối đầu trực tiếp",
           baiViet: [
@@ -24,34 +52,6 @@ window.TIN_TUC = {
             { ten: "Vatican News", link: "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html" }
           ],
           gio: "Sáng, Dec 15"
-        },
-        {
-          tieuDe: "Động đất rạng sáng ở Cam Túc, Trung Quốc: ít nhất 61 người chết, hơn 100 người bị thương, hàng nghìn ngôi nhà hư hại",
-          baiViet: [
-            "Một trận động đất mạnh đã làm rung chuyển vùng nông thôn đồi núi của tỉnh Cam Túc, tây bắc Trung Quốc, vào 5 giờ 13 phút sáng thứ Hai 14/12 theo giờ địa phương, gần ranh giới với khu tự trị Ninh Hạ. Trung tâm Mạng lưới Động đất Trung Quốc ghi nhận độ lớn 5,8 ở độ sâu 10 km tại huyện Hội Ninh thuộc thành phố Bạch Ngân, trong khi Cơ quan Khảo sát Địa chất Mỹ (USGS) ước tính độ lớn 5,4. Con số thương vong tăng nhanh trong ngày: từ 14 người chết và 66 người bị thương được công bố buổi sáng, tới trưa chính quyền địa phương cho biết riêng Cam Túc đã có ít nhất 59 người thiệt mạng và 116 người bị thương, cộng thêm 2 người chết và 5 người bị thương ở huyện Tây Cát của Ninh Hạ — nâng tổng số lên ít nhất 61 người chết.",
-            "Tâm chấn nằm trong vùng bán khô hạn với đồi dốc, khe sâu và các cộng đồng nông thôn nằm rải rác, nơi nhiều nhà ở nông thôn gần tâm chấn bị sập hoặc hư hại nặng. Truyền thông nhà nước Trung Quốc cho biết hàng nghìn ngôi nhà bị hư hại, một phần siêu thị và khách sạn bị sập khiến người dân mắc kẹt dưới đống đổ nát, và công tác tìm kiếm cứu nạn ở Cam Túc về cơ bản đã kết thúc vào buổi trưa theo Tân Hoa Xã. Chấn động cảm nhận được tại nhiều thành phố trong tỉnh, gồm Bạch Ngân, Lan Châu và Định Tây. Ủy ban Động đất Trung Quốc đã kích hoạt ứng phó khẩn cấp cấp III, tăng cường giám sát địa chấn và chia sẻ thông tin thiên tai.",
-            "Trận động đất xảy ra khi người dân còn đang ngủ, trong cái lạnh đầu đông ở vùng cao nguyên hoàng thổ — yếu tố khiến các ngôi nhà nông thôn xây bằng vật liệu yếu trở thành rủi ro lớn nhất, như nhiều trận động đất trước đây ở tây bắc Trung Quốc từng cho thấy. Việc con số thương vong tăng gấp hơn bốn lần chỉ trong vài giờ cho thấy mức độ thiệt hại ban đầu bị đánh giá thấp do địa hình chia cắt và các thôn xóm nằm xa nhau. Trọng tâm những ngày tới sẽ là chỗ ở tạm cho các hộ mất nhà, kiểm tra dư chấn và rà soát an toàn các công trình công cộng trong vùng."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/" },
-            { ten: "Arab News (AFP)", link: "https://www.arabnews.com/world/14-dead-in-earthquake-in-northwest-china-state-media-3016378" },
-            { ten: "The Express Tribune (Reuters)", link: "https://tribune.com.pk/story/2645511/earthquake-in-northwest-china-kills-at-least-61-damages-thousands-of-houses" }
-          ],
-          gio: "Chiều, Dec 14"
-        },
-        {
-          tieuDe: "Giao tranh tràn vào trạm y tế của Bác sĩ Không Biên Giới ở Congo: 18 người chết trong 4 ngày, 76.000 người tị nạn mất chỗ khám bệnh",
-          baiViet: [
-            "Ngày Chủ nhật 13/12, tổ chức Bác sĩ Không Biên Giới (MSF) lên tiếng tố cáo các nhóm vũ trang đã giao tranh ngay trong khuôn viên trạm y tế của tổ chức tại trại tị nạn Plaine Savo, tỉnh Ituri ở đông bắc Cộng hòa Dân chủ Congo. Trận đánh diễn ra hôm thứ Sáu 11/12 tại vùng Djugu: vũ khí nổ làm hư hại nhà thuốc và phòng tiêm chủng, buộc bệnh nhân cùng nhân viên y tế phải bỏ chạy. Hai bệnh nhân của MSF đã chết vì thương tích do giao tranh ngăn không cho chuyển họ tới bệnh viện bên ngoài. Trước đó, đụng độ trong và quanh trại suốt bốn ngày đã khiến ít nhất 18 người thiệt mạng và 30 người bị thương, theo con số tạm thời MSF công bố.",
-            "Plaine Savo đang chứa khoảng 76.000 người phải rời bỏ nhà cửa vì bạo lực vũ trang, trong điều kiện nước sạch cực kỳ hạn chế và đã nhiều tháng không có đợt phát lương thực nào. MSF có mặt tại đây từ tháng 2/2026 và là một trong số rất ít tổ chức nhân đạo còn hoạt động; tổ chức này cũng là bên duy nhất cấp nước cho trại bằng xe bồn và khử trùng. Trưởng phái bộ MSF tại Ituri, Frédéric Lai Manantsoa, nhấn mạnh trạm y tế được đánh dấu rõ ràng và mọi nhóm vũ trang trong vùng đều biết, đồng thời lên án việc giao tranh tràn vào cơ sở y tế là coi thường sự bảo vệ dành cho dân thường, bệnh nhân và nhân viên y tế.",
-            "Bạo lực chưa dừng ở Plaine Savo: hôm thứ Bảy 12/12, giao tranh ở ngoại ô thị trấn Drodro — nơi MSF cũng có mặt — buộc tổ chức phải tạm dừng hoạt động tại đó. Ituri đồng thời là tâm điểm của đợt bùng phát Ebola đang lan nhanh, và MSF cảnh báo các trận đánh đang cản trở cả đội ứng phó Ebola. Khi một trại 76.000 người chỉ còn vài tổ chức nhân đạo bám trụ mà trạm y tế cũng không còn là vùng an toàn, cái giá không chỉ là hai bệnh nhân không kịp chuyển viện — mà là nguy cơ cả một cộng đồng tị nạn bị cắt khỏi chăm sóc y tế, nước sạch và khả năng kiểm soát dịch bệnh."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/africa/armed-clashes-disrupt-msf-operations-congo-displacement-camp-2026-12-13/" },
-            { ten: "Associated Press", link: "https://www.reflector.com/news/national/fighting-among-armed-groups-reaches-doctors-without-borders-health-post-group-says/article_26156ef7-29b3-573d-bb16-ebd745593609.html" },
-            { ten: "Médecins Sans Frontières (MSF)", link: "https://www.msf.org/drc-%E2%80%93-msf-condemns-attack-struck-its-health-post-plaine-savo-displacement-camp-ituri-province" }
-          ],
-          gio: "Sáng, Dec 14"
         },
 
 
@@ -67,6 +67,34 @@ window.TIN_TUC = {
       ten: "🔷 Tin G7",
       tin: [
         {
+          tieuDe: "Thị trưởng Cannes David Lisnard khuấy đảo cuộc đua tổng thống Pháp 2027: tăng gần 15 điểm thăm dò bằng chương trình cắt thuế, chống quan liêu",
+          baiViet: [
+            "David Lisnard, thị trưởng bảo thủ của thành phố Cannes, 57 tuổi, đang trở thành ứng viên gây bất ngờ lớn nhất trong cuộc đua tổng thống Pháp 2027. Tại cuộc mít tinh lớn đầu tiên cuối tuần qua ở Lyon, ông hứa hẹn 'liệu pháp sốc' cho nền kinh tế Pháp: cắt giảm thuế, xé bỏ quy định và kiềm chế chi tiêu công — một bước đoạn tuyệt với nhiều thập kỷ đồng thuận kinh tế của Pháp — kèm cam kết một chính phủ tinh gọn kiểu 'đặc nhiệm' nếu thắng cử trong cuộc bầu cử hai vòng tháng 4–5/2027. Từ tháng 9 tới nay, ông đã tăng gần 15 điểm phần trăm trong các cuộc thăm dò, vươn lên vị thế ứng viên có thể vào vòng hai.",
+            "Khảo sát của Ipsos BVA cho Le Monde, thực hiện với 12.490 cử tri đăng ký từ 26/11 tới 3/12, đặt Lisnard ở vị trí thứ ba vòng một với 13,5–17% ý định bỏ phiếu tùy kịch bản, vượt qua các gương mặt trung hữu và trung dung như Édouard Philippe, Gabriel Attal hay Bruno Retailleau. Một số thăm dò gần đây còn cho ông ngang bằng Jean-Luc Mélenchon ở vòng một và dẫn trước Marine Le Pen trong vòng hai giả định — kịch bản từng được khảo sát Odoxa công bố đầu tháng 12 ghi nhận với tỉ lệ 53–47. Sự trỗi dậy này khai thác tâm lý bất an của cử tri ôn hòa trước cả cực hữu Le Pen lẫn cực tả Mélenchon.",
+            "Bên cạnh chương trình kinh tế tự do, Lisnard kết hợp lập trường cứng rắn về an ninh và nhập cư: siết giấy phép cư trú, đoàn tụ gia đình và nhập quốc tịch, tăng trục xuất người không còn quyền ở lại hợp pháp, trao thêm quyền cho cảnh sát và hạ tuổi chịu trách nhiệm hình sự xuống 16. Ông lấy thành tích 12 năm ở Cannes làm bàn đạp: cắt thuế địa phương 3,6%, giảm gần một phần tư biên chế và giảm nợ thành phố hơn 80 triệu euro. Giới phân tích cảnh báo ông khó ngăn Le Pen vào vòng hai, nhưng có thể buộc Mélenchon phải mở rộng sức hút — và khiến cuộc đua 2027, vốn tưởng chỉ là màn đối đầu hai cực, trở thành cuộc chơi ba bên thực sự."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/lisnard-blows-open-french-presidential-race-with-war-bureaucracy-2026-12-15/" },
+            { ten: "Le Monde", link: "https://www.lemonde.fr/en/politics/article/2026/12/06/2027-french-presidential-election-poll-marine-le-pen-s-base-weakens-as-david-lisnard-gains-ground_6796594_5.html" },
+            { ten: "Connexion France", link: "https://www.connexionfrance.com/politics/david-lisnard-beats-marine-le-pen-in-second-round-in-recent-poll/835197" }
+          ],
+          gio: "Sáng, Dec 16"
+        },
+        {
+          tieuDe: "Tiền giấy euro đổi diện mạo lần đầu sau gần 25 năm: chim và dòng sông thay cầu, cửa sổ tưởng tượng — lưu hành từ đầu thập niên 2030",
+          baiViet: [
+            "Ngân hàng Trung ương châu Âu (ECB) hôm thứ Hai 14/12 đã công bố thiết kế loạt tiền giấy euro mới với chủ đề sông và chim, đợt thay đổi diện mạo lớn đầu tiên kể từ khi tiền mặt euro ra đời năm 2002. Sáu mệnh giá từ 5 đến 200 euro sẽ mang hình các loài chim châu Âu — chim leo vách đá, bói cá, trảu, cò trắng, chim choắt mỏ cong và ó biển phương bắc — theo hành trình một dòng sông từ nguồn trên núi ra tới biển. Mặt sau thay kiến trúc tưởng tượng bằng trụ sở thật của các thể chế châu Âu như Nghị viện châu Âu, Ủy ban châu Âu, ECB và Tòa án Công lý EU.",
+            "Thiết kế thắng cuộc của studio Atelier Goppel-Toperngpong tại Regensburg, Đức, được Hội đồng Thống đốc ECB lựa chọn sau cuộc tham vấn công chúng thu hút gần 10 triệu người tham gia, trong đó chủ đề thiên nhiên thắng áp đảo phương án tôn vinh các danh nhân văn hóa châu Âu như Beethoven hay Marie Curie. Chủ tịch ECB Christine Lagarde cho biết sau hơn hai thập kỷ đã đến lúc làm mới diện mạo để tiền giấy gần gũi hơn với người châu Âu mọi lứa tuổi. Màu sắc và kích thước từng mệnh giá được giữ nguyên, tiền cũ vẫn giữ nguyên giá trị và lưu hành song song với loạt mới.",
+            "Việc đổi mẫu không chỉ vì thẩm mỹ: ECB sẽ tiếp tục hoàn thiện thiết kế với công nghệ chống làm giả mới nhất và vật liệu bền vững hơn, đồng thời các nhà in, máy ATM và máy bán hàng tự động cần thời gian thích ứng. Vì vậy những tờ tiền mới đầu tiên chỉ dự kiến vào lưu hành khoảng năm 2030–2031, tức đầu thập niên 2030, và sẽ cùng tồn tại với tiền giấy hiện tại cùng đồng euro kỹ thuật số dự kiến xuất hiện cuối thập niên này. Loạt mới không có mệnh giá 500 euro, tờ tiền đã ngừng phát hành từ năm 2019."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/markets/europe/birds-rivers-feature-new-euro-banknotes-after-makeover-2026-12-14/" },
+            { ten: "Le Monde", link: "https://www.lemonde.fr/en/economy/article/2026/12/15/euro-banknotes-set-for-a-fresh-look-featuring-birds-rivers-and-european-institutions_6804019_19.html" },
+            { ten: "Korea Herald (AP)", link: "https://www.koreaherald.com/article/10969676" }
+          ],
+          gio: "Chiều, Dec 15"
+        },
+        {
           tieuDe: "Tâm lý doanh nghiệp Nhật Bản cao nhất trong 35 năm: Ngân hàng Trung ương Nhật Bản gần như chắc chắn nâng lãi suất lên 1,5% vào thứ Sáu",
           baiViet: [
             "Chỉ số tâm lý kinh doanh của các nhà sản xuất lớn Nhật Bản đã tăng lên +27 trong quý 12, từ mức +24 của quý 9, cải thiện quý thứ bảy liên tiếp và chạm mức cao nhất kể từ tháng 5/1991, theo khảo sát tankan của Ngân hàng Trung ương Nhật Bản (BOJ) công bố thứ Hai 14/12. Nhóm doanh nghiệp phi sản xuất lớn cũng tăng từ +35 lên +36, cao hơn dự báo trung vị +35 của thị trường, trong cuộc khảo sát với 9.067 công ty thực hiện từ 10/11 đến 11/12. Các doanh nghiệp đánh giá điều kiện tài chính vẫn nới lỏng, không gặp khó khăn khi huy động vốn kể cả vay ngân hàng, cho thấy tác động của chu kỳ thắt chặt tiền tệ tới nay còn hạn chế.",
@@ -78,32 +106,6 @@ window.TIN_TUC = {
             { ten: "The Japan Times", link: "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/" }
           ],
           gio: "Sáng, Dec 15"
-        },
-        {
-          tieuDe: "Ngân hàng Trung ương Anh nhiều khả năng tăng lãi suất lần thứ hai trong hơn một tháng: lạm phát 3,6% sắp vượt gấp đôi mục tiêu",
-          baiViet: [
-            "Ngân hàng Trung ương Anh (BoE) nhiều khả năng sẽ tăng lãi suất trong tuần này — lần tăng thứ hai chỉ trong hơn một tháng — khi lạm phát do chiến tranh Iran tiếp tục đe dọa. BoE từng giữ nguyên chi phí vay lâu hơn Cục Dự trữ Liên bang Mỹ và Ngân hàng Trung ương châu Âu khi giá năng lượng tăng vọt trong năm nay, trước khi tăng 0,25 điểm phần trăm lên 4% vào tháng 11. Lạm phát hiện ở mức 3,6% và được dự báo sớm vượt gấp đôi mục tiêu 2%, khiến giới đầu tư tin rằng Ủy ban Chính sách Tiền tệ sẽ phê duyệt một đợt tăng nữa vào thứ Năm, cùng ngày ECB cũng được kỳ vọng nối tiếp đợt tăng của Fed tuần trước. Thống đốc Andrew Bailey đã nói đợt tăng tháng 11 khó là đợt cuối nếu xung đột Iran chưa được giải quyết.",
-            "Quyết định tuần này có thể sít sao hơn tháng 11, khi cả chín thành viên ủy ban đều ủng hộ tăng lãi suất. Các hộ gia đình Anh đang đối mặt hóa đơn năng lượng tăng 26% vào tháng 1, trong khi chính phủ của Thủ tướng Andy Burnham chỉ đủ khả năng chi một gói hỗ trợ nhỏ. Ngay cả khi BoE giữ nguyên lãi suất vào thứ Năm, đó có thể chỉ là một quãng nghỉ ngắn, với tháng 2 vẫn là thời điểm khả thi cho đợt thắt chặt tiếp theo; ngược lại, tăng ngay trong tháng 12 sẽ làm giảm khả năng phải tăng thêm trong năm tới. Dữ liệu lao động và lạm phát công bố thứ Ba và thứ Tư — nếu yếu hơn dự kiến — vẫn có thể thay đổi kỳ vọng.",
-            "Giới phân tích chia rẽ về đỉnh lãi suất: Capital Economics cho rằng lạm phát sẽ giảm nhanh, trở lại mục tiêu 2% vào năm 2028, lãi suất cơ bản đạt đỉnh khoảng 4,25% rồi được cắt giảm cuối năm 2027; trong khi hợp đồng tương lai lãi suất cho thấy nhà đầu tư đặt cược thêm hai đợt tăng nữa ngay giữa năm 2027, và Nomura dự báo tới ba đợt tăng, đỉnh 4,75%, đợt cắt giảm đầu tiên chỉ vào nửa cuối năm 2028. Kinh tế Anh tăng trưởng mạnh hơn dự kiến trước cú sốc Iran nhưng được dự báo chậm lại trong năm 2027 — BoE đang phải cân bằng giữa việc dập lạm phát năng lượng và không bóp nghẹt đà phục hồi mong manh đó."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/" },
-            { ten: "Reuters (khảo sát kinh tế gia)", link: "https://www.reuters.com/world/uk/bank-england-wait-until-february-next-raise-rates-say-economists-2026-11-13/" }
-          ],
-          gio: "Chiều, Dec 14"
-        },
-        {
-          tieuDe: "Thủ tướng Anh Burnham bác bỏ 'thuế Netflix' nuôi BBC: không ai phải trả thêm ngoài phí truyền hình 180 bảng",
-          baiViet: [
-            "Trên chuyến bay tới hội nghị G20 ở Miami hôm Chủ nhật 13/12, Thủ tướng Anh Andy Burnham tuyên bố loại trừ dứt khoát ý tưởng đánh thêm một khoản phụ thu lên các hộ dùng dịch vụ xem theo yêu cầu để tài trợ BBC. 'Chúng ta sẽ không có khoản thu nào chồng lên phí truyền hình. Điều đó sẽ không xảy ra và đã bị loại trừ một cách chắc chắn', ông nói với báo giới, khẳng định người dân sẽ không phải trả nhiều hơn mức phí truyền hình, bất kể mức đó là bao nhiêu. Ông gọi tin đồn về một 'thuế Netflix' là câu chuyện dọa nạt do các đối thủ của BBC dựng lên, đồng thời nói mình sẵn sàng chịu mất lòng dân để bảo vệ nguồn tài trợ của đài truyền hình công.",
-            "Tranh cãi bùng lên vì chính phủ Anh sắp công bố trong tuần này cải cách cách BBC được trả tiền trong thập kỷ tới. Mô hình hiện tại dựa trên phí truyền hình 180 bảng mỗi năm, chỉ áp cho hộ xem hoặc ghi hình truyền hình trực tiếp trên bất kỳ kênh nào và người dùng iPlayer của BBC — ai chỉ xem nội dung theo yêu cầu trên Netflix, Amazon Prime Video hay Disney+ thì không phải đóng. Khi khán giả chuyển mạnh sang streaming và mạng xã hội, nền tảng đóng phí thu hẹp dần: theo phân tích của BBC được ông Burnham dẫn lại, 95% người dân dùng dịch vụ BBC nhưng chỉ 80% đóng phí.",
-            "Điều ông Burnham chưa trả lời là câu hỏi cốt lõi: có mở rộng diện đóng phí sang người chỉ xem streaming hay không, và thu bằng cách nào. Các bộ trưởng được cho là cân nhắc việc mở rộng diện đóng để có thể hạ phí từ 180 bảng xuống khoảng 150 bảng; BBC muốn một khoản thu theo hộ gần như áp cho mọi nhà, thu qua hóa đơn thuế địa phương — nhưng chính Tổng giám đốc BBC Matt Brittin hôm Chủ nhật thừa nhận cơ chế thu qua thuế địa phương 'không hay lắm'. Văn phòng Thủ tướng nói chưa quyết định cả hai vấn đề. Với một nước G7 mà đài công là trụ cột văn hóa, bài toán không còn là có giữ phí truyền hình hay không — ông Burnham đã chốt là giữ — mà là ai phải đóng trong thời đại streaming."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/uk/uks-burnham-rules-out-funding-bbc-with-licence-fee-top-up-on-demand-tv-users-2026-12-13/" },
-            { ten: "The Times", link: "https://www.thetimes.com/uk/media/article/council-tax-bbc-licence-fee-matt-brittin-cjk6hxlt5" }
-          ],
-          gio: "Sáng, Dec 14"
         },
 
 
@@ -119,6 +121,34 @@ window.TIN_TUC = {
       ten: "🟠 Tin G20",
       tin: [
         {
+          tieuDe: "G20 bế mạc tại Florida với tuyên bố chung mờ nhạt: Nga thoát thế cô lập, Mỹ–Trung giữ thỏa thuận đình chiến thương mại mong manh, AI không có luật chung",
+          baiViet: [
+            "Thượng đỉnh G20 hai ngày tại khu nghỉ dưỡng golf Doral của Tổng thống Donald Trump ở Florida khép lại hôm thứ Ba 15/12 với một tuyên bố chung bày tỏ lo ngại về nguồn cung năng lượng và nông nghiệp toàn cầu — nhưng gần như không đạt đồng thuận nào khác, đặc biệt về trí tuệ nhân tạo. Tuyên bố mang tên Doral không nhắc tới Ukraine hay cuộc chiến của Nga, dù chiến tranh chi phối ngày họp thứ hai: Tổng thống Vladimir Putin không dự trực tiếp mà phát biểu qua video, bảo vệ chiến dịch quân sự, phủ nhận đó là cuộc xâm lược và tự nhận sẵn sàng cho hòa bình, trong khi các lãnh đạo châu Âu thách thức lập luận của ông.",
+            "Hình ảnh gây chú ý nhất là sự trở lại của Nga trên sân khấu G20 sau nhiều năm phương Tây tìm cách cô lập: Trump đích thân đón Ngoại trưởng Sergei Lavrov tại tiệc chiêu đãi ở Mar-a-Lago tối thứ Hai, và các quan chức cấp cao Mỹ trò chuyện thân mật với ông bên lề. Ngoại trưởng Marco Rubio bảo vệ việc tiếp xúc với Nga là cần thiết để chấm dứt chiến tranh ở Ukraine. Ở trục còn lại, Trump đón Chủ tịch Trung Quốc Tập Cận Bình như khách danh dự — trải thảm đỏ, ngồi cạnh tại tiệc gala và các phiên toàn thể — trước bữa tối song phương thứ tư trong năm giữa hai lãnh đạo, nơi họ cân nhắc gia hạn ngắn hạn thỏa thuận đình chiến thương mại hết hạn ngày 10/1, kèm yêu cầu cải thiện dòng chảy đất hiếm và khoáng sản then chốt.",
+            "Về AI, hai cường quốc dẫn đầu chỉ nói sẵn sàng hợp tác mà không đưa ra cách thức thống nhất luật lệ: Trump tuyên bố Mỹ 'hoàn toàn bác bỏ' mọi nỗ lực xây dựng cơ chế toàn cầu hạn chế hay quản lý quá mức siêu trí tuệ, dù nói sẽ bàn với ông Tập về các rào chắn cần thiết; phía Trung Quốc nhắc lại thiện chí hợp tác nhưng không công bố thỏa thuận mới. Kết quả là một G20 mà các lãnh đạo tự vạch đường đi riêng — ký thỏa thuận song phương, lập nhóm hợp tác nhỏ như Brazil–Canada–Mexico — thay vì một chương trình chung, phơi bày rõ rạn nứt giữa nước chủ nhà và phần còn lại của thế giới."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/" },
+            { ten: "USA Today", link: "https://www.usatoday.com/story/news/world/2026/12/15/donald-trump-g20-china-russia-ukraine-ai-updates--live/93237568007/" },
+            { ten: "Reuters", link: "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/" }
+          ],
+          gio: "Sáng, Dec 16"
+        },
+        {
+          tieuDe: "Saudi Arabia dự kiến đăng cai thượng đỉnh G20 năm 2030: Riyadh khép lại chương trình Vision 2030 bằng sân khấu toàn cầu",
+          baiViet: [
+            "Saudi Arabia dự kiến được công bố là nước chủ nhà thượng đỉnh G20 năm 2030 trong tuyên bố bế mạc hội nghị Miami dự kiến công bố thứ Ba 15/12, ba nguồn thạo tin cho biết. Thông tin do Bloomberg đưa đầu tiên và Reuters xác nhận qua các nguồn riêng, trong lúc các nước G20 vẫn đàm phán tuyên bố chung của lãnh đạo theo nguyên tắc đồng thuận. Hàn Quốc đã được công bố giữ chức chủ tịch luân phiên năm 2028, trong khi các năm 2029 trở đi chưa có lịch chính thức; Mỹ năm nay bàn giao vai trò chủ tịch cho Anh vào năm tới.",
+            "Năm 2030 mang ý nghĩa biểu tượng đặc biệt với Riyadh: đó là mốc đích của chương trình Vision 2030 do Thái tử Mohammed bin Salman công bố năm 2016 nhằm giảm phụ thuộc vào dầu mỏ và đa dạng hóa kinh tế, xã hội. Đăng cai G20 đúng năm đó sẽ là sân khấu toàn cầu để Saudi Arabia trình diễn thành quả chuyển đổi. Riyadh từng dẫn dắt G20 năm 2020 nhưng thượng đỉnh lãnh đạo khi đó phải họp trực tuyến vì đại dịch Covid-19, nên lần đăng cai 2030 cũng là cơ hội tổ chức trực tiếp đầu tiên ở quy mô đầy đủ.",
+            "Thời điểm công bố diễn ra trong bối cảnh căng thẳng khu vực leo thang: Thái tử bin Salman hủy tham dự trực tiếp tại Miami và phát biểu qua video hôm thứ Hai, kêu gọi khôi phục ngay lưu thông hàng hải bình thường qua eo biển Hormuz, trong khi Ngoại trưởng Faisal bin Farhan dẫn đầu đoàn Saudi Arabia dự trực tiếp. Các cuộc tấn công tên lửa và máy bay không người lái của lực lượng Houthi vào hạ tầng năng lượng, sân bay và cơ sở thương mại Saudi Arabia là lý do an ninh được nêu cho việc vắng mặt. Tuyên bố bế mạc thứ Ba sẽ xác nhận chính thức lịch chủ nhà 2030."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/saudi-arabia-expected-host-g20-summit-2030-sources-say-2026-12-14/" },
+            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/middle-east/saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say" },
+            { ten: "Geo TV", link: "https://www.geo.tv/latest/695115-mbs-urges-normal-hormuz-shipping-as-saudi-arabia-eyes-2030-g20-presidency" }
+          ],
+          gio: "Chiều, Dec 15"
+        },
+        {
           tieuDe: "Tại G20 Miami, Tổng thống Brazil Lula cảnh báo 'vũ khí hóa thương mại' bằng thuế quan phân biệt và chỉ trích việc loại Nam Phi",
           baiViet: [
             "Tổng thống Brazil Luiz Inacio Lula da Silva đã dùng phiên toàn thể đầu tiên của thượng đỉnh G20 tại Miami ngày thứ Hai 14/12 để cảnh báo rằng chấp nhận phân biệt đối xử về thuế quan giữa các nước cũng tương đương với vũ khí hóa thương mại, và quan hệ thương mại phải dựa trên lợi ích chung chứ không phải tranh chấp địa chính trị. Ông lập luận tăng trưởng kinh tế cần ổn định, khả năng dự đoán và lòng tin, trong khi chiến tranh và các đợt tăng thuế diện rộng đi ngược lại cả ba yếu tố đó. Các hành động thương mại đơn phương, theo Lula, đáng lên án vì gây hậu quả thực tế như thiếu hụt nguồn cung, lạm phát và thất nghiệp, đồng thời vi phạm các quy tắc quốc tế.",
@@ -131,32 +161,6 @@ window.TIN_TUC = {
             { ten: "Arab News", link: "https://www.arabnews.com/world/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-3016485" }
           ],
           gio: "Sáng, Dec 15"
-        },
-        {
-          tieuDe: "G20 khai mạc tại sân golf Doral của Trump ở Miami: ký thỏa thuận thương mại với Việt Nam trong ngày đầu, kỳ vọng đột phá thấp",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump bước ra trung tâm sân khấu vào thứ Hai 14/12 khi chủ trì hội nghị thượng đỉnh G20 hai ngày tại câu lạc bộ golf Trump National Doral Miami ở miền nam Florida, với chương trình tập trung vào thương mại và xây dựng quan hệ. Sau thất bại của đảng Cộng hòa trong bầu cử giữa kỳ tháng trước, vị thế chính trị của ông Trump suy yếu và hy vọng về một bước đột phá lớn được đánh giá thấp, giữa căng thẳng về chính sách thuế quan của Mỹ với nhiều nơi trên thế giới. Lịch trình ngày đầu dày đặc: ký thỏa thuận thương mại với Việt Nam, hội đàm với Tổng thống Thổ Nhĩ Kỳ Tayyip Erdogan, gặp lãnh đạo các nước Trung Á, cùng lãnh đạo Pháp và Italy; tối thứ Hai ông chủ trì bữa tối cho toàn thể lãnh đạo G20 tại dinh thự Mar-a-Lago ở Palm Beach, cách Doral khoảng 105 km về phía bắc.",
-            "Điểm nhấn được chờ đợi nhất là bữa tối tối thứ Ba tại Doral với Chủ tịch Trung Quốc Tập Cận Bình — cuộc gặp thứ tư của hai nhà lãnh đạo trong năm nay — bàn về trí tuệ nhân tạo, kinh tế và địa chính trị, đồng thời rà soát thỏa thuận thương mại hiện tại. Ông Trump nói kỳ vọng gia hạn thỏa thuận đình chiến giữ thuế Mỹ–Trung ở mức 20%, trong khi hai bên đã thảo luận cắt giảm thuế trên 30 tỷ USD hàng hóa của mỗi phía nhưng tiến triển ít từ tháng 9. Bối cảnh thêm phức tạp bởi vụ bê bối liên quan tới CEO Nvidia Jensen Huang, kéo theo các hạn chế cấp phép mới của Mỹ đối với việc truy cập từ xa chip AI mạnh của Nvidia và đe dọa đáp trả từ Bắc Kinh.",
-            "G20 gồm 19 nền kinh tế lớn nhất thế giới cộng Liên minh châu Âu và Liên minh châu Phi, chiếm 85% GDP toàn cầu, 75% thương mại quốc tế và hai phần ba dân số thế giới. Hội nghị lần này khép lại nhiệm kỳ chủ tịch luân phiên của Mỹ, với Anh tiếp nhận vào năm tới. Không kỳ vọng có giải pháp cho cuộc chiến của Nga ở Ukraine: cả Tổng thống Nga Vladimir Putin — người được mời — lẫn Tổng thống Ukraine Volodymyr Zelenskiy — người không được mời vì Ukraine không phải thành viên G20 — đều vắng mặt tại Doral. Một số nước đang tìm thỏa thuận giới hạn thuế suất của Mỹ trước hội nghị, với Ấn Độ và Việt Nam được các chuyên gia thương mại nêu là ứng viên cho lễ ký cấp lãnh đạo."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/" },
-            { ten: "Reuters", link: "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/" }
-          ],
-          gio: "Chiều, Dec 14"
-        },
-        {
-          tieuDe: "Bên lề G20 Miami, BP bắt tay SOCAR của Azerbaijan khai thác khí đốt tại Mỹ — khoản đầu tư đầu tiên của SOCAR vào mảng thượng nguồn Mỹ của BP",
-          baiViet: [
-            "Ngày Chủ nhật 13/12, bên lề thượng đỉnh G20 tại Miami, BP thông báo mảng dầu khí trên bờ tại Mỹ của tập đoàn — BPX Energy — đã đạt thỏa thuận với SOCAR Haynesville Energy, công ty con tại Mỹ của tập đoàn dầu khí quốc gia Azerbaijan SOCAR, về các tài sản khí đốt tự nhiên ở bắc Louisiana và đông Texas. Theo thỏa thuận chính thức, SOCAR sẽ mua một phần lợi ích không điều hành trong một dự án phát triển khí đốt ở bắc Louisiana, trong khi BPX Energy giữ vai trò nhà điều hành; việc khoan dự kiến hoàn thành trong năm 2027. Đây là khoản đầu tư đầu tiên của SOCAR vào mảng kinh doanh trên bờ tại Mỹ của BP.",
-            "Hai bên đồng thời ký một thỏa thuận khung về khả năng BPX Energy bán một số lợi ích làm việc không điều hành khác ở bắc Louisiana, cùng khả năng phát triển tiếp khoảng 12.000 acre (gần 49 km²) ở đông Texas. Bất kỳ giao dịch nào theo thỏa thuận khung cũng cần các thỏa thuận chính thức riêng và phê duyệt thông thường; điều khoản tài chính của cả hai thỏa thuận đều không được công bố. Lễ ký diễn ra tại cuộc gặp song phương bên lề G20 với sự chứng kiến của Tổng thống Azerbaijan Ilham Aliyev và Tổng giám đốc BP Meg O'Neill.",
-            "Thương vụ cho thấy G20 không chỉ là nơi các nhà lãnh đạo bàn chính sách: hành lang hội nghị ở Miami đang trở thành sàn ký kết năng lượng, nơi một tập đoàn Anh đưa vốn nhà nước Azerbaijan vào các mỏ khí đá phiến của Mỹ. Với BP, việc chia sẻ lợi ích không điều hành giúp san sẻ vốn đầu tư khoan trong lúc tập đoàn tái cấu trúc danh mục; với SOCAR, đây là bước chân đầu tiên vào vùng khí Haynesville — một trong những bể khí lớn của Mỹ — đúng lúc khí đốt tự nhiên Mỹ được săn đón cho xuất khẩu LNG. Cả hai đều chưa công bố giá trị, nên quy mô thật của cái bắt tay này sẽ chỉ rõ khi các giếng khoan năm 2027 thành hình."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/" },
-            { ten: "PR Newswire (thông cáo của BP)", link: "https://www.prnewswire.com/news-releases/bpx-energy-and-socar-reach-agreements-for-us-natural-gas-development-302966135.html" }
-          ],
-          gio: "Sáng, Dec 14"
         },
 
 
