@@ -5,12 +5,35 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Tư 16/12/2026 — bản tin sáng",
+  capNhat: "Thứ Tư 16/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Triều Tiên phóng loạt tên lửa đạn đạo tầm ngắn ra Hoàng Hải: tuần thứ hai liên tiếp, Hàn Quốc–Mỹ–Nhật chia sẻ dữ liệu theo dõi",
+          baiViet: [
+            "Chiều thứ Tư 16/12, Triều Tiên phóng nhiều tên lửa đạn đạo tầm ngắn hướng ra vùng biển phía tây bán đảo, theo thông báo của Hội đồng Tham mưu trưởng Liên quân Hàn Quốc. Các vụ phóng được phát hiện vào khoảng 16h20 giờ địa phương (07h20 GMT) từ khu vực Jongju thuộc tỉnh Bắc Phyongan, hướng về Hoàng Hải. Đây là tuần thứ hai liên tiếp Bình Nhưỡng tiến hành phóng tên lửa, khiến Seoul phải nâng mức giám sát và cảnh giác trước khả năng có thêm đợt phóng tiếp theo.",
+            "Quân đội Hàn Quốc cho biết đang phân tích thông số kỹ thuật và tầm bay của các vật thể, đồng thời chia sẻ chặt chẽ thông tin về vụ phóng với Mỹ và Nhật Bản. Chỉ sáu ngày trước, ngày 10/12, Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn từ khu vực quanh Bình Nhưỡng ra Biển Nhật Bản (phía đông bán đảo), với tầm bay hơn 900 km. Việc đổi hướng phóng từ phía đông sang phía tây chỉ trong chưa đầy một tuần cho thấy nhịp độ thử nghiệm đang được duy trì đều đặn vào cuối năm.",
+            "Các vụ phóng tên lửa đạn đạo của Triều Tiên bị Hội đồng Bảo an Liên Hợp Quốc cấm theo nhiều nghị quyết, song Bình Nhưỡng luôn bác bỏ các hạn chế này, cho rằng đó là sự xâm phạm quyền tự vệ. Trong bối cảnh lãnh đạo Kim Jong Un những ngày qua liên tục thị sát các cơ sở công nghiệp, thương mại gần biên giới Trung Quốc trước kỳ họp toàn thể đảng cầm quyền dự kiến cuối tháng 12, giới quan sát ở Seoul xem loạt phóng mới là một phần của chuỗi hoạt động phô diễn sức mạnh quân sự song song với thông điệp phát triển kinh tế trong nước."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/asia-pacific/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says-2026-12-16/"
+            },
+            {
+              ten: "Yonhap",
+              link: "https://en.yna.co.kr/view/AEN20261209009100315"
+            },
+            {
+              ten: "The Straits Times",
+              link: "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says"
+            }
+          ],
+          gio: "Chiều, Dec 16"
+        },
         {
           tieuDe: "Tay súng ly khai xả súng trên cao tốc ven biển Pakistan: 10 dân thường và 1 binh sĩ thiệt mạng gần cảng Gwadar",
           baiViet: [
@@ -19,9 +42,18 @@ window.TIN_TUC = {
             "Hai vụ tấn công liên tiếp giáng đòn vào tham vọng của Islamabad thu hút đầu tư quốc tế vào khai khoáng tại Balochistan, tỉnh giáp Afghanistan và Iran, nơi cảng Gwadar và các mỏ đồng, vàng được coi là tài sản chiến lược. Quân đội Pakistan cáo buộc Ấn Độ tài trợ cho các tay súng nhưng không đưa ra bằng chứng; tổng thống và thủ tướng Pakistan cùng lên án vụ xả súng vào dân thường. Với các nhà đầu tư nước ngoài, thông điệp từ Pasni rất rõ: rủi ro an ninh quanh các dự án tài nguyên và tuyến cao tốc ven biển vẫn chưa được kiểm soát, dù lực lượng an ninh tuyên bố đã đẩy lùi cuộc tấn công."
           ],
           nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/asia-pacific/separatist-militants-kill-10-civilians-soldier-pakistan-days-after-barrick-mine-2026-12-15/" },
-            { ten: "Dawn", link: "https://www.dawn.com/news/2051451" },
-            { ten: "Geo TV", link: "https://www.geo.tv/latest/695231-10-civilians-soldier-martyred-six-militants-killed-as-terror-attack-foiled-in-gwadar-ispr" }
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/asia-pacific/separatist-militants-kill-10-civilians-soldier-pakistan-days-after-barrick-mine-2026-12-15/"
+            },
+            {
+              ten: "Dawn",
+              link: "https://www.dawn.com/news/2051451"
+            },
+            {
+              ten: "Geo TV",
+              link: "https://www.geo.tv/latest/695231-10-civilians-soldier-martyred-six-militants-killed-as-terror-attack-foiled-in-gwadar-ispr"
+            }
           ],
           gio: "Sáng, Dec 16"
         },
@@ -33,39 +65,50 @@ window.TIN_TUC = {
             "Áp lực chính trị còn tăng thêm trước phiên điều trần dự kiến ngày 17/12 của Bộ trưởng Thương mại Howard Lutnick trước Ủy ban Ngân hàng Thượng viện về Nvidia và kiểm soát xuất khẩu chip AI tiên tiến sang Trung Quốc. Với khách hàng Trung Quốc, việc ngay cả các dòng chip 'hợp lệ' cũng bị dừng cho thấy rủi ro nguồn cung không còn chỉ nằm ở giới hạn kỹ thuật mà ở môi trường chính trị tại Washington. Nếu việc tạm dừng kéo dài, các nhà phát triển AI Trung Quốc sẽ phải đẩy nhanh chuyển sang chip nội địa hoặc các nguồn thay thế, còn Nvidia đối mặt nguy cơ mất một thị trường doanh thu đang tăng rất nhanh."
           ],
           nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/" },
-            { ten: "Channel News Asia", link: "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say" }
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+            },
+            {
+              ten: "Channel News Asia",
+              link: "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
+            },
+            {
+              ten: "The Straits Times",
+              link: "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say"
+            }
           ],
           gio: "Chiều, Dec 15"
-        },
-        {
-          tieuDe: "Iran ra lệnh sẵn sàng nổ súng vào tàu chiến Mỹ nếu tiến quá gần: phong tỏa hải quân bước vào giai đoạn đối đầu trực tiếp",
-          baiViet: [
-            "Tehran đã phát lệnh cho các lực lượng vũ trang sẵn sàng tấn công tàu chiến Mỹ nếu các tàu này tiến lại gần hơn một khoảng cách nhất định để kiểm soát tàu Iran, quan chức an ninh cấp cao Mohsen Rezaei tuyên bố trong cuộc phỏng vấn phát trên truyền hình nhà nước tối thứ Hai 14/12. Rezaei, thư ký Hội đồng An ninh Quốc gia Tối cao Iran, nói đây là mệnh lệnh đầu tiên nhằm phá vỡ vòng phong tỏa hải quân của Mỹ do Bộ Tổng tham mưu ban hành và sẽ còn các giai đoạn tiếp theo, dù ông không nêu rõ khoảng cách kích hoạt việc nổ súng. Washington đã tái áp đặt phong tỏa hải quân đối với Iran từ tháng 7, sau khi thỏa thuận tạm thời chấm dứt chiến tranh bị đình trệ, rồi bổ sung thêm các hạn chế hàng không và vận tải đường bộ qua các gói trừng phạt tiếp theo.",
-            "Trong cùng ngày, một kênh ngoại giao hiếm hoi được mở ra: Hồng y Pietro Parolin, Quốc vụ khanh Vatican — quan chức cấp cao thứ hai sau Giáo hoàng Leo XIV — đã điện đàm với Tổng thống Iran Masoud Pezeshkian vào chiều thứ Hai. Vatican cho biết Hồng y Parolin bày tỏ sự gần gũi của Giáo hoàng với người dân Iran và nhấn mạnh chỉ đối thoại, đàm phán mới dẫn tới hòa bình công bằng, lâu dài ở Trung Đông, đồng thời hy vọng dân thường được bảo vệ. Tuần trước, Parolin đã gặp trực tiếp Bộ trưởng Văn hóa Iran tại Italy, và phía Iran khi đó đã đề nghị Vatican can thiệp giúp chấm dứt cuộc chiến mà Tehran gọi là bị áp đặt. Cuộc gọi trực tiếp ở cấp này giữa Vatican và Tehran được mô tả là bất thường và Vatican không nêu lý do cụ thể của cuộc điện đàm.",
-            "Hai diễn biến trong cùng một ngày cho thấy cục diện đang bị kéo theo hai hướng ngược nhau: mệnh lệnh nổ súng biến vòng phong tỏa từ một hoạt động thực thi thành tình huống mà một lần tiếp cận gần cũng có thể châm ngòi đối đầu trực tiếp với hải quân Mỹ, trong khi Vatican cố mở đường đàm phán. Iran tuyên bố kiểm soát việc qua lại eo biển Hormuz và chỉ mở lại khi Washington chấm dứt hành động thù địch, dỡ phong tỏa và miễn trừng phạt. Tới tối thứ Hai chưa có thông tin về vụ tấn công nào vào tàu chiến Mỹ, và phía Mỹ chưa công bố phản ứng chính thức trước tuyên bố của Rezaei."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/" },
-            { ten: "Reuters (Vatican)", link: "https://www.reuters.com/world/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-peace-2026-12-14/" },
-            { ten: "Vatican News", link: "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html" }
-          ],
-          gio: "Sáng, Dec 15"
-        },
-
-
-
-
-
-
-
+        }
       ]
     },
     {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Kinh tế Anh chững lại gần mức đình trệ trong tháng 12: PMI rơi xuống 50,5 ngay trước ngày Ngân hàng Trung ương Anh dự kiến tăng lãi suất",
+          baiViet: [
+            "Tăng trưởng khu vực tư nhân của Anh bất ngờ chậm lại gần như đình trệ trong tháng 12, theo khảo sát nhà quản trị mua hàng (PMI) sơ bộ của S&P Global công bố hôm thứ Tư 16/12. Chỉ số PMI tổng hợp rơi xuống 50,5 điểm từ mức 53,4 của tháng 11 — thấp hơn mọi dự báo trong cuộc thăm dò của Reuters và chỉ nhỉnh hơn ngưỡng 50, ranh giới giữa tăng trưởng và suy giảm. Số liệu được công bố chỉ một ngày trước khi Ngân hàng Trung ương Anh được kỳ vọng tăng lãi suất tháng thứ hai liên tiếp.",
+            "Cả hai trụ cột của nền kinh tế đều yếu đi rõ rệt: PMI dịch vụ giảm xuống 50,5, thấp nhất sáu tháng, còn PMI sản xuất xuống 51,5, thấp nhất chín tháng; sản lượng chế tạo cũng rơi xuống mức thấp nhất chín tháng. Tổng lượng đơn hàng mới của doanh nghiệp tư nhân giảm nhẹ, chủ yếu do doanh số dịch vụ đi xuống, trong khi tồn đọng công việc tiếp tục thu hẹp. Một số nhà sản xuất còn báo cáo sản xuất bị kìm hãm bởi thiếu hụt nguồn cung và chậm trễ giao hàng lan rộng, phần lớn liên quan tới gián đoạn vận tải biển do xung đột ở Trung Đông.",
+            "Ông Chris Williamson, chuyên gia kinh tế trưởng của S&P Global Market Intelligence, nhận xét mùa Giáng sinh dường như đến sớm theo nghĩa tiêu cực, khi đơn hàng của khách giảm sớm hơn thường lệ, phản ánh tác động bào mòn nhu cầu của chi phí cao, lạm phát và lãi suất tăng. Dù PMI mạnh trong tháng 10–11 giúp tăng trưởng GDP quý IV nhiều khả năng vẫn đạt khoảng 0,4%, riêng nhịp độ tháng 12 chỉ tương đương mức tăng 0,2% theo quý — một tín hiệu khiến quyết định lãi suất của Ngân hàng Trung ương Anh càng thêm khó đoán."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/"
+            },
+            {
+              ten: "Global Banking & Finance Review",
+              link: "https://www.globalbankingandfinance.com/uk-private-sector-growth-slows-crawl-december-pmi-shows/"
+            },
+            {
+              ten: "TradingView (S&P Global)",
+              link: "https://www.tradingview.com/news/seekingalpha:cbbaa6a67094b:0-uk-flash-composite-pmi-signals-sharp-slowdown-in-private-sector-growth-in-december/"
+            }
+          ],
+          gio: "Chiều, Dec 16"
+        },
         {
           tieuDe: "Thị trưởng Cannes David Lisnard khuấy đảo cuộc đua tổng thống Pháp 2027: tăng gần 15 điểm thăm dò bằng chương trình cắt thuế, chống quan liêu",
           baiViet: [
@@ -74,9 +117,18 @@ window.TIN_TUC = {
             "Bên cạnh chương trình kinh tế tự do, Lisnard kết hợp lập trường cứng rắn về an ninh và nhập cư: siết giấy phép cư trú, đoàn tụ gia đình và nhập quốc tịch, tăng trục xuất người không còn quyền ở lại hợp pháp, trao thêm quyền cho cảnh sát và hạ tuổi chịu trách nhiệm hình sự xuống 16. Ông lấy thành tích 12 năm ở Cannes làm bàn đạp: cắt thuế địa phương 3,6%, giảm gần một phần tư biên chế và giảm nợ thành phố hơn 80 triệu euro. Giới phân tích cảnh báo ông khó ngăn Le Pen vào vòng hai, nhưng có thể buộc Mélenchon phải mở rộng sức hút — và khiến cuộc đua 2027, vốn tưởng chỉ là màn đối đầu hai cực, trở thành cuộc chơi ba bên thực sự."
           ],
           nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/lisnard-blows-open-french-presidential-race-with-war-bureaucracy-2026-12-15/" },
-            { ten: "Le Monde", link: "https://www.lemonde.fr/en/politics/article/2026/12/06/2027-french-presidential-election-poll-marine-le-pen-s-base-weakens-as-david-lisnard-gains-ground_6796594_5.html" },
-            { ten: "Connexion France", link: "https://www.connexionfrance.com/politics/david-lisnard-beats-marine-le-pen-in-second-round-in-recent-poll/835197" }
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/lisnard-blows-open-french-presidential-race-with-war-bureaucracy-2026-12-15/"
+            },
+            {
+              ten: "Le Monde",
+              link: "https://www.lemonde.fr/en/politics/article/2026/12/06/2027-french-presidential-election-poll-marine-le-pen-s-base-weakens-as-david-lisnard-gains-ground_6796594_5.html"
+            },
+            {
+              ten: "Connexion France",
+              link: "https://www.connexionfrance.com/politics/david-lisnard-beats-marine-le-pen-in-second-round-in-recent-poll/835197"
+            }
           ],
           gio: "Sáng, Dec 16"
         },
@@ -88,38 +140,50 @@ window.TIN_TUC = {
             "Việc đổi mẫu không chỉ vì thẩm mỹ: ECB sẽ tiếp tục hoàn thiện thiết kế với công nghệ chống làm giả mới nhất và vật liệu bền vững hơn, đồng thời các nhà in, máy ATM và máy bán hàng tự động cần thời gian thích ứng. Vì vậy những tờ tiền mới đầu tiên chỉ dự kiến vào lưu hành khoảng năm 2030–2031, tức đầu thập niên 2030, và sẽ cùng tồn tại với tiền giấy hiện tại cùng đồng euro kỹ thuật số dự kiến xuất hiện cuối thập niên này. Loạt mới không có mệnh giá 500 euro, tờ tiền đã ngừng phát hành từ năm 2019."
           ],
           nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/markets/europe/birds-rivers-feature-new-euro-banknotes-after-makeover-2026-12-14/" },
-            { ten: "Le Monde", link: "https://www.lemonde.fr/en/economy/article/2026/12/15/euro-banknotes-set-for-a-fresh-look-featuring-birds-rivers-and-european-institutions_6804019_19.html" },
-            { ten: "Korea Herald (AP)", link: "https://www.koreaherald.com/article/10969676" }
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/markets/europe/birds-rivers-feature-new-euro-banknotes-after-makeover-2026-12-14/"
+            },
+            {
+              ten: "Le Monde",
+              link: "https://www.lemonde.fr/en/economy/article/2026/12/15/euro-banknotes-set-for-a-fresh-look-featuring-birds-rivers-and-european-institutions_6804019_19.html"
+            },
+            {
+              ten: "Korea Herald (AP)",
+              link: "https://www.koreaherald.com/article/10969676"
+            }
           ],
           gio: "Chiều, Dec 15"
-        },
-        {
-          tieuDe: "Tâm lý doanh nghiệp Nhật Bản cao nhất trong 35 năm: Ngân hàng Trung ương Nhật Bản gần như chắc chắn nâng lãi suất lên 1,5% vào thứ Sáu",
-          baiViet: [
-            "Chỉ số tâm lý kinh doanh của các nhà sản xuất lớn Nhật Bản đã tăng lên +27 trong quý 12, từ mức +24 của quý 9, cải thiện quý thứ bảy liên tiếp và chạm mức cao nhất kể từ tháng 5/1991, theo khảo sát tankan của Ngân hàng Trung ương Nhật Bản (BOJ) công bố thứ Hai 14/12. Nhóm doanh nghiệp phi sản xuất lớn cũng tăng từ +35 lên +36, cao hơn dự báo trung vị +35 của thị trường, trong cuộc khảo sát với 9.067 công ty thực hiện từ 10/11 đến 11/12. Các doanh nghiệp đánh giá điều kiện tài chính vẫn nới lỏng, không gặp khó khăn khi huy động vốn kể cả vay ngân hàng, cho thấy tác động của chu kỳ thắt chặt tiền tệ tới nay còn hạn chế.",
-            "Kết quả tankan củng cố lập luận cho đợt tăng lãi suất tiếp theo: BOJ họp hai ngày kết thúc vào thứ Sáu 18/12 và được kỳ vọng nâng lãi suất chính sách thêm 0,25 điểm phần trăm lên 1,5%, mức cao nhất trong ba thập kỷ. Trước đó, ngày 18/9, BOJ đã nâng lãi suất qua đêm lên 1,25% từ 1%, đưa chi phí vay của Nhật Bản lên cao nhất kể từ năm 1995. Kỳ vọng lạm phát của doanh nghiệp vẫn ở mức cao, giữ áp lực buộc ngân hàng trung ương tiếp tục tăng lãi suất để ngăn lạm phát vượt quá mức. Thị trường gần như đã định giá chắc chắn quyết định này, với xác suất tăng lãi suất được giao dịch ở mức 98% vào sáng thứ Hai theo dữ liệu Totan ICAP.",
-            "Khảo sát ý kiến các nhà kinh tế của Reuters cho thấy sau đợt tăng lên 1,5% vào thứ Sáu, BOJ có thể tăng tiếp lên 1,75% vào cuối tháng 3/2027. Với một nền kinh tế từng quen với lãi suất gần 0 trong nhiều thập kỷ, tâm lý doanh nghiệp ở đỉnh 35 năm vừa là tín hiệu phục hồi, vừa là lý do để BOJ không thể dừng lại: nếu doanh nghiệp vẫn vay vốn dễ dàng và kỳ vọng giá cả tiếp tục tăng, chính sách tiền tệ hiện tại vẫn bị coi là quá nới lỏng. Quyết định thứ Sáu sẽ là phép thử xem BOJ tăng lãi suất theo lộ trình đã báo trước hay phát tín hiệu cứng rắn hơn cho năm 2027."
-          ],
-          nguon: [
-            { ten: "Reuters qua Channel News Asia", link: "https://www.channelnewsasia.com/business/japan-business-mood-hits-35-year-high-cementing-case-higher-boj-rates-6713901" },
-            { ten: "The Japan Times", link: "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/" }
-          ],
-          gio: "Sáng, Dec 15"
-        },
-
-
-
-
-
-
-
+        }
       ]
     },
     {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Nga–Ukraine bước vào ngày thứ hai của đợt trao đổi tù binh lớn nhất chiến tranh: đặc phái viên Mỹ có mặt tại Belarus, hơn 3.400 người sắp được về nhà",
+          baiViet: [
+            "Hai đặc phái viên Mỹ Jared Kushner và Steve Witkoff đã tới Belarus hôm thứ Tư 16/12 để chứng kiến ngày thứ hai của đợt trao đổi tù binh quy mô lớn giữa Nga và Ukraine, theo phóng viên Reuters đi cùng phái đoàn. Máy bay chở hai ông hạ cánh tại sân bay Gomel gần trưa giờ địa phương. Trước đó một ngày, mỗi bên đã trao trả 500 quân nhân tại khu vực biên giới Homel của Belarus trong điều kiện giá rét; phía Ukraine cho biết người trẻ nhất được thả 27 tuổi, người lớn tuổi nhất 62 tuổi, và đây là đợt trao đổi thứ 78 kể từ đầu chiến tranh.",
+            "Toàn bộ chiến dịch dự kiến đưa khoảng 3.404 tù binh trở về nhà, chia đều 1.702 người mỗi phía — con số Tổng thống Mỹ Donald Trump công bố sau cuộc điện đàm với Tổng thống Nga Vladimir Putin cuối tuần trước, chốt lại thỏa thuận đạt được tại vòng đàm phán ba bên ở Abu Dhabi hồi tháng 11. Một quan chức Mỹ cho CNN biết thêm 501 quân nhân mỗi bên dự kiến được trao đổi trong ngày thứ Tư và khoảng 700 người mỗi bên nữa trước kỳ nghỉ lễ; trưởng đoàn đàm phán Nga Vladimir Medinsky cũng nói hơn 1.000 quân nhân Nga sẽ về nước trong ngày này.",
+            "Đợt trao đổi là một trong số ít kết quả cụ thể của nỗ lực hòa bình do Mỹ dẫn dắt, diễn ra giữa lúc hai bên vẫn xa cách về các vấn đề cốt lõi như lãnh thổ, dù đã thỏa thuận một lệnh ngừng bắn dịp Giáng sinh sắp tới. Ngay trong đêm trước ngày trao đổi thứ hai, các đòn tấn công tên lửa của Nga vào Kyiv khiến ít nhất bảy người thiệt mạng theo giới chức Ukraine. Tính từ khi Nga mở chiến dịch quân sự toàn diện tháng 2/2022, hơn 18.000 người Nga và Ukraine gồm quân nhân lẫn dân thường đã được trao trả, trong khi cả Moskva lẫn Kyiv đều không công bố con số tù binh còn bị giam giữ."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+            },
+            {
+              ten: "CNN",
+              link: "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl?cid=external-feeds_iluminar_meta"
+            },
+            {
+              ten: "Al Jazeera",
+              link: "https://www.aljazeera.com/amp/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+            }
+          ],
+          gio: "Chiều, Dec 16"
+        },
         {
           tieuDe: "G20 bế mạc tại Florida với tuyên bố chung mờ nhạt: Nga thoát thế cô lập, Mỹ–Trung giữ thỏa thuận đình chiến thương mại mong manh, AI không có luật chung",
           baiViet: [
@@ -128,9 +192,18 @@ window.TIN_TUC = {
             "Về AI, hai cường quốc dẫn đầu chỉ nói sẵn sàng hợp tác mà không đưa ra cách thức thống nhất luật lệ: Trump tuyên bố Mỹ 'hoàn toàn bác bỏ' mọi nỗ lực xây dựng cơ chế toàn cầu hạn chế hay quản lý quá mức siêu trí tuệ, dù nói sẽ bàn với ông Tập về các rào chắn cần thiết; phía Trung Quốc nhắc lại thiện chí hợp tác nhưng không công bố thỏa thuận mới. Kết quả là một G20 mà các lãnh đạo tự vạch đường đi riêng — ký thỏa thuận song phương, lập nhóm hợp tác nhỏ như Brazil–Canada–Mexico — thay vì một chương trình chung, phơi bày rõ rạn nứt giữa nước chủ nhà và phần còn lại của thế giới."
           ],
           nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/" },
-            { ten: "USA Today", link: "https://www.usatoday.com/story/news/world/2026/12/15/donald-trump-g20-china-russia-ukraine-ai-updates--live/93237568007/" },
-            { ten: "Reuters", link: "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/" }
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/"
+            },
+            {
+              ten: "USA Today",
+              link: "https://www.usatoday.com/story/news/world/2026/12/15/donald-trump-g20-china-russia-ukraine-ai-updates--live/93237568007/"
+            },
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+            }
           ],
           gio: "Sáng, Dec 16"
         },
@@ -142,33 +215,21 @@ window.TIN_TUC = {
             "Thời điểm công bố diễn ra trong bối cảnh căng thẳng khu vực leo thang: Thái tử bin Salman hủy tham dự trực tiếp tại Miami và phát biểu qua video hôm thứ Hai, kêu gọi khôi phục ngay lưu thông hàng hải bình thường qua eo biển Hormuz, trong khi Ngoại trưởng Faisal bin Farhan dẫn đầu đoàn Saudi Arabia dự trực tiếp. Các cuộc tấn công tên lửa và máy bay không người lái của lực lượng Houthi vào hạ tầng năng lượng, sân bay và cơ sở thương mại Saudi Arabia là lý do an ninh được nêu cho việc vắng mặt. Tuyên bố bế mạc thứ Ba sẽ xác nhận chính thức lịch chủ nhà 2030."
           ],
           nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/middle-east/saudi-arabia-expected-host-g20-summit-2030-sources-say-2026-12-14/" },
-            { ten: "The Straits Times", link: "https://www.straitstimes.com/world/middle-east/saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say" },
-            { ten: "Geo TV", link: "https://www.geo.tv/latest/695115-mbs-urges-normal-hormuz-shipping-as-saudi-arabia-eyes-2030-g20-presidency" }
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/middle-east/saudi-arabia-expected-host-g20-summit-2030-sources-say-2026-12-14/"
+            },
+            {
+              ten: "The Straits Times",
+              link: "https://www.straitstimes.com/world/middle-east/saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say"
+            },
+            {
+              ten: "Geo TV",
+              link: "https://www.geo.tv/latest/695115-mbs-urges-normal-hormuz-shipping-as-saudi-arabia-eyes-2030-g20-presidency"
+            }
           ],
           gio: "Chiều, Dec 15"
-        },
-        {
-          tieuDe: "Tại G20 Miami, Tổng thống Brazil Lula cảnh báo 'vũ khí hóa thương mại' bằng thuế quan phân biệt và chỉ trích việc loại Nam Phi",
-          baiViet: [
-            "Tổng thống Brazil Luiz Inacio Lula da Silva đã dùng phiên toàn thể đầu tiên của thượng đỉnh G20 tại Miami ngày thứ Hai 14/12 để cảnh báo rằng chấp nhận phân biệt đối xử về thuế quan giữa các nước cũng tương đương với vũ khí hóa thương mại, và quan hệ thương mại phải dựa trên lợi ích chung chứ không phải tranh chấp địa chính trị. Ông lập luận tăng trưởng kinh tế cần ổn định, khả năng dự đoán và lòng tin, trong khi chiến tranh và các đợt tăng thuế diện rộng đi ngược lại cả ba yếu tố đó. Các hành động thương mại đơn phương, theo Lula, đáng lên án vì gây hậu quả thực tế như thiếu hụt nguồn cung, lạm phát và thất nghiệp, đồng thời vi phạm các quy tắc quốc tế.",
-            "Lula cũng chỉ trích quyết định của Mỹ loại Nam Phi — nền kinh tế lớn nhất châu Phi và thành viên sáng lập G20 — khỏi thượng đỉnh lần này, đồng thời ủng hộ Ba Lan trở thành thành viên thường trực. Ông nói bãi bỏ quy định và tình trạng dư thừa công suất không phải đáp án cho các mối lo của G20, gọi bãi bỏ quy định là công thức dẫn tới thảm họa, và ví G20 hiện nay như người đánh mất chìa khóa ở chỗ tối nhưng lại đi tìm dưới cột đèn đường. Brazil và Mỹ được cho là đang hướng tới một cuộc đối đầu nữa tại hội nghị vì bất đồng với ít nhất hai sáng kiến của Mỹ về dồi dào năng lượng và bãi bỏ quy định thương mại, điều có thể đe dọa đồng thuận về tuyên bố chung cuối cùng.",
-            "Phát biểu của Lula diễn ra trong bối cảnh Brazil đã trải qua nhiều vòng thuế quan kể từ khi Tổng thống Donald Trump nhậm chức năm ngoái, và ông nổi lên như một trong những tiếng nói bảo vệ hệ thống thương mại đa phương mạnh nhất tại hội nghị. Ngày đầu tiên của thượng đỉnh khép lại với nhiều lãnh đạo vắng mặt và các thỏa thuận song phương còn dang dở: Mexico tuyên bố sẽ không ký hiệp định thương mại với Mỹ tại G20 lần này. Liệu tuyên bố chung của hội nghị hai ngày có giữ được ngôn ngữ về thương mại tự do hay không sẽ là thước đo mức độ rạn nứt mà Lula cảnh báo."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.reuters.com/world/americas/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-2026-12-14/" },
-            { ten: "Al Jazeera", link: "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5244937" },
-            { ten: "Arab News", link: "https://www.arabnews.com/world/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-3016485" }
-          ],
-          gio: "Sáng, Dec 15"
-        },
-
-
-
-
-
-
-
+        }
       ]
     }
   ]
