@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "15/12/2026",
+  capNhat: "16/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -3194,6 +3194,189 @@ window.LUAT_QUOC_TE = {
           "nuoc": "am",
           "tieuDe": "Armenia: Bộ luật Hình sự 2021 — bỏ tội xúc phạm nghiêm trọng, tù giam là biện pháp cuối cùng",
           "tomTat": "Bộ luật Hình sự mới của Armenia (Luật số HO-199-N) được Quốc hội thông qua ngày 05/05/2021, công bố ngày 27/05/2021 và có hiệu lực từ 01/07/2022, thay thế bộ luật cũ HO-528-N. Điểm nhấn của cải cách là chuyển từ tư duy trừng phạt sang tái hòa nhập xã hội, mở rộng hình phạt không giam giữ, đồng thời loại bỏ tội \"xúc phạm nghiêm trọng\" khỏi luật hình sự."
+    }
+,
+    {
+          "id": "az-vu-khi-dieu-228-2025",
+          "nuoc": "az",
+          "tieuDe": "Azerbaijan sửa Điều 228 Bộ luật Hình sự 2025: bán súng trái phép 4–8 năm tù, có tổ chức tới 11 năm",
+          "tomTat": "Luật số 153-VIIQD ngày 07/03/2025 viết lại Điều 228 Bộ luật Hình sự Azerbaijan về vũ khí, đạn dược và chất nổ trái phép: tách riêng hành vi bán súng với khung 4–8 năm tù, trường hợp tăng nặng 5–11 năm, trong khi tự nguyện giao nộp vẫn được miễn trách nhiệm hình sự.",
+          "ngay": "16/12/2026",
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg/960px-Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg",
+          "muc": [
+                {
+                      "h": "Văn bản sửa đổi: Luật 153-VIIQD ngày 07/03/2025",
+                      "p": [
+                            "Theo bản dịch tiếng Anh (không chính thức) đăng trên cơ sở dữ liệu CIS Legislation, Luật của Cộng hòa Azerbaijan số 153-VIIQD ngày 07/03/2025 sửa đổi Bộ luật Hình sự và Luật về vũ khí công vụ, vũ khí dân sự. Điểm sửa đổi trung tâm là viết lại toàn bộ Điều 228 — điều khoản xử lý việc mua bán, chuyển giao, tàng trữ, vận chuyển hoặc mang theo vũ khí, linh kiện, đạn dược, chất nổ và thiết bị nổ trái phép.",
+                            "Hãng thông tấn APA của Azerbaijan cho biết dự luật được Quốc hội (Milli Majlis) thông qua ở lần đọc thứ ba ngày 07/03/2025, và đến ngày 19/03/2025 APA đưa tin sửa đổi đã được Tổng thống Ilham Aliyev phê chuẩn. Như vậy đây không còn là dự thảo mà là quy định đã được ban hành chính thức trong năm 2025."
+                      ]
+                },
+                {
+                      "h": "Mua, tàng trữ, vận chuyển súng: lao động cải tạo tới tù 3 năm",
+                      "p": [
+                            "Theo Điều 228 mới, hành vi mua, chuyển giao, tàng trữ, vận chuyển hoặc mang theo súng, linh kiện súng, đạn dược (trừ súng săn nòng trơn và đạn của loại súng này), chất nổ và thiết bị nổ trái phép bị phạt lao động cải tạo tới 2 năm, hoặc hạn chế tự do từ 2 đến 3 năm, hoặc tù tới 3 năm. So với quy định cũ mà APA trích dẫn — hạn chế tự do từ 1 đến 3 năm — mức sàn của hình phạt hạn chế tự do đã được nâng từ 1 năm lên 2 năm.",
+                            "Nếu các hành vi trên do một nhóm người có thông đồng trước, băng nhóm có tổ chức thực hiện, hoặc tái phạm, hoặc do người lợi dụng chức vụ thực hiện, khung hình phạt là tù từ 3 đến 5 năm. Điểm đáng chú ý là yếu tố lợi dụng chức vụ và tái phạm được ghi rõ thành tình tiết tăng nặng trong cùng một khoản."
+                      ]
+                },
+                {
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Maiden_Tower_in_Baku%2C_Azerbaijan.jpg/960px-Maiden_Tower_in_Baku%2C_Azerbaijan.jpg",
+                      "h": "Bán súng bị tách riêng: 4–8 năm, tăng nặng 5–11 năm",
+                      "p": [
+                            "Thay đổi lớn nhất của lần sửa đổi này là tách hành vi bán ra thành một khoản riêng với khung nặng hơn hẳn: bán trái phép súng, linh kiện, đạn dược (trừ súng săn nòng trơn và đạn của nó), chất nổ và thiết bị nổ bị phạt tù từ 4 đến 8 năm. Trước đây, theo APA, hành vi bán nằm chung trong cùng một khung với mua, tàng trữ hay vận chuyển, và trường hợp nhóm có tổ chức bị phạt tù từ 5 đến 8 năm.",
+                            "Khung tăng nặng của tội bán súng là tù từ 5 đến 11 năm nếu phạm tội do nhóm người thông đồng trước, băng nhóm có tổ chức hoặc tổ chức tội phạm thực hiện; do người lợi dụng chức vụ; tái phạm; hoặc sử dụng phương tiện truyền thông, bao gồm nguồn thông tin trên Internet và mạng viễn thông. Việc đưa kênh Internet vào tình tiết tăng nặng cho thấy nhà làm luật nhắm trực tiếp vào hoạt động rao bán vũ khí trực tuyến."
+                      ]
+                },
+                {
+                      "h": "Súng hơi, vũ khí lạnh và lối thoát tự nguyện giao nộp",
+                      "p": [
+                            "Với súng bắn hơi (gas weapon) và vũ khí lạnh, kể cả vũ khí lạnh dạng bắn, hành vi mua, bán hoặc mang theo trái phép bị phạt lao động công ích từ 320 đến 400 giờ, hoặc lao động cải tạo tới 2 năm, hoặc hạn chế tự do tới 1 năm, hoặc tù tới 1 năm. Luật vẫn giữ ngoại lệ cho việc mang vũ khí lạnh ở những nơi được coi là trang phục dân tộc hoặc gắn với nghề săn bắn.",
+                            "Điều khoản cuối của Điều 228 giữ nguyên cơ chế khuyến khích tự giác: người tự nguyện giao nộp các vật phẩm nêu trong điều này được miễn trách nhiệm hình sự, với điều kiện hành vi của họ không cấu thành một tội phạm khác. Đây là điểm người dân và du khách cần nhớ nếu vô tình sở hữu vật phẩm thuộc diện kiểm soát tại Azerbaijan — giao nộp chủ động khác hẳn bị phát hiện khi đang tàng trữ."
+                      ]
+                },
+                {
+                      "h": "Lưu ý khi tra cứu và áp dụng",
+                      "p": [
+                            "Bản dịch tiếng Anh của Luật 153-VIIQD trên CIS Legislation ghi rõ là bản dịch không chính thức và không phải văn bản pháp lý có giá trị chính thức; các khung phạt trong bài này được đối chiếu thêm với tin của APA về cả dự luật thông qua lần đọc thứ ba lẫn văn bản đã được Tổng thống phê chuẩn, hai nguồn cho cùng một hệ thống con số. Khi cần áp dụng vào vụ việc cụ thể, phải đối chiếu bản văn tiếng Azerbaijan chính thức và tham vấn luật sư tại nước sở tại.",
+                            "Bài viết chỉ mang tính thông tin tổng hợp về sửa đổi luật, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "nguon": [
+                {
+                      "ten": "CIS Legislation — Law of the Azerbaijan Republic No. 153-VIIQD of March 7, 2025 (bản dịch không chính thức)",
+                      "link": "https://cis-legislation.com/document.fwx?rgn=165950"
+                },
+                {
+                      "ten": "APA — Azerbaijan changes sanctions for illegal acquisition, sale and transportation of weapons and explosives (19/03/2025, văn bản đã được Tổng thống phê chuẩn)",
+                      "link": "https://en.apa.az/official-news/azerbaijan-changes-sanctions-for-illegal-acquisition-sale-and-transportation-of-weapons-and-explosives-463330"
+                },
+                {
+                      "ten": "APA — Azerbaijan changes sanctions for illegal acquisition, sale and transportation of weapons and explosives (07/03/2025, thông qua lần đọc thứ ba, có đối chiếu luật cũ)",
+                      "link": "https://en.apa.az/social/azerbaijan-changes-sanctions-for-illegal-acquisition-sale-and-transportation-of-weapons-and-explosives-462257"
+                }
+          ]
+    },
+    {
+          "id": "bs-can-sa-act-2024-30-gram",
+          "nuoc": "bs",
+          "tieuDe": "Bahamas: Đạo luật Cần sa 2024 — cầm tối đa 30g phạt cố định 250 đô la, nhưng phần này chưa có hiệu lực",
+          "tomTat": "Cannabis Act 2024 của Bahamas (Luật số 50/2024, phê chuẩn 26/07/2024) thiết kế cơ chế phạt cố định 250 đô la cho lượng cần sa khô tối đa 30g và cấp phép y tế, tôn giáo. Tuy nhiên thông báo hiệu lực ngày 02/09/2024 mới đưa vào áp dụng phần lập Cơ quan Cần sa; tới đầu năm 2026, cơ chế phạt vé cho lượng nhỏ vẫn chưa được kích hoạt.",
+          "ngay": "16/12/2026",
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/BahamianParliamentPanorama.jpg/960px-BahamianParliamentPanorama.jpg",
+          "muc": [
+                {
+                      "h": "Đạo luật số 50/2024 và cách hiệu lực theo từng phần",
+                      "p": [
+                            "Cannabis Act, 2024 của Bahamas mang số hiệu Luật số 50 của năm 2024, được phê chuẩn (assent) ngày 26/07/2024 và đăng Công báo chính thức cùng ngày tại Nassau. Điều 1 của đạo luật cho phép Bộ trưởng ấn định bằng thông báo trên Công báo các ngày hiệu lực khác nhau cho từng phần, từng điều khoản — tức luật có thể đã ban hành nhưng chưa áp dụng toàn bộ ngay.",
+                            "Thông báo ấn định ngày hiệu lực S.I. số 72 năm 2024, ký ngày 30/08/2024 bởi Bộ trưởng Y tế Michael Darville, chỉ đưa vào hiệu lực từ thứ Hai 02/09/2024 các Phần I, II và các điều 76, 77, 78, 82. Phần II là phần thành lập Cơ quan Cần sa Bahamas (Bahamas Cannabis Authority). Các phần về cấp phép, tiếp cận y tế, tội tàng trữ và phạt cố định không nằm trong danh sách hiệu lực đợt đầu này."
+                      ]
+                },
+                {
+                      "h": "Ngưỡng 30g và vé phạt cố định 250 đô la trong văn bản luật",
+                      "p": [
+                            "Điều 55 của đạo luật quy định: trừ khi được đạo luật cho phép, không ai được tàng trữ cần sa. Người tàng trữ lượng tương đương tối đa 30 gam cần sa khô phạm tội và, theo cơ chế tại Điều 65, nếu bị kết án thì cá nhân từ 18 tuổi trở lên bị phạt tiền không quá 2.500 đô la, tổ chức không quá 25.000 đô la. Lượng trên 30 gam nhưng dưới 500 gam cũng là một tội riêng theo Điều 55(2).",
+                            "Điều 65 và 66 thiết kế lối xử lý nhẹ hơn: cảnh sát có thể lập biên bản phạt cố định (fixed penalty notice) thay vì đưa ra tòa. Mức phạt cố định cho tội tại Điều 55(3)(a) là 250 đô la. Người ký nhận lỗi và nộp phạt trước hạn ghi trong biên bản — hạn này không muộn hơn 14 ngày kể từ ngày tống đạt — được coi như chưa từng phạm tội, chưa bị buộc tội, truy tố hay kết án về hành vi đó. Thủ tướng Philip Brave Davis khi trình dự luật cũng nhấn mạnh: phi hình sự hóa lượng nhỏ không đồng nghĩa hợp pháp hóa, dùng giải trí vẫn không được phép và lượng nhỏ vẫn là hành vi trái luật, chỉ thay án hình sự bằng khoản phạt 250 đô la."
+                      ]
+                },
+                {
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/O._Pierre_Havens_-_House_of_Parliament%2C_Nassau%2C_Bahamas_3020300019.jpg/960px-O._Pierre_Havens_-_House_of_Parliament%2C_Nassau%2C_Bahamas_3020300019.jpg",
+                      "h": "Trên 500g bị suy đoán để cung cấp: phạt tới 200.000 đô la, tù tới 10 năm",
+                      "p": [
+                            "Điều 56 đặt ngưỡng suy đoán mục đích cung cấp: người tàng trữ trái phép từ hai gói cần sa trở lên, hoặc lượng tương đương từ 500 gam cần sa khô trở lên, bị suy đoán là tàng trữ để cung cấp cho người khác, trừ khi chứng minh được ngược lại. Tội tàng trữ với ý định cung cấp bị phạt, khi xét xử theo thủ tục truy tố chính thức (on information), tiền không quá 200.000 đô la hoặc tù không quá 10 năm, hoặc cả hai; xét xử rút gọn (summary) là không quá 125.000 đô la hoặc tù không quá 5 năm.",
+                            "Nếu người trên 18 tuổi cung cấp cho trẻ vị thành niên, khung tăng lên không quá 250.000 đô la hoặc tù không quá 20 năm theo thủ tục chính thức. Hành vi cung cấp, bán, phân phối trái phép theo Điều 57 bị phạt với cá nhân tới 100.000 đô la hoặc tù tới 7 năm theo thủ tục chính thức, và khung phạt chung tại Điều 71 cho các tội không có mức phạt riêng cũng là 100.000 đô la hoặc 7 năm tù. Về cấp phép, Thủ tướng cho biết doanh nghiệp xin phép trồng, bán hoặc vận chuyển phải thuộc sở hữu 100% của người Bahamas, còn xét nghiệm, sản xuất, nghiên cứu phải có ít nhất 30% sở hữu Bahamas; hồ sơ án tích cũ về tàng trữ tối đa 30 gam được phép xin xóa."
+                      ]
+                },
+                {
+                      "h": "Thực tế tới 2026: cơ chế phạt vé vẫn chưa kích hoạt",
+                      "p": [
+                            "Điểm người đọc cần đặc biệt lưu ý là khoảng cách giữa văn bản và thực tế. Báo The Tribune của Bahamas đưa tin ngày 25/02/2026 rằng hơn hai năm sau khi Quốc hội thông qua đạo luật, các quy định then chốt — gồm cơ chế cảnh sát lập vé phạt thay vì bắt giữ với lượng nhỏ — vẫn chưa hoạt động vì chờ hệ thống quản lý số chưa tồn tại. Chủ tịch Cơ quan Cần sa, Tiến sĩ Lynwood Brown, cho biết đã ký thỏa thuận xây dựng nền tảng trực tuyến để xử lý hồ sơ cấp phép, truy xuất sản phẩm nhập khẩu và giám sát nhà khai thác, dự kiến trong vòng 180 ngày, đồng thời nói thẳng: không có nền tảng thì không có ngành công nghiệp này.",
+                            "Bộ trưởng An ninh Quốc gia Wayne Munroe cũng thừa nhận một số điều khoản chưa thể đưa vào hiệu lực an toàn nếu thiếu hệ thống quản lý. The Tribune nhắc lại Cơ quan Cần sa chính thức thành lập ngày 02/09/2024 nhưng nhiều quy định vận hành vẫn nằm im chờ hạ tầng. Vì vậy, du khách tới Bahamas không nên hiểu ngưỡng 30g/250 đô la là quyền được mang theo cần sa: trong văn bản đó vẫn là hành vi phạm tội, và cơ chế xử lý nhẹ chưa được kích hoạt theo thông tin báo chí sở tại tới đầu năm 2026."
+                      ]
+                },
+                {
+                      "h": "Lưu ý khi tra cứu",
+                      "p": [
+                            "Các con số ngưỡng và khung phạt trong bài lấy trực tiếp từ văn bản Cannabis Act, 2024 đăng trên trang luật chính thức của Bahamas (laws.bahamas.gov.bs) và thông báo hiệu lực S.I. 72/2024; bối cảnh trình dự luật và tình trạng triển khai đối chiếu với The Nassau Guardian và The Tribune. Tình trạng hiệu lực từng phần có thể thay đổi bằng thông báo Công báo mới, nên trước khi dựa vào bất kỳ ngưỡng nào cần kiểm tra thông báo hiệu lực mới nhất và tham vấn luật sư tại Bahamas. Bài viết chỉ mang tính thông tin tổng hợp, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "nguon": [
+                {
+                      "ten": "Chính phủ Bahamas (laws.bahamas.gov.bs) — Cannabis Act, 2024, No. 50 of 2024, Công báo 26/07/2024",
+                      "link": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2024/2024-0050/2024-0050.pdf"
+                },
+                {
+                      "ten": "Chính phủ Bahamas — Cannabis Act, 2024 (Appointed Day) Notice, 2024, S.I. No. 72 of 2024",
+                      "link": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/2024/2024-0072/2024-0072_1.pdf"
+                },
+                {
+                      "ten": "The Nassau Guardian — PM pledges huge impact from cannabis (tranh luận dự luật, 07/2024)",
+                      "link": "https://www.thenassauguardian.com/news/pm-pledges-huge-impact-from-cannabis/article_30f82772-42f0-11ef-9278-872ef074efa4.html"
+                },
+                {
+                      "ten": "The Tribune — Cannabis industry launch stalled by missing digital platform (25/02/2026)",
+                      "link": "https://www.tribune242.com/news/2026/feb/25/cannabis-industry-launch-stalled-by-missing-digital-platform/"
+                }
+          ]
+    },
+    {
+          "id": "bh-luat-giao-thong-2025",
+          "nuoc": "bh",
+          "tieuDe": "Bahrain siết Luật Giao thông 2025: gây chết người tới 10 năm tù, phạt tới 10.000 dinar, tịch thu xe",
+          "tomTat": "Sắc lệnh-Luật Hoàng gia số 30 năm 2025 sửa Luật Giao thông Bahrain, có hiệu lực từ 0 giờ ngày 22/08/2025: vượt đèn đỏ phạt 200–1.000 dinar, lái xe khi say 1.000–2.000 dinar kèm tù, gây tai nạn chết người trong trường hợp nặng tới 10 năm tù và 10.000 dinar, tòa có quyền tịch thu phương tiện.",
+          "ngay": "16/12/2026",
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Manama%2C_Bahrain_Decembre_2014.jpg/960px-Manama%2C_Bahrain_Decembre_2014.jpg",
+          "muc": [
+                {
+                      "h": "Sắc lệnh-Luật số 30/2025, hiệu lực từ 22/08/2025",
+                      "p": [
+                            "Quốc vương Bahrain Hamad bin Isa Al Khalifa đã ban hành Sắc lệnh-Luật Hoàng gia số 30 năm 2025 sửa đổi một số điều của Luật Giao thông, theo đề xuất của Thủ tướng, với mục tiêu tăng tính răn đe, bảo vệ tính mạng, tài sản và kỷ luật đường bộ. Luật Giao thông gốc của Bahrain là Luật số 23 năm 2014, từng sửa đổi bởi Luật số 37 năm 2018 trước lần sửa đổi 2025 này.",
+                            "Tổng cục Giao thông Bahrain thông báo luật sửa đổi có hiệu lực từ 0 giờ thứ Sáu 22/08/2025. Một hãng luật tại Bahrain cho biết sắc lệnh ban hành ngày 19/08/2025 và có hiệu lực ngày hôm sau ngày đăng Công báo, đồng thời lưu ý văn bản chính thức do Ủy ban Pháp chế và Ý kiến Pháp lý công bố bằng tiếng Ả Rập. Các mức phạt dưới đây vì vậy được đối chiếu giữa tin tức sở tại và bảng tổng hợp của hãng luật, và người lái xe cần kiểm tra số tiền cụ thể trên dịch vụ chính phủ trước khi nộp."
+                      ]
+                },
+                {
+                      "h": "Đèn đỏ, tốc độ, điện thoại: các khung phạt thường gặp",
+                      "p": [
+                            "Vượt đèn đỏ bị phạt tù tới 6 tháng và phạt tiền 200–1.000 dinar Bahrain (BD); nếu gây tai nạn thiệt hại tài sản, khung tăng lên tù 3 tháng đến 1 năm và phạt 1.000–3.000 dinar. Vượt tốc độ không quá 30% giới hạn bị phạt 50–250 dinar hoặc tù tới 3 tháng; vượt hơn 30% bị phạt 200–1.000 dinar và tù từ 1 đến 6 tháng; gây thiệt hại tài sản công hoặc tư thì phạt 1.000–3.000 dinar hoặc tù 3 tháng đến 1 năm.",
+                            "Cầm điện thoại gọi hoặc nhận cuộc gọi khi lái xe, lái xe không bằng hoặc bằng hết hạn, giao xe cho người không có bằng hợp lệ đều thuộc nhóm phạt 100–500 dinar và tù tới 6 tháng. Lái xe liều lĩnh, lạng lách nguy hiểm, đi ngược chiều bị phạt tới 3 tháng tù và 100–500 dinar theo Điều 47 bis mới; vượt qua vạch vàng dành cho xe ưu tiên bị tù tới 1 tháng và phạt 100–500 dinar. Vi phạm nhẹ như không giảm tốc ở khu dân cư, dán nhãn trái phép trên xe hoặc không thắt dây an toàn bị phạt 50–100 dinar; lái xe không biển số, sửa hoặc che biển số bị phạt 300–500 dinar kèm tù 1–6 tháng."
+                      ]
+                },
+                {
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Manama_al-Fateh_Grand_Mosque_Exterior_Norden_3.jpg/960px-Manama_al-Fateh_Grand_Mosque_Exterior_Norden_3.jpg",
+                      "h": "Say rượu, ma túy và tai nạn chết người: khung nặng nhất",
+                      "p": [
+                            "Lái xe dưới ảnh hưởng rượu hoặc ma túy bị phạt tù từ 2 tháng đến 1 năm và phạt tiền 1.000–2.000 dinar; nếu dẫn tới tội phạm giao thông, khung là tù 4 tháng đến 2 năm và phạt 2.000–4.000 dinar, tái phạm bị nhân đôi hình phạt. Đây là mức siết rõ rệt so với thói quen coi vi phạm nồng độ cồn là lỗi hành chính ở nhiều nước.",
+                            "Trường hợp nặng nhất nằm ở Điều 51 bis và 51 bis 1: gây chết người trong tai nạn giao thông, đặc biệt khi say hoặc vi phạm nghiêm trọng như vượt đèn đỏ, chạy quá tốc độ, đi ngược chiều, có thể bị tù tới 10 năm và phạt tới 10.000 dinar; gây thương tích trong hoàn cảnh tương tự tới 7 năm tù và 8.000 dinar. Tin tức sở tại chi tiết hóa: lái xe khi say gây tai nạn do quá tốc độ, vượt vạch vàng, đi ngược chiều hoặc vượt đèn đỏ thì gây thương tích bị tù 2–7 năm, gây chết người bị tù 3–10 năm và không được hòa giải; không có yếu tố say thì gây thương tích bị phạt 1.000–5.000 dinar hoặc tù từ 1 năm, gây chết người bị phạt 2.000–6.000 dinar hoặc tù 2–5 năm."
+                      ]
+                },
+                {
+                      "h": "Tịch thu xe, lệnh phạt của Viện công tố và điểm bằng lái",
+                      "p": [
+                            "Điều 54 bis trao cho tòa quyền tịch thu phương tiện trong các tội giao thông nghiêm trọng, gồm lái xe không an toàn hoặc liều lĩnh, đi ngược chiều, đua xe hoặc biểu diễn trên đường công cộng, tai nạn gây thương tích hoặc chết người, và kinh doanh vận tải công cộng không giấy phép. Viện công tố được quyền ra lệnh hình sự áp phạt tiền tới 2.000 dinar trong một số trường hợp, cán bộ an ninh công cộng được trao thẩm quyền tư pháp để bắt giữ người phạm tội giao thông nghiêm trọng, và tòa cũng có thể đình chỉ bằng lái tới 1 năm trong trường hợp cụ thể.",
+                            "Bên cạnh tiền phạt, hệ thống điểm bằng lái vẫn áp dụng: theo Điều 64 và Quyết định số 153 năm 2015 của Bộ trưởng Nội vụ, tích lũy 20 điểm trong một năm dương lịch lần đầu bị thu bằng 3 tháng, lần hai 6 tháng, lần ba 1 năm, lần bốn thu vĩnh viễn — dù bằng thu vĩnh viễn có thể xin lại sau ít nhất 1 năm nếu đáp ứng điều kiện và qua kiểm tra. Một số vi phạm được hòa giải nộp tiền giảm: nộp trong 7 ngày kể từ đề nghị hòa giải chỉ phải trả một nửa mức phạt tối thiểu, từ sau 7 đến 30 ngày trả bằng mức tối thiểu."
+                      ]
+                },
+                {
+                      "h": "Lưu ý cho người lái xe tại Bahrain",
+                      "p": [
+                            "Các khung tiền trong luật là khoảng phạt, số tiền hiển thị trên cổng dịch vụ chính phủ có thể khác tùy hòa giải và cách xử lý vụ việc; người lái xe nên tra cứu vi phạm qua cổng chính phủ điện tử quốc gia hoặc ứng dụng giao thông chính thức bằng số xe, số định danh cá nhân hoặc số đăng ký thương mại. Bài viết tổng hợp từ News of Bahrain (Daily Tribune) và bảng điều khoản của hãng luật Bahrain đối chiếu văn bản sửa đổi 2025; văn bản chính thức tiếng Ả Rập mới là căn cứ pháp lý cuối cùng. Nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "nguon": [
+                {
+                      "ten": "News of Bahrain (Daily Tribune) — Bahrain Tightens Road Safety Laws Under Royal Decree (19/08/2025)",
+                      "link": "https://www.newsofbahrain.com/en/article/bahrain-tightens-road-safety-laws-under-royala-decree-wk_post-117489"
+                },
+                {
+                      "ten": "News of Bahrain (Daily Tribune) — Bahrain's Updated Traffic Law Goes Live at Midnight (21/08/2025)",
+                      "link": "https://www.newsofbahrain.com/en/article/bahrainaTMs-updated-traffic-law-goes-live-at-midnight-wk_post-117608"
+                },
+                {
+                      "ten": "Bahrain Law Firm — Bahrain Traffic Law: Fines, Points & Settlement Guide (bảng điều khoản sau sửa đổi 2025)",
+                      "link": "https://bahrainlawfirm.com/en/blog/bahrain-traffic-law/"
+                }
+          ]
     }
   ]
 };
