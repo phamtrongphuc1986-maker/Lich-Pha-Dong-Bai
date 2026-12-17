@@ -5,12 +5,58 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Tư 16/12/2026 — bản tin chiều",
+  capNhat: "Thứ Năm 17/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Thượng viện Philippines kết tội Phó Tổng thống Sara Duterte, phế truất và cấm vĩnh viễn giữ chức vụ công: cuộc đua tổng thống 2028 bị xáo trộn hoàn toàn",
+          baiViet: [
+            "Thượng viện Philippines, họp với tư cách tòa luận tội, hôm thứ Năm 17/12 đã kết tội Phó Tổng thống Sara Duterte, phế truất bà khỏi chức vụ và cấm vĩnh viễn bà giữ bất kỳ chức vụ công nào trong tương lai, Reuters đưa tin. Kết quả bỏ phiếu là 15 phiếu kết tội, 4 phiếu tha bổng và 1 phiếu trắng, theo The Straits Times. Ngưỡng kết tội lần này chỉ là 14 phiếu thay vì 16 như thông lệ, vì 4 trong 24 thượng nghị sĩ không thể tham gia và tòa luận tội hồi tháng 9 đã phán quyết rằng yêu cầu hai phần ba phải tính trên 20 thượng nghị sĩ đủ điều kiện tham dự.",
+            "Các thượng nghị sĩ kết luận bà Duterte, 48 tuổi, vi phạm trắng trợn Hiến pháp và phản bội lòng tin của công chúng, xoay quanh cáo buộc tài sản không giải trình được và khai thiếu trong tờ khai tài sản. Phe công tố đã thu hẹp vụ án từ bốn điều khoản luận tội xuống còn điều khoản tài sản không giải trình, rút các cáo buộc lạm dụng quỹ mật, hối lộ và đe dọa Tổng thống Ferdinand Marcos Jr. để đẩy nhanh phiên tòa. Theo The Straits Times, bà Duterte đã tự bào chữa suốt 11 giờ hôm 4/12, phủ nhận cáo buộc vợ chồng bà tích lũy ít nhất 817 triệu peso tài sản và thu nhập không khai báo giai đoạn 2022–2025; phe công tố cho rằng bà không đưa ra được tài liệu chứng minh, trong khi hồ sơ của họ dựa trên dữ liệu ngân hàng, thuế và bảo hiểm.",
+            "Hậu quả chính trị là rất lớn: bà Duterte đã tuyên bố tranh cử tổng thống năm 2028 từ tháng 2 và liên tục dẫn đầu các thăm dò, với khảo sát Pulse Asia tháng 9 được The Straits Times dẫn lại cho bà 50% ủng hộ, bỏ xa Leni Robredo 26% và Raffy Tulfo 12%. Việc bà bị cấm vĩnh viễn mở toang cuộc đua kế nhiệm ông Marcos, người có nhiệm kỳ sáu năm duy nhất kết thúc vào tháng 6/2028. Đây là lần luận tội thứ hai: Hạ viện từng luận tội bà tháng 2/2025 nhưng Tòa Tối cao hủy quy trình vào tháng 7/2025 vì quy định cấm luận tội hai lần trong một năm, trước khi các nhà lập pháp luận tội lại vào tháng 5/2026 và phiên tòa Thượng viện khai mạc ngày 6/7. Theo Hiến pháp, ông Marcos phải đề cử người kế nhiệm từ các nghị sĩ đương nhiệm, chờ cả hai viện phê chuẩn."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/asia-pacific/philippine-senate-convicts-vp-duterte-disqualifies-her-future-office-2026-12-17/"
+            },
+            {
+              ten: "The Straits Times",
+              link: "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race"
+            },
+            {
+              ten: "Nikkei Asia",
+              link: "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office"
+            }
+          ],
+          gio: "Chiều, Dec 17"
+        },
+        {
+          tieuDe: "Tổng thư ký LHQ Guterres chia tay sau 10 năm bằng lời cảnh báo gay gắt: các cường quốc tự phá luật, chiến tranh đang bị bình thường hóa",
+          baiViet: [
+            "Trong buổi họp báo cuối cùng trên cương vị Tổng thư ký Liên Hợp Quốc hôm thứ Tư 16/12 tại Geneva, ông António Guterres đã phản bác những chỉ trích về thành tích lãnh đạo của mình và quay mũi dùi về phía các cường quốc. Ông cho rằng chính một số thành viên Hội đồng Bảo an là bên khơi mào chiến tranh và từ chối những nỗ lực hòa giải thực chất dựa trên nguyên tắc, thay vào đó theo đuổi các thỏa thuận hòa bình kiểu \"giao dịch\" đánh đổi giá trị. Ông khẳng định Liên Hợp Quốc sẽ không làm trung gian cho bất kỳ giải pháp nào hy sinh Hiến chương, luật pháp quốc tế hay toàn vẹn lãnh thổ của một quốc gia, lấy Ukraine làm ví dụ: tổ chức này không thể đứng ra dàn xếp việc chia cắt Ukraine.",
+            "Bối cảnh của màn chia tay không mấy êm thấm là quan hệ căng thẳng với chính quyền Tổng thống Mỹ Donald Trump, vốn cắt giảm mạnh đóng góp cho Liên Hợp Quốc, rút khỏi hàng chục cơ quan của tổ chức và tuần này công khai chê ông Guterres lãnh đạo kém hiệu quả trước các cuộc khủng hoảng lớn. Đáp lại, ông nói mình đã hoàn toàn tận tâm vì hòa bình và an ninh, đồng thời mô tả một thập kỷ đầy cực đoan: chia rẽ giữa các cường quốc ngày càng sâu, thách thức đối với tổ chức 81 năm tuổi ngày càng trắng trợn, biến đổi khí hậu và trí tuệ nhân tạo không được kiểm soát nổi lên như hai thách thức hiện sinh lớn nhất.",
+            "Câu nói được trích dẫn nhiều nhất trong buổi họp báo là lời cảnh báo rằng chiến tranh đang bị bình thường hóa, khi biện pháp vốn phải là lựa chọn cuối cùng lại quá thường xuyên trở thành lựa chọn đầu tiên, và rằng sự miễn trừ trách nhiệm mang tính lây lan: khi kẻ mạnh coi thường luật quốc tế, họ cấp phép cho những nước khác làm theo. Ông Guterres rời nhiệm sở ngày 31/12 sau đúng 10 năm, trong khi Hội đồng Bảo an vẫn chưa chọn được người kế nhiệm và phải tiến hành cuộc bỏ phiếu thăm dò không chính thức lần thứ 11 ngay trong ngày thứ Tư — để ngỏ khả năng Liên Hợp Quốc bước sang năm 2027 mà chưa có Tổng thư ký mới."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/europe/departing-un-chief-guterres-blames-big-powers-war-ridden-world-2026-12-16/"
+            },
+            {
+              ten: "Arab News",
+              link: "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
+            },
+            {
+              ten: "The Print",
+              link: "https://theprint.in/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world/3128833/"
+            }
+          ],
+          gio: "Sáng, Dec 17"
+        },
         {
           tieuDe: "Triều Tiên phóng loạt tên lửa đạn đạo tầm ngắn ra Hoàng Hải: tuần thứ hai liên tiếp, Hàn Quốc–Mỹ–Nhật chia sẻ dữ liệu theo dõi",
           baiViet: [
@@ -33,52 +79,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 16"
-        },
-        {
-          tieuDe: "Tay súng ly khai xả súng trên cao tốc ven biển Pakistan: 10 dân thường và 1 binh sĩ thiệt mạng gần cảng Gwadar",
-          baiViet: [
-            "Ít nhất 10 dân thường và một binh sĩ Pakistan thiệt mạng hôm thứ Ba 15/12 trong vụ tấn công tại Pasni, thị trấn ven biển thuộc tỉnh Balochistan ở tây nam Pakistan, gần thành phố cảng Gwadar. Quân đội Pakistan cho biết các tay súng đe dọa cư dân và phương tiện trên cao tốc ven biển, buộc lực lượng an ninh mở chiến dịch truy quét trong và quanh Pasni; trong lúc giao tranh, nhóm tấn công xả súng vào dân thường trên đường, làm 10 người chết, 3 người bị thương, đồng thời phá hoại một ngân hàng và nhiều phương tiện. Sáu tay súng, trong đó có một phụ nữ, bị tiêu diệt; một binh sĩ 25 tuổi thiệt mạng và bốn quân nhân khác, gồm một sĩ quan, bị thương.",
-            "Mặt trận Giải phóng Balochistan (BLF) nhận trách nhiệm và đưa ra phiên bản khác: nhóm này nói các tay súng đã tấn công trụ sở hải quân và lực lượng bảo vệ bờ biển tại Pasni. Đây là vụ tấn công thứ hai trong chưa đầy hai tuần liên quan tới cùng mạng lưới ly khai: hôm 5/12, BLF xông vào khu trại của dự án đồng–vàng Reko Diq do Barrick Mining phát triển, làm tám người chết, trong đó có ba người nước ngoài. Các nhóm ly khai ở Balochistan nói họ đấu tranh cho một quê hương riêng sau nhiều thập kỷ bị chính quyền trung ương tước phần tài nguyên của vùng giàu khoáng sản này.",
-            "Hai vụ tấn công liên tiếp giáng đòn vào tham vọng của Islamabad thu hút đầu tư quốc tế vào khai khoáng tại Balochistan, tỉnh giáp Afghanistan và Iran, nơi cảng Gwadar và các mỏ đồng, vàng được coi là tài sản chiến lược. Quân đội Pakistan cáo buộc Ấn Độ tài trợ cho các tay súng nhưng không đưa ra bằng chứng; tổng thống và thủ tướng Pakistan cùng lên án vụ xả súng vào dân thường. Với các nhà đầu tư nước ngoài, thông điệp từ Pasni rất rõ: rủi ro an ninh quanh các dự án tài nguyên và tuyến cao tốc ven biển vẫn chưa được kiểm soát, dù lực lượng an ninh tuyên bố đã đẩy lùi cuộc tấn công."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/asia-pacific/separatist-militants-kill-10-civilians-soldier-pakistan-days-after-barrick-mine-2026-12-15/"
-            },
-            {
-              ten: "Dawn",
-              link: "https://www.dawn.com/news/2051451"
-            },
-            {
-              ten: "Geo TV",
-              link: "https://www.geo.tv/latest/695231-10-civilians-soldier-martyred-six-militants-killed-as-terror-attack-foiled-in-gwadar-ispr"
-            }
-          ],
-          gio: "Sáng, Dec 16"
-        },
-        {
-          tieuDe: "Nvidia dừng giao chip AI cho Trung Quốc dù vẫn hợp lệ theo quy định xuất khẩu của Mỹ: đảo ngược chiến lược bán hàng nhiều năm",
-          baiViet: [
-            "Nvidia đã thông báo với khách hàng Trung Quốc rằng hãng tạm dừng giao một số dòng chip trí tuệ nhân tạo vốn vẫn được phép bán theo quy định kiểm soát xuất khẩu của Mỹ, hai nguồn thạo tin cho biết hôm thứ Ba 15/12. Việc tạm dừng áp dụng với bốn sản phẩm, gồm L20, RTX Pro 5000 và RTX Pro 6000D, đồng thời hủy các lô giao nhỏ dự kiến trong tháng 12 của dòng RTX Pro 5500 mới phát triển — sản phẩm từng được kỳ vọng giao thương mại từ quý I/2027. Các nguồn tin không nêu lý do tạm dừng cũng như thời gian kéo dài, và động thái này chưa từng được công bố trước đó.",
-            "Quyết định đánh dấu bước đảo ngược lớn trong chiến lược tại Trung Quốc của Nvidia: từ năm 2022, khi Washington bắt đầu hạn chế bán các chip tiên tiến nhất, hãng dựa vào các sản phẩm hiệu năng thấp hơn nhưng vẫn đáp ứng quy định để giữ thị trường. Doanh thu từ khách hàng có trụ sở tại Trung Quốc và Hong Kong đã tăng lên 11,05 tỷ USD trong quý kết thúc ngày 25/10/2026, so với 2,97 tỷ USD cùng kỳ năm trước. Việc dừng giao diễn ra khi Nvidia và Tổng giám đốc Jensen Huang chịu sức ép lưỡng đảng tại Mỹ về hoạt động kinh doanh và cáo buộc chip AI mạnh bị chuyển hướng sang Trung Quốc.",
-            "Áp lực chính trị còn tăng thêm trước phiên điều trần dự kiến ngày 17/12 của Bộ trưởng Thương mại Howard Lutnick trước Ủy ban Ngân hàng Thượng viện về Nvidia và kiểm soát xuất khẩu chip AI tiên tiến sang Trung Quốc. Với khách hàng Trung Quốc, việc ngay cả các dòng chip 'hợp lệ' cũng bị dừng cho thấy rủi ro nguồn cung không còn chỉ nằm ở giới hạn kỹ thuật mà ở môi trường chính trị tại Washington. Nếu việc tạm dừng kéo dài, các nhà phát triển AI Trung Quốc sẽ phải đẩy nhanh chuyển sang chip nội địa hoặc các nguồn thay thế, còn Nvidia đối mặt nguy cơ mất một thị trường doanh thu đang tăng rất nhanh."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-            },
-            {
-              ten: "Channel News Asia",
-              link: "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
-            },
-            {
-              ten: "The Straits Times",
-              link: "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say"
-            }
-          ],
-          gio: "Chiều, Dec 15"
         }
       ]
     },
@@ -86,6 +86,52 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Trump phủ quyết luật công khai hồ sơ Epstein vào phút chót trước nửa đêm: Quốc hội Mỹ chuẩn bị bỏ phiếu lật phủ quyết với đa số áp đảo 419–4",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump đã phủ quyết dự luật buộc công khai thêm hồ sơ về Jeffrey Epstein vào tối thứ Tư 16/12 giờ Mỹ, chỉ ít phút trước khi văn kiện tự động thành luật vào nửa đêm, Reuters và Al Jazeera đưa tin ngày 17/12. Đạo luật Minh bạch Hồ sơ Epstein II là phần tiếp nối của đạo luật đầu tiên mà chính ông Trump ký hồi tháng 11/2025. Quốc hội thông qua văn kiện với đa số gần như tuyệt đối đầu tháng này: Hạ viện 419 phiếu thuận, 4 phiếu chống, Thượng viện nhất trí tuyệt đối, theo Al Jazeera. Dự luật được gửi tới Nhà Trắng ngày 4/12 và theo Hiến pháp, tổng thống có 10 ngày không kể Chủ nhật để ký hoặc phủ quyết; không hành động trong lúc Quốc hội còn họp thì dự luật tự thành luật.",
+            "Điểm mới của dự luật là cơ chế thách thức: các tổng chưởng lý bang, nạn nhân của Epstein và nghị sĩ Quốc hội có thể kiện Bộ Tư pháp về quyết định giữ lại hoặc bôi đen tài liệu, còn nạn nhân được nhận hồ sơ đầy đủ không bôi đen liên quan tới chính họ. Bộ Tư pháp nói đã công bố hơn 3,5 triệu trang theo đạo luật đầu và tuân thủ đầy đủ, chỉ giữ lại tài liệu thuộc diện đặc quyền pháp lý hoặc nhận diện nạn nhân, nhưng nghị sĩ và người sống sót vẫn bất mãn với các phần bị bôi đen. Ông Trump lập luận dự luật vi hiến, có thể lộ thông tin nhạy cảm của nạn nhân và nhân chứng, trừng phạt những công tố viên và đặc vụ vô tội, đồng thời gọi Epstein là \"tin cũ của ngày hôm qua\" và cảnh báo nước Mỹ không nên rơi lại vào \"cái bẫy Epstein\", khẳng định mình đã được minh oan hoàn toàn.",
+            "Cuộc đối đầu giờ chuyển sang bỏ phiếu lật phủ quyết, cần hai phần ba ở cả hai viện. Văn phòng Chủ tịch Hạ viện Mike Johnson đã xếp lịch bỏ phiếu ngay sáng thứ Năm 17/12 giờ Mỹ, và ông Johnson gợi ý khả năng thông qua là cao vì chỉ có bốn nghị sĩ ở cả hai viện từng bỏ phiếu chống. Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer gọi đây là một trong những phủ quyết đáng xấu hổ nhất mọi thời, thượng nghị sĩ Cộng hòa Tom Cotton cũng công khai bất đồng, còn tác giả dự luật, dân biểu Thomas Massie, nói đây là bước đi tệ nhất có thể đối với đảng Cộng hòa. Ông Trump nói sẽ ký một dự luật hợp hiến bảo vệ nạn nhân, nhân chứng và những người không liên quan tới Epstein."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/"
+            },
+            {
+              ten: "CNN",
+              link: "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump?cid=external-feeds_iluminar_meta"
+            },
+            {
+              ten: "Al Jazeera",
+              link: "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
+            }
+          ],
+          gio: "Chiều, Dec 17"
+        },
+        {
+          tieuDe: "Thượng viện Mỹ bế tắc về giới hạn chiến tranh Iran trong gói quốc phòng 1.150 tỷ USD: nguy cơ lần đầu sau 65 năm NDAA không được thông qua",
+          baiViet: [
+            "Lãnh đạo phe Cộng hòa tại Thượng viện Mỹ, ông John Thune, hôm thứ Tư 16/12 thừa nhận dường như không còn con đường nào để đạt thỏa thuận lưỡng đảng về điều khoản giới hạn cuộc chiến Iran của Tổng thống Donald Trump trong dự luật chính sách quốc phòng thường niên. \"Chúng tôi không tìm được điểm hạ cánh tốt. Ít nhất lúc này, chúng tôi không có lối đi tiếp\", ông nói với báo giới sau nhiều vòng đàm phán giữa Dân chủ, Cộng hòa và Nhà Trắng về ngôn từ nhằm hạn chế các chiến dịch quân sự tấn công của Mỹ nhằm vào Iran.",
+            "Điểm nghẽn nằm ở lập trường cứng rắn của phe Dân chủ: họ tuyên bố sẽ phản đối bất kỳ phiên bản nào của Đạo luật Ủy quyền Quốc phòng (NDAA) không kèm giới hạn đối với chiến tranh Iran. Bế tắc này đẩy Quốc hội tới khả năng lần đầu tiên sau 65 năm không thông qua được NDAA — văn kiện vốn được xem là một trong số ít dự luật bắt buộc phải qua mỗi năm bất kể đảng phái. Quy mô gói năm nay càng làm cuộc giằng co thêm nặng ký: NDAA cho phép chi tiêu quân sự kỷ lục 1.150 tỷ USD, xấp xỉ GDP hằng năm của Thụy Sĩ, sau khi ông Trump kêu gọi tăng mạnh ngân sách Lầu Năm Góc.",
+            "Diễn biến tại Capitol Hill cho thấy cuộc chiến Iran đang trở thành trục chia rẽ chính trong chính trị Washington cuối năm 2026, len vào cả những văn kiện kỹ thuật nhất của bộ máy quốc phòng. Nếu hai phe không tìm được công thức ngôn từ chung, một phần lớn chương trình hiện đại hóa quân đội và các khoản ủy quyền chi tiêu sẽ bị treo lại, đồng thời đặt ra tiền lệ về việc Quốc hội dùng ngân sách quốc phòng làm đòn bẩy kiềm chế quyền phát động chiến tranh của tổng thống."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/top-us-senate-republican-sees-no-path-iran-war-restrictions-funding-talks-2026-12-16/"
+            },
+            {
+              ten: "The Times of Israel",
+              link: "https://www.timesofisrael.com/liveblog_entry/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks"
+            },
+            {
+              ten: "SRN News",
+              link: "https://srnnews.com/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks/"
+            }
+          ],
+          gio: "Sáng, Dec 17"
+        },
         {
           tieuDe: "Kinh tế Anh chững lại gần mức đình trệ trong tháng 12: PMI rơi xuống 50,5 ngay trước ngày Ngân hàng Trung ương Anh dự kiến tăng lãi suất",
           baiViet: [
@@ -108,52 +154,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 16"
-        },
-        {
-          tieuDe: "Thị trưởng Cannes David Lisnard khuấy đảo cuộc đua tổng thống Pháp 2027: tăng gần 15 điểm thăm dò bằng chương trình cắt thuế, chống quan liêu",
-          baiViet: [
-            "David Lisnard, thị trưởng bảo thủ của thành phố Cannes, 57 tuổi, đang trở thành ứng viên gây bất ngờ lớn nhất trong cuộc đua tổng thống Pháp 2027. Tại cuộc mít tinh lớn đầu tiên cuối tuần qua ở Lyon, ông hứa hẹn 'liệu pháp sốc' cho nền kinh tế Pháp: cắt giảm thuế, xé bỏ quy định và kiềm chế chi tiêu công — một bước đoạn tuyệt với nhiều thập kỷ đồng thuận kinh tế của Pháp — kèm cam kết một chính phủ tinh gọn kiểu 'đặc nhiệm' nếu thắng cử trong cuộc bầu cử hai vòng tháng 4–5/2027. Từ tháng 9 tới nay, ông đã tăng gần 15 điểm phần trăm trong các cuộc thăm dò, vươn lên vị thế ứng viên có thể vào vòng hai.",
-            "Khảo sát của Ipsos BVA cho Le Monde, thực hiện với 12.490 cử tri đăng ký từ 26/11 tới 3/12, đặt Lisnard ở vị trí thứ ba vòng một với 13,5–17% ý định bỏ phiếu tùy kịch bản, vượt qua các gương mặt trung hữu và trung dung như Édouard Philippe, Gabriel Attal hay Bruno Retailleau. Một số thăm dò gần đây còn cho ông ngang bằng Jean-Luc Mélenchon ở vòng một và dẫn trước Marine Le Pen trong vòng hai giả định — kịch bản từng được khảo sát Odoxa công bố đầu tháng 12 ghi nhận với tỉ lệ 53–47. Sự trỗi dậy này khai thác tâm lý bất an của cử tri ôn hòa trước cả cực hữu Le Pen lẫn cực tả Mélenchon.",
-            "Bên cạnh chương trình kinh tế tự do, Lisnard kết hợp lập trường cứng rắn về an ninh và nhập cư: siết giấy phép cư trú, đoàn tụ gia đình và nhập quốc tịch, tăng trục xuất người không còn quyền ở lại hợp pháp, trao thêm quyền cho cảnh sát và hạ tuổi chịu trách nhiệm hình sự xuống 16. Ông lấy thành tích 12 năm ở Cannes làm bàn đạp: cắt thuế địa phương 3,6%, giảm gần một phần tư biên chế và giảm nợ thành phố hơn 80 triệu euro. Giới phân tích cảnh báo ông khó ngăn Le Pen vào vòng hai, nhưng có thể buộc Mélenchon phải mở rộng sức hút — và khiến cuộc đua 2027, vốn tưởng chỉ là màn đối đầu hai cực, trở thành cuộc chơi ba bên thực sự."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/lisnard-blows-open-french-presidential-race-with-war-bureaucracy-2026-12-15/"
-            },
-            {
-              ten: "Le Monde",
-              link: "https://www.lemonde.fr/en/politics/article/2026/12/06/2027-french-presidential-election-poll-marine-le-pen-s-base-weakens-as-david-lisnard-gains-ground_6796594_5.html"
-            },
-            {
-              ten: "Connexion France",
-              link: "https://www.connexionfrance.com/politics/david-lisnard-beats-marine-le-pen-in-second-round-in-recent-poll/835197"
-            }
-          ],
-          gio: "Sáng, Dec 16"
-        },
-        {
-          tieuDe: "Tiền giấy euro đổi diện mạo lần đầu sau gần 25 năm: chim và dòng sông thay cầu, cửa sổ tưởng tượng — lưu hành từ đầu thập niên 2030",
-          baiViet: [
-            "Ngân hàng Trung ương châu Âu (ECB) hôm thứ Hai 14/12 đã công bố thiết kế loạt tiền giấy euro mới với chủ đề sông và chim, đợt thay đổi diện mạo lớn đầu tiên kể từ khi tiền mặt euro ra đời năm 2002. Sáu mệnh giá từ 5 đến 200 euro sẽ mang hình các loài chim châu Âu — chim leo vách đá, bói cá, trảu, cò trắng, chim choắt mỏ cong và ó biển phương bắc — theo hành trình một dòng sông từ nguồn trên núi ra tới biển. Mặt sau thay kiến trúc tưởng tượng bằng trụ sở thật của các thể chế châu Âu như Nghị viện châu Âu, Ủy ban châu Âu, ECB và Tòa án Công lý EU.",
-            "Thiết kế thắng cuộc của studio Atelier Goppel-Toperngpong tại Regensburg, Đức, được Hội đồng Thống đốc ECB lựa chọn sau cuộc tham vấn công chúng thu hút gần 10 triệu người tham gia, trong đó chủ đề thiên nhiên thắng áp đảo phương án tôn vinh các danh nhân văn hóa châu Âu như Beethoven hay Marie Curie. Chủ tịch ECB Christine Lagarde cho biết sau hơn hai thập kỷ đã đến lúc làm mới diện mạo để tiền giấy gần gũi hơn với người châu Âu mọi lứa tuổi. Màu sắc và kích thước từng mệnh giá được giữ nguyên, tiền cũ vẫn giữ nguyên giá trị và lưu hành song song với loạt mới.",
-            "Việc đổi mẫu không chỉ vì thẩm mỹ: ECB sẽ tiếp tục hoàn thiện thiết kế với công nghệ chống làm giả mới nhất và vật liệu bền vững hơn, đồng thời các nhà in, máy ATM và máy bán hàng tự động cần thời gian thích ứng. Vì vậy những tờ tiền mới đầu tiên chỉ dự kiến vào lưu hành khoảng năm 2030–2031, tức đầu thập niên 2030, và sẽ cùng tồn tại với tiền giấy hiện tại cùng đồng euro kỹ thuật số dự kiến xuất hiện cuối thập niên này. Loạt mới không có mệnh giá 500 euro, tờ tiền đã ngừng phát hành từ năm 2019."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/markets/europe/birds-rivers-feature-new-euro-banknotes-after-makeover-2026-12-14/"
-            },
-            {
-              ten: "Le Monde",
-              link: "https://www.lemonde.fr/en/economy/article/2026/12/15/euro-banknotes-set-for-a-fresh-look-featuring-birds-rivers-and-european-institutions_6804019_19.html"
-            },
-            {
-              ten: "Korea Herald (AP)",
-              link: "https://www.koreaherald.com/article/10969676"
-            }
-          ],
-          gio: "Chiều, Dec 15"
         }
       ]
     },
@@ -161,6 +161,52 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Bắc Kinh xác nhận Mỹ–Trung sẽ gia hạn đình chiến thương mại trước hạn chót 10/1: doanh nghiệp được kỳ vọng ổn định, nhưng đất hiếm và chip vẫn là ngòi nổ",
+          baiViet: [
+            "Bộ Thương mại Trung Quốc hôm thứ Năm 17/12 cho biết Bắc Kinh và Washington sẽ cùng hướng tới gia hạn thêm thỏa thuận đình chiến thương mại, chưa đầy một tháng trước khi thỏa thuận hết hạn ngày 10/1/2027, Reuters đưa tin. Người phát ngôn Hoàng Linh nói hai tổng thống đã trao đổi sâu và đạt \"đồng thuận quan trọng\", hai đội đàm phán sẽ tăng cường liên lạc, tôn trọng lợi ích cốt lõi và quan ngại lớn của nhau, đồng thời gia hạn thỏa thuận chung từ vòng tham vấn kinh tế – thương mại Kuala Lumpur. Mục tiêu được Bắc Kinh nêu rõ là tạo kỳ vọng ổn định và môi trường thuận lợi cho doanh nghiệp hai nước.",
+            "Thông báo đến sau bữa tối riêng giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình tại Miami tối thứ Ba, bên lề thượng đỉnh G20 — cuộc gặp trực tiếp thứ tư của hai nhà lãnh đạo trong năm nay. Ông Trump tuần trước đã nói đình chiến sẽ được gia hạn nhưng không công bố chi tiết sau cuộc gặp Miami. Thỏa thuận hiện hành, hình thành sau thượng đỉnh tháng 10/2025 và các vòng tham vấn Kuala Lumpur, ngăn thuế quan nhiệm kỳ hai của ông Trump đối với hàng Trung Quốc vượt mức 20% đã thỏa thuận, theo Reuters, đồng thời gồm cam kết của Bắc Kinh miễn kiểm soát xuất khẩu khoáng sản then chốt, trong đó có một số đất hiếm. South China Morning Post nhắc lại lộ trình hạ nhiệt từ Geneva tháng 5/2025, khi thuế hai chiều từng lên ba chữ số, qua các lần gia hạn ở Stockholm và Kuala Lumpur, lần gần nhất hồi tháng 9 chỉ kéo dài hai tháng tới 10/1.",
+            "Thời hạn và điều khoản cụ thể của lần gia hạn mới chưa được công bố, theo CNBC TV18, và thông báo ngày 17/12 mới đến từ phía Bắc Kinh, chưa kèm xác nhận mới với điều khoản từ Washington. Những ma sát cốt lõi vẫn nguyên: công nghệ, kiểm soát xuất khẩu, an ninh quốc gia, tốc độ và khối lượng giao đất hiếm, mua nông sản và kiểm soát chip tiên tiến; Reuters cho biết thỏa thuận cắt thuế với 30 tỷ USD hàng nhập khẩu không chiến lược của mỗi bên vẫn chưa được thực thi. Chuyên gia Alicia Garcia-Herrero của Natixis nói với South China Morning Post rằng gia hạn thêm mua được sự dễ dự đoán, nhưng các lần lăn hạn ngắn cho thấy xung đột nền chưa được giải quyết và thỏa thuận vẫn mong manh."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/"
+            },
+            {
+              ten: "South China Morning Post",
+              link: "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+            },
+            {
+              ten: "CNBC TV18",
+              link: "https://www.cnbctv18.com/world/china-us-agree-to-further-extend-trade-truce-says-beijing-20056378.htm"
+            }
+          ],
+          gio: "Chiều, Dec 17"
+        },
+        {
+          tieuDe: "Sau thượng đỉnh G20, Trump nói đã bàn \"hàng rào an toàn\" AI với Tập Cận Bình: Mỹ chỉ siết luật nếu Trung Quốc cùng làm, bác bỏ cơ chế giám sát toàn cầu",
+          baiViet: [
+            "Tổng thống Mỹ Donald Trump hôm thứ Tư 16/12 cho Reuters biết ông đã thảo luận về các hàng rào an toàn cho trí tuệ nhân tạo trong bữa tối kéo dài ba giờ với Chủ tịch Trung Quốc Tập Cận Bình tối thứ Ba, ngay sau khi thượng đỉnh G20 tại Doral, Florida bế mạc. Theo ông Trump, ông Tập \"có xu hướng muốn làm điều gì đó\" về an toàn AI, và hai nước sẽ quyết định hành động cùng nhau hay riêng rẽ. Lập trường của Washington được ông tóm gọn trong một điều kiện: nếu Bắc Kinh đặt hàng rào, Mỹ cũng đặt; nếu không, Mỹ không thể tự trói tay vì đang dẫn trước Trung Quốc trong cuộc đua AI.",
+            "Thông điệp này nối tiếp tuyên bố ông Trump đưa ra trước các lãnh đạo G20 cùng ngày: Mỹ sẽ bác bỏ mọi cơ chế toàn cầu điều tiết AI, dù để ngỏ khả năng thỏa thuận song phương với Trung Quốc và có thể một vài nước khác. Cách tiếp cận nhẹ tay này, chịu ảnh hưởng từ các hậu thuẫn ở Thung lũng Silicon, đi ngược mong muốn của nhiều lãnh đạo G20 khác. Thủ tướng Anh Andy Burnham, người sẽ tiếp nhận ghế chủ tịch G20 năm tới, đã tuyên bố London sẽ đặt việc xây dựng luật AI toàn cầu làm ưu tiên khẩn cấp, còn ông Tập trong phát biểu hôm thứ Ba nhấn mạnh AI phải lấy con người làm trung tâm và được dùng vì mục đích tốt đẹp.",
+            "Hai cường quốc AI lớn nhất thế giới trước đó đã nhất trí theo đuổi một hình thức hợp tác nào đó về AI nhưng chưa có đột phá. Bữa tối Doral — cuộc gặp thứ tư giữa hai nhà lãnh đạo trong năm — còn bàn về thương mại và hợp tác chip: ông Trump nói Mỹ sẵn sàng hợp tác ở mảng chip không thuộc hàng tinh hoa nhất, trong khi Tân Hoa Xã cho biết hai bên nhất trí hợp tác chip vì lợi ích chung. Tuy nhiên vẫn chưa rõ hai bên có tiến triển gì trong việc gia hạn thỏa thuận đình chiến thương mại sẽ hết hạn ngày 10/1 tới hay không, khiến thị trường tiếp tục chờ đợi tín hiệu cụ thể hơn."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
+            },
+            {
+              ten: "The Hindu (AFP)",
+              link: "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece"
+            },
+            {
+              ten: "Geo TV",
+              link: "https://www.geo.tv/latest/695264-trump-says-us-may-accept-ai-safeguards-if-china-follows-suit"
+            }
+          ],
+          gio: "Sáng, Dec 17"
+        },
         {
           tieuDe: "Nga–Ukraine bước vào ngày thứ hai của đợt trao đổi tù binh lớn nhất chiến tranh: đặc phái viên Mỹ có mặt tại Belarus, hơn 3.400 người sắp được về nhà",
           baiViet: [
@@ -183,52 +229,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 16"
-        },
-        {
-          tieuDe: "G20 bế mạc tại Florida với tuyên bố chung mờ nhạt: Nga thoát thế cô lập, Mỹ–Trung giữ thỏa thuận đình chiến thương mại mong manh, AI không có luật chung",
-          baiViet: [
-            "Thượng đỉnh G20 hai ngày tại khu nghỉ dưỡng golf Doral của Tổng thống Donald Trump ở Florida khép lại hôm thứ Ba 15/12 với một tuyên bố chung bày tỏ lo ngại về nguồn cung năng lượng và nông nghiệp toàn cầu — nhưng gần như không đạt đồng thuận nào khác, đặc biệt về trí tuệ nhân tạo. Tuyên bố mang tên Doral không nhắc tới Ukraine hay cuộc chiến của Nga, dù chiến tranh chi phối ngày họp thứ hai: Tổng thống Vladimir Putin không dự trực tiếp mà phát biểu qua video, bảo vệ chiến dịch quân sự, phủ nhận đó là cuộc xâm lược và tự nhận sẵn sàng cho hòa bình, trong khi các lãnh đạo châu Âu thách thức lập luận của ông.",
-            "Hình ảnh gây chú ý nhất là sự trở lại của Nga trên sân khấu G20 sau nhiều năm phương Tây tìm cách cô lập: Trump đích thân đón Ngoại trưởng Sergei Lavrov tại tiệc chiêu đãi ở Mar-a-Lago tối thứ Hai, và các quan chức cấp cao Mỹ trò chuyện thân mật với ông bên lề. Ngoại trưởng Marco Rubio bảo vệ việc tiếp xúc với Nga là cần thiết để chấm dứt chiến tranh ở Ukraine. Ở trục còn lại, Trump đón Chủ tịch Trung Quốc Tập Cận Bình như khách danh dự — trải thảm đỏ, ngồi cạnh tại tiệc gala và các phiên toàn thể — trước bữa tối song phương thứ tư trong năm giữa hai lãnh đạo, nơi họ cân nhắc gia hạn ngắn hạn thỏa thuận đình chiến thương mại hết hạn ngày 10/1, kèm yêu cầu cải thiện dòng chảy đất hiếm và khoáng sản then chốt.",
-            "Về AI, hai cường quốc dẫn đầu chỉ nói sẵn sàng hợp tác mà không đưa ra cách thức thống nhất luật lệ: Trump tuyên bố Mỹ 'hoàn toàn bác bỏ' mọi nỗ lực xây dựng cơ chế toàn cầu hạn chế hay quản lý quá mức siêu trí tuệ, dù nói sẽ bàn với ông Tập về các rào chắn cần thiết; phía Trung Quốc nhắc lại thiện chí hợp tác nhưng không công bố thỏa thuận mới. Kết quả là một G20 mà các lãnh đạo tự vạch đường đi riêng — ký thỏa thuận song phương, lập nhóm hợp tác nhỏ như Brazil–Canada–Mexico — thay vì một chương trình chung, phơi bày rõ rạn nứt giữa nước chủ nhà và phần còn lại của thế giới."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/"
-            },
-            {
-              ten: "USA Today",
-              link: "https://www.usatoday.com/story/news/world/2026/12/15/donald-trump-g20-china-russia-ukraine-ai-updates--live/93237568007/"
-            },
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
-            }
-          ],
-          gio: "Sáng, Dec 16"
-        },
-        {
-          tieuDe: "Saudi Arabia dự kiến đăng cai thượng đỉnh G20 năm 2030: Riyadh khép lại chương trình Vision 2030 bằng sân khấu toàn cầu",
-          baiViet: [
-            "Saudi Arabia dự kiến được công bố là nước chủ nhà thượng đỉnh G20 năm 2030 trong tuyên bố bế mạc hội nghị Miami dự kiến công bố thứ Ba 15/12, ba nguồn thạo tin cho biết. Thông tin do Bloomberg đưa đầu tiên và Reuters xác nhận qua các nguồn riêng, trong lúc các nước G20 vẫn đàm phán tuyên bố chung của lãnh đạo theo nguyên tắc đồng thuận. Hàn Quốc đã được công bố giữ chức chủ tịch luân phiên năm 2028, trong khi các năm 2029 trở đi chưa có lịch chính thức; Mỹ năm nay bàn giao vai trò chủ tịch cho Anh vào năm tới.",
-            "Năm 2030 mang ý nghĩa biểu tượng đặc biệt với Riyadh: đó là mốc đích của chương trình Vision 2030 do Thái tử Mohammed bin Salman công bố năm 2016 nhằm giảm phụ thuộc vào dầu mỏ và đa dạng hóa kinh tế, xã hội. Đăng cai G20 đúng năm đó sẽ là sân khấu toàn cầu để Saudi Arabia trình diễn thành quả chuyển đổi. Riyadh từng dẫn dắt G20 năm 2020 nhưng thượng đỉnh lãnh đạo khi đó phải họp trực tuyến vì đại dịch Covid-19, nên lần đăng cai 2030 cũng là cơ hội tổ chức trực tiếp đầu tiên ở quy mô đầy đủ.",
-            "Thời điểm công bố diễn ra trong bối cảnh căng thẳng khu vực leo thang: Thái tử bin Salman hủy tham dự trực tiếp tại Miami và phát biểu qua video hôm thứ Hai, kêu gọi khôi phục ngay lưu thông hàng hải bình thường qua eo biển Hormuz, trong khi Ngoại trưởng Faisal bin Farhan dẫn đầu đoàn Saudi Arabia dự trực tiếp. Các cuộc tấn công tên lửa và máy bay không người lái của lực lượng Houthi vào hạ tầng năng lượng, sân bay và cơ sở thương mại Saudi Arabia là lý do an ninh được nêu cho việc vắng mặt. Tuyên bố bế mạc thứ Ba sẽ xác nhận chính thức lịch chủ nhà 2030."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/middle-east/saudi-arabia-expected-host-g20-summit-2030-sources-say-2026-12-14/"
-            },
-            {
-              ten: "The Straits Times",
-              link: "https://www.straitstimes.com/world/middle-east/saudi-arabia-expected-to-host-g20-summit-in-2030-sources-say"
-            },
-            {
-              ten: "Geo TV",
-              link: "https://www.geo.tv/latest/695115-mbs-urges-normal-hormuz-shipping-as-saudi-arabia-eyes-2030-g20-presidency"
-            }
-          ],
-          gio: "Chiều, Dec 15"
         }
       ]
     }
