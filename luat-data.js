@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "16/12/2026",
+  capNhat: "17/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -3375,6 +3375,202 @@ window.LUAT_QUOC_TE = {
                 {
                       "ten": "Bahrain Law Firm — Bahrain Traffic Law: Fines, Points & Settlement Guide (bảng điều khoản sau sửa đổi 2025)",
                       "link": "https://bahrainlawfirm.com/en/blog/bahrain-traffic-law/"
+                }
+          ]
+    },
+    {
+          "id": "bb-siet-luat-sung-linh-kien-2025",
+          "nuoc": "bb",
+          "tieuDe": "Barbados siết luật súng: giữ súng trái phép lần đầu 10–20 năm tù, từ 2025 cả băng đạn, nòng súng cũng tính là súng",
+          "tomTat": "Đạo luật sửa đổi Luật Súng đạn Barbados có hiệu lực từ 01/01/2023 nâng khung tù giữ súng trái phép lần đầu lên 10–20 năm, lần hai 20 năm đến chung thân, kèm phạt tiền tới 100.000. Tháng 08/2025, hai viện thông qua sửa đổi mở rộng định nghĩa “súng” sang linh kiện chính như nòng, băng đạn, cò, kim hỏa để bịt đường buôn lậu súng tháo rời.",
+          "ngay": "17/12/2026",
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bridgetown%2C_Barbados%2C_April_2007.jpg/960px-Bridgetown%2C_Barbados%2C_April_2007.jpg",
+          "muc": [
+                {
+                      "h": "Luật sửa đổi 2022, hiệu lực từ 01/01/2023",
+                      "p": [
+                            "Cơ quan Thông tin Chính phủ Barbados (GIS) thông báo Đạo luật sửa đổi Luật Súng đạn năm 2022 (Firearms Amendment Act 2022) có hiệu lực từ ngày 01/01/2023, với mức phạt tiền và hình phạt nặng hơn hẳn trước đây. Đây là đạo luật sửa Luật Súng đạn gốc, Chương 179 (Firearms Act, Cap. 179) của Barbados.",
+                            "Điểm đáng chú ý là luật đánh cả vào người đứng sau: Điều 29(2) quy định người giúp sức, xúi giục, tư vấn, lôi kéo hoặc âm mưu với người khác phạm tội theo luật này cũng phạm tội và chịu cùng hình phạt như tội đó — không thể thoát tội bằng cách chỉ đứng ra môi giới hay chỉ đạo."
+                      ]
+                },
+                {
+                      "h": "Khung tù: lần đầu 10–20 năm, lần hai 20 năm đến chung thân",
+                      "p": [
+                            "Theo Điều 30, với các tội danh chính của luật súng đạn, người phạm tội lần đầu bị phạt tù từ 10 đến 20 năm; phạm tội lần thứ hai bị phạt tù từ 20 năm đến chung thân. Ngoài án tù, người phạm tội lần đầu còn có thể bị tòa phạt thêm 100.000 (GIS ghi “$100,000” theo tiền Barbados).",
+                            "Mức án tối thiểu bắt buộc này chỉ được thẩm phán thay đổi đối với người phạm tội lần đầu trong điều kiện hạn chế và hoàn cảnh đặc biệt. Điều 30B còn quy định án tù cho tội truy tố theo luật súng đạn phải thi hành nối tiếp — cộng thêm chứ không chạy song song — với án khác phát sinh từ cùng hành vi hoặc án người đó đang phải chịu khi tuyên án, và cũng chỉ được thay đổi trong hoàn cảnh rất đặc biệt."
+                      ]
+                },
+                {
+                      "h": "Sửa đổi 2025: linh kiện chính của súng cũng là “súng”",
+                      "p": [
+                            "Tháng 08/2025, Quốc hội Barbados tiếp tục siết luật bằng dự luật sửa đổi Luật Súng đạn 2025 (Firearms (Amendment) Bill 2025): Hạ viện thông qua ngày 08/08/2025, Thượng viện sửa đổi và thông qua ngày 20/08/2025, Hạ viện đồng ý các sửa đổi của Thượng viện ngày 22/08/2025. Nội dung cốt lõi là sửa định nghĩa “súng” (firearm) trong Cap. 179.",
+                            "Theo định nghĩa mới, “súng” gồm cả bất kỳ linh kiện chính nào được thiết kế riêng cho súng, cụ thể gồm nòng, slide (bệ trượt), khung, búa, kim hỏa, sear và sear tự động, cò, khóa nòng và băng đạn. Định nghĩa cũng bao gồm phụ kiện giảm thanh, giảm chớp lửa, súng tín hiệu và súng hơi, súng khí nén; nhưng loại trừ súng cổ không bắn được, súng xuất phát thể thao, súng đồ chơi và súng pháo sáng là thiết bị an toàn cần thiết. Người có giấy phép súng hợp lệ được giữ đạn đúng loại, không quá số lượng ghi trong giấy phép, cùng linh kiện, phụ kiện cần thiết hợp lý để sửa chữa, bảo dưỡng khẩu súng của mình."
+                      ],
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Carlisle_Bay%2C_Barbados.jpg/960px-Carlisle_Bay%2C_Barbados.jpg"
+                },
+                {
+                      "h": "Vì sao phải sửa: súng tháo rời giấu trong động cơ, băng đạn không buộc tội được",
+                      "p": [
+                            "Tổng chưởng lý Barbados Dale Marshall giải thích lý do sửa luật bằng một vụ việc cụ thể: một người bị bắt với 4 khẩu súng và 11 băng đạn không lắp vừa khẩu nào, nhưng cơ quan công tố chỉ buộc tội được 4 khẩu súng, còn 11 băng đạn thì luật cũ không có tội danh để xử lý. Súng cũng bị buôn lậu vào Barbados theo cách tháo rời từng phần, giấu trong những vật như động cơ để tránh máy quét.",
+                            "Sửa đổi 2025 cũng xóa các đoạn (b) và (c) của Điều 30(3) để bịt một kẽ hở khác: trước đây, người tái phạm có thể bị xử như phạm tội lần đầu nếu vụ án đầu xét xử chậm, khiến lúc tuyên án vụ thứ hai họ chưa có tiền án chính thức. Sau sửa đổi, cách tính này bị loại bỏ."
+                      ]
+                },
+                {
+                      "h": "Lưu ý cho du khách và người nước ngoài tại Barbados",
+                      "p": [
+                            "Barbados là điểm du lịch biển nổi tiếng vùng Caribe, nhưng luật súng của nước này thuộc nhóm nghiêm khắc nhất khu vực: chỉ một linh kiện chính như băng đạn hay nòng súng mang theo trái phép cũng có thể bị xử như giữ súng, với khung tù tối thiểu 10 năm cho lần đầu. Du khách tuyệt đối không mang theo súng, đạn, linh kiện súng, kể cả súng hơi, vào Barbados khi không có giấy phép hợp lệ của nước này.",
+                            "Bài viết tổng hợp từ Cơ quan Thông tin Chính phủ Barbados, văn bản và biên bản Quốc hội Barbados và báo Barbados Today. Ngày phê chuẩn và ngày có hiệu lực chính thức của bản sửa đổi 2025 chưa được các nguồn trên công bố rõ, nên bài chỉ ghi mốc hai viện thông qua tháng 08/2025. Nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "nguon": [
+                {
+                      "ten": "GIS Barbados (Cơ quan Thông tin Chính phủ) — Firearms Amendment Act Comes Into Effect Jan. 1, 2023 (30/12/2022)",
+                      "link": "https://gisbarbados.gov.bb/blog/firearms-amendment-act-comes-into-effect-jan-1-2023/"
+                },
+                {
+                      "ten": "Quốc hội Barbados — Văn bản Firearms (Amendment) Bill 2025 sửa Firearms Act, Cap. 179",
+                      "link": "https://www.barbadosparliament.com/uploads/bill_resolution/0659a4da4ab5917618204c7ef3955bbc.pdf"
+                },
+                {
+                      "ten": "Quốc hội Barbados — Biên bản Hạ viện 22/08/2025 (sửa đổi Thượng viện 20/08/2025 về linh kiện chính)",
+                      "link": "https://www.barbadosparliament.com/uploads/sittings/attachments/876d54b71d8777448f671005468a08a8.pdf"
+                },
+                {
+                      "ten": "Barbados Today — Firearm parts possession to be made criminal offence under tougher law",
+                      "link": "https://epaper.barbadostoday.bb/infinity/article_popover_share.aspx?guid=0ebba308-dc09-4511-9150-6178b1a7d223&share=true"
+                }
+          ]
+    },
+    {
+          "id": "by-mo-rong-an-tu-hinh-phan-quoc-2023",
+          "nuoc": "by",
+          "tieuDe": "Belarus mở rộng án tử hình hai lần trong chưa đầy một năm: âm mưu khủng bố (2022) và phản quốc của quan chức, quân nhân (2023)",
+          "tomTat": "Belarus là nước duy nhất ở châu Âu còn thi hành án tử hình. Tháng 05/2022 nước này mở án tử cho tội âm mưu thực hiện hành vi khủng bố, rồi ngày 25/03/2023 luật sửa đổi tiếp tục cho phép tử hình quan chức, quân nhân phạm tội phản quốc, kèm phạt tiền tới 50.000 đơn vị cơ sở và tăng thời hạn tạm giữ nghi phạm từ 3 lên 10 ngày.",
+          "ngay": "17/12/2026",
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg/960px-Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
+          "muc": [
+                {
+                      "h": "Nước duy nhất ở châu Âu còn án tử hình",
+                      "p": [
+                            "Theo Amnesty International, Belarus là quốc gia duy nhất ở châu Âu và Trung Á còn sử dụng án tử hình. Trước các đợt sửa đổi gần đây, án tử hình ở nước này thường áp dụng cho tội giết người có tình tiết tăng nặng và cũng có thể áp dụng cho hành vi khủng bố gây chết người.",
+                            "Hai đợt sửa đổi liên tiếp trong chưa đầy một năm đã mở rộng đáng kể phạm vi án tử: lần thứ nhất vào năm 2022 với tội âm mưu khủng bố — tức hành vi chưa gây chết người — và lần thứ hai vào năm 2023 với tội phản quốc của quan chức, quân nhân."
+                      ]
+                },
+                {
+                      "h": "Đợt 1 — 2022: tử hình cho “âm mưu thực hiện hành vi khủng bố”",
+                      "p": [
+                            "Quốc hội Belarus thông qua dự luật mở rộng án tử hình vào tháng 04/2022, Tổng thống Alyaksandr Lukashenka phê chuẩn vào tháng 05/2022 và luật có hiệu lực 10 ngày sau khi công bố, theo Amnesty International. Động thái này được cho là nhằm đáp trả các vụ phá hoại đường sắt cản trở việc vận chuyển lực lượng Nga qua lãnh thổ Belarus sau khi Nga xâm lược Ukraine.",
+                            "Trung tâm Nhân quyền Viasna, được Amnesty dẫn lại, cho biết hàng chục nhà hoạt động chính trị đã bị truy tố tội “âm mưu khủng bố” theo quy định mới — cho thấy điều luật này không chỉ nhắm vào khủng bố vũ trang mà còn được dùng trong các vụ án chính trị."
+                      ]
+                },
+                {
+                      "h": "Đợt 2 — 2023: quan chức, quân nhân phản quốc có thể bị tử hình",
+                      "p": [
+                            "Hạ viện Belarus thông qua dự luật ngày 07/12/2022; Tổng thống Lukashenka ký luật sửa đổi các bộ luật về trách nhiệm hình sự ngày 09/03/2023 và luật có hiệu lực từ ngày 25/03/2023, theo cổng thông tin chính thức belarus.by và hãng tin Interfax. Mục đích chính thức được nêu là tăng cường chống các tội cực đoan, khủng bố và chống nhà nước.",
+                            "Nội dung cốt lõi: trách nhiệm hình sự về phản quốc của quan chức được mở rộng cho mọi người làm việc trong cơ quan nhà nước, và phản quốc do công chức hoặc quân nhân thực hiện có thể bị phạt tử hình như biện pháp đặc biệt. Định nghĩa “phản quốc” rất rộng: gián điệp; đào ngũ sang phía địch trong chiến tranh hay xung đột vũ trang; tiết lộ bí mật nhà nước của Belarus hoặc nước khác; hoặc hỗ trợ khác cho quốc gia nước ngoài, tổ chức quốc tế, tổ chức nước ngoài hay đại diện của họ nhằm gây hại an ninh quốc gia Belarus."
+                      ],
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nicholastower.jpg/960px-Nicholastower.jpg"
+                },
+                {
+                      "h": "Phạt tiền tới 50.000 đơn vị cơ sở, tạm giữ 10 ngày",
+                      "p": [
+                            "Cùng luật 2023, Belarus bổ sung hình phạt tiền tới 50.000 đơn vị cơ sở (base amounts) cho một số tội chống nhà nước — Interfax quy đổi xấp xỉ 740.000 USD tại thời điểm đó — với mục đích chính thức là bảo đảm bồi thường thiệt hại và tước phương tiện tiếp tục phạm tội.",
+                            "Luật cũng hình sự hóa thêm các hành vi: tuyên truyền khủng bố; làm mất uy tín Lực lượng Vũ trang và các lực lượng, đơn vị quân sự, tổ chức quân sự hóa khác; vi phạm yêu cầu bảo vệ bí mật nhà nước. Thời hạn tạm giữ người bị nghi phản quốc, âm mưu giành quyền lực nhà nước, gián điệp và hoạt động đặc vụ được tăng từ 3 ngày lên 10 ngày. Ngược lại, người chuẩn bị tấn công cơ quan được bảo hộ quốc tế hoặc chuẩn bị phá hoại được miễn trách nhiệm hình sự nếu từ bỏ ý định và giúp ngăn chặn tội phạm."
+                      ]
+                },
+                {
+                      "h": "Phản ứng quốc tế và lưu ý",
+                      "p": [
+                            "Viện Nhân quyền của Hiệp hội Luật sư Quốc tế (IBAHRI) lên án đây là lần mở rộng án tử hình thứ hai của Belarus trong chưa đầy một năm, đồng thời nhắc Điều 6(2) Công ước Quốc tế về các Quyền Dân sự và Chính trị (ICCPR) mà Belarus là thành viên: án tử hình chỉ được áp dụng cho “các tội nghiêm trọng nhất”. Việc ký luật tháng 03/2023 diễn ra không lâu sau vụ tấn công được cho là do du kích chống chiến tranh Belarus thực hiện nhằm vào máy bay quân sự Nga tại một căn cứ không quân ở Belarus ngày 26/02/2023.",
+                            "Bài viết tổng hợp từ cổng thông tin chính thức Belarus (belarus.by/BelTA), Interfax, IBAHRI và Amnesty International. Nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "nguon": [
+                {
+                      "ten": "Belarus.by / BelTA (cổng thông tin chính thức Belarus) — Lukashenko signs law to introduce harsher punishments for crimes against state (09/03/2023)",
+                      "link": "https://www.belarus.by/en/press-center/news/lukashenko-signs-law-to-introduce-harsher-punishments-for-crimes-against-state_i_153915.html?_print=1"
+                },
+                {
+                      "ten": "Interfax — Amendments introducing death penalty for officials for treason to take effect in Belarus on March 25 (14/03/2023)",
+                      "link": "https://interfax.com/newsroom/top-stories/88663/"
+                },
+                {
+                      "ten": "International Bar Association (IBAHRI) — Belarus: IBAHRI condemns expansion of the death penalty",
+                      "link": "https://www.ibanet.org/Belarus-IBAHRI-condemns-expansion-of-the-death-penalty"
+                },
+                {
+                      "ten": "Amnesty International — Belarus: New death penalty law is the ultimate attack on human rights (19/05/2022)",
+                      "link": "https://www.amnesty.org/en/latest/news/2022/05/belarus-new-death-penalty-law-is-the-ultimate-attack-on-human-rights/"
+                }
+          ]
+    },
+    {
+          "id": "bz-can-sa-10-gram-trung-cau-dan-y-2025",
+          "nuoc": "bz",
+          "tieuDe": "Belize: giữ tối đa 10g cần sa không phạm tội, nhưng mua bán, trồng vẫn tù tới 14 năm — trưng cầu dân ý 2025 bác bỏ ngành cần sa hợp pháp",
+          "tomTat": "Từ sửa đổi năm 2017, Belize phi hình sự hóa việc giữ tối đa 10g cần sa và hút ở nơi riêng, nhưng không hề có thị trường hợp pháp: trồng, mua bán, nhập khẩu vẫn là tội buôn bán ma túy với khung tới 14 năm tù. Dự luật công nghiệp cần sa 2022 bị hoãn trưng cầu dân ý vô thời hạn, và ngày 08/10/2025 cử tri đảo Caye Caulker bỏ phiếu 678–176 bác bỏ ngành cần sa hợp pháp trên đảo.",
+          "ngay": "17/12/2026",
+          "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Caye_Caulker_Belize_aerial_%2820688990128%29.jpg/960px-Caye_Caulker_Belize_aerial_%2820688990128%29.jpg",
+          "muc": [
+                {
+                      "h": "Ngưỡng 10 gram từ sửa đổi 2017",
+                      "p": [
+                            "Đạo luật Lạm dụng Ma túy của Belize (Misuse of Drugs Act, Chương 103, bản hợp nhất 2020) đã được sửa đổi bởi Đạo luật số 47 năm 2017. Điều 7(7) quy định: giữ cần sa hoặc nhựa cần sa không quá 10 gram, ngoài khuôn viên cơ sở giáo dục, thì việc giữ đó không trái luật và không cấu thành tội.",
+                            "Cùng lượng tối đa 10g nhưng trong khuôn viên cơ sở giáo dục — gồm tòa nhà, sân chơi và cơ sở phụ trợ cho học sinh — thì vi phạm nhưng người giữ không bị bắt hay tạm giữ: lần đầu có thể bị cảnh sát cảnh cáo, từ lần thứ hai áp dụng phiếu vi phạm với mức phạt 100 đô la Belize, không cấu thành tội và không vào hồ sơ hình sự. Người dưới 18 tuổi bị phát hiện giữ cần sa phải tham gia chương trình điều trị, tư vấn ma túy được Bộ trưởng phê duyệt và có thể phải đóng góp chi phí."
+                      ]
+                },
+                {
+                      "h": "Hút chỉ được ở nơi riêng",
+                      "p": [
+                            "Điều 12 của đạo luật chỉ cho phép hút, sử dụng cần sa với tổng lượng giữ tối đa 10g ở ba nơi: nhà của chính người đó; nhà của người khác với sự đồng ý của chủ hoặc người chiếm hữu hợp pháp; và chỗ ngủ riêng có trả tiền cho khách, như phòng khách sạn, nhà nghỉ do người đó thuê, với sự đồng ý của chủ hoặc quản lý được ủy quyền — bao gồm cả sân và khu đất phụ thuộc.",
+                            "Ngoài các nơi riêng nói trên, hút cần sa nơi công cộng vẫn là hành vi bị cấm. Đây là điểm du khách dễ nhầm nhất: Belize phi hình sự hóa việc giữ lượng nhỏ, chứ không hợp pháp hóa việc hút cần sa tự do ngoài đường, bãi biển hay quán bar."
+                      ]
+                },
+                {
+                      "h": "Vượt ngưỡng: buôn bán, trồng, nhập khẩu tù tới 14 năm",
+                      "p": [
+                            "Cần sa và nhựa cần sa là ma túy Nhóm B (Class B) theo luật Belize. Giữ ma túy kiểm soát trái phép, không thuộc buôn bán, với ma túy Nhóm B bị xét xử tóm tắt tối đa 3 năm tù hoặc phạt 50.000 đô la, hoặc cả hai. Đặc biệt, giữ trên 60 gram cần sa hoặc nhựa cần sa bị coi là giữ để cung cấp cho buôn bán ma túy, trừ khi chứng minh ngược lại — và gánh nặng chứng minh thuộc về bị cáo.",
+                            "Trồng cây cần sa, sản xuất, cung cấp, nhập khẩu hay xuất khẩu đều chịu khung hình phạt buôn bán ma túy tại Điều 18: xét xử tóm tắt 3–10 năm tù kèm phạt 10.000–100.000 đô la hoặc gấp 3 lần giá trị đường phố, lấy mức cao hơn; xét xử tại tòa cấp cao 5–14 năm tù kèm phạt 50.000–250.000 đô la hoặc gấp 3 lần giá trị đường phố. Tòa chỉ có thể không áp án tù bắt buộc, thay bằng phạt tiền, vì lý do đặc biệt ghi thành văn bản khi lượng cần sa dưới 5 kg. Nói cách khác: được giữ tối đa 10g nhưng không có bất kỳ nguồn cung hợp pháp nào để mua."
+                      ],
+                      "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Beautiful_pier_Caye_Caulker_Belize_%2821401259271%29.jpg/960px-Beautiful_pier_Caye_Caulker_Belize_%2821401259271%29.jpg"
+                },
+                {
+                      "h": "Dự luật công nghiệp cần sa 2022 bị chặn bởi trưng cầu dân ý",
+                      "p": [
+                            "Năm 2022, Belize soạn dự luật Kiểm soát và Cấp phép Cần sa và Cây gai dầu công nghiệp nhằm tạo ngành cần sa hợp pháp. Tuy nhiên, kiến nghị trưng cầu dân ý được nộp lên Toàn quyền: theo thông cáo của Văn phòng Báo chí Chính phủ Belize ngày 14/07/2022, có 20.112 kiến nghị được nộp, 18.891 được chấp nhận, tương đương 10,07% tổng số cử tri đăng ký — đủ ngưỡng kích hoạt trưng cầu dân ý theo Luật Trưng cầu dân ý.",
+                            "Ngày 28/07/2022, sau khi gặp các lãnh đạo nhà thờ, Nội các Belize chấp nhận hoãn trưng cầu dân ý đến khi có thông báo mới, đồng thời sửa luật để dự luật chỉ thành luật sau khi trưng cầu dân ý được tổ chức. Từ đó đến nay, ngành cần sa hợp pháp ở cấp quốc gia vẫn bị treo."
+                      ]
+                },
+                {
+                      "h": "Trưng cầu dân ý Caye Caulker 08/10/2025: 678 phiếu chống, 176 phiếu thuận",
+                      "p": [
+                            "Ngày 08/10/2025, đảo du lịch Caye Caulker tổ chức trưng cầu dân ý hỏi cử tri có nên ban hành luật tạo ngành cần sa hợp pháp có trách nhiệm, được quản lý và đánh thuế trên đảo, với một phần doanh thu trực tiếp hưởng lợi cho Caye Caulker và cư dân hay không. Kiến nghị trưng cầu có 365 chữ ký hợp lệ, tương đương 26,8% cử tri, vượt ngưỡng 25% yêu cầu.",
+                            "Kết quả chính thức do Trưởng ban Bầu cử Josephine Tamai công bố: 857 phiếu trên tổng số 1.454 cử tri đăng ký, trong đó 678 phiếu chống, 176 phiếu thuận và 3 phiếu bị loại. Đề xuất vì vậy không tiến triển, và luật quốc gia giữ nguyên khung năm 2017: giữ tối đa 10g, hút nơi riêng, không thị trường hợp pháp. Bài viết tổng hợp từ văn bản luật của Bộ Tổng chưởng lý Belize, thông cáo Văn phòng Báo chí Chính phủ Belize và báo The San Pedro Sun; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                      ]
+                }
+          ],
+          "nguon": [
+                {
+                      "ten": "Bộ Tổng chưởng lý Belize — Misuse of Drugs Act, Chapter 103, Revised Edition 2020 (hợp nhất Đạo luật số 47/2017)",
+                      "link": "https://www.agm.gov.bz/uploads/laws/639762f72c5a8_Cap_103_Misuse_of_Drugs_Act.pdf"
+                },
+                {
+                      "ten": "Văn phòng Báo chí Chính phủ Belize — PR#186-22, Cabinet Brief 14/07/2022 (18.891 kiến nghị = 10,07%)",
+                      "link": "https://www.pressoffice.gov.bz/wp-content/uploads/2022/07/July-14-PR186-22-Cabinet-Brief.pdf"
+                },
+                {
+                      "ten": "Văn phòng Báo chí Chính phủ Belize — PR#207-22, Cabinet Brief 28/07/2022 (hoãn trưng cầu dân ý)",
+                      "link": "https://www.pressoffice.gov.bz/wp-content/uploads/2022/07/July-27-PR207-22-Cabinet-Brief.pdf"
+                },
+                {
+                      "ten": "Văn phòng Báo chí Chính phủ Belize — PR#188-25, Cabinet Brief 02/10/2025 (trưng cầu Caye Caulker 08/10/2025)",
+                      "link": "https://www.pressoffice.gov.bz/wp-content/uploads/2025/10/October-2-PR188-25-Cabinet-Brief.pdf"
+                },
+                {
+                      "ten": "The San Pedro Sun — Caye Caulker Says No to Legalizing Marijuana in Historic Referendum (09/10/2025)",
+                      "link": "https://www.sanpedrosun.com/community-and-society/2025/10/09/caye-caulker-says-no-to-legalizing-marijuana-in-historic-referendum/"
                 }
           ]
     }
