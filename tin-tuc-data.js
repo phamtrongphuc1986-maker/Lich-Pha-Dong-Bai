@@ -5,12 +5,35 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Sáu 18/12/2026 — bản tin sáng",
+  capNhat: "Thứ Sáu 18/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Ukraine đánh cầu Crimea lần nữa trong đêm, giao thông qua cầu Kerch bị đình chỉ chỉ sáu ngày trước đợt ngừng bắn lễ hội đầu tiên",
+          baiViet: [
+            "Ukraine hôm thứ Sáu 18/12 đã tấn công cầu nối Nga với Crimea, khiến toàn bộ giao thông qua cây cầu bị đình chỉ, Reuters dẫn lời người đứng đầu chính quyền do Moskva cài đặt tại Crimea, Sergei Aksyonov, cho biết. Ông Aksyonov không công bố chi tiết thiệt hại, chỉ nói mọi lực lượng khẩn cấp cần thiết đang làm việc tại hiện trường. Kyiv Independent cho biết các vụ nổ được nghe thấy gần cầu lúc 3 giờ 38 phút sáng giờ địa phương trong lúc Crimea có báo động không kích, và các kênh theo dõi độc lập ghi nhận nhiều đòn đánh nhắm vào vòm đường sắt còn lại cuối cùng của cầu.",
+            "Hậu quả giao thông hiện rõ ngay trong buổi sáng: công ty đường sắt địa phương đình chỉ tạm thời các chuyến tàu khách tuyến Kerch–Taman nối Crimea với vùng Krasnodar của Nga, theo Kyiv Independent và The New Voice of Ukraine. Phần đường bộ của cầu vốn đã ngừng lưu thông từ tháng trước, khi một đòn đánh của Ukraine làm sập một nhịp của phần đường chính xuống nước hôm 17/11; từ đó tàu khách chỉ chạy lại trên một đường ray duy nhất. Cây cầu dài 19 km, khánh thành năm 2018, là dự án biểu tượng gắn Crimea — bán đảo Nga sáp nhập từ Ukraine năm 2014 — với đất liền Nga.",
+            "Đòn đánh diễn ra trong bối cảnh nhạy cảm: theo đề xuất của Tổng thống Mỹ Donald Trump, Nga và Ukraine dự kiến tuân thủ ba đợt ngừng bắn 48 giờ từ 24/12 tới 8/1 dịp Giáng sinh và Năm mới, và hôm thứ Năm Điện Kremlin vừa nói các đợt ngừng bắn sẽ phủ cả Biển Đen nếu Kyiv không tấn công tàu thuyền tại đó. Reuters lưu ý sau vụ cầu bị đánh tháng trước, Tổng thống Vladimir Putin từng thề đáp trả mạnh tay và tuyên bố không còn moratorium nào đối với các cuộc tấn công vào tàu thuyền ở Biển Đen — cho thấy khoảng lặng lễ hội sắp tới vẫn rất mong manh khi hai bên tiếp tục đánh vào hạ tầng và tuyến vận tải của nhau."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+            },
+            {
+              ten: "Kyiv Independent",
+              link: "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
+            },
+            {
+              ten: "The New Voice of Ukraine",
+              link: "https://english.nv.ua/russian-war/crimean-bridge-attacked-by-missiles-aksyonov-confirms-new-strike-and-closure-50669168.html"
+            }
+          ],
+          gio: "Chiều, Dec 18"
+        },
         {
           tieuDe: "Điện Kremlin đổi ý trong vài giờ: ngừng bắn lễ hội Nga–Ukraine sẽ phủ cả Biển Đen, nhưng chỉ khi Kyiv không tấn công tàu thuyền tại đó",
           baiViet: [
@@ -56,29 +79,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 17"
-        },
-        {
-          tieuDe: "Tổng thư ký LHQ Guterres chia tay sau 10 năm bằng lời cảnh báo gay gắt: các cường quốc tự phá luật, chiến tranh đang bị bình thường hóa",
-          baiViet: [
-            "Trong buổi họp báo cuối cùng trên cương vị Tổng thư ký Liên Hợp Quốc hôm thứ Tư 16/12 tại Geneva, ông António Guterres đã phản bác những chỉ trích về thành tích lãnh đạo của mình và quay mũi dùi về phía các cường quốc. Ông cho rằng chính một số thành viên Hội đồng Bảo an là bên khơi mào chiến tranh và từ chối những nỗ lực hòa giải thực chất dựa trên nguyên tắc, thay vào đó theo đuổi các thỏa thuận hòa bình kiểu \"giao dịch\" đánh đổi giá trị. Ông khẳng định Liên Hợp Quốc sẽ không làm trung gian cho bất kỳ giải pháp nào hy sinh Hiến chương, luật pháp quốc tế hay toàn vẹn lãnh thổ của một quốc gia, lấy Ukraine làm ví dụ: tổ chức này không thể đứng ra dàn xếp việc chia cắt Ukraine.",
-            "Bối cảnh của màn chia tay không mấy êm thấm là quan hệ căng thẳng với chính quyền Tổng thống Mỹ Donald Trump, vốn cắt giảm mạnh đóng góp cho Liên Hợp Quốc, rút khỏi hàng chục cơ quan của tổ chức và tuần này công khai chê ông Guterres lãnh đạo kém hiệu quả trước các cuộc khủng hoảng lớn. Đáp lại, ông nói mình đã hoàn toàn tận tâm vì hòa bình và an ninh, đồng thời mô tả một thập kỷ đầy cực đoan: chia rẽ giữa các cường quốc ngày càng sâu, thách thức đối với tổ chức 81 năm tuổi ngày càng trắng trợn, biến đổi khí hậu và trí tuệ nhân tạo không được kiểm soát nổi lên như hai thách thức hiện sinh lớn nhất.",
-            "Câu nói được trích dẫn nhiều nhất trong buổi họp báo là lời cảnh báo rằng chiến tranh đang bị bình thường hóa, khi biện pháp vốn phải là lựa chọn cuối cùng lại quá thường xuyên trở thành lựa chọn đầu tiên, và rằng sự miễn trừ trách nhiệm mang tính lây lan: khi kẻ mạnh coi thường luật quốc tế, họ cấp phép cho những nước khác làm theo. Ông Guterres rời nhiệm sở ngày 31/12 sau đúng 10 năm, trong khi Hội đồng Bảo an vẫn chưa chọn được người kế nhiệm và phải tiến hành cuộc bỏ phiếu thăm dò không chính thức lần thứ 11 ngay trong ngày thứ Tư — để ngỏ khả năng Liên Hợp Quốc bước sang năm 2027 mà chưa có Tổng thư ký mới."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/europe/departing-un-chief-guterres-blames-big-powers-war-ridden-world-2026-12-16/"
-            },
-            {
-              ten: "Arab News",
-              link: "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
-            },
-            {
-              ten: "The Print",
-              link: "https://theprint.in/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world/3128833/"
-            }
-          ],
-          gio: "Sáng, Dec 17"
         }
       ]
     },
@@ -86,6 +86,29 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Nhật Bản công bố chiến lược an ninh mới: chuẩn bị cả nhà máy và hộ gia đình cho xung đột kéo dài, ngân sách quốc phòng 5 năm 66,3 nghìn tỷ yên",
+          baiViet: [
+            "Nhật Bản hôm thứ Sáu 18/12 tuyên bố sẽ chuẩn bị cho quân đội, ngành công nghiệp và toàn xã hội bước vào một cuộc xung đột kéo dài, rút bài học từ cuộc chiến của Nga ở Ukraine trong lúc đẩy nhanh đợt tăng cường quân sự lớn nhất kể từ Thế chiến thứ hai để đối phó sức mạnh ngày càng lớn của Trung Quốc, Reuters và Channel News Asia cùng đưa tin. Kế hoạch an ninh quốc gia mới của chính phủ Thủ tướng Sanae Takaichi vạch ra các biện pháp chuyển dây chuyền sản xuất dân sự sang phục vụ quân sự khi có chiến tranh, dự trữ đạn dược và sản xuất hàng loạt máy bay không người lái để bổ sung hoặc thay thế khí tài có người lái đắt đỏ.",
+            "Tokyo tuần trước đã công bố ngân sách quân sự 5 năm kỷ lục 66,3 nghìn tỷ yên, khoảng 410 tỷ USD, tăng 54% so với kế hoạch năm 2022, theo Reuters; Nikkei Asia cho biết ba văn kiện — Chiến lược An ninh Quốc gia, Chiến lược Quốc phòng Quốc gia và Chương trình Tăng cường Quốc phòng giai đoạn tài khóa 2027–2031 — được sửa đổi sớm hơn dự kiến theo chỉ đạo của bà Takaichi sau khi nhậm chức tháng 10/2025, với trọng tâm mới là khả năng tiếp tục chiến đấu, drone và phương tiện không người lái, trí tuệ nhân tạo và phòng thủ mạng. Chiến lược cũng tính tới việc mở rộng hầm trú ẩn sơ tán, chuẩn bị cho thiếu hụt lương thực, nhiên liệu và thuốc men, bảo vệ hạ tầng điện, nước và thông tin liên lạc.",
+            "Điểm gây chú ý nhất là Nhật Bản mở cửa cho tàu ngầm trang bị ống phóng thẳng đứng mang tên lửa và cân nhắc dùng lò phản ứng hạt nhân để vận hành, quyết định về động cơ dự kiến đưa ra vào năm 2028, trong khi vẫn tái khẳng định nguyên tắc không sở hữu, không sản xuất và không cho phép vũ khí hạt nhân trên lãnh thổ, theo Reuters và Nikkei Asia. Chi tiêu quân sự hằng năm dự kiến bình quân 1,9% GDP, còn chi tiêu an ninh rộng hơn có thể chạm khoảng 3% GDP vào năm tài khóa 2031. Khoảng trống công nghiệp drone là một động lực: năm ngoái Nhật Bản chỉ xuất khẩu hơn 1.100 drone so với khoảng 123.000 chiếc của Đài Loan, nên Tokyo muốn huy động cả các nhà cung cấp linh kiện ô tô vào chuỗi sản xuất quốc phòng."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/"
+            },
+            {
+              ten: "Nikkei Asia",
+              link: "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
+            },
+            {
+              ten: "Channel News Asia",
+              link: "https://www.channelnewsasia.com/east-asia/japan-security-prepare-military-civilians-prolonged-conflict-6725141"
+            }
+          ],
+          gio: "Chiều, Dec 18"
+        },
         {
           tieuDe: "Quốc hội Mỹ lật phủ quyết của Trump về hồ sơ Epstein với tỉ lệ áp đảo 415–5 và 98–1: luật minh bạch II thành luật bất chấp Nhà Trắng",
           baiViet: [
@@ -131,29 +154,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 17"
-        },
-        {
-          tieuDe: "Thượng viện Mỹ bế tắc về giới hạn chiến tranh Iran trong gói quốc phòng 1.150 tỷ USD: nguy cơ lần đầu sau 65 năm NDAA không được thông qua",
-          baiViet: [
-            "Lãnh đạo phe Cộng hòa tại Thượng viện Mỹ, ông John Thune, hôm thứ Tư 16/12 thừa nhận dường như không còn con đường nào để đạt thỏa thuận lưỡng đảng về điều khoản giới hạn cuộc chiến Iran của Tổng thống Donald Trump trong dự luật chính sách quốc phòng thường niên. \"Chúng tôi không tìm được điểm hạ cánh tốt. Ít nhất lúc này, chúng tôi không có lối đi tiếp\", ông nói với báo giới sau nhiều vòng đàm phán giữa Dân chủ, Cộng hòa và Nhà Trắng về ngôn từ nhằm hạn chế các chiến dịch quân sự tấn công của Mỹ nhằm vào Iran.",
-            "Điểm nghẽn nằm ở lập trường cứng rắn của phe Dân chủ: họ tuyên bố sẽ phản đối bất kỳ phiên bản nào của Đạo luật Ủy quyền Quốc phòng (NDAA) không kèm giới hạn đối với chiến tranh Iran. Bế tắc này đẩy Quốc hội tới khả năng lần đầu tiên sau 65 năm không thông qua được NDAA — văn kiện vốn được xem là một trong số ít dự luật bắt buộc phải qua mỗi năm bất kể đảng phái. Quy mô gói năm nay càng làm cuộc giằng co thêm nặng ký: NDAA cho phép chi tiêu quân sự kỷ lục 1.150 tỷ USD, xấp xỉ GDP hằng năm của Thụy Sĩ, sau khi ông Trump kêu gọi tăng mạnh ngân sách Lầu Năm Góc.",
-            "Diễn biến tại Capitol Hill cho thấy cuộc chiến Iran đang trở thành trục chia rẽ chính trong chính trị Washington cuối năm 2026, len vào cả những văn kiện kỹ thuật nhất của bộ máy quốc phòng. Nếu hai phe không tìm được công thức ngôn từ chung, một phần lớn chương trình hiện đại hóa quân đội và các khoản ủy quyền chi tiêu sẽ bị treo lại, đồng thời đặt ra tiền lệ về việc Quốc hội dùng ngân sách quốc phòng làm đòn bẩy kiềm chế quyền phát động chiến tranh của tổng thống."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/top-us-senate-republican-sees-no-path-iran-war-restrictions-funding-talks-2026-12-16/"
-            },
-            {
-              ten: "The Times of Israel",
-              link: "https://www.timesofisrael.com/liveblog_entry/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks"
-            },
-            {
-              ten: "SRN News",
-              link: "https://srnnews.com/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks/"
-            }
-          ],
-          gio: "Sáng, Dec 17"
         }
       ]
     },
@@ -161,6 +161,29 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "BOJ chính thức nâng lãi suất lên 1,5% với tỉ lệ phiếu 7–2, lần tăng thứ ba trong một năm đầu tiên sau 37 năm: đồng yen vẫn quanh 161 yên đổi một đô la",
+          baiViet: [
+            "Ngân hàng Trung ương Nhật Bản (BOJ) hôm thứ Sáu 18/12 đã nâng lãi suất chính sách thêm 0,25 điểm phần trăm lên 1,5%, mức cao nhất kể từ năm 1995, đúng như dự báo rộng rãi của thị trường, Reuters và The Straits Times đưa tin. Quyết định được thông qua với tỉ lệ phiếu 7–2, hai thành viên Toichiro Asada và Ayano Sato bỏ phiếu giữ nguyên lãi suất. Kyodo lưu ý đây là lần tăng thứ ba của BOJ trong năm nay sau các đợt tháng 6 và tháng 9, và là lần đầu tiên sau 37 năm ngân hàng trung ương này nâng lãi suất ba lần trong một năm dương lịch.",
+            "Động lực là lạm phát và đồng yen: lạm phát lõi hằng năm của Nhật Bản tăng lên 2,6% trong tháng 11, cao hơn mục tiêu 2% của BOJ và là tốc độ nhanh nhất trong một năm, theo số liệu công bố cùng ngày được Reuters dẫn lại. BOJ giữ nguyên định hướng sẽ tiếp tục nâng lãi suất và nhận định điều kiện tài chính vẫn nới lỏng ngay cả sau đợt tăng này — tín hiệu còn dư địa thắt chặt thêm. Đồng yen mạnh lên từ đáy bốn tháng sau thông báo nhưng vẫn đứng quanh 161,15 yên đổi một đô la, cho thấy chênh lệch lãi suất với Mỹ vẫn đè nặng lên đồng tiền Nhật Bản.",
+            "Thị trường giờ dồn sự chú ý vào nhịp tăng của năm 2027: thăm dò của Reuters cho thấy các nhà kinh tế kỳ vọng BOJ nâng tiếp lên 1,75% vào cuối tháng 3 và chạm 2% trước năm 2028. Quyết định của BOJ đến sau đợt tăng lãi suất của Ngân hàng Trung ương châu Âu, trong khi Ngân hàng Anh bất ngờ đứng yên, mở ra khả năng chính sách tiền tệ của các nền kinh tế lớn phân kỳ trong năm tới giữa bất ổn toàn cầu, theo Reuters. Với các nước châu Á vay nợ bằng đồng yen hoặc phụ thuộc nhập khẩu từ Nhật Bản, chi phí vốn tăng dần của Tokyo là biến số cần theo dõi trong năm 2027."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+            },
+            {
+              ten: "The Straits Times",
+              link: "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes"
+            },
+            {
+              ten: "Kyodo News",
+              link: "https://english.kyodonews.net/articles/-/94956"
+            }
+          ],
+          gio: "Chiều, Dec 18"
+        },
         {
           tieuDe: "Ngân hàng Trung ương Nhật Bản dự kiến nâng lãi suất lên 1,5% hôm nay, cao nhất 31 năm: đồng yen yếu và chi phí năng lượng dồn ép Tokyo",
           baiViet: [
@@ -206,29 +229,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 17"
-        },
-        {
-          tieuDe: "Sau thượng đỉnh G20, Trump nói đã bàn \"hàng rào an toàn\" AI với Tập Cận Bình: Mỹ chỉ siết luật nếu Trung Quốc cùng làm, bác bỏ cơ chế giám sát toàn cầu",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump hôm thứ Tư 16/12 cho Reuters biết ông đã thảo luận về các hàng rào an toàn cho trí tuệ nhân tạo trong bữa tối kéo dài ba giờ với Chủ tịch Trung Quốc Tập Cận Bình tối thứ Ba, ngay sau khi thượng đỉnh G20 tại Doral, Florida bế mạc. Theo ông Trump, ông Tập \"có xu hướng muốn làm điều gì đó\" về an toàn AI, và hai nước sẽ quyết định hành động cùng nhau hay riêng rẽ. Lập trường của Washington được ông tóm gọn trong một điều kiện: nếu Bắc Kinh đặt hàng rào, Mỹ cũng đặt; nếu không, Mỹ không thể tự trói tay vì đang dẫn trước Trung Quốc trong cuộc đua AI.",
-            "Thông điệp này nối tiếp tuyên bố ông Trump đưa ra trước các lãnh đạo G20 cùng ngày: Mỹ sẽ bác bỏ mọi cơ chế toàn cầu điều tiết AI, dù để ngỏ khả năng thỏa thuận song phương với Trung Quốc và có thể một vài nước khác. Cách tiếp cận nhẹ tay này, chịu ảnh hưởng từ các hậu thuẫn ở Thung lũng Silicon, đi ngược mong muốn của nhiều lãnh đạo G20 khác. Thủ tướng Anh Andy Burnham, người sẽ tiếp nhận ghế chủ tịch G20 năm tới, đã tuyên bố London sẽ đặt việc xây dựng luật AI toàn cầu làm ưu tiên khẩn cấp, còn ông Tập trong phát biểu hôm thứ Ba nhấn mạnh AI phải lấy con người làm trung tâm và được dùng vì mục đích tốt đẹp.",
-            "Hai cường quốc AI lớn nhất thế giới trước đó đã nhất trí theo đuổi một hình thức hợp tác nào đó về AI nhưng chưa có đột phá. Bữa tối Doral — cuộc gặp thứ tư giữa hai nhà lãnh đạo trong năm — còn bàn về thương mại và hợp tác chip: ông Trump nói Mỹ sẵn sàng hợp tác ở mảng chip không thuộc hàng tinh hoa nhất, trong khi Tân Hoa Xã cho biết hai bên nhất trí hợp tác chip vì lợi ích chung. Tuy nhiên vẫn chưa rõ hai bên có tiến triển gì trong việc gia hạn thỏa thuận đình chiến thương mại sẽ hết hạn ngày 10/1 tới hay không, khiến thị trường tiếp tục chờ đợi tín hiệu cụ thể hơn."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
-            },
-            {
-              ten: "The Hindu (AFP)",
-              link: "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece"
-            },
-            {
-              ten: "Geo TV",
-              link: "https://www.geo.tv/latest/695264-trump-says-us-may-accept-ai-safeguards-if-china-follows-suit"
-            }
-          ],
-          gio: "Sáng, Dec 17"
         }
       ]
     }
