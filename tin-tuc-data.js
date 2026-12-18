@@ -5,12 +5,35 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Năm 17/12/2026 — bản tin chiều",
+  capNhat: "Thứ Sáu 18/12/2026 — bản tin sáng",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Điện Kremlin đổi ý trong vài giờ: ngừng bắn lễ hội Nga–Ukraine sẽ phủ cả Biển Đen, nhưng chỉ khi Kyiv không tấn công tàu thuyền tại đó",
+          baiViet: [
+            "Moskva hôm thứ Năm 17/12 đã làm rõ phạm vi của ba đợt ngừng bắn 48 giờ dịp Giáng sinh và Năm mới với Ukraine theo cách khiến nhiều người bất ngờ: Biển Đen được đưa vào, dù chỉ vài giờ trước đó Điện Kremlin nói vùng biển này không hề được nhắc tới. Reuters dẫn lời phát ngôn viên Dmitry Peskov nói với hãng Interfax rằng trong thời gian ngừng bắn, thỏa thuận tạm thời cũng áp dụng cho khu vực Biển Đen, với điều kiện phía Ukraine không tiến hành bất kỳ cuộc tấn công nào tại đó, và quân đội Nga sẽ đáp trả ngay lập tức nếu thỏa thuận bị vi phạm.",
+            "Sự đổi ý diễn ra ngay trong ngày, theo Kyiv Independent: tại buổi họp báo sáng thứ Năm, ông Peskov khẳng định tuyên bố của Bộ Quốc phòng Nga về các đợt ngừng bắn không nhắc gì tới Biển Đen; vài giờ sau ông đính chính rằng Biển Đen vẫn được bao gồm nếu Ukraine kiềm chế. Kyiv Post cho biết Bộ Quốc phòng Nga hôm 14/12 công bố ba cửa sổ ngừng bắn — 24–26/12 cho Giáng sinh phương Tây, 31/12–2/1 cho Năm mới và 6–8/1 cho Giáng sinh Chính thống giáo — theo đề xuất của Tổng thống Mỹ Donald Trump, và Tổng thống Volodymyr Zelensky đã xác nhận Ukraine sẵn sàng tuân thủ cả ba đợt.",
+            "Phạm vi trên biển là điểm nhạy cảm nhất vì từ giữa năm nay hai bên leo thang mạnh cuộc chiến hàng hải: Nga tăng cường đánh vào tàu thương mại dùng hành lang xuất khẩu Biển Đen của Ukraine, còn Kyiv đẩy mạnh chiến dịch drone nhằm vào tàu thuyền Nga, theo Reuters. Ông Peskov đồng thời cáo buộc Ukraine là bên đầu tiên đưa tàu thương mại vào vòng nguy hiểm và cho biết Moskva hiện không đàm phán riêng với Mỹ hay EU về an toàn hàng hải ở Biển Đen — nghĩa là ba đợt ngừng bắn lễ hội chỉ là khoảng lặng tạm thời, chưa phải một thỏa thuận hàng hải bền vững."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+            },
+            {
+              ten: "Kyiv Independent",
+              link: "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
+            },
+            {
+              ten: "Kyiv Post",
+              link: "https://www.kyivpost.com/post/93269"
+            }
+          ],
+          gio: "Sáng, Dec 18"
+        },
         {
           tieuDe: "Thượng viện Philippines kết tội Phó Tổng thống Sara Duterte, phế truất và cấm vĩnh viễn giữ chức vụ công: cuộc đua tổng thống 2028 bị xáo trộn hoàn toàn",
           baiViet: [
@@ -56,29 +79,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Sáng, Dec 17"
-        },
-        {
-          tieuDe: "Triều Tiên phóng loạt tên lửa đạn đạo tầm ngắn ra Hoàng Hải: tuần thứ hai liên tiếp, Hàn Quốc–Mỹ–Nhật chia sẻ dữ liệu theo dõi",
-          baiViet: [
-            "Chiều thứ Tư 16/12, Triều Tiên phóng nhiều tên lửa đạn đạo tầm ngắn hướng ra vùng biển phía tây bán đảo, theo thông báo của Hội đồng Tham mưu trưởng Liên quân Hàn Quốc. Các vụ phóng được phát hiện vào khoảng 16h20 giờ địa phương (07h20 GMT) từ khu vực Jongju thuộc tỉnh Bắc Phyongan, hướng về Hoàng Hải. Đây là tuần thứ hai liên tiếp Bình Nhưỡng tiến hành phóng tên lửa, khiến Seoul phải nâng mức giám sát và cảnh giác trước khả năng có thêm đợt phóng tiếp theo.",
-            "Quân đội Hàn Quốc cho biết đang phân tích thông số kỹ thuật và tầm bay của các vật thể, đồng thời chia sẻ chặt chẽ thông tin về vụ phóng với Mỹ và Nhật Bản. Chỉ sáu ngày trước, ngày 10/12, Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn từ khu vực quanh Bình Nhưỡng ra Biển Nhật Bản (phía đông bán đảo), với tầm bay hơn 900 km. Việc đổi hướng phóng từ phía đông sang phía tây chỉ trong chưa đầy một tuần cho thấy nhịp độ thử nghiệm đang được duy trì đều đặn vào cuối năm.",
-            "Các vụ phóng tên lửa đạn đạo của Triều Tiên bị Hội đồng Bảo an Liên Hợp Quốc cấm theo nhiều nghị quyết, song Bình Nhưỡng luôn bác bỏ các hạn chế này, cho rằng đó là sự xâm phạm quyền tự vệ. Trong bối cảnh lãnh đạo Kim Jong Un những ngày qua liên tục thị sát các cơ sở công nghiệp, thương mại gần biên giới Trung Quốc trước kỳ họp toàn thể đảng cầm quyền dự kiến cuối tháng 12, giới quan sát ở Seoul xem loạt phóng mới là một phần của chuỗi hoạt động phô diễn sức mạnh quân sự song song với thông điệp phát triển kinh tế trong nước."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/asia-pacific/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says-2026-12-16/"
-            },
-            {
-              ten: "Yonhap",
-              link: "https://en.yna.co.kr/view/AEN20261209009100315"
-            },
-            {
-              ten: "The Straits Times",
-              link: "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says"
-            }
-          ],
-          gio: "Chiều, Dec 16"
         }
       ]
     },
@@ -86,6 +86,29 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Quốc hội Mỹ lật phủ quyết của Trump về hồ sơ Epstein với tỉ lệ áp đảo 415–5 và 98–1: luật minh bạch II thành luật bất chấp Nhà Trắng",
+          baiViet: [
+            "Chỉ một ngày sau khi Tổng thống Donald Trump phủ quyết vào phút chót đạo luật buộc Bộ Tư pháp công khai thêm hồ sơ về Jeffrey Epstein, cả hai viện Quốc hội Mỹ hôm thứ Năm 17/12 đã bỏ phiếu lật phủ quyết với đa số gần như tuyệt đối: Hạ viện 415–5 và Thượng viện 98–1, đều vượt xa ngưỡng hai phần ba cần thiết, theo The Wall Street Journal. Đạo luật Minh bạch Hồ sơ Epstein II vì vậy trở thành luật mà không cần chữ ký của tổng thống — một cái tát hiếm hoi của Quốc hội do chính đảng Cộng hòa kiểm soát dành cho Nhà Trắng trong những ngày cuối của khóa lập pháp hiện tại.",
+            "Năm hạ nghị sĩ bỏ phiếu chống lật phủ quyết đều là người Cộng hòa, và thượng nghị sĩ duy nhất bỏ phiếu chống là Tommy Tuberville của Alabama, Al Jazeera và The Wall Street Journal cùng ghi nhận. Trước đó đạo luật từng được Hạ viện thông qua 419–4 và Thượng viện nhất trí thông qua. Điểm mới của bản II là cho phép công tố viên các bang và những người sống sót sau các tội ác của Epstein kiện Bộ Tư pháp về những tài liệu bị giữ lại hoặc bôi đen, bổ sung răng nanh cho đạo luật minh bạch đầu tiên được ký năm ngoái mà nhiều nghị sĩ cho rằng Bộ Tư pháp thực thi thiếu sót.",
+            "Cuộc đối đầu chưa dừng lại: Bộ trưởng Tư pháp Todd Blanche nói Bộ Tư pháp có thể kiện thách thức đạo luật mới, với lập luận nó xung đột với các luật liên bang bảo vệ nạn nhân và quyền riêng tư, theo Al Jazeera; ông Trump tuyên bố sẽ phủ quyết lại nếu Quốc hội trình lại. Phía Dân chủ, với Robert Garcia sắp đứng đầu Ủy ban Giám sát Hạ viện khi đảng này nắm quyền năm tới, đã lập tức gửi thư yêu cầu công khai toàn bộ biên bản phỏng vấn nhân chứng của FBI liên quan tới Epstein, Ghislaine Maxwell và các cộng sự, theo The Times."
+          ],
+          nguon: [
+            {
+              ten: "The Wall Street Journal",
+              link: "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1"
+            },
+            {
+              ten: "Al Jazeera",
+              link: "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?update=5255429"
+            },
+            {
+              ten: "The Times",
+              link: "https://www.thetimes.com/us/news-today/article/epstein-files-house-vote-trump-veto-xslk3dsnn"
+            }
+          ],
+          gio: "Sáng, Dec 18"
+        },
         {
           tieuDe: "Trump phủ quyết luật công khai hồ sơ Epstein vào phút chót trước nửa đêm: Quốc hội Mỹ chuẩn bị bỏ phiếu lật phủ quyết với đa số áp đảo 419–4",
           baiViet: [
@@ -131,29 +154,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Sáng, Dec 17"
-        },
-        {
-          tieuDe: "Kinh tế Anh chững lại gần mức đình trệ trong tháng 12: PMI rơi xuống 50,5 ngay trước ngày Ngân hàng Trung ương Anh dự kiến tăng lãi suất",
-          baiViet: [
-            "Tăng trưởng khu vực tư nhân của Anh bất ngờ chậm lại gần như đình trệ trong tháng 12, theo khảo sát nhà quản trị mua hàng (PMI) sơ bộ của S&P Global công bố hôm thứ Tư 16/12. Chỉ số PMI tổng hợp rơi xuống 50,5 điểm từ mức 53,4 của tháng 11 — thấp hơn mọi dự báo trong cuộc thăm dò của Reuters và chỉ nhỉnh hơn ngưỡng 50, ranh giới giữa tăng trưởng và suy giảm. Số liệu được công bố chỉ một ngày trước khi Ngân hàng Trung ương Anh được kỳ vọng tăng lãi suất tháng thứ hai liên tiếp.",
-            "Cả hai trụ cột của nền kinh tế đều yếu đi rõ rệt: PMI dịch vụ giảm xuống 50,5, thấp nhất sáu tháng, còn PMI sản xuất xuống 51,5, thấp nhất chín tháng; sản lượng chế tạo cũng rơi xuống mức thấp nhất chín tháng. Tổng lượng đơn hàng mới của doanh nghiệp tư nhân giảm nhẹ, chủ yếu do doanh số dịch vụ đi xuống, trong khi tồn đọng công việc tiếp tục thu hẹp. Một số nhà sản xuất còn báo cáo sản xuất bị kìm hãm bởi thiếu hụt nguồn cung và chậm trễ giao hàng lan rộng, phần lớn liên quan tới gián đoạn vận tải biển do xung đột ở Trung Đông.",
-            "Ông Chris Williamson, chuyên gia kinh tế trưởng của S&P Global Market Intelligence, nhận xét mùa Giáng sinh dường như đến sớm theo nghĩa tiêu cực, khi đơn hàng của khách giảm sớm hơn thường lệ, phản ánh tác động bào mòn nhu cầu của chi phí cao, lạm phát và lãi suất tăng. Dù PMI mạnh trong tháng 10–11 giúp tăng trưởng GDP quý IV nhiều khả năng vẫn đạt khoảng 0,4%, riêng nhịp độ tháng 12 chỉ tương đương mức tăng 0,2% theo quý — một tín hiệu khiến quyết định lãi suất của Ngân hàng Trung ương Anh càng thêm khó đoán."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/"
-            },
-            {
-              ten: "Global Banking & Finance Review",
-              link: "https://www.globalbankingandfinance.com/uk-private-sector-growth-slows-crawl-december-pmi-shows/"
-            },
-            {
-              ten: "TradingView (S&P Global)",
-              link: "https://www.tradingview.com/news/seekingalpha:cbbaa6a67094b:0-uk-flash-composite-pmi-signals-sharp-slowdown-in-private-sector-growth-in-december/"
-            }
-          ],
-          gio: "Chiều, Dec 16"
         }
       ]
     },
@@ -161,6 +161,29 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Ngân hàng Trung ương Nhật Bản dự kiến nâng lãi suất lên 1,5% hôm nay, cao nhất 31 năm: đồng yen yếu và chi phí năng lượng dồn ép Tokyo",
+          baiViet: [
+            "Ngân hàng Trung ương Nhật Bản (BOJ) được dự báo sẽ nâng lãi suất chính sách từ 1,25% lên 1,5% tại cuộc họp kết thúc hôm nay thứ Sáu 18/12, đưa chi phí vay của Nhật Bản lên mức cao nhất kể từ năm 1995, Reuters đưa tin. Đây sẽ là lần tăng thứ ba trong năm nay sau các đợt tháng 6 và tháng 9 — nhịp độ nhanh hơn hẳn chu kỳ khoảng hai lần mỗi năm của giai đoạn 2024–2025 — trong bối cảnh đồng yen lại trượt sâu dưới mốc 160 yên đổi một đô la, ngưỡng thường làm dấy lên khả năng chính phủ can thiệp mua yen.",
+            "Giới phân tích cho rằng Thống đốc Kazuo Ueda sẽ phát tín hiệu còn tăng tiếp trong năm 2027: thiếu hụt lao động, chi phí năng lượng leo thang vì cuộc chiến Iran và đồng yen yếu khiến nhập khẩu đắt đỏ đều đẩy rủi ro lạm phát lên, trong khi BOJ vẫn coi điều kiện tài chính là nới lỏng ngay cả ở mức 1,5%, theo những người am hiểu tư duy của ngân hàng được Reuters và AsiaOne dẫn lại. Thăm dò của Reuters cho thấy các nhà kinh tế kỳ vọng lãi suất lên 1,75% vào cuối tháng 3 và chạm 2% trước năm 2028, tiệm cận vùng lãi suất trung tính ước tính 1,1–2,5% của chính BOJ.",
+            "Bài toán của Tokyo là khoảng cách với Mỹ: Cục Dự trữ Liên bang đang giữ lãi suất 4,00–4,25% và thị trường đặt cược vào các đợt tăng tiếp, khiến đồng yen vẫn dễ bị bán tháo dù BOJ thắt chặt, theo Reuters. Chuyên gia Ayako Fujita của JPMorgan Securities nhận định BOJ có động lực mạnh để phát thông điệp cứng rắn nhằm đỡ đồng yen, nhưng phải thận trọng khi lãi suất tiến gần vùng trung tính. Thị trường vì vậy dồn sự chú ý vào buổi họp báo của ông Ueda sau quyết định để đọc nhịp tăng lãi suất của năm 2027."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/"
+            },
+            {
+              ten: "AsiaOne",
+              link: "https://www.asiaone.com/asia/bank-japan-set-hike-rates-31-year-high-signal-more-come"
+            },
+            {
+              ten: "SRN News (Reuters)",
+              link: "https://srnnews.com/bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes/"
+            }
+          ],
+          gio: "Sáng, Dec 18"
+        },
         {
           tieuDe: "Bắc Kinh xác nhận Mỹ–Trung sẽ gia hạn đình chiến thương mại trước hạn chót 10/1: doanh nghiệp được kỳ vọng ổn định, nhưng đất hiếm và chip vẫn là ngòi nổ",
           baiViet: [
@@ -206,29 +229,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Sáng, Dec 17"
-        },
-        {
-          tieuDe: "Nga–Ukraine bước vào ngày thứ hai của đợt trao đổi tù binh lớn nhất chiến tranh: đặc phái viên Mỹ có mặt tại Belarus, hơn 3.400 người sắp được về nhà",
-          baiViet: [
-            "Hai đặc phái viên Mỹ Jared Kushner và Steve Witkoff đã tới Belarus hôm thứ Tư 16/12 để chứng kiến ngày thứ hai của đợt trao đổi tù binh quy mô lớn giữa Nga và Ukraine, theo phóng viên Reuters đi cùng phái đoàn. Máy bay chở hai ông hạ cánh tại sân bay Gomel gần trưa giờ địa phương. Trước đó một ngày, mỗi bên đã trao trả 500 quân nhân tại khu vực biên giới Homel của Belarus trong điều kiện giá rét; phía Ukraine cho biết người trẻ nhất được thả 27 tuổi, người lớn tuổi nhất 62 tuổi, và đây là đợt trao đổi thứ 78 kể từ đầu chiến tranh.",
-            "Toàn bộ chiến dịch dự kiến đưa khoảng 3.404 tù binh trở về nhà, chia đều 1.702 người mỗi phía — con số Tổng thống Mỹ Donald Trump công bố sau cuộc điện đàm với Tổng thống Nga Vladimir Putin cuối tuần trước, chốt lại thỏa thuận đạt được tại vòng đàm phán ba bên ở Abu Dhabi hồi tháng 11. Một quan chức Mỹ cho CNN biết thêm 501 quân nhân mỗi bên dự kiến được trao đổi trong ngày thứ Tư và khoảng 700 người mỗi bên nữa trước kỳ nghỉ lễ; trưởng đoàn đàm phán Nga Vladimir Medinsky cũng nói hơn 1.000 quân nhân Nga sẽ về nước trong ngày này.",
-            "Đợt trao đổi là một trong số ít kết quả cụ thể của nỗ lực hòa bình do Mỹ dẫn dắt, diễn ra giữa lúc hai bên vẫn xa cách về các vấn đề cốt lõi như lãnh thổ, dù đã thỏa thuận một lệnh ngừng bắn dịp Giáng sinh sắp tới. Ngay trong đêm trước ngày trao đổi thứ hai, các đòn tấn công tên lửa của Nga vào Kyiv khiến ít nhất bảy người thiệt mạng theo giới chức Ukraine. Tính từ khi Nga mở chiến dịch quân sự toàn diện tháng 2/2022, hơn 18.000 người Nga và Ukraine gồm quân nhân lẫn dân thường đã được trao trả, trong khi cả Moskva lẫn Kyiv đều không công bố con số tù binh còn bị giam giữ."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
-            },
-            {
-              ten: "CNN",
-              link: "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl?cid=external-feeds_iluminar_meta"
-            },
-            {
-              ten: "Al Jazeera",
-              link: "https://www.aljazeera.com/amp/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
-            }
-          ],
-          gio: "Chiều, Dec 16"
         }
       ]
     }
