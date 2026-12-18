@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "17/12/2026",
+  capNhat: "18/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -3573,6 +3573,202 @@ window.LUAT_QUOC_TE = {
                       "link": "https://www.sanpedrosun.com/community-and-society/2025/10/09/caye-caulker-says-no-to-legalizing-marijuana-in-historic-referendum/"
                 }
           ]
-    }
+    },
+{
+    "id": "bj-sua-hien-phap-2025-nhiem-ky-7-nam",
+    "nuoc": "bj",
+    "tieuDe": "Bénin sửa Hiến pháp 2025: nhiệm kỳ tổng thống tăng lên 7 năm, lập Thượng viện và \"đình chiến chính trị\"",
+    "tomTat": "Luật số 2025-20, được Quốc hội Bénin thông qua với 90 phiếu thuận và 19 phiếu chống rồi công bố ngày 17/12/2025, kéo nhiệm kỳ tổng thống và nghị sĩ từ 5 lên 7 năm (vẫn tối đa 2 nhiệm kỳ), lập Thượng viện ít nhất 25 thành viên và đặt thời gian \"đình chiến chính trị\" cấm vận động cạnh tranh cho tới 12 tháng trước năm bầu cử tiếp theo.",
+    "ngay": "18/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ganvie2.jpg/960px-Ganvie2.jpg",
+    "muc": [
+        {
+            "h": "Thông qua 90–19, công bố 17/12/2025, hiệu lực ngay",
+            "p": [
+                "Luật số 2025-20 sửa đổi, bổ sung Luật số 90-32 ngày 11/12/1990 ban hành Hiến pháp Bénin (trước đó đã sửa bởi Luật số 2019-40 ngày 07/11/2019). Quốc hội họp toàn thể tại Palais des Gouverneurs, Porto-Novo, từ ngày 14/11/2025: vòng đưa dự luật vào chương trình đạt 87 phiếu thuận, 22 phiếu chống trên 109 nghị sĩ, vượt ngưỡng 3/4 (tối thiểu 82 phiếu) của Điều 154; vòng thông qua cuối cùng bằng bỏ phiếu kín đạt 90 phiếu thuận, 19 phiếu chống, vượt ngưỡng 4/5 (tối thiểu 88 phiếu).",
+                "Đề xuất do hai lãnh đạo nhóm nghị sĩ Assan Séïbou (Bloc Républicain) và Aké Natondé (Union Progressiste le Renouveau) đưa ra, tạo mới 15 điều và sửa đổi 18 điều Hiến pháp. Tòa Hiến pháp tuyên bố toàn bộ luật phù hợp Hiến pháp theo quyết định DCC 25-293 ngày 12/12/2025; Tổng thống công bố luật ngày 17/12/2025 và Điều 2 quy định luật có hiệu lực ngay từ khi công bố. Tuy vậy, nhiệm kỳ 7 năm chỉ áp dụng từ các cuộc bầu cử năm 2026, không kéo dài nhiệm kỳ của tổng thống đương nhiệm."
+            ]
+        },
+        {
+            "h": "Tổng thống: 7 năm một nhiệm kỳ, tối đa 2 nhiệm kỳ trong đời",
+            "p": [
+                "Điều 42 sửa đổi quy định tổng thống được bầu trực tiếp theo phổ thông đầu phiếu, nhiệm kỳ 7 năm, chỉ được tái cử một lần, và không ai trong suốt cuộc đời được giữ chức tổng thống quá 2 nhiệm kỳ. Giới hạn thời gian cầm quyền tối đa vì vậy tăng từ 10 năm (hai nhiệm kỳ 5 năm) lên 14 năm (hai nhiệm kỳ 7 năm), nhưng giới hạn hai nhiệm kỳ vẫn được giữ nguyên.",
+                "Điều 44 sửa đổi đặt điều kiện ứng cử tổng thống và phó tổng thống: quốc tịch Bénin từ khi sinh hoặc đã có quốc tịch ít nhất 10 năm; tuổi từ 40 đến 70 vào ngày nhậm chức; chưa từng được bầu làm tổng thống hai lần; có mặt tại Bénin khi nộp hồ sơ; sức khỏe thể chất và tinh thần được hội đồng 3 bác sĩ tuyên thệ do Tòa Hiến pháp chỉ định xác nhận; và được các dân biểu bảo trợ theo luật, trừ tổng thống đương nhiệm tái tranh cử cùng người liên danh."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ganvi%C3%A9_sur_le_lac_Nokou%C3%A9_-_B%C3%A9nin.jpg/960px-Ganvi%C3%A9_sur_le_lac_Nokou%C3%A9_-_B%C3%A9nin.jpg"
+        },
+        {
+            "h": "Nghị viện hai viện: nghị sĩ 7 năm, rời đảng là mất ghế",
+            "p": [
+                "Điều 79 sửa đổi quy định Nghị viện gồm Quốc hội và Thượng viện, thực hiện quyền lập pháp và giám sát chính phủ. Nhiệm kỳ nghị sĩ Quốc hội tăng lên 7 năm và được tái cử; nghị sĩ nào từ chức khỏi đảng đã giới thiệu mình trong bầu cử lập pháp sẽ mất nhiệm vụ nghị sĩ. Thị trưởng và ủy viên hội đồng xã, thành phố cũng có nhiệm kỳ 7 năm, được tái cử, và ủy viên địa phương rời đảng giới thiệu mình cũng mất nhiệm vụ."
+            ]
+        },
+        {
+            "h": "Thượng viện ít nhất 25 người, có quyền đình chỉ quyền chính trị",
+            "p": [
+                "Thượng viện có nhiệm vụ điều tiết đời sống chính trị để bảo vệ thống nhất quốc gia, phát triển, phòng thủ lãnh thổ, an ninh công cộng, dân chủ và hòa bình; đồng thời giám sát đạo đức chính trị, tính liên tục của nhà nước và việc tuân thủ \"đình chiến chính trị\". Thượng viện có thể đình chỉ hoặc tước quyền chính trị, quyền công dân của nhân vật chính trị nếu hành vi hay phát ngôn bị coi là gây hại cho các giá trị trên, trừ tổng thống, chủ tịch Quốc hội và chủ tịch Hội đồng Kinh tế và Xã hội.",
+                "Các luật Hiến pháp, luật bầu cử và luật về đảng phái phải gửi Thượng viện lấy ý kiến không phản đối trước khi công bố: quyết định phản đối cần đa số 2/3 tổng số thành viên và phải thông báo trong 30 ngày, quá hạn coi như không phản đối. Thượng viện cũng có thể yêu cầu Quốc hội thảo luận lại bất kỳ luật nào đã thông qua, trừ luật tài chính, luật quyết toán và luật chương trình.",
+                "Thành viên đương nhiên gồm cựu tổng thống từng được bầu, cựu chủ tịch Quốc hội và cựu chủ tịch Tòa Hiến pháp từng được bầu và giữ chức ít nhất một nửa nhiệm kỳ; tổng thống chỉ định thêm 5 nhân vật cấp cao từng giữ chức chỉ huy trong lực lượng quốc phòng và an ninh. Nếu tổng số chưa đạt tối thiểu 25 người, tổng thống và chủ tịch Quốc hội chỉ định bổ sung cho đủ. Thành viên được chỉ định có nhiệm kỳ 5 năm, được tái chỉ định; không ai ngồi tại Thượng viện sau 85 tuổi (giới hạn tuổi tạm thời không áp dụng khi mới thành lập). Thượng nghị sĩ không được là nhân vật hay đảng viên hoạt động chính trị, và Thượng viện họp 4 kỳ thường lệ mỗi năm, mỗi kỳ 21 ngày."
+            ]
+        },
+        {
+            "h": "\"Đình chiến chính trị\" tới 12 tháng trước năm bầu cử",
+            "p": [
+                "Điều 5-1 mới lập chế định \"trêve politique\" — đình chiến chính trị — kéo dài từ ngày công bố chính thức kết quả bầu cử tổng thống đến 12 tháng trước năm bầu cử tiếp theo. Trong thời gian này, hoạt động chính trị mang tính cạnh tranh và vận động bầu cử bị cấm; đảng đối lập khi phê phán chính sách công phải đề xuất phương án hoặc giải pháp mang tính xây dựng. Chính phủ và các đảng có thể ký \"Hiệp ước trách nhiệm cộng hòa\" dưới sự bảo trợ của Thượng viện.",
+                "Vì nhiệm kỳ tổng thống dài 7 năm, nhiều phân tích quốc tế gọi đây là giai đoạn đình chiến khoảng 6 năm, nhưng mốc chính xác trong luật là 12 tháng trước năm bầu cử tiếp theo. Bài viết tổng hợp từ Quốc hội Bénin, Ban Thư ký Chính phủ Bénin và ConstitutionNet/International IDEA; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Assemblée Nationale du Bénin — Sửa đổi Hiến pháp 11/12/1990 được thông qua với 90 phiếu (15/11/2025)",
+            "link": "https://assemblee-nationale.bj/index.php/2025/11/15/assemblee-nationale-la-revision-de-la-constitution-du-11-decembre-1990-adoptee-par-90-voix/"
+        },
+        {
+            "ten": "Secrétariat Général du Gouvernement du Bénin — Luật số 2025-20 ngày 17/12/2025",
+            "link": "https://sgg.gouv.bj/doc/loi-2025-20/"
+        },
+        {
+            "ten": "Secrétariat Général du Gouvernement du Bénin — Biên bản Hội đồng Bộ trưởng 17/12/2025",
+            "link": "https://sgg.gouv.bj/cm/2025-12-17/"
+        },
+        {
+            "ten": "ConstitutionNet / International IDEA — Quốc hội Bénin thông qua sửa đổi Hiến pháp kéo dài nhiệm kỳ và lập Thượng viện (16/11/2025)",
+            "link": "https://constitutionnet.org/news/benins-parliament-approves-constitutional-amendment-extending-terms-and-creating-senate"
+        }
+    ]
+},
+{
+    "id": "bt-sua-luat-thuoc-la-2026-vape-huong-vi",
+    "nuoc": "bt",
+    "tieuDe": "Bhutan sửa luật thuốc lá 2026: hai viện bất đồng về cấm vape có hương vị, phạt hút nơi cấm có thể tăng mạnh",
+    "tomTat": "Dự luật sửa đổi Luật Kiểm soát thuốc lá Bhutan 2026 — 66 nội dung sửa đổi — đang còn tranh chấp giữa hai viện: Quốc hội bỏ đề xuất cấm toàn diện vape để chuyển sang cấm sản phẩm có hương vị và tăng phạt hút ngoài khu vực quy định lên hơn Nu 6.000–10.000, nhưng Hội đồng Quốc gia ngày 10/12/2026 không tán thành, nên các mức mới chưa có hiệu lực; hiện hành vẫn phạt Nu 500/1.000/2.000.",
+    "ngay": "18/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Taktsang_Monastery%2C_Bhutan_01.jpg/960px-Taktsang_Monastery%2C_Bhutan_01.jpg",
+    "muc": [
+        {
+            "h": "Từ cấm bán toàn quốc 2004 đến bán có kiểm soát 2021",
+            "p": [
+                "Bhutan cấm bán thuốc lá trên toàn quốc từ năm 2004; Đạo luật Kiểm soát thuốc lá (Tobacco Control Act) năm 2010 cấm trồng, sản xuất, cung ứng và bán thuốc lá, trong khi nhập khẩu cho nhu cầu cá nhân từng được phép với thuế và giới hạn số lượng. Vì buôn lậu qua biên giới phía nam với Ấn Độ làm tăng nguy cơ lây truyền COVID-19, Bhutan sửa luật năm 2021 để cho phép bán, phân phối, mua, sở hữu và vận chuyển thuốc lá trong nước; thông báo của Cơ quan Kiểm soát ma túy Bhutan (BNCA) xác nhận các điều khoản sửa đổi có hiệu lực từ 02/07/2021.",
+                "Trồng, thu hoạch và sản xuất thuốc lá tại Bhutan vẫn bị cấm. Chỉ cửa hàng tạp hóa nhỏ, gồm \"pan shops\", và cửa hàng bán lẻ thực phẩm được phép bán; người bán phải kiểm tra giấy tờ chứng minh tuổi, cấm bán cho người dưới 18 tuổi, cấm bán điếu lẻ, cấm trưng bày và quảng cáo, cấm bán gần trường học, bệnh viện, cơ sở y tế, tu viện, dzong và di tích."
+            ]
+        },
+        {
+            "h": "Quy định hiện hành: chỉ hút nơi chỉ định, phạt Nu 500–2.000",
+            "p": [
+                "Cơ quan Quản lý Thực phẩm và Dược phẩm Bhutan (BFDA) nêu rõ: không hút thuốc tại nơi công cộng, chỉ hút tại khu vực được chỉ định. Khu vực cấm hút gồm trong xe cá nhân, tu viện, trường Phật học, lhakhang, trung tâm thương mại, trung tâm giải trí, nơi tụ họp công cộng, cơ quan, trường học, phương tiện giao thông công cộng và không gian công cộng có hơn hai người tụ tập.",
+                "Theo Quy định kiểm soát thuốc lá năm 2024 được báo The Bhutanese dẫn lại, phạt hút thuốc tại khu vực cấm là Nu 500 lần đầu, Nu 1.000 lần thứ hai, Nu 2.000 các lần tiếp theo (Nu là ngultrum, tiền tệ Bhutan); người vi phạm lần thứ tư bị xử lý theo Đạo luật Trách nhiệm dân sự. Đây là thang phạt đang áp dụng, chưa phải mức mới trong dự luật."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Punakha_dzong.jpg/960px-Punakha_dzong.jpg"
+        },
+        {
+            "h": "Dự luật 2026: 66 sửa đổi, vape nhập khẩu tăng hơn 17 lần",
+            "p": [
+                "Dự luật Tobacco Control (Amendment) Bill of Bhutan 2026 được giới thiệu tại Hội đồng Quốc gia trong kỳ họp thứ 37 rồi chuyển sang Quốc hội. Trang chính thức của Quốc hội Bhutan cho biết gói sửa đổi gồm 66 nội dung sửa đổi, trong đó 23 điều khoản bị bãi bỏ và 11 điều khoản mới, nhằm kiểm soát sản phẩm nicotine mới, bảo vệ trẻ vị thành niên, đặt tiêu chuẩn an toàn, tăng hình phạt, giảm khói thuốc thụ động và chống buôn bán bất hợp pháp. Luật hiện hành chưa có khung rõ ràng cho thuốc lá điện tử, vape, hệ thống phân phối nicotine điện tử, thuốc lá làm nóng và nicotine tổng hợp.",
+                "Hội đồng Quốc gia thông qua dự luật ngày 16/06/2026 với 21 phiếu thuận, 1 phiếu chống, 1 phiếu trắng. Số liệu ủy ban trình bày: nhập khẩu thuốc lá điếu tăng từ khoảng 107,4 triệu điếu năm 2023 lên hơn 204,2 triệu điếu năm 2025; nhập khẩu thuốc lá điện tử và thiết bị vape tăng từ 25.533 chiếc năm 2023 lên 448.086 chiếc năm 2025, hơn 17 lần. Khảo sát Y tế Quốc gia 2023 ghi nhận 31,4% người được khảo sát dùng thuốc lá dưới một hình thức nào đó và 2,5% dân số dùng thuốc lá điện tử; trong nhóm đang hút thuốc lá, 17,7% dùng vape, tỷ lệ ở nhóm 15–24 tuổi là 20,2%."
+            ]
+        },
+        {
+            "h": "Bất đồng hai viện: cấm toàn diện, cấm hương vị, hay chưa cấm",
+            "p": [
+                "Phiên bản ban đầu của Hội đồng Quốc gia đề xuất cấm vĩnh viễn nhập khẩu vape và thuốc lá điện tử, xếp việc nhập khẩu sản phẩm bị cấm vào trọng tội bậc bốn với mức tù ít nhất 3 năm nhưng dưới 5 năm cộng tiền phạt — đây là đề xuất, không phải hình phạt đang có hiệu lực.",
+                "Ngày 25/11/2026, Quốc hội thông qua phiên bản sửa đổi nhưng bỏ đề xuất cấm toàn diện vape, thay bằng cấm nhập khẩu và phân phối thuốc lá cùng sản phẩm thuốc lá có hương vị, bao gồm vape có hương vị. Quốc hội cũng tán thành tăng phạt hút thuốc ngoài khu vực quy định lên hơn Nu 6.000 đến hơn Nu 10.000 tùy hành vi, trong khi Hội đồng Quốc gia trước đó từng đề xuất mức tối đa Nu 90.000."
+            ]
+        },
+        {
+            "h": "Chưa có hiệu lực: dự luật chuyển tới phiên họp chung",
+            "p": [
+                "Ngày 10/12/2026, Hội đồng Quốc gia không tán thành điều khoản cấm sản phẩm có hương vị và không phê duyệt 39 điều khoản khác, phần lớn là khác biệt nhỏ về câu chữ theo Đài Phát thanh Truyền hình Bhutan (BBS). Dự luật vì vậy được chuyển tới phiên họp chung của hai viện với tư cách dự luật còn tranh chấp.",
+                "Tính đến nguồn mới nhất kiểm chứng được ngày 10/12/2026, lệnh cấm sản phẩm có hương vị và mức phạt mới chưa trở thành quy định có hiệu lực; du khách vẫn phải tuân thủ quy định hiện hành: chỉ hút nơi chỉ định, không mua bán cho người dưới 18 tuổi. Bài viết tổng hợp từ Quốc hội Bhutan, BBS, BFDA và The Bhutanese; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "National Assembly of Bhutan — Dự luật sửa đổi Luật Kiểm soát thuốc lá 2026: 66 nội dung sửa đổi",
+            "link": "https://nab.parliament.gov.bt/news/ynvtd1l4c5eonjvjh1rsu1lx"
+        },
+        {
+            "ten": "Bhutan Broadcasting Service (BBS) — Quốc hội bỏ cấm toàn diện vape, chuyển sang cấm sản phẩm có hương vị",
+            "link": "https://www.bbs.bt/249120/"
+        },
+        {
+            "ten": "Bhutan Broadcasting Service (BBS) — Hội đồng Quốc gia bác điều khoản cấm sản phẩm có hương vị (10/12/2026)",
+            "link": "https://www.bbs.bt/249735/"
+        },
+        {
+            "ten": "The Bhutanese — Sửa luật thuốc lá đề xuất siết thực thi và tăng phạt (thang Nu 500/1.000/2.000 năm 2024)",
+            "link": "https://thebhutanese.bt/tobacco-law-amendment-proposes-stricter-enforcement-and-higher-penalties/"
+        },
+        {
+            "ten": "Bhutan Food and Drug Authority (BFDA) — Nơi cấm hút, cấm bán cho người dưới 18 tuổi",
+            "link": "https://bfda.gov.bt/csmdd-faqs/"
+        }
+    ]
+},
+{
+    "id": "bo-luat-1636-2025-bao-ve-tre-em-tren-mang",
+    "nuoc": "bo",
+    "tieuDe": "Bolivia Luật 1636/2025: grooming và vật liệu lạm dụng trẻ em trên mạng phạt tới 20 năm tù, áp dụng cả người nước ngoài",
+    "tomTat": "Luật số 1636 ngày 10/09/2025 của Bolivia bổ sung 5 tội danh mới vào Bộ luật Hình sự về xâm hại tình dục trẻ em trong môi trường số: liên hệ trẻ em vì mục đích tình dục 3–6 năm, gửi nội dung tình dục cho trẻ em 4–8 năm, sản xuất vật liệu lạm dụng 15–20 năm, phân phối 10–15 năm, mua và lưu trữ 5–10 năm; luật áp dụng cho cả người nước ngoài có mặt trên lãnh thổ Bolivia.",
+    "ngay": "18/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_13-15_HDR.JPG/960px-Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_13-15_HDR.JPG",
+    "muc": [
+        {
+            "h": "Luật 1636 ban hành 10/09/2025, áp dụng cả người nước ngoài",
+            "p": [
+                "Luật số 1636 ngày 10/09/2025 — Luật bảo vệ sự toàn vẹn tình dục của trẻ em và thanh thiếu niên trong môi trường số — được Tổng thống Luis Alberto Arce Catacora ban hành sau khi Quốc hội đa dân tộc Bolivia thông qua nhất trí, theo sáng kiến của Viện Công tố. Điều 3 quy định luật áp dụng cho cả công dân Bolivia và người nước ngoài có mặt trên lãnh thổ Bolivia hoặc nơi thuộc quyền tài phán của Bolivia.",
+                "\"Trẻ em và thanh thiếu niên\" là người chưa đủ 18 tuổi; môi trường số gồm internet, mạng xã hội, ứng dụng di động, trò chơi trực tuyến và nền tảng học trực tuyến. Nội dung mô phỏng, tạo bằng phương tiện nhân tạo hoặc dựng ghép cũng thuộc phạm vi điều chỉnh, kể cả khi hình ảnh chỉ trông giống người chưa đủ 18 tuổi và không có trẻ em thật tham gia. Luật bổ sung vào Bộ luật Hình sự (Luật số 1768 ngày 10/03/1997) các Điều 312 Quinquies, 312 Sexies, 318 Bis, 323 Ter và 323 Quater."
+            ]
+        },
+        {
+            "h": "Grooming 3–6 năm, gửi nội dung tình dục cho trẻ em 4–8 năm",
+            "p": [
+                "Điều 312 Quinquies: người thành niên dùng lừa dối, thao túng hoặc lợi dụng lòng tin để liên hệ qua phương tiện điện tử nhằm gặp gỡ tình dục hoặc lấy ảnh, video, nội dung tình dục của người dưới 18 tuổi bị phạt 3–6 năm tù, tăng thêm một phần ba nếu nạn nhân khuyết tật hoặc thuộc cộng đồng bản địa, người phạm tội là lãnh đạo tôn giáo, thuộc hệ thống giáo dục, hoặc có nhiều nạn nhân.",
+                "Điều 312 Sexies: gửi tin nhắn, video, ảnh, đường link, âm thanh hoặc nội dung khiêu dâm, tình dục khác — thật, mô phỏng hay tạo bằng phương tiện nhân tạo — cho người dưới 18 tuổi bị phạt 4–8 năm tù, tăng thêm một phần ba nếu gây sức ép, tống tiền hoặc đe dọa để lấy ảnh, video, phát trực tiếp tình dục hay thúc đẩy cuộc gặp. Điều 318 Bis phạt 3–6 năm tù việc để người dưới 18 tuổi tiếp xúc nội dung khiêu dâm hoặc tình dục qua vật liệu số, tăng thêm một phần ba nếu nạn nhân dưới 12 tuổi."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Vista_del_centro_de_La_Paz.jpg/330px-Vista_del_centro_de_La_Paz.jpg"
+        },
+        {
+            "h": "Sản xuất vật liệu lạm dụng 15–20 năm, \"đồng ý\" không miễn tội",
+            "p": [
+                "Điều 323 Ter phạt 15–20 năm tù người ghi hình, sản xuất, ép buộc, tạo điều kiện hoặc xúi giục ghi hình, sản xuất ảnh, video hay phát trực tiếp — thật hoặc mô phỏng — thể hiện trẻ em theo cách khiêu dâm, tình dục rõ ràng hoặc phô bày cơ thể với mục đích dâm dục. Vẫn bị phạt dù không dùng vũ lực hay đe dọa, và việc viện dẫn nạn nhân \"đồng ý\" không loại trừ trách nhiệm hình sự.",
+                "Mức phạt tăng thêm một phần ba trong nhiều trường hợp: quan hệ họ hàng tới bậc bốn, trả tiền hoặc cho lợi ích để lấy hình ảnh, người phạm tội là công chức, nhân viên y tế, lãnh đạo tôn giáo, người trong hệ thống giáo dục, nạn nhân khuyết tật hoặc thuộc cộng đồng bản địa, hoặc có nhiều nạn nhân."
+            ]
+        },
+        {
+            "h": "Phân phối 10–15 năm, mua và lưu trữ 5–10 năm",
+            "p": [
+                "Điều 323 Quater tách hai khung rõ ràng: phân phối, cho thuê, trao đổi, bán hoặc thương mại hóa nội dung lạm dụng tình dục trẻ em để thu lợi bị phạt 10–15 năm tù; mua, lưu trữ hoặc đăng ký nhận nội dung đó bị phạt 5–10 năm tù. Nội dung mô phỏng hoặc tạo bằng phương tiện nhân tạo cũng bị xử lý, và phạt tăng thêm một phần ba nếu do tổ chức tội phạm thực hiện, tái phạm, hoặc hành vi thực hiện hơn một lần.",
+                "Luật cũng sửa Điều 323 Bis về khiêu dâm không có sự đồng ý: ép buộc, tạo điều kiện hoặc xúi giục người khác thực hiện hành vi tình dục, phô bày cơ thể không có sự đồng ý để ghi hình, chụp ảnh, trình chiếu qua mạng bị phạt 10–15 năm tù, mức tương tự cho sao chép, lưu trữ, phân phối hoặc bán vật liệu đó, tăng thêm một phần ba trong các trường hợp tăng nặng như nạn nhân khuyết tật, đang mang thai, người phạm tội là vợ chồng, người sống chung, cha mẹ, công chức, có nhiều nạn nhân hoặc thuộc tổ chức tội phạm."
+            ]
+        },
+        {
+            "h": "Cấm liên hệ ảo, xóa vật liệu, đặc vụ chìm trên mạng",
+            "p": [
+                "Tòa án có thể cấm bị cáo liên hệ trực tiếp, gián tiếp hoặc liên hệ ảo với nạn nhân, cấm công bố ảnh, dữ liệu cá nhân và nội dung gây hại cho nạn nhân, yêu cầu xóa vật liệu khỏi mọi thiết bị và dịch vụ lưu trữ đám mây kèm bằng chứng xóa hoàn toàn dưới sự giám sát của cơ quan có thẩm quyền, và yêu cầu nền tảng số xóa hồ sơ hoặc nội dung phát tán vật liệu bạo lực trong môi trường số.",
+                "Luật bổ sung Điều 282 Bis vào Bộ luật Tố tụng Hình sự, cho phép dùng đặc vụ chìm trong môi trường số khi thiếu hoặc không đủ bằng chứng, với sự cho phép của thẩm phán điều tra theo yêu cầu của Viện Công tố; đồng thời sửa các Điều 168, 169, 170 của Bộ luật Trẻ em và Thanh thiếu niên (Luật số 548 ngày 17/07/2014) về biện pháp bảo vệ. Bài viết tổng hợp từ văn bản Luật 1636 (Công báo Bolivia), Lexivox, MercoPress và teleSUR/EFE; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Gaceta Oficial del Estado Plurinacional de Bolivia — Văn bản Luật số 1636 ngày 10/09/2025 (bản PDF lưu trữ)",
+            "link": "https://comunidad.org.bo/assets/normativas/ley_para_la_protección_de_la_integridad_sexual_de_niñas,_niños_y_adolescentes_en_entornos_digitales.pdf"
+        },
+        {
+            "ten": "Lexivox — Bolivia: Ley Nº 1636, 10 de septiembre de 2025",
+            "link": "https://www.lexivox.org/norms/BO-L-N1636.xhtml"
+        },
+        {
+            "ten": "MercoPress — Bolivia: Arce signs bill protecting children from online abuse into law (11/09/2025)",
+            "link": "https://en.mercopress.com/2025/09/11/bolivia-arce-signs-bill-protecting-children-from-online-abuse-into-law?ref=pt.thrinv.com"
+        },
+        {
+            "ten": "teleSUR English / EFE — Bolivia Enacts Law to Protect Minors' Sexual Integrity in Digital Environments",
+            "link": "https://www.telesurenglish.net/bolivia-enacts-law-to-protect-minors-sexual-integrity-in-digital-environments/?pdf=1"
+        }
+    ]
+}
   ]
 };
