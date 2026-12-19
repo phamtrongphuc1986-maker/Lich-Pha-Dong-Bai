@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "18/12/2026",
+  capNhat: "19/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -3770,5 +3770,194 @@ window.LUAT_QUOC_TE = {
         }
     ]
 }
+,
+    {
+        "id": "ba-lai-xe-lieu-linh-2026",
+        "nuoc": "ba",
+        "tieuDe": "Bosnia và Herzegovina siết luật lái xe liều lĩnh từ 27/5/2026: phạt tới 5.000 KM, có thể bị tịch thu xe",
+        "tomTat": "Sửa đổi Luật nền tảng an toàn giao thông đường bộ của Bosnia và Herzegovina, đăng Công báo số 35/26 ngày 19/5/2026 và có hiệu lực ngày 27/5/2026, lần đầu định nghĩa riêng hành vi “lái xe liều lĩnh” — vượt đèn đỏ lặp lại, chạy quá tốc độ ở mức rất cao, vượt đoàn xe qua vạch liền, lái xe khi nồng độ cồn trên 1,50 g/kg hoặc dưới tác dụng của ma túy/chất hướng thần — với mức phạt 2.000–3.000 KM, tăng lên 3.000–5.000 KM nếu gây tai nạn, kèm cấm lái và điểm phạt.",
+        "ngay": "19/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sarajevo_City_Hall_Vijecnica_%2823242695334%29.jpg/960px-Sarajevo_City_Hall_Vijecnica_%2823242695334%29.jpg",
+        "muc": [
+            {
+                "h": "Luật mới có hiệu lực khi nào và áp dụng ở đâu?",
+                "p": [
+                    "Luật sửa đổi, bổ sung Luật nền tảng an toàn giao thông đường bộ của Bosnia và Herzegovina được đăng trên Công báo Bosnia và Herzegovina ngày 19/5/2026, số 35/26, và bắt đầu áp dụng từ ngày 27/5/2026, tức ngày thứ tám sau khi đăng. Văn bản hợp nhất do Quốc hội Bosnia và Herzegovina công bố cũng ghi rõ đợt sửa đổi số 35/26 trong danh mục các lần sửa đổi của luật giao thông cấp nhà nước này.",
+                    "Vì đây là luật cấp nhà nước, quy định không chỉ áp dụng tại một thực thể mà trên toàn bộ lãnh thổ Bosnia và Herzegovina. Điểm mới cốt lõi là Điều 42a: hành vi lái xe trái ngược nghiêm trọng với quy tắc giao thông, thể hiện sự coi thường an toàn hoặc làm suy giảm nghiêm trọng an toàn giao thông, được xếp thành một nhóm vi phạm riêng thay vì chỉ xử lý như từng lỗi giao thông thông thường."
+                ]
+            },
+            {
+                "h": "Bốn nhóm hành vi bị coi là lái xe liều lĩnh",
+                "p": [
+                    "Điều 42a liệt kê bốn tình huống cụ thể. Thứ nhất, trong khoảng 20 phút, tài xế hai lần trở lên đi qua tín hiệu đèn giao thông khi tín hiệu đang cấm đi. Thứ hai, xe chạy trong khu dân cư với tốc độ cao hơn giới hạn tối đa trên 40 km/h, hoặc ngoài khu dân cư cao hơn giới hạn trên 60 km/h; giới hạn được tính theo quy định trong khu dân cư, biển báo hoặc giới hạn chung áp dụng tại đoạn đường đó.",
+                    "Thứ ba, tài xế vượt một đoàn xe bằng cách lái xe cắt qua hoặc chạy trên vạch dọc liền phân chia các làn đường. Thứ tư, tài xế điều khiển xe khi nồng độ cồn trong máu trên 1,50 g/kg, hoặc khi đang chịu tác dụng của ma túy hay các chất hướng thần khác. Cách viết “trên” 40 km/h, “trên” 60 km/h và “trên” 1,50 g/kg là ngưỡng trong văn bản luật, vì vậy không nên hiểu các mốc này là mức được phép."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mostar_Old_Town_Panorama_2007.jpg/330px-Mostar_Old_Town_Panorama_2007.jpg"
+            },
+            {
+                "h": "Mức phạt, cấm lái và điểm phạt",
+                "p": [
+                    "Theo Điều 234b, tài xế do bất cẩn nghiêm trọng làm nguy hại an toàn của người tham gia giao thông khác theo cách được xếp là lái xe liều lĩnh sẽ bị phạt tiền từ 2.000 KM đến 3.000 KM. Cùng với tiền phạt, tài xế bị cấm điều khiển phương tiện cơ giới trong 6 tháng và bị ghi 2 điểm phạt.",
+                    "Nếu hành vi lái xe liều lĩnh gây tai nạn giao thông, mức phạt tăng lên từ 3.000 KM đến 5.000 KM. Thời gian cấm lái trong trường hợp này là 9 tháng và số điểm phạt là 4 điểm. Sarajevo Times, dẫn lời chỉ huy đơn vị giao thông thuộc Bộ Nội vụ bang Sarajevo, cũng xác nhận khung 3.000–5.000 BAM/KM, cấm lái 9 tháng và 4 điểm phạt khi tài xế gây tai nạn."
+                ]
+            },
+            {
+                "h": "Tạm giữ xe tại chỗ và khả năng tịch thu vĩnh viễn",
+                "p": [
+                    "Biện pháp cứng rắn nhất nhắm vào người tái phạm. Nếu kiểm tra hồ sơ cho thấy tài xế trong 2 năm trước đó đã từng bị phạt vì lái xe liều lĩnh bằng lệnh xử phạt vi phạm có hiệu lực cuối cùng và có thể thi hành, hoặc bằng quyết định của tòa án đã có hiệu lực, người có thẩm quyền sẽ tạm giữ phương tiện cơ giới ngay tại nơi phát hiện hành vi mới.",
+                    "Xe bị tạm giữ được đưa về nơi do cơ quan nội vụ có thẩm quyền chỉ định cho đến khi có quyết định cuối cùng của tòa án. Ngoài biện pháp tạm giữ này, Điều 234b còn cho phép áp dụng biện pháp tịch thu vĩnh viễn phương tiện cơ giới nếu đáp ứng các điều kiện quy định tại Điều 42a; đây là biện pháp có thể được áp dụng, không phải hậu quả tự động trong mọi vụ việc."
+                ]
+            },
+            {
+                "h": "Cồn, điện thoại và dây an toàn: các ngưỡng du khách cần nhớ",
+                "p": [
+                    "Ngưỡng 1,50 g/kg không phải giới hạn cồn thông thường. Điều 174 quy định người lái xe bị coi là đang chịu tác dụng của rượu khi nồng độ cồn trong máu trên 0,3 g/kg; với một số nhóm như tài xế xe hạng C, CE, D, DE và các hạng phụ liên quan, tài xế vận tải công cộng, người lái xe là nghề chính, giáo viên dạy lái, học viên đang tập lái, người dưới 21 tuổi hoặc có dưới 3 năm kinh nghiệm lái xe, ngưỡng bị coi là chịu tác dụng của rượu là trên 0,0 g/kg. Nếu nồng độ cồn trên 1,5 g/kg, hoặc tài xế từ chối kiểm tra cồn/ma túy trong khi có dấu hiệu rối loạn do rượu hoặc ma túy, Điều 224 cho phép giữ tài xế cho đến khi hết tác dụng, tối đa 12 giờ.",
+                    "Đợt sửa đổi cũng có Điều 235a riêng về điện thoại, thiết bị gây nhiễu đo tốc độ/ghi nhận vi phạm và dây an toàn: mức phạt nêu trong điều này là 200–400 KM. Nếu vi phạm thuộc nhóm này gây tai nạn giao thông, mức phạt là 400–2.000 KM, kèm cấm lái từ 1 tháng đến 6 tháng và 2 điểm phạt. Với khách tự lái, thông điệp thực tế là không chờ tới ngưỡng lái xe liều lĩnh mới bị xử lý: cồn, điện thoại và dây an toàn đều đã có khung xử phạt riêng ở mức thấp hơn. Bài viết tổng hợp từ văn bản hợp nhất của Quốc hội Bosnia và Herzegovina, GAGA.ba và Sarajevo Times; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Quốc hội Bosnia và Herzegovina — Luật nền tảng an toàn giao thông đường bộ, văn bản hợp nhất gồm sửa đổi Công báo 35/26",
+                "link": "https://Parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs"
+            },
+            {
+                "ten": "GAGA.ba — Reckless Driving Law in BiH Takes Effect on 27 May 2026",
+                "link": "https://gaga.ba/en/blog/zakon-o-bahatoj-voznji-bih-2026"
+            },
+            {
+                "ten": "Sarajevo Times — Fewer Violations expected after the new Law?",
+                "link": "https://sarajevotimes.com/fewer-violations-expected-after-the-new-law/"
+            }
+        ]
+    },
+    {
+        "id": "bw-can-sa-y-te-cong-nghiep-2025",
+        "nuoc": "bw",
+        "tieuDe": "Botswana mở cửa cần sa y tế và công nghiệp từ năm 2025, nhưng dùng giải trí vẫn là tội",
+        "tomTat": "Đạo luật Cần sa số 20 năm 2025 và đạo luật sửa đổi về ma túy số 26 năm 2025 tạo cơ chế cấp phép chặt chẽ cho mục đích y tế, khoa học, nghiên cứu và công nghiệp; tàng trữ cần sa giải trí từ 60 gam trở xuống vẫn bị phạt tới 10.000 pula, còn các tội ma túy nặng có thể bị phạt tới 500.000 pula hoặc tù tới 25 năm.",
+        "ngay": "19/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/BotswanaParliament.jpg/960px-BotswanaParliament.jpg",
+        "muc": [
+            {
+                "h": "Năm 2025, Botswana ban hành hai đạo luật liên quan trực tiếp đến cần sa",
+                "p": [
+                    "Trang e-Laws của Văn phòng Tổng chưởng lý Botswana liệt kê Đạo luật Cần sa năm 2025 là Đạo luật số 20 của năm 2025, đồng thời liệt kê Đạo luật sửa đổi về buôn bán bất hợp pháp ma túy và chất hướng thần năm 2025 là Đạo luật số 26 của năm 2025. Việc sửa đổi luật ma túy năm 2018 là cần thiết để đồng bộ với khuôn khổ cần sa mới.",
+                    "Khi trình dự luật sửa đổi trước Quốc hội vào tháng 8 năm 2025, Trợ lý Bộ trưởng phụ trách Phủ Tổng thống Maipelo Mophuting nhấn mạnh đây không phải là hợp pháp hóa cần sa giải trí. Mục đích được nêu là quản lý cần sa cho ứng dụng y tế và công nghiệp, dưới một cơ quan kiểm soát chuyên trách."
+                ]
+            },
+            {
+                "h": "Chỉ hoạt động có giấy phép mới được phép, trồng tại nhà vẫn bị cấm",
+                "p": [
+                    "Quy định hướng dẫn được công bố trên Công báo đặc biệt ngày 12 tháng 1 năm 2026 yêu cầu mọi khâu trồng trọt, chế biến, vận chuyển, nghiên cứu, phân phối, nhập khẩu và xuất khẩu đều phải được Cơ quan Kiểm soát Cần sa Quốc gia chấp thuận trước. Cá nhân không được tự trồng tại nhà và cửa hàng không được bán cần sa để dùng thông thường.",
+                    "Giấy phép trồng trọt có thời hạn ba năm và cơ sở vẫn có thể bị kiểm tra vào thời gian hợp lý. Giấy phép sản xuất, chế biến có thể kéo dài tới năm năm, trong khi giấy phép vận chuyển chỉ có hiệu lực một năm; xe vận chuyển phải có khoang kín, khóa, hệ thống an ninh điện tử và hồ sơ chuỗi quản lý hàng hóa."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Herbal.jpg/960px-Herbal.jpg"
+            },
+            {
+                "h": "Cần sa công nghiệp bị giới hạn THC ở mức 0,7%",
+                "p": [
+                    "Quy định năm 2026 phân biệt cần sa dược phẩm với cần sa công nghiệp, tương đương cây gai dầu công nghiệp ở nhiều nước. Cần sa công nghiệp có hàm lượng THC tối đa 0,7%, hướng tới sợi, hạt, chiết xuất dầu, chế biến công nghiệp và nghiên cứu, không dùng để tạo cảm giác say.",
+                    "Cây trồng vượt ngưỡng 0,7% bị coi là không tuân thủ, phải báo cáo và tiêu hủy dưới sự giám sát của cơ quan chức năng. Đây là điểm du khách cần lưu ý: sản phẩm được gọi là gai dầu hay CBD ở nước khác không tự động được coi là hợp pháp tại Botswana nếu nằm ngoài hệ thống cấp phép của nước này."
+                ]
+            },
+            {
+                "h": "Tàng trữ 60 gam trở xuống không bị tù, nhưng vẫn bị bắt và phạt tiền",
+                "p": [
+                    "Theo quy định sửa đổi được báo cáo từ quá trình thảo luận tại Quốc hội, người tàng trữ từ 60 gam cần sa trở xuống có thể bị phạt không quá 10.000 pula hoặc áp dụng biện pháp thay thế ngoài hình phạt tù, kèm cai nghiện bắt buộc. Bà Mophuting nhấn mạnh ngưỡng 60 gam không có nghĩa là lượng này được phép; người vi phạm vẫn bị bắt.",
+                    "Thông báo phạt phải được thanh toán trong vòng 21 ngày kể từ khi nhận, theo nội dung dự luật được báo chí Botswana trích dẫn. Nếu không nộp phạt, người vi phạm có thể phải chịu biện pháp thay thế hình phạt tù theo quy định được ban hành."
+                ]
+            },
+            {
+                "h": "Các mức phạt nặng hơn và cảnh báo dành cho du khách",
+                "p": [
+                    "Một bản tổng hợp kiểm chứng cập nhật ngày 21 tháng 11 năm 2026 cho biết mức tàng trữ dưới 1 kg có thể bị phạt tới 20.000 pula, tù ba năm hoặc cả hai, ngoài quy tắc không tù riêng cho mức từ 60 gam trở xuống; trên 1 kg có thể bị phạt tới 500.000 pula, tù mười năm hoặc cả hai. Nguồn này lưu ý cách diễn đạt chưa làm rõ trường hợp đúng 1 kg, vì vậy không nên suy diễn ngưỡng biên này.",
+                    "Khuyến cáo du lịch của Chính phủ Anh cảnh báo người bị kết án về tội liên quan đến ma túy tại Botswana có thể bị phạt tới 500.000 pula, tù tới 25 năm hoặc cả hai. Du khách vì thế không nên mang cần sa, sản phẩm chứa THC hoặc thuốc kê đơn chứa cần sa vào Botswana khi chưa có xác nhận chính thức rằng việc mang theo được phép. Bài viết tổng hợp từ e-Laws Botswana, Mmegi, Cannabiz Africa, Cannabis Law Report và khuyến cáo du lịch của Chính phủ Anh; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Botswana e-Laws, Văn phòng Tổng chưởng lý — Danh mục đạo luật năm 2025",
+                "link": "https://elaws.gov.bw/historical-legislation/2025act/"
+            },
+            {
+                "ten": "Mmegi — Tougher drug law amendments before Parliament",
+                "link": "https://www.mmegi.bw/news/tougher-drug-law-amendments-before-parliament/news"
+            },
+            {
+                "ten": "Cannabiz Africa — Botswana Parliament Adopts Bill to Legalize Industrial and Medical Cannabis",
+                "link": "https://cannabiz-africa.com/botswana-parliament-adopts-bill-to-legalize-industrial-and-medical-cannabis/"
+            },
+            {
+                "ten": "Cannabis Law Report — Botswana 12 January 2026",
+                "link": "https://cannabislaw.report/botswana-12-january-2026-cannabis-regulated-for-industrial-medicinal-and-research-purposes-under-strict-framework/"
+            },
+            {
+                "ten": "Chính phủ Anh — Khuyến cáo du lịch Botswana",
+                "link": "https://www.gov.uk/foreign-travel-advice/botswana/print"
+            }
+        ]
+    },
+    {
+        "id": "bn-bao-ve-du-lieu-ca-nhan-2025",
+        "nuoc": "bn",
+        "tieuDe": "Brunei áp dụng luật bảo vệ dữ liệu cá nhân 2025: doanh nghiệp vi phạm có thể bị phạt tới 1 triệu đô la Brunei",
+        "tomTat": "Brunei đã ban hành Personal Data Protection Order, 2025 vào ngày 08/01/2025; phần lớn quy định thực chất bắt đầu có hiệu lực từ 01/01/2026. Luật yêu cầu tổ chức tư nhân chỉ thu thập, sử dụng hoặc tiết lộ dữ liệu cá nhân khi có sự đồng ý hoặc căn cứ pháp lý khác, đồng thời trao cho cá nhân quyền rút lại đồng ý, yêu cầu truy cập và sửa dữ liệu.",
+        "ngay": "19/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Omar_Ali_Saifuddien_Mosque._%2834928404050%29.jpg/960px-Omar_Ali_Saifuddien_Mosque._%2834928404050%29.jpg",
+        "muc": [
+            {
+                "h": "Một khung luật dữ liệu mới cho khu vực tư nhân",
+                "p": [
+                    "Personal Data Protection Order, 2025 được ban hành ngày 08/01/2025 nhằm điều chỉnh việc thu thập, sử dụng và tiết lộ dữ liệu cá nhân bởi các tổ chức. Theo tổng quan của DLA Piper, phần lớn quy định thực chất của văn bản này bắt đầu có hiệu lực từ ngày 01/01/2026, vì vậy đây là một trong những thay đổi pháp lý đáng chú ý nhất của Brunei trong giai đoạn 2025–2026.",
+                    "Phạm vi áp dụng không chỉ giới hạn ở doanh nghiệp đăng ký hoặc có trụ sở tại Brunei. Luật áp dụng đối với nhiều loại tổ chức thuộc khu vực tư nhân, kể cả tổ chức thương mại và phi thương mại, bất kể có hiện diện vật lý tại Brunei hay không. Ngược lại, cơ quan chính phủ không thuộc phạm vi điều chỉnh trực tiếp, dù doanh nghiệp tư nhân xử lý dữ liệu thay cho cơ quan chính phủ vẫn có thể phải tuân thủ."
+                ]
+            },
+            {
+                "h": "Dữ liệu nào được bảo vệ và trường hợp ngoại lệ",
+                "p": [
+                    "Luật định nghĩa dữ liệu cá nhân là dữ liệu, đúng hay sai, về một cá nhân có thể được nhận diện trực tiếp từ dữ liệu đó hoặc từ dữ liệu kết hợp với thông tin khác mà tổ chức đang có hoặc có khả năng tiếp cận. Cách định nghĩa này bao quát không chỉ họ tên, số điện thoại hay địa chỉ, mà còn cả những thông tin khi kết hợp lại có thể xác định một người cụ thể.",
+                    "Một số trường hợp được loại trừ, trong đó có dữ liệu nằm trong hồ sơ đã tồn tại ít nhất 100 năm. Đối với người đã qua đời hơn 10 năm, luật cũng không áp dụng; tuy nhiên, các quy định về tiết lộ và bảo vệ vẫn áp dụng đối với dữ liệu của người chết không quá 10 năm. Thông tin liên hệ công việc cũng được loại trừ khỏi nhiều nghĩa vụ chính, trừ khi văn bản luật nêu rõ khác đi."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Istana-nurul-iman.jpg/960px-Istana-nurul-iman.jpg"
+            },
+            {
+                "h": "Tổ chức phải xin đồng ý và chỉ rõ mục đích",
+                "p": [
+                    "Nguyên tắc trung tâm của luật là tổ chức không được thu thập, sử dụng hoặc tiết lộ dữ liệu cá nhân nếu cá nhân chưa đồng ý, trừ khi việc xử lý không cần đồng ý được luật này hoặc một văn bản pháp luật khác cho phép hay yêu cầu. Sự đồng ý chỉ hợp lệ khi cá nhân đã được cung cấp thông tin về mục đích xử lý và đồng ý theo đúng quy định.",
+                    "Tổ chức cũng không được ép khách hàng đồng ý cung cấp dữ liệu vượt quá mức hợp lý cần thiết để cung cấp sản phẩm hoặc dịch vụ, cũng không được dùng thông tin sai lệch hay thủ thuật gây hiểu lầm để lấy sự đồng ý. Việc xử lý phải giới hạn ở mục đích mà người hợp lý cho là phù hợp và chỉ ở mức cần thiết một cách hợp lý cho mục đích đó."
+                ]
+            },
+            {
+                "h": "Quyền của cá nhân và trách nhiệm của tổ chức",
+                "p": [
+                    "Cá nhân có quyền rút lại sự đồng ý bằng thông báo hợp lý gửi tới tổ chức. Sau khi nhận thông báo, tổ chức phải giải thích hậu quả có thể xảy ra và, về nguyên tắc, phải ngừng thu thập, sử dụng hoặc tiết lộ dữ liệu, trừ khi việc tiếp tục xử lý được pháp luật yêu cầu hoặc cho phép.",
+                    "Cá nhân còn có quyền yêu cầu tổ chức cung cấp dữ liệu cá nhân đang nắm giữ hoặc kiểm soát, cùng thông tin về cách dữ liệu đã được sử dụng hoặc tiết lộ trong vòng 1 năm trước ngày yêu cầu, với một số ngoại lệ. Họ cũng có thể yêu cầu sửa lỗi hoặc bổ sung thông tin còn thiếu. Về phía tổ chức, luật yêu cầu chỉ định một hoặc nhiều cá nhân chịu trách nhiệm bảo đảm tuân thủ và công khai thông tin liên hệ công việc của ít nhất một người trong số đó."
+                ]
+            },
+            {
+                "h": "Thông báo vi phạm và mức phạt",
+                "p": [
+                    "Khi đánh giá một sự cố là vi phạm dữ liệu phải thông báo, tổ chức phải báo cho Authority for Info-communications Technology Industry of Brunei Darussalam, viết tắt AITI, càng sớm càng khả thi và chậm nhất 3 ngày sau ngày hoàn thành đánh giá. Trong các trường hợp thuộc diện gây hại đáng kể, tổ chức cũng phải thông báo cho từng cá nhân bị ảnh hưởng theo cách hợp lý, trừ một số ngoại lệ do luật quy định.",
+                    "AITI có thể áp dụng biện pháp tài chính đối với tổ chức cố ý hoặc cẩu thả vi phạm các nghĩa vụ chính. Nếu doanh thu hằng năm tại Brunei vượt 10.000.000 đô la Brunei, mức phạt tối đa là 10% doanh thu hằng năm tại Brunei; trong các trường hợp còn lại, mức tối đa là 1.000.000 đô la Brunei. Riêng cá nhân tiết lộ hoặc sử dụng trái phép dữ liệu trong những điều kiện luật định có thể bị phạt tối đa 5.000 đô la Brunei, tù tối đa 2 năm, hoặc cả hai. Bài viết tổng hợp từ văn bản chính thức của AITI Brunei và tổng quan của DLA Piper; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "AITI Brunei — Personal Data Protection Order, 2025, Government Gazette No. S 1",
+                "link": "https://pdp.aiti.gov.bn/media/tndpduml/s-1_2025-e.pdf"
+            },
+            {
+                "ten": "AITI Brunei — Quyền của cá nhân đối với dữ liệu cá nhân",
+                "link": "https://pdp.aiti.gov.bn/overview/individuals/"
+            },
+            {
+                "ten": "DLA Piper — Data protection laws in Brunei",
+                "link": "https://www.dlapiperdataprotection.com/index.html?t=law&c=BN"
+            }
+        ]
+    }
   ]
 };
