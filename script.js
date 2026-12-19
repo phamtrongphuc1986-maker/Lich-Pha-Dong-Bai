@@ -38,10 +38,6 @@ var lichPha = [
 // ===== THONG BAO (sua danh sach nay khi co thong bao moi) =====
 // loai: "khan" = su co thoi tiet / thay doi lich; "thuong" = thong bao chung.
 var thongBao = [
-  { loai: "khan", dongBangLich: true, ngay: "15 giờ 45 phút, ngày 19/12/2026",
-    tieuDe: "⛔ Thông báo: Phà tạm ngưng do gió mùa tăng cường, gió to từ cấp 5",
-    noiDung: "<p style='margin:4px 0'>Do gió mùa tăng cường, gió to từ <strong>cấp 5</strong>, phà <strong>tạm ngưng hoạt động từ 15 giờ 45 phút ngày 19/12/2026</strong>.</p>" +
-      "<p style='margin:4px 0'>Phà sẽ hoạt động trở lại khi gió giảm xuống <strong>dưới cấp 4</strong>. Hành khách vui lòng theo dõi mục thông báo này để cập nhật.</p>" },
   // Vi du:
   // { loai: "khan", ngay: "28/10/2026", tieuDe: "Gio to", noiDung: "Cac chuyen chieu nay tam dung..." }
 ];
