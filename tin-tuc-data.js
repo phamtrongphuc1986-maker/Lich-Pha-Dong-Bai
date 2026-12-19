@@ -5,12 +5,58 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Sáu 18/12/2026 — bản tin chiều",
+  capNhat: "Thứ Bảy 19/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "EU mở toàn bộ 6 cụm đàm phán gia nhập với Ukraine và Moldova: mốc lịch sử giữa chiến tranh, nhưng nhà nước pháp quyền quyết định chặng tiếp theo",
+          baiViet: [
+            "Liên minh châu Âu hôm thứ Sáu 18/12 đã mở các lĩnh vực đàm phán gia nhập còn lại với Ukraine và Moldova, hoàn thành mục tiêu lâu nay của cả hai nước ứng viên, Reuters, AFP qua France 24 và The Hindu cùng đưa tin. Các cụm cuối cùng được mở là Cụm 4 về chương trình xanh và kết nối bền vững — gồm giao thông, năng lượng, mạng lưới xuyên châu Âu và môi trường — cùng Cụm 5 về tài nguyên, nông nghiệp và gắn kết, theo European Western Balkans dẫn thông cáo của Hội đồng EU. Như vậy cả sáu cụm, bao phủ toàn bộ 33 chương đàm phán, nay đã chính thức mở cho cả hai nước.",
+            "Ủy viên phụ trách mở rộng Marta Kos nói Ukraine phải tiến bộ về cải cách nhà nước pháp quyền mới có thể tiến lên, gọi mùa xuân tới là giai đoạn then chốt, Reuters cho biết. Brussels và Kyiv sẽ phải thỏa thuận các mốc trung gian định hình chặng cuối của đàm phán, bà Kos hy vọng đạt được điều này đầu năm tới; đạt các mốc đó sẽ mở đường bắt đầu đóng các chương đàm phán vào năm 2027. Bộ trưởng châu Âu của Ireland Thomas Byrne, nước giữ ghế chủ tịch luân phiên EU, nói Ukraine đạt cột mốc này trong hoàn cảnh khó khăn nhất khi Nga vẫn tiến hành cuộc chiến mà ông gọi là tàn bạo và bất hợp pháp, theo AFP.",
+            "Moldova đi nhanh hơn: bà Kos ca ngợi tiến bộ cải cách của nước này và nhắc lại mục tiêu gia nhập năm 2028, trong khi Ủy ban châu Âu ước tính Moldova có thể đóng tới 25 chương trong năm 2027 so với khoảng bảy chương của Ukraine. Cả hai nước được trao tư cách ứng viên năm 2022, ít lâu sau khi Nga xâm lược Ukraine. Quá trình gia nhập vẫn thường kéo dài nhiều năm và cuối cùng là quyết định chính trị, với nhiều chặng có thể bị các thủ đô EU chặn lại — nên việc mở đủ sáu cụm là cột mốc về thủ tục, chưa phải lịch hẹn thành viên."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/rule-law-key-advancing-ukraines-eu-membership-talks-commissioner-says-2026-12-18/"
+            },
+            {
+              ten: "AFP qua France 24 / Modern Ghana",
+              link: "https://www.modernghana.com/news/1554858/shared-success-ukraine-moldova-reach-milestone.html"
+            },
+            {
+              ten: "European Western Balkans",
+              link: "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/"
+            }
+          ],
+          gio: "Chiều, Dec 19"
+        },
+        {
+          tieuDe: "Tám nước họp ở Berlin đòi chấm dứt tấn công tàu thương mại: Hormuz, Bab el-Mandeb và Biển Đen cùng bị gọi tên trong một tuyên bố",
+          baiViet: [
+            "Ngoại trưởng tám nước Đức, Pháp, Anh, Ý, Ai Cập, Pakistan, Ả Rập Xê Út và Thổ Nhĩ Kỳ hôm thứ Sáu 18/12 đã họp tại Berlin và kêu gọi chấm dứt các cuộc tấn công vào tàu thương mại đang làm gián đoạn những tuyến hàng hải sống còn, Reuters và hãng tin AP cùng đưa tin. Trong tuyên bố chung, các bộ trưởng nói xung đột đang cản trở chuỗi cung ứng toàn cầu cùng dòng chảy năng lượng, phân bón và lương thực, tác động tới các nhóm dân cư dễ tổn thương trong khu vực và xa hơn. Arab News cho biết tuyên bố nhấn mạnh nhu cầu bảo đảm lưu thông tự do, không bị cản trở, an toàn và bảo mật qua eo biển Hormuz và eo Bab el-Mandab theo luật quốc tế.",
+            "Ba điểm nóng được nêu đích danh với ba tác nhân khác nhau: các cuộc tấn công của Nga vào tàu chở ngũ cốc ở Biển Đen, việc Iran phong tỏa và đánh tàu gần như hằng ngày ở Hormuz, cùng các đòn của lực lượng Houthi ở Bab el-Mandeb, cửa ngõ vào Biển Đỏ. Ngoại trưởng Đức Johann Wadephul, chủ nhà cuộc họp theo cơ chế E4–R4, nói các cuộc tấn công vào tàu ngũ cốc đang tước nguồn lương thực của những người nghèo nhất thế giới, còn phong tỏa Hormuz gây thiếu năng lượng và đẩy giá tại các trạm xăng trên toàn cầu. AP ghi nhận các bộ trưởng cũng đòi ngừng bắn ngay lập tức đối với xuất khẩu ngũ cốc qua Biển Đen và ủng hộ các nỗ lực ngoại giao nhằm ngăn leo thang thêm ở vùng Vịnh.",
+            "Cuộc họp Berlin là lần thứ hai theo định dạng này sau cuộc họp đầu tiên ở Istanbul hồi tháng 10, và nhóm dự kiến họp lại tại Ai Cập vào đầu năm 2027, theo AP và The Express Tribune. Tuyên bố hoan nghênh các sáng kiến đa phương mang tính phòng thủ, không leo thang để bảo vệ hàng hải như chiến dịch Aspides của EU và liên minh phòng thủ hàng hải do Ả Rập Xê Út dẫn đầu. Bối cảnh là chỉ một ngày trước đó, các nguồn an ninh hàng hải nói Iran đã đánh trúng ít nhất tám tàu dầu khắp Trung Đông trong 24 giờ, con số lớn nhất trong một ngày kể từ khi chiến tranh Mỹ–Israel với Iran bắt đầu hồi tháng 2 — cho thấy tuyên bố Berlin đến ngay khi rủi ro trên biển đang ở mức cao nhất trong nhiều tháng."
+          ],
+          nguon: [
+            {
+              ten: "Reuters (qua ThePrint)",
+              link: "https://theprint.in/world/eight-nations-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin/3130896/"
+            },
+            {
+              ten: "Associated Press",
+              link: "https://staging.compuserve.com/news/story/0001/20261218/3b9c8cabeea340f2e2840462fc15b3e0"
+            },
+            {
+              ten: "Arab News",
+              link: "https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963"
+            }
+          ],
+          gio: "Sáng, Dec 19"
+        },
         {
           tieuDe: "Ukraine đánh cầu Crimea lần nữa trong đêm, giao thông qua cầu Kerch bị đình chỉ chỉ sáu ngày trước đợt ngừng bắn lễ hội đầu tiên",
           baiViet: [
@@ -33,52 +79,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 18"
-        },
-        {
-          tieuDe: "Điện Kremlin đổi ý trong vài giờ: ngừng bắn lễ hội Nga–Ukraine sẽ phủ cả Biển Đen, nhưng chỉ khi Kyiv không tấn công tàu thuyền tại đó",
-          baiViet: [
-            "Moskva hôm thứ Năm 17/12 đã làm rõ phạm vi của ba đợt ngừng bắn 48 giờ dịp Giáng sinh và Năm mới với Ukraine theo cách khiến nhiều người bất ngờ: Biển Đen được đưa vào, dù chỉ vài giờ trước đó Điện Kremlin nói vùng biển này không hề được nhắc tới. Reuters dẫn lời phát ngôn viên Dmitry Peskov nói với hãng Interfax rằng trong thời gian ngừng bắn, thỏa thuận tạm thời cũng áp dụng cho khu vực Biển Đen, với điều kiện phía Ukraine không tiến hành bất kỳ cuộc tấn công nào tại đó, và quân đội Nga sẽ đáp trả ngay lập tức nếu thỏa thuận bị vi phạm.",
-            "Sự đổi ý diễn ra ngay trong ngày, theo Kyiv Independent: tại buổi họp báo sáng thứ Năm, ông Peskov khẳng định tuyên bố của Bộ Quốc phòng Nga về các đợt ngừng bắn không nhắc gì tới Biển Đen; vài giờ sau ông đính chính rằng Biển Đen vẫn được bao gồm nếu Ukraine kiềm chế. Kyiv Post cho biết Bộ Quốc phòng Nga hôm 14/12 công bố ba cửa sổ ngừng bắn — 24–26/12 cho Giáng sinh phương Tây, 31/12–2/1 cho Năm mới và 6–8/1 cho Giáng sinh Chính thống giáo — theo đề xuất của Tổng thống Mỹ Donald Trump, và Tổng thống Volodymyr Zelensky đã xác nhận Ukraine sẵn sàng tuân thủ cả ba đợt.",
-            "Phạm vi trên biển là điểm nhạy cảm nhất vì từ giữa năm nay hai bên leo thang mạnh cuộc chiến hàng hải: Nga tăng cường đánh vào tàu thương mại dùng hành lang xuất khẩu Biển Đen của Ukraine, còn Kyiv đẩy mạnh chiến dịch drone nhằm vào tàu thuyền Nga, theo Reuters. Ông Peskov đồng thời cáo buộc Ukraine là bên đầu tiên đưa tàu thương mại vào vòng nguy hiểm và cho biết Moskva hiện không đàm phán riêng với Mỹ hay EU về an toàn hàng hải ở Biển Đen — nghĩa là ba đợt ngừng bắn lễ hội chỉ là khoảng lặng tạm thời, chưa phải một thỏa thuận hàng hải bền vững."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
-            },
-            {
-              ten: "Kyiv Independent",
-              link: "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
-            },
-            {
-              ten: "Kyiv Post",
-              link: "https://www.kyivpost.com/post/93269"
-            }
-          ],
-          gio: "Sáng, Dec 18"
-        },
-        {
-          tieuDe: "Thượng viện Philippines kết tội Phó Tổng thống Sara Duterte, phế truất và cấm vĩnh viễn giữ chức vụ công: cuộc đua tổng thống 2028 bị xáo trộn hoàn toàn",
-          baiViet: [
-            "Thượng viện Philippines, họp với tư cách tòa luận tội, hôm thứ Năm 17/12 đã kết tội Phó Tổng thống Sara Duterte, phế truất bà khỏi chức vụ và cấm vĩnh viễn bà giữ bất kỳ chức vụ công nào trong tương lai, Reuters đưa tin. Kết quả bỏ phiếu là 15 phiếu kết tội, 4 phiếu tha bổng và 1 phiếu trắng, theo The Straits Times. Ngưỡng kết tội lần này chỉ là 14 phiếu thay vì 16 như thông lệ, vì 4 trong 24 thượng nghị sĩ không thể tham gia và tòa luận tội hồi tháng 9 đã phán quyết rằng yêu cầu hai phần ba phải tính trên 20 thượng nghị sĩ đủ điều kiện tham dự.",
-            "Các thượng nghị sĩ kết luận bà Duterte, 48 tuổi, vi phạm trắng trợn Hiến pháp và phản bội lòng tin của công chúng, xoay quanh cáo buộc tài sản không giải trình được và khai thiếu trong tờ khai tài sản. Phe công tố đã thu hẹp vụ án từ bốn điều khoản luận tội xuống còn điều khoản tài sản không giải trình, rút các cáo buộc lạm dụng quỹ mật, hối lộ và đe dọa Tổng thống Ferdinand Marcos Jr. để đẩy nhanh phiên tòa. Theo The Straits Times, bà Duterte đã tự bào chữa suốt 11 giờ hôm 4/12, phủ nhận cáo buộc vợ chồng bà tích lũy ít nhất 817 triệu peso tài sản và thu nhập không khai báo giai đoạn 2022–2025; phe công tố cho rằng bà không đưa ra được tài liệu chứng minh, trong khi hồ sơ của họ dựa trên dữ liệu ngân hàng, thuế và bảo hiểm.",
-            "Hậu quả chính trị là rất lớn: bà Duterte đã tuyên bố tranh cử tổng thống năm 2028 từ tháng 2 và liên tục dẫn đầu các thăm dò, với khảo sát Pulse Asia tháng 9 được The Straits Times dẫn lại cho bà 50% ủng hộ, bỏ xa Leni Robredo 26% và Raffy Tulfo 12%. Việc bà bị cấm vĩnh viễn mở toang cuộc đua kế nhiệm ông Marcos, người có nhiệm kỳ sáu năm duy nhất kết thúc vào tháng 6/2028. Đây là lần luận tội thứ hai: Hạ viện từng luận tội bà tháng 2/2025 nhưng Tòa Tối cao hủy quy trình vào tháng 7/2025 vì quy định cấm luận tội hai lần trong một năm, trước khi các nhà lập pháp luận tội lại vào tháng 5/2026 và phiên tòa Thượng viện khai mạc ngày 6/7. Theo Hiến pháp, ông Marcos phải đề cử người kế nhiệm từ các nghị sĩ đương nhiệm, chờ cả hai viện phê chuẩn."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/asia-pacific/philippine-senate-convicts-vp-duterte-disqualifies-her-future-office-2026-12-17/"
-            },
-            {
-              ten: "The Straits Times",
-              link: "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race"
-            },
-            {
-              ten: "Nikkei Asia",
-              link: "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office"
-            }
-          ],
-          gio: "Chiều, Dec 17"
         }
       ]
     },
@@ -86,6 +86,52 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Pháp thông qua ngân sách 2027 sau 14 cuộc bỏ phiếu bất tín nhiệm: chính phủ thiểu số của Lecornu sống sót nhờ phiếu trắng của cực hữu",
+          baiViet: [
+            "Chính phủ của Thủ tướng Pháp Sébastien Lecornu đã vượt qua tổng cộng 14 cuộc bỏ phiếu bất tín nhiệm, gồm bốn cuộc cuối cùng tối thứ Sáu 18/12, để thông qua ngân sách 2027, Reuters và France 24 cùng đưa tin. Bốn kiến nghị cuối — hai của Đảng Xã hội và hai của liên minh cánh tả gồm La France Insoumise, đảng Xanh và Cộng sản — chỉ thu được từ 119 tới 149 phiếu, rất xa ngưỡng 288 phiếu cần để lật đổ chính phủ, theo số liệu Quốc hội được Xinhua và EU Today dẫn lại. Cả ngân sách nhà nước lẫn ngân sách an sinh xã hội nay được coi là đã thông qua.",
+            "Không có đa số tại quốc hội, ông Lecornu đã dùng Điều 49.3 của hiến pháp bảy lần trong hai tuần để thông qua các văn bản mà không cần bỏ phiếu trực tiếp, mỗi lần đều mở cơ hội cho phe đối lập đưa kiến nghị bất tín nhiệm. Yếu tố quyết định là đảng cực hữu Tập hợp Quốc gia (RN), đảng đơn lẻ lớn nhất tại Quốc hội, đã bỏ phiếu trắng ở các vòng cuối sau khi giành được những nhượng bộ tốn kém, trong đó có việc giữ ưu đãi thuế cho người hưu trí và bỏ kế hoạch hạn chế mức tăng lương hưu, Reuters cho biết.",
+            "Ngân sách đặt mục tiêu thu hẹp thâm hụt công xuống khoảng 5% GDP năm 2027 từ mức dự kiến 5,4% năm 2026 — vẫn thuộc nhóm rộng nhất EU — với khoảng 27 tỷ euro tăng thuế, trong khi thâm hụt an sinh xã hội mục tiêu là 13,7 tỷ euro. Đây là ngân sách cuối cùng của Tổng thống Emmanuel Macron trước khi rời nhiệm sở sau hai nhiệm kỳ; các văn bản còn phải qua Hội đồng Hiến pháp rà soát trước khi ban hành chậm nhất ngày 31/12. Việc thông qua giúp chính phủ thiểu số cầm cự tới cuộc bầu cử tổng thống hai vòng tháng 4–5/2027, nơi các thăm dò cho thấy RN có thể thắng."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/europe/french-government-passes-budget-after-surviving-all-no-confidence-votes-2026-12-18/"
+            },
+            {
+              ten: "France 24 với Reuters",
+              link: "https://www.modernghana.com/news/1554947/french-government-passes-2027-budget-after-survivi.html"
+            },
+            {
+              ten: "EU Today",
+              link: "https://eutoday.net/france-2027-budget-lecornu-no-confidence-votes/"
+            }
+          ],
+          gio: "Chiều, Dec 19"
+        },
+        {
+          tieuDe: "Nhật Bản cam kết thêm 3,5 tỷ USD cho Ukraine tại cuộc họp tài chính G7 cuối cùng của năm, ghế chủ tịch chuyển từ Pháp sang Mỹ",
+          baiViet: [
+            "Nhật Bản sẽ cấp thêm 3,5 tỷ USD hỗ trợ cho Ukraine thông qua cơ chế tăng cường tín dụng cho các khoản vay của Ngân hàng Thế giới, Bộ trưởng Tài chính Satsuki Katayama thông báo sau cuộc họp trực tuyến của các bộ trưởng tài chính và thống đốc ngân hàng trung ương G7 hôm thứ Năm 17/12, Kyodo News và Jiji Press cùng đưa tin. Khoản hỗ trợ nhằm đáp ứng nhu cầu tài chính của Ukraine trong năm tới khi cuộc xâm lược của Nga vẫn tiếp diễn. Đây là cuộc họp đầu tiên của giới chức tài chính G7 sau khoảng hai tháng, kể từ cuộc gặp trực tiếp tại Thái Lan hồi tháng 10.",
+            "Chương trình nghị sự của cuộc họp vượt xa Ukraine: các bộ trưởng thảo luận diễn biến kinh tế và tài chính toàn cầu, bày tỏ lo ngại công suất sản xuất dư thừa của Trung Quốc trong hàng loạt mặt hàng gồm xe điện và thép đang làm suy yếu năng lực sản xuất và việc làm ở các nước khác, cùng các vấn đề kiểm soát xuất khẩu khoáng sản trọng yếu, giá dầu, an toàn trí tuệ nhân tạo và đe dọa an ninh mạng từ các hệ thống AI ngày càng tinh vi, theo Kyodo. Cuộc họp cũng đánh dấu việc G7 chuyển giao ghế chủ tịch từ Pháp sang Mỹ, nước sẽ đảm nhiệm vai trò này trong năm 2027, trong khi Anh sẽ chủ trì G20.",
+            "Cam kết của Tokyo đến trong tuần Nhật Bản đồng thời công bố chiến lược an ninh mới và ngân sách quốc phòng 5 năm kỷ lục, cho thấy nước này đang tăng cả chi tiêu quốc phòng trong nước lẫn hỗ trợ tài chính cho Ukraine. Cơ chế qua Ngân hàng Thế giới cho phép khoản bảo lãnh tín dụng của Nhật Bản huy động các khoản vay lớn hơn cho Kyiv mà không cần chuyển tiền trực tiếp. Với Ukraine, nhu cầu tài chính năm 2027 là bài toán then chốt khi chiến tranh bước sang năm thứ năm và các đợt ngừng bắn lễ hội sắp tới vẫn chưa bảo đảm được một thỏa thuận hòa bình lâu dài."
+          ],
+          nguon: [
+            {
+              ten: "Kyodo News",
+              link: "https://www.kyodonews.net/articles/-/94912"
+            },
+            {
+              ten: "Jiji Press (qua Nippon.com)",
+              link: "https://www.nippon.com/en/articles/-/59161"
+            },
+            {
+              ten: "Japan Today (Kyodo)",
+              link: "https://japantoday.com/category/politics/update1-japan-vows-additional-3.5-bil.-in-aid-to-ukraine-at-online-g7-meeting"
+            }
+          ],
+          gio: "Sáng, Dec 19"
+        },
         {
           tieuDe: "Nhật Bản công bố chiến lược an ninh mới: chuẩn bị cả nhà máy và hộ gia đình cho xung đột kéo dài, ngân sách quốc phòng 5 năm 66,3 nghìn tỷ yên",
           baiViet: [
@@ -108,52 +154,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 18"
-        },
-        {
-          tieuDe: "Quốc hội Mỹ lật phủ quyết của Trump về hồ sơ Epstein với tỉ lệ áp đảo 415–5 và 98–1: luật minh bạch II thành luật bất chấp Nhà Trắng",
-          baiViet: [
-            "Chỉ một ngày sau khi Tổng thống Donald Trump phủ quyết vào phút chót đạo luật buộc Bộ Tư pháp công khai thêm hồ sơ về Jeffrey Epstein, cả hai viện Quốc hội Mỹ hôm thứ Năm 17/12 đã bỏ phiếu lật phủ quyết với đa số gần như tuyệt đối: Hạ viện 415–5 và Thượng viện 98–1, đều vượt xa ngưỡng hai phần ba cần thiết, theo The Wall Street Journal. Đạo luật Minh bạch Hồ sơ Epstein II vì vậy trở thành luật mà không cần chữ ký của tổng thống — một cái tát hiếm hoi của Quốc hội do chính đảng Cộng hòa kiểm soát dành cho Nhà Trắng trong những ngày cuối của khóa lập pháp hiện tại.",
-            "Năm hạ nghị sĩ bỏ phiếu chống lật phủ quyết đều là người Cộng hòa, và thượng nghị sĩ duy nhất bỏ phiếu chống là Tommy Tuberville của Alabama, Al Jazeera và The Wall Street Journal cùng ghi nhận. Trước đó đạo luật từng được Hạ viện thông qua 419–4 và Thượng viện nhất trí thông qua. Điểm mới của bản II là cho phép công tố viên các bang và những người sống sót sau các tội ác của Epstein kiện Bộ Tư pháp về những tài liệu bị giữ lại hoặc bôi đen, bổ sung răng nanh cho đạo luật minh bạch đầu tiên được ký năm ngoái mà nhiều nghị sĩ cho rằng Bộ Tư pháp thực thi thiếu sót.",
-            "Cuộc đối đầu chưa dừng lại: Bộ trưởng Tư pháp Todd Blanche nói Bộ Tư pháp có thể kiện thách thức đạo luật mới, với lập luận nó xung đột với các luật liên bang bảo vệ nạn nhân và quyền riêng tư, theo Al Jazeera; ông Trump tuyên bố sẽ phủ quyết lại nếu Quốc hội trình lại. Phía Dân chủ, với Robert Garcia sắp đứng đầu Ủy ban Giám sát Hạ viện khi đảng này nắm quyền năm tới, đã lập tức gửi thư yêu cầu công khai toàn bộ biên bản phỏng vấn nhân chứng của FBI liên quan tới Epstein, Ghislaine Maxwell và các cộng sự, theo The Times."
-          ],
-          nguon: [
-            {
-              ten: "The Wall Street Journal",
-              link: "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1"
-            },
-            {
-              ten: "Al Jazeera",
-              link: "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?update=5255429"
-            },
-            {
-              ten: "The Times",
-              link: "https://www.thetimes.com/us/news-today/article/epstein-files-house-vote-trump-veto-xslk3dsnn"
-            }
-          ],
-          gio: "Sáng, Dec 18"
-        },
-        {
-          tieuDe: "Trump phủ quyết luật công khai hồ sơ Epstein vào phút chót trước nửa đêm: Quốc hội Mỹ chuẩn bị bỏ phiếu lật phủ quyết với đa số áp đảo 419–4",
-          baiViet: [
-            "Tổng thống Mỹ Donald Trump đã phủ quyết dự luật buộc công khai thêm hồ sơ về Jeffrey Epstein vào tối thứ Tư 16/12 giờ Mỹ, chỉ ít phút trước khi văn kiện tự động thành luật vào nửa đêm, Reuters và Al Jazeera đưa tin ngày 17/12. Đạo luật Minh bạch Hồ sơ Epstein II là phần tiếp nối của đạo luật đầu tiên mà chính ông Trump ký hồi tháng 11/2025. Quốc hội thông qua văn kiện với đa số gần như tuyệt đối đầu tháng này: Hạ viện 419 phiếu thuận, 4 phiếu chống, Thượng viện nhất trí tuyệt đối, theo Al Jazeera. Dự luật được gửi tới Nhà Trắng ngày 4/12 và theo Hiến pháp, tổng thống có 10 ngày không kể Chủ nhật để ký hoặc phủ quyết; không hành động trong lúc Quốc hội còn họp thì dự luật tự thành luật.",
-            "Điểm mới của dự luật là cơ chế thách thức: các tổng chưởng lý bang, nạn nhân của Epstein và nghị sĩ Quốc hội có thể kiện Bộ Tư pháp về quyết định giữ lại hoặc bôi đen tài liệu, còn nạn nhân được nhận hồ sơ đầy đủ không bôi đen liên quan tới chính họ. Bộ Tư pháp nói đã công bố hơn 3,5 triệu trang theo đạo luật đầu và tuân thủ đầy đủ, chỉ giữ lại tài liệu thuộc diện đặc quyền pháp lý hoặc nhận diện nạn nhân, nhưng nghị sĩ và người sống sót vẫn bất mãn với các phần bị bôi đen. Ông Trump lập luận dự luật vi hiến, có thể lộ thông tin nhạy cảm của nạn nhân và nhân chứng, trừng phạt những công tố viên và đặc vụ vô tội, đồng thời gọi Epstein là \"tin cũ của ngày hôm qua\" và cảnh báo nước Mỹ không nên rơi lại vào \"cái bẫy Epstein\", khẳng định mình đã được minh oan hoàn toàn.",
-            "Cuộc đối đầu giờ chuyển sang bỏ phiếu lật phủ quyết, cần hai phần ba ở cả hai viện. Văn phòng Chủ tịch Hạ viện Mike Johnson đã xếp lịch bỏ phiếu ngay sáng thứ Năm 17/12 giờ Mỹ, và ông Johnson gợi ý khả năng thông qua là cao vì chỉ có bốn nghị sĩ ở cả hai viện từng bỏ phiếu chống. Lãnh đạo phe Dân chủ tại Thượng viện Chuck Schumer gọi đây là một trong những phủ quyết đáng xấu hổ nhất mọi thời, thượng nghị sĩ Cộng hòa Tom Cotton cũng công khai bất đồng, còn tác giả dự luật, dân biểu Thomas Massie, nói đây là bước đi tệ nhất có thể đối với đảng Cộng hòa. Ông Trump nói sẽ ký một dự luật hợp hiến bảo vệ nạn nhân, nhân chứng và những người không liên quan tới Epstein."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/"
-            },
-            {
-              ten: "CNN",
-              link: "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump?cid=external-feeds_iluminar_meta"
-            },
-            {
-              ten: "Al Jazeera",
-              link: "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
-            }
-          ],
-          gio: "Chiều, Dec 17"
         }
       ]
     },
@@ -161,6 +161,52 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Ngân hàng Trung ương Nga giữ lãi suất 14% lần thứ ba liên tiếp nhưng cảnh báo có thể tăng năm 2027: lạm phát 7,7–7,8% vượt dự báo, drone đánh nhà máy lọc dầu đẩy giá xăng",
+          baiViet: [
+            "Ngân hàng Trung ương Nga hôm thứ Sáu 18/12 giữ nguyên lãi suất chủ chốt ở mức 14% lần thứ ba liên tiếp, nhưng phát tín hiệu cứng rắn hơn khi nói sẽ cân nhắc nhu cầu tăng lãi suất tại các cuộc họp tới, Reuters, Interfax và The Wall Street Journal cùng đưa tin. Đây là quyết định cuối cùng của năm 2026, sau khi lãi suất được hạ từ đỉnh 21% giữa năm 2025 xuống 14% vào tháng 7 rồi tạm dừng từ tháng 9. Thống đốc Elvira Nabiullina loại trừ khả năng nới lỏng tại cuộc họp tiếp theo ngày 12/2/2027.",
+            "Lý do nằm ở lạm phát: giá cả tăng 7,7–7,8% so với cùng kỳ tính tới ngày 14/12, vượt khoảng dự báo cuối năm 7,1–7,6% của chính ngân hàng trung ương, trong khi lạm phát cơ bản vẫn ở vùng 5–7% quy năm và tăng giá theo mùa trong tháng 10–11 đạt 9,2% quy năm, theo số liệu được Reuters và The New Voice of Ukraine dẫn lại. Ngân hàng cho biết áp lực giá hiện tại đã mạnh lên, kỳ vọng lạm phát vẫn cao, và công suất sản xuất ở một số ngành sụt giảm kéo dài hơn dự kiến khiến cung không theo kịp cầu.",
+            "Chiến tranh là một phần của bài toán giá cả: các đòn drone của Ukraine vào nhà máy lọc dầu Nga trong năm 2026 làm giảm nguồn cung xăng và đẩy giá lên mạnh, còn Bộ trưởng Quốc phòng Andrei Belousov nói cường độ tấn công drone vào lãnh thổ Nga đã tăng gấp năm lần trong năm, có ngày tới 1.500 chiếc, Reuters cho biết. Kinh tế Nga dự kiến chỉ tăng khoảng 1% trong năm thứ năm của cuộc chiến, IMF dự báo 0,9% năm tới. Ngân hàng trung ương vẫn giữ mục tiêu đưa lạm phát về 4% trong năm 2027 — nhưng thông điệp lần này là chu kỳ cắt giảm lãi suất có thể đã kết thúc."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/markets/europe/russian-central-bank-warns-rate-hikes-drone-attacks-drive-up-prices-2026-12-18/"
+            },
+            {
+              ten: "Interfax",
+              link: "https://www.interfax.com/newsroom/top-stories/120406/"
+            },
+            {
+              ten: "The Wall Street Journal",
+              link: "https://www.wsj.com/pro/central-banking/russias-central-bank-warns-of-rate-rises-in-2027-e4788d6f"
+            }
+          ],
+          gio: "Chiều, Dec 19"
+        },
+        {
+          tieuDe: "Biên bản RBI hé lộ lý do Ấn Độ tăng lãi suất 0,5 điểm lên 6%: 5–1 phiếu cho cú tăng mạnh khi lạm phát vượt trần 6%",
+          baiViet: [
+            "Phần lớn các nhà hoạch định chính sách của Ngân hàng Dự trữ Ấn Độ (RBI) ủng hộ một đợt tăng lãi suất lớn hơn thường lệ để neo giữ kỳ vọng lạm phát và củng cố uy tín chống lạm phát của ngân hàng trung ương, khi áp lực giá lan rộng, Reuters dẫn biên bản cuộc họp công bố hôm thứ Sáu 18/12. Ủy ban Chính sách Tiền tệ của RBI đầu tháng này đã nâng lãi suất repo thêm 0,5 điểm phần trăm lên 6%, sau đợt tăng 0,25 điểm hồi tháng 10, và giữ nguyên lập trường thắt chặt có kiểm soát. Fortune India cho biết cuộc bỏ phiếu là 5–1, thành viên duy nhất Nagesh Kumar ủng hộ mức tăng nhỏ hơn 0,25 điểm.",
+            "Số liệu đứng sau quyết định khá rõ: lạm phát bán lẻ Ấn Độ tăng lên 6,1% trong tháng 10 từ 5,5% trong tháng 9, vượt trần trên của khung dung sai 2–6% lần đầu tiên sau hai năm, trong khi lạm phát lõi cũng tăng lên 4,5%, theo Moneycontrol và The Hindu BusinessLine. Thống đốc Sanjay Malhotra nói lạm phát tăng nhanh hơn dự kiến, áp lực giá lan sang nhiều mặt hàng hơn, kỳ vọng lạm phát vẫn cao và dự báo mới cho thấy lạm phát quanh mức 6% trong thời gian dài, nên cần một phản ứng mạnh và quyết liệt. RBI nâng dự báo lạm phát năm tài khóa 2026–27 lên 5,3%, với các quý tới ở mức 6,3% và 6,1%, đồng thời nâng dự báo tăng trưởng GDP thực lên 7,5%.",
+            "Các thành viên còn nêu rủi ro El Niño đối với giá lương thực, tăng trưởng tín dụng mạnh và việc doanh nghiệp chuyển chi phí đầu vào sang người tiêu dùng trong nhiều ngành dịch vụ gồm vận tải và nhà hàng, theo The Economic Times. Ông Malhotra nhấn mạnh chưa có lộ trình định sẵn cho lãi suất và việc cắt giảm lãi suất chưa nằm trong kế hoạch gần, nhưng cũng lưu ý tăng trưởng vẫn vững nên đợt tăng này không dự kiến làm đà tăng trưởng chậm lại đáng kể. Với một nền kinh tế G20 tăng trưởng nhanh nhất trong nhóm lớn, cú tăng mạnh của RBI cho thấy ưu tiên đã chuyển hẳn từ hỗ trợ tăng trưởng sang đưa lạm phát về mục tiêu 4%."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/india/india-rate-panel-favoured-forceful-hike-anchor-inflation-expectations-minutes-2026-12-18/"
+            },
+            {
+              ten: "Fortune India",
+              link: "https://www.fortuneindia.com/amp/story/personal-finance/banking/rbi-mpc-minutes-six-member-panel-votes-5-1-for-50-bps-rate-hike-inflation-seen-above-or-near-6-for-three-quarters/176828"
+            },
+            {
+              ten: "Moneycontrol",
+              link: "https://www.moneycontrol.com/news/business/banks/rbi-mpc-minutes-members-flag-broadening-inflation-risks-el-ni-o-threat-differ-on-pace-of-rate-hikes-14107104.html"
+            }
+          ],
+          gio: "Sáng, Dec 19"
+        },
         {
           tieuDe: "BOJ chính thức nâng lãi suất lên 1,5% với tỉ lệ phiếu 7–2, lần tăng thứ ba trong một năm đầu tiên sau 37 năm: đồng yen vẫn quanh 161 yên đổi một đô la",
           baiViet: [
@@ -183,52 +229,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 18"
-        },
-        {
-          tieuDe: "Ngân hàng Trung ương Nhật Bản dự kiến nâng lãi suất lên 1,5% hôm nay, cao nhất 31 năm: đồng yen yếu và chi phí năng lượng dồn ép Tokyo",
-          baiViet: [
-            "Ngân hàng Trung ương Nhật Bản (BOJ) được dự báo sẽ nâng lãi suất chính sách từ 1,25% lên 1,5% tại cuộc họp kết thúc hôm nay thứ Sáu 18/12, đưa chi phí vay của Nhật Bản lên mức cao nhất kể từ năm 1995, Reuters đưa tin. Đây sẽ là lần tăng thứ ba trong năm nay sau các đợt tháng 6 và tháng 9 — nhịp độ nhanh hơn hẳn chu kỳ khoảng hai lần mỗi năm của giai đoạn 2024–2025 — trong bối cảnh đồng yen lại trượt sâu dưới mốc 160 yên đổi một đô la, ngưỡng thường làm dấy lên khả năng chính phủ can thiệp mua yen.",
-            "Giới phân tích cho rằng Thống đốc Kazuo Ueda sẽ phát tín hiệu còn tăng tiếp trong năm 2027: thiếu hụt lao động, chi phí năng lượng leo thang vì cuộc chiến Iran và đồng yen yếu khiến nhập khẩu đắt đỏ đều đẩy rủi ro lạm phát lên, trong khi BOJ vẫn coi điều kiện tài chính là nới lỏng ngay cả ở mức 1,5%, theo những người am hiểu tư duy của ngân hàng được Reuters và AsiaOne dẫn lại. Thăm dò của Reuters cho thấy các nhà kinh tế kỳ vọng lãi suất lên 1,75% vào cuối tháng 3 và chạm 2% trước năm 2028, tiệm cận vùng lãi suất trung tính ước tính 1,1–2,5% của chính BOJ.",
-            "Bài toán của Tokyo là khoảng cách với Mỹ: Cục Dự trữ Liên bang đang giữ lãi suất 4,00–4,25% và thị trường đặt cược vào các đợt tăng tiếp, khiến đồng yen vẫn dễ bị bán tháo dù BOJ thắt chặt, theo Reuters. Chuyên gia Ayako Fujita của JPMorgan Securities nhận định BOJ có động lực mạnh để phát thông điệp cứng rắn nhằm đỡ đồng yen, nhưng phải thận trọng khi lãi suất tiến gần vùng trung tính. Thị trường vì vậy dồn sự chú ý vào buổi họp báo của ông Ueda sau quyết định để đọc nhịp tăng lãi suất của năm 2027."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/"
-            },
-            {
-              ten: "AsiaOne",
-              link: "https://www.asiaone.com/asia/bank-japan-set-hike-rates-31-year-high-signal-more-come"
-            },
-            {
-              ten: "SRN News (Reuters)",
-              link: "https://srnnews.com/bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes/"
-            }
-          ],
-          gio: "Sáng, Dec 18"
-        },
-        {
-          tieuDe: "Bắc Kinh xác nhận Mỹ–Trung sẽ gia hạn đình chiến thương mại trước hạn chót 10/1: doanh nghiệp được kỳ vọng ổn định, nhưng đất hiếm và chip vẫn là ngòi nổ",
-          baiViet: [
-            "Bộ Thương mại Trung Quốc hôm thứ Năm 17/12 cho biết Bắc Kinh và Washington sẽ cùng hướng tới gia hạn thêm thỏa thuận đình chiến thương mại, chưa đầy một tháng trước khi thỏa thuận hết hạn ngày 10/1/2027, Reuters đưa tin. Người phát ngôn Hoàng Linh nói hai tổng thống đã trao đổi sâu và đạt \"đồng thuận quan trọng\", hai đội đàm phán sẽ tăng cường liên lạc, tôn trọng lợi ích cốt lõi và quan ngại lớn của nhau, đồng thời gia hạn thỏa thuận chung từ vòng tham vấn kinh tế – thương mại Kuala Lumpur. Mục tiêu được Bắc Kinh nêu rõ là tạo kỳ vọng ổn định và môi trường thuận lợi cho doanh nghiệp hai nước.",
-            "Thông báo đến sau bữa tối riêng giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình tại Miami tối thứ Ba, bên lề thượng đỉnh G20 — cuộc gặp trực tiếp thứ tư của hai nhà lãnh đạo trong năm nay. Ông Trump tuần trước đã nói đình chiến sẽ được gia hạn nhưng không công bố chi tiết sau cuộc gặp Miami. Thỏa thuận hiện hành, hình thành sau thượng đỉnh tháng 10/2025 và các vòng tham vấn Kuala Lumpur, ngăn thuế quan nhiệm kỳ hai của ông Trump đối với hàng Trung Quốc vượt mức 20% đã thỏa thuận, theo Reuters, đồng thời gồm cam kết của Bắc Kinh miễn kiểm soát xuất khẩu khoáng sản then chốt, trong đó có một số đất hiếm. South China Morning Post nhắc lại lộ trình hạ nhiệt từ Geneva tháng 5/2025, khi thuế hai chiều từng lên ba chữ số, qua các lần gia hạn ở Stockholm và Kuala Lumpur, lần gần nhất hồi tháng 9 chỉ kéo dài hai tháng tới 10/1.",
-            "Thời hạn và điều khoản cụ thể của lần gia hạn mới chưa được công bố, theo CNBC TV18, và thông báo ngày 17/12 mới đến từ phía Bắc Kinh, chưa kèm xác nhận mới với điều khoản từ Washington. Những ma sát cốt lõi vẫn nguyên: công nghệ, kiểm soát xuất khẩu, an ninh quốc gia, tốc độ và khối lượng giao đất hiếm, mua nông sản và kiểm soát chip tiên tiến; Reuters cho biết thỏa thuận cắt thuế với 30 tỷ USD hàng nhập khẩu không chiến lược của mỗi bên vẫn chưa được thực thi. Chuyên gia Alicia Garcia-Herrero của Natixis nói với South China Morning Post rằng gia hạn thêm mua được sự dễ dự đoán, nhưng các lần lăn hạn ngắn cho thấy xung đột nền chưa được giải quyết và thỏa thuận vẫn mong manh."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/"
-            },
-            {
-              ten: "South China Morning Post",
-              link: "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
-            },
-            {
-              ten: "CNBC TV18",
-              link: "https://www.cnbctv18.com/world/china-us-agree-to-further-extend-trade-truce-says-beijing-20056378.htm"
-            }
-          ],
-          gio: "Chiều, Dec 17"
         }
       ]
     }
