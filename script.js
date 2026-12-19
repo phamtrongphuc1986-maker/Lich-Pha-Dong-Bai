@@ -38,8 +38,7 @@ var lichPha = [
 // ===== THONG BAO (sua danh sach nay khi co thong bao moi) =====
 // loai: "khan" = su co thoi tiet / thay doi lich; "thuong" = thong bao chung.
 var thongBao = [
-  // Vi du:
-  // { loai: "khan", ngay: "28/10/2026", tieuDe: "Gio to", noiDung: "Cac chuyen chieu nay tam dung..." }
+  { loai: "khan", dongBangLich: true, ngay: "21 giờ 40 phút, ngày 19/12/2026", tieuDe: "⛔ Thông báo: Phà tạm ngưng do gió mùa tăng cường", noiDung: "Bến phà Đồng Bài – Cái Viềng tạm ngưng hoạt động từ 15 giờ 45 phút ngày 19/12/2026 do gió mùa tăng cường, gió to từ cấp 5. Phà chỉ hoạt động trở lại khi quản lí cho mở cổng bán vé và có thông báo chính thức tại bến. Quý khách vui lòng theo dõi thông báo mới nhất trên trang này trước khi di chuyển." }
 ];
 
 var thongBaoLeTet = [
