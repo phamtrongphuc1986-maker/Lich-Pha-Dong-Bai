@@ -38,7 +38,7 @@ var lichPha = [
 // ===== THONG BAO (sua danh sach nay khi co thong bao moi) =====
 // loai: "khan" = su co thoi tiet / thay doi lich; "thuong" = thong bao chung.
 var thongBao = [
-  { loai: "khan", dongBangLich: true, ngay: "06 giờ 45 phút, ngày 20/12/2026", tieuDe: "✅ Thông báo: Phà hoạt động trở lại từ 07 giờ 20 phút sáng nay 20/12/2026", noiDung: "Bến phà Đồng Bài – Cái Viềng hoạt động trở lại từ 07 giờ 20 phút sáng nay, ngày 20/12/2026, sau thời gian tạm ngưng do gió mùa tăng cường. Quý khách vui lòng có mặt tại bến trước giờ phà chạy để mua vé và lên phà đúng chuyến." }
+  { loai: "khan", dongBangLich: true, ngay: "06 giờ 45 phút, ngày 20/12/2026", tieuDe: "✅ Thông báo: Bến đã mở bán vé trở lại, phà hoạt động trở lại từ 07 giờ 20 phút sáng nay 20/12/2026", noiDung: "Bến phà Đồng Bài – Cái Viềng đã mở bán vé trở lại, phà chưa chạy. Chuyến đầu hoạt động trở lại từ 07 giờ 20 phút sáng nay, ngày 20/12/2026, sau thời gian tạm ngưng do gió mùa tăng cường. Quý khách vui lòng mua vé và có mặt tại bến trước giờ phà chạy." }
 ];
 
 var thongBaoLeTet = [
