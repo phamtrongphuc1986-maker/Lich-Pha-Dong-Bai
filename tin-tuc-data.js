@@ -5,12 +5,58 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Bảy 19/12/2026 — bản tin chiều",
+  capNhat: "Chủ Nhật 20/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Drone Houthi đánh trúng cơ sở khí hóa lỏng ở Jeddah sau lời đe dọa nhắm vào mọi cảng Biển Đỏ của Saudi Arabia: liên quân thề đáp trả cứng rắn",
+          baiViet: [
+            "Liên quân do Saudi Arabia dẫn đầu cho biết một máy bay không người lái của lực lượng Houthi ở Yemen hôm Chủ nhật 20/12 đã đánh trúng công ty khí Khazeen tại thành phố cảng Jeddah bên Biển Đỏ, Reuters, Al Jazeera và AFP qua The Straits Times cùng đưa tin. Người phát ngôn liên quân Turki al-Malki viết trên X rằng các cơ quan chức năng đang xử lý tại hiện trường và những cuộc tấn công có hệ thống vào dân thường cùng hạ tầng dân sự sẽ bị đáp trả cứng rắn. Khazeen là công ty con thuộc sở hữu toàn phần của Công ty Khí và Công nghiệp Quốc gia Saudi Arabia (GASCO), vận hành các cơ sở lưu trữ và chiết nạp khí dầu mỏ hóa lỏng trên khắp vương quốc. Liên quân không công bố thương vong hay mức thiệt hại; phía Houthi chưa nhận trách nhiệm và chưa có hình ảnh vụ việc được công bố.",
+            "Vụ đánh xảy ra chỉ vài giờ sau khi Houthi đe dọa nhắm vào cảng Jeddah và mọi cảng khác của Saudi Arabia dọc bờ Biển Đỏ, để đáp trả điều họ gọi là cuộc tấn công của Saudi Arabia vào Ras Isa — cửa ngõ chính đưa nhiên liệu nhập khẩu vào các vùng Yemen do Houthi kiểm soát. Hôm thứ Bảy, liên quân nói đã nhắm vào ba tàu bị cáo buộc buôn lậu hàng tiếp tế tới Ras Isa. Đây không phải đòn đánh hạ tầng đầu tiên trong tuần: hôm thứ Sáu, Saudi Arabia cho biết một vụ tấn công của Houthi vào trạm phân phối điện ở tỉnh Jazan giáp biên giới Yemen gây cháy và làm gián đoạn điện trong thời gian ngắn, hai ngày sau một vụ đánh tương tự vào cơ sở phát điện trong cùng khu vực.",
+            "Căng thẳng giữa Riyadh và Houthi leo thang kể từ khi thỏa thuận ngừng bắn kéo dài bốn năm sụp đổ hồi tháng 7: Houthi kiểm soát phần lớn bờ Biển Đỏ của Yemen, bao vây thành phố Taiz và thường xuyên đánh vào tàu chở dầu, cơ sở năng lượng, sân bay của Saudi Arabia, kể cả các tòa nhà cao tầng ở thủ đô Riyadh, theo Al Jazeera. Liên quân đáp trả bằng không kích vào các vùng Houthi nắm giữ. Việc một cơ sở khí hóa lỏng ở Jeddah — cảng thương mại lớn nhất của Saudi Arabia trên Biển Đỏ — bị đưa vào tầm ngắm cho thấy mặt trận năng lượng và vận tải biển của cuộc chiến đang mở rộng đúng lúc tuyến Biển Đỏ vẫn là điểm nghẽn nhạy cảm của thương mại toàn cầu."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/"
+            },
+            {
+              ten: "Al Jazeera",
+              link: "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+            },
+            {
+              ten: "AFP qua The Straits Times",
+              link: "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-jeddah-gas-firm-saudi-led-coalition-says"
+            }
+          ],
+          gio: "Chiều, Dec 20"
+        },
+        {
+          tieuDe: "Tình báo Mỹ quy trách nhiệm vụ nổ nhà máy thuốc nổ Serbia cho GRU của Nga: 16 người chết, hơn 1.800 người bị thương, Belgrade chưa công bố nguyên nhân",
+          baiViet: [
+            "Cộng đồng tình báo Mỹ đánh giá cơ quan tình báo quân sự GRU của Nga đứng sau các vụ nổ xé toạc nhà máy thuốc nổ Prva Iskra ở Serbia ngày 12/12, The New York Times đưa tin hôm thứ Bảy 19/12 và Reuters, The Kyiv Independent cùng Arab News dẫn lại. Vụ nổ rạng sáng tại thị trấn Barič, cách thủ đô Belgrade khoảng 30 km về phía tây nam, đã giết ít nhất 16 người và làm hơn 1.800 người bị thương, phá hủy nhiều nhà dân quanh nhà máy thuộc sở hữu nhà nước — một trong những cơ sở sản xuất thuốc nổ, trong đó có TNT, lớn nhất châu Âu.",
+            "Các quan chức Mỹ giấu tên và một quan chức tình báo đồng minh nắm cuộc điều tra nói với NYT rằng Washington kết luận đây là hành động phá hoại có chủ đích của GRU. Giới chức Serbia chưa công bố nguyên nhân; Bộ trưởng Quốc phòng Bratislav Gašić nói điều tra viên chưa loại trừ khả năng phá hoại, viện kiểm sát đã giao vụ việc cho cơ quan công tố tội phạm có tổ chức, thu giữ máy chủ và camera giám sát của nhà máy, còn quyền tổng thống Aleksandar Cupic nói sẽ tìm cách \"quốc tế hóa\" cuộc điều tra, theo The Times. Lực lượng cứu hộ chỉ tiếp cận an toàn được hiện trường hôm thứ Năm, sau khi đám cháy kéo dài từ thứ Bảy tới thứ Tư mới được dập tắt; 48 người đã được cứu khỏi đống đổ nát.",
+            "Động cơ bị nghi ngờ nằm ở chuỗi cung ứng đạn dược: Prva Iskra liên quan tới hai công ty quốc phòng Serbia Krušik và Sloboda, từng bị cơ quan tình báo đối ngoại SVR của Nga cáo buộc cung cấp đạn dược tới Ukraine, theo The Insider được Kyiv Independent dẫn lại. NYT lưu ý quy mô tàn phá ở Serbia vượt xa hầu hết các vụ phá hoại trước đây bị quy cho Nga ở châu Âu — Viện Nghiên cứu Chiến lược Quốc tế (IISS) ước tính các vụ tấn công phá hoại của Nga vào châu Âu tăng 16% trong năm 2026. EU đã cam kết 60 triệu euro viện trợ khẩn cấp cho Serbia khắc phục hậu quả. CIA và Văn phòng Giám đốc Tình báo Quốc gia Mỹ chưa bình luận về bản tin."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/"
+            },
+            {
+              ten: "The Kyiv Independent",
+              link: "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+            },
+            {
+              ten: "Arab News (AFP)",
+              link: "https://www.arabnews.pk/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3010518"
+            }
+          ],
+          gio: "Sáng, Dec 20"
+        },
         {
           tieuDe: "EU mở toàn bộ 6 cụm đàm phán gia nhập với Ukraine và Moldova: mốc lịch sử giữa chiến tranh, nhưng nhà nước pháp quyền quyết định chặng tiếp theo",
           baiViet: [
@@ -33,52 +79,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 19"
-        },
-        {
-          tieuDe: "Tám nước họp ở Berlin đòi chấm dứt tấn công tàu thương mại: Hormuz, Bab el-Mandeb và Biển Đen cùng bị gọi tên trong một tuyên bố",
-          baiViet: [
-            "Ngoại trưởng tám nước Đức, Pháp, Anh, Ý, Ai Cập, Pakistan, Ả Rập Xê Út và Thổ Nhĩ Kỳ hôm thứ Sáu 18/12 đã họp tại Berlin và kêu gọi chấm dứt các cuộc tấn công vào tàu thương mại đang làm gián đoạn những tuyến hàng hải sống còn, Reuters và hãng tin AP cùng đưa tin. Trong tuyên bố chung, các bộ trưởng nói xung đột đang cản trở chuỗi cung ứng toàn cầu cùng dòng chảy năng lượng, phân bón và lương thực, tác động tới các nhóm dân cư dễ tổn thương trong khu vực và xa hơn. Arab News cho biết tuyên bố nhấn mạnh nhu cầu bảo đảm lưu thông tự do, không bị cản trở, an toàn và bảo mật qua eo biển Hormuz và eo Bab el-Mandab theo luật quốc tế.",
-            "Ba điểm nóng được nêu đích danh với ba tác nhân khác nhau: các cuộc tấn công của Nga vào tàu chở ngũ cốc ở Biển Đen, việc Iran phong tỏa và đánh tàu gần như hằng ngày ở Hormuz, cùng các đòn của lực lượng Houthi ở Bab el-Mandeb, cửa ngõ vào Biển Đỏ. Ngoại trưởng Đức Johann Wadephul, chủ nhà cuộc họp theo cơ chế E4–R4, nói các cuộc tấn công vào tàu ngũ cốc đang tước nguồn lương thực của những người nghèo nhất thế giới, còn phong tỏa Hormuz gây thiếu năng lượng và đẩy giá tại các trạm xăng trên toàn cầu. AP ghi nhận các bộ trưởng cũng đòi ngừng bắn ngay lập tức đối với xuất khẩu ngũ cốc qua Biển Đen và ủng hộ các nỗ lực ngoại giao nhằm ngăn leo thang thêm ở vùng Vịnh.",
-            "Cuộc họp Berlin là lần thứ hai theo định dạng này sau cuộc họp đầu tiên ở Istanbul hồi tháng 10, và nhóm dự kiến họp lại tại Ai Cập vào đầu năm 2027, theo AP và The Express Tribune. Tuyên bố hoan nghênh các sáng kiến đa phương mang tính phòng thủ, không leo thang để bảo vệ hàng hải như chiến dịch Aspides của EU và liên minh phòng thủ hàng hải do Ả Rập Xê Út dẫn đầu. Bối cảnh là chỉ một ngày trước đó, các nguồn an ninh hàng hải nói Iran đã đánh trúng ít nhất tám tàu dầu khắp Trung Đông trong 24 giờ, con số lớn nhất trong một ngày kể từ khi chiến tranh Mỹ–Israel với Iran bắt đầu hồi tháng 2 — cho thấy tuyên bố Berlin đến ngay khi rủi ro trên biển đang ở mức cao nhất trong nhiều tháng."
-          ],
-          nguon: [
-            {
-              ten: "Reuters (qua ThePrint)",
-              link: "https://theprint.in/world/eight-nations-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin/3130896/"
-            },
-            {
-              ten: "Associated Press",
-              link: "https://staging.compuserve.com/news/story/0001/20261218/3b9c8cabeea340f2e2840462fc15b3e0"
-            },
-            {
-              ten: "Arab News",
-              link: "https://www.arabnews.com/world/eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb-3016963"
-            }
-          ],
-          gio: "Sáng, Dec 19"
-        },
-        {
-          tieuDe: "Ukraine đánh cầu Crimea lần nữa trong đêm, giao thông qua cầu Kerch bị đình chỉ chỉ sáu ngày trước đợt ngừng bắn lễ hội đầu tiên",
-          baiViet: [
-            "Ukraine hôm thứ Sáu 18/12 đã tấn công cầu nối Nga với Crimea, khiến toàn bộ giao thông qua cây cầu bị đình chỉ, Reuters dẫn lời người đứng đầu chính quyền do Moskva cài đặt tại Crimea, Sergei Aksyonov, cho biết. Ông Aksyonov không công bố chi tiết thiệt hại, chỉ nói mọi lực lượng khẩn cấp cần thiết đang làm việc tại hiện trường. Kyiv Independent cho biết các vụ nổ được nghe thấy gần cầu lúc 3 giờ 38 phút sáng giờ địa phương trong lúc Crimea có báo động không kích, và các kênh theo dõi độc lập ghi nhận nhiều đòn đánh nhắm vào vòm đường sắt còn lại cuối cùng của cầu.",
-            "Hậu quả giao thông hiện rõ ngay trong buổi sáng: công ty đường sắt địa phương đình chỉ tạm thời các chuyến tàu khách tuyến Kerch–Taman nối Crimea với vùng Krasnodar của Nga, theo Kyiv Independent và The New Voice of Ukraine. Phần đường bộ của cầu vốn đã ngừng lưu thông từ tháng trước, khi một đòn đánh của Ukraine làm sập một nhịp của phần đường chính xuống nước hôm 17/11; từ đó tàu khách chỉ chạy lại trên một đường ray duy nhất. Cây cầu dài 19 km, khánh thành năm 2018, là dự án biểu tượng gắn Crimea — bán đảo Nga sáp nhập từ Ukraine năm 2014 — với đất liền Nga.",
-            "Đòn đánh diễn ra trong bối cảnh nhạy cảm: theo đề xuất của Tổng thống Mỹ Donald Trump, Nga và Ukraine dự kiến tuân thủ ba đợt ngừng bắn 48 giờ từ 24/12 tới 8/1 dịp Giáng sinh và Năm mới, và hôm thứ Năm Điện Kremlin vừa nói các đợt ngừng bắn sẽ phủ cả Biển Đen nếu Kyiv không tấn công tàu thuyền tại đó. Reuters lưu ý sau vụ cầu bị đánh tháng trước, Tổng thống Vladimir Putin từng thề đáp trả mạnh tay và tuyên bố không còn moratorium nào đối với các cuộc tấn công vào tàu thuyền ở Biển Đen — cho thấy khoảng lặng lễ hội sắp tới vẫn rất mong manh khi hai bên tiếp tục đánh vào hạ tầng và tuyến vận tải của nhau."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
-            },
-            {
-              ten: "Kyiv Independent",
-              link: "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
-            },
-            {
-              ten: "The New Voice of Ukraine",
-              link: "https://english.nv.ua/russian-war/crimean-bridge-attacked-by-missiles-aksyonov-confirms-new-strike-and-closure-50669168.html"
-            }
-          ],
-          gio: "Chiều, Dec 18"
         }
       ]
     },
@@ -86,6 +86,52 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Thượng viện Mỹ chặn dự luật quốc phòng khoảng 1.000 tỷ USD với tỷ lệ 56-42 vì bất đồng về chiến tranh Iran: chuỗi 65 năm thông qua NDAA đứng trước nguy cơ đứt gãy",
+          baiViet: [
+            "Thượng viện Mỹ rạng sáng Chủ nhật 20/12 từ chối đưa dự luật chính sách quốc phòng thường niên ra xem xét, bất chấp nỗ lực của lãnh đạo Cộng hòa nhằm thông qua trước khi đảng Dân chủ nắm quyền kiểm soát Quốc hội vào ngày 3/1/2027, Reuters, USA TODAY và CNN cùng đưa tin. Cuộc bỏ phiếu thủ tục đạt 56 phiếu thuận, 42 phiếu chống — thiếu bốn phiếu so với ngưỡng 60 cần thiết. Đạo luật Ủy quyền Quốc phòng Quốc gia (NDAA) trị giá khoảng 1.000 tỷ USD, ấn định tăng lương cho quân nhân và chính sách của Lầu Năm Góc trong năm tới; nếu không được thông qua, đây sẽ là lần đầu tiên sau 65 năm Quốc hội không phê chuẩn được gói luật vốn được coi là bắt buộc phải qua này.",
+            "Nút thắt nằm ở chiến tranh Iran: các nghị sĩ Dân chủ ở cả hai viện từ chối ủng hộ NDAA nếu văn bản không kèm điều khoản cắt nguồn tài trợ cho các hành động tấn công vào Iran, cho rằng Tổng thống Donald Trump đã xâm phạm thẩm quyền tuyên chiến của Quốc hội. Nhiều tuần đàm phán giữa hai đảng và Nhà Trắng về ngôn ngữ thỏa hiệp không đi tới kết quả. Trong khoảnh khắc kịch tính rạng sáng Chủ nhật, Chủ tịch Ủy ban Quân vụ Thượng viện Roger Wicker phản đối thỏa thuận nhất trí mở loạt bỏ phiếu cuối năm — được hiểu là không chấp nhận rời Washington tay trắng — trước khi nhượng bộ sau hơn nửa giờ trao đổi căng thẳng ngay trên sàn Thượng viện.",
+            "Phiên họp xuyên đêm vẫn thông qua được các gói khác: gia hạn Mục 702 của Đạo luật Giám sát Tình báo Nước ngoài (FISA) — chương trình cho phép cơ quan tình báo Mỹ truy cập tin nhắn, cuộc gọi và thư điện tử của người nước ngoài ở ngoài nước Mỹ mà không cần lệnh tòa — với tỷ lệ 73-25, kéo dài tới tháng 6/2027; cùng dự luật cải tổ thể thao đại học 71-27. Thượng viện nghỉ họp lúc 4 giờ 25 phút sáng, Hạ viện dự kiến trở lại thứ Hai 21/12, nhưng chưa rõ có nỗ lực nào nữa cho NDAA trước cuối năm hay không — để lại dấu hỏi lớn về lương, phụ cấp và chính sách quân sự của Mỹ bước vào năm 2027."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/"
+            },
+            {
+              ten: "USA TODAY",
+              link: "https://www.usatoday.com/story/news/politics/2026/12/20/senate-final-sprint-college-sports-health-care/93315634007/"
+            },
+            {
+              ten: "CNN",
+              link: "https://www.cnn.com/2026/12/20/politics/senate-vote-ndaa-fisa-college-sports-hnk?cid=external-feeds_iluminar_meta"
+            }
+          ],
+          gio: "Chiều, Dec 20"
+        },
+        {
+          tieuDe: "Thảm kịch Lampedusa: số người chết tăng lên 19, gồm 9 trẻ em, khi xuồng cao su đâm đá cách bờ chỉ vài mét trong Ngày Di dân Quốc tế",
+          baiViet: [
+            "Lực lượng cứu hộ Ý hôm thứ Bảy 19/12 vớt thêm bốn thi thể ngoài khơi đảo Lampedusa, nâng số người chết trong vụ đắm xuồng cao su chở người di cư lên 19 người, gồm chín phụ nữ, chín trẻ em và một thiếu niên, AFP qua Channel News Asia, Reuters và The Hindu cùng đưa tin. Chiếc xuồng đen dài 8 mét đâm vào đá gần Cala Maluk ở bờ nam hòn đảo ngay sau nửa đêm thứ Sáu, \"chỉ cách nơi an toàn vài mét\" theo tổ chức Save the Children — đúng Ngày Di dân Quốc tế 18/12. Ba mươi hai người sống sót, bốn người phải nhập viện; một bé gái thiệt mạng mặc áo thun in chữ \"Hope\" (Hy vọng), thị trưởng Lampedusa Filippo Mannino kể với truyền thông Ý.",
+            "Nhóm di cư rời Zuwara, Libya, sáng thứ Tư 16/12 với khoảng 49–51 người từ Ethiopia, Ghana, Nigeria, Sudan và Somalia, trả cho bọn buôn người từ 700 tới 6.000 euro tùy quốc tịch, theo lực lượng tuần duyên và Hội Chữ thập đỏ Ý. Một người được cho là đã rơi xuống biển trong hành trình, và giới chức vẫn kiểm tra xem còn ai mất tích hay không sau khi tổng số người chết cộng người sống sót đã vượt con số ban đầu. Bốn xuồng khác chở tổng cộng 133 người cũng tới Lampedusa trong đêm, nâng số người tại trung tâm tiếp nhận của Chữ thập đỏ trên đảo lên 448.",
+            "Tuyến vượt biển Địa Trung Hải trung tâm từ Bắc Phi sang Nam Âu là tuyến di cư chết chóc nhất thế giới theo Tổ chức Di cư Quốc tế (IOM): hơn 1.200 người đã chết hoặc mất tích trên tuyến này trong năm 2026, trong khi gần 30.000 người tới được Ý từ đầu năm theo UNHCR. Đây là thảm kịch chết chóc nhất ngoài khơi Lampedusa kể từ tháng 4, khi 19 thi thể được tìm thấy trên một xuồng hỏng máy. Người phát ngôn Sea-Watch nói với la Repubblica rằng con số thật của năm 2026 là \"ít người tới hơn, nhiều người chết hơn\" — trong bối cảnh chính phủ Thủ tướng Giorgia Meloni siết chặt chính sách di cư, còn các tổ chức nhân đạo cảnh báo bọn buôn người chỉ càng liều lĩnh hơn."
+          ],
+          nguon: [
+            {
+              ten: "AFP qua Channel News Asia",
+              link: "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236"
+            },
+            {
+              ten: "The Hindu",
+              link: "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece"
+            },
+            {
+              ten: "CNN",
+              link: "https://www.cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl?cid=external-feeds_iluminar_meta"
+            }
+          ],
+          gio: "Sáng, Dec 20"
+        },
         {
           tieuDe: "Pháp thông qua ngân sách 2027 sau 14 cuộc bỏ phiếu bất tín nhiệm: chính phủ thiểu số của Lecornu sống sót nhờ phiếu trắng của cực hữu",
           baiViet: [
@@ -108,52 +154,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 19"
-        },
-        {
-          tieuDe: "Nhật Bản cam kết thêm 3,5 tỷ USD cho Ukraine tại cuộc họp tài chính G7 cuối cùng của năm, ghế chủ tịch chuyển từ Pháp sang Mỹ",
-          baiViet: [
-            "Nhật Bản sẽ cấp thêm 3,5 tỷ USD hỗ trợ cho Ukraine thông qua cơ chế tăng cường tín dụng cho các khoản vay của Ngân hàng Thế giới, Bộ trưởng Tài chính Satsuki Katayama thông báo sau cuộc họp trực tuyến của các bộ trưởng tài chính và thống đốc ngân hàng trung ương G7 hôm thứ Năm 17/12, Kyodo News và Jiji Press cùng đưa tin. Khoản hỗ trợ nhằm đáp ứng nhu cầu tài chính của Ukraine trong năm tới khi cuộc xâm lược của Nga vẫn tiếp diễn. Đây là cuộc họp đầu tiên của giới chức tài chính G7 sau khoảng hai tháng, kể từ cuộc gặp trực tiếp tại Thái Lan hồi tháng 10.",
-            "Chương trình nghị sự của cuộc họp vượt xa Ukraine: các bộ trưởng thảo luận diễn biến kinh tế và tài chính toàn cầu, bày tỏ lo ngại công suất sản xuất dư thừa của Trung Quốc trong hàng loạt mặt hàng gồm xe điện và thép đang làm suy yếu năng lực sản xuất và việc làm ở các nước khác, cùng các vấn đề kiểm soát xuất khẩu khoáng sản trọng yếu, giá dầu, an toàn trí tuệ nhân tạo và đe dọa an ninh mạng từ các hệ thống AI ngày càng tinh vi, theo Kyodo. Cuộc họp cũng đánh dấu việc G7 chuyển giao ghế chủ tịch từ Pháp sang Mỹ, nước sẽ đảm nhiệm vai trò này trong năm 2027, trong khi Anh sẽ chủ trì G20.",
-            "Cam kết của Tokyo đến trong tuần Nhật Bản đồng thời công bố chiến lược an ninh mới và ngân sách quốc phòng 5 năm kỷ lục, cho thấy nước này đang tăng cả chi tiêu quốc phòng trong nước lẫn hỗ trợ tài chính cho Ukraine. Cơ chế qua Ngân hàng Thế giới cho phép khoản bảo lãnh tín dụng của Nhật Bản huy động các khoản vay lớn hơn cho Kyiv mà không cần chuyển tiền trực tiếp. Với Ukraine, nhu cầu tài chính năm 2027 là bài toán then chốt khi chiến tranh bước sang năm thứ năm và các đợt ngừng bắn lễ hội sắp tới vẫn chưa bảo đảm được một thỏa thuận hòa bình lâu dài."
-          ],
-          nguon: [
-            {
-              ten: "Kyodo News",
-              link: "https://www.kyodonews.net/articles/-/94912"
-            },
-            {
-              ten: "Jiji Press (qua Nippon.com)",
-              link: "https://www.nippon.com/en/articles/-/59161"
-            },
-            {
-              ten: "Japan Today (Kyodo)",
-              link: "https://japantoday.com/category/politics/update1-japan-vows-additional-3.5-bil.-in-aid-to-ukraine-at-online-g7-meeting"
-            }
-          ],
-          gio: "Sáng, Dec 19"
-        },
-        {
-          tieuDe: "Nhật Bản công bố chiến lược an ninh mới: chuẩn bị cả nhà máy và hộ gia đình cho xung đột kéo dài, ngân sách quốc phòng 5 năm 66,3 nghìn tỷ yên",
-          baiViet: [
-            "Nhật Bản hôm thứ Sáu 18/12 tuyên bố sẽ chuẩn bị cho quân đội, ngành công nghiệp và toàn xã hội bước vào một cuộc xung đột kéo dài, rút bài học từ cuộc chiến của Nga ở Ukraine trong lúc đẩy nhanh đợt tăng cường quân sự lớn nhất kể từ Thế chiến thứ hai để đối phó sức mạnh ngày càng lớn của Trung Quốc, Reuters và Channel News Asia cùng đưa tin. Kế hoạch an ninh quốc gia mới của chính phủ Thủ tướng Sanae Takaichi vạch ra các biện pháp chuyển dây chuyền sản xuất dân sự sang phục vụ quân sự khi có chiến tranh, dự trữ đạn dược và sản xuất hàng loạt máy bay không người lái để bổ sung hoặc thay thế khí tài có người lái đắt đỏ.",
-            "Tokyo tuần trước đã công bố ngân sách quân sự 5 năm kỷ lục 66,3 nghìn tỷ yên, khoảng 410 tỷ USD, tăng 54% so với kế hoạch năm 2022, theo Reuters; Nikkei Asia cho biết ba văn kiện — Chiến lược An ninh Quốc gia, Chiến lược Quốc phòng Quốc gia và Chương trình Tăng cường Quốc phòng giai đoạn tài khóa 2027–2031 — được sửa đổi sớm hơn dự kiến theo chỉ đạo của bà Takaichi sau khi nhậm chức tháng 10/2025, với trọng tâm mới là khả năng tiếp tục chiến đấu, drone và phương tiện không người lái, trí tuệ nhân tạo và phòng thủ mạng. Chiến lược cũng tính tới việc mở rộng hầm trú ẩn sơ tán, chuẩn bị cho thiếu hụt lương thực, nhiên liệu và thuốc men, bảo vệ hạ tầng điện, nước và thông tin liên lạc.",
-            "Điểm gây chú ý nhất là Nhật Bản mở cửa cho tàu ngầm trang bị ống phóng thẳng đứng mang tên lửa và cân nhắc dùng lò phản ứng hạt nhân để vận hành, quyết định về động cơ dự kiến đưa ra vào năm 2028, trong khi vẫn tái khẳng định nguyên tắc không sở hữu, không sản xuất và không cho phép vũ khí hạt nhân trên lãnh thổ, theo Reuters và Nikkei Asia. Chi tiêu quân sự hằng năm dự kiến bình quân 1,9% GDP, còn chi tiêu an ninh rộng hơn có thể chạm khoảng 3% GDP vào năm tài khóa 2031. Khoảng trống công nghiệp drone là một động lực: năm ngoái Nhật Bản chỉ xuất khẩu hơn 1.100 drone so với khoảng 123.000 chiếc của Đài Loan, nên Tokyo muốn huy động cả các nhà cung cấp linh kiện ô tô vào chuỗi sản xuất quốc phòng."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/"
-            },
-            {
-              ten: "Nikkei Asia",
-              link: "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
-            },
-            {
-              ten: "Channel News Asia",
-              link: "https://www.channelnewsasia.com/east-asia/japan-security-prepare-military-civilians-prolonged-conflict-6725141"
-            }
-          ],
-          gio: "Chiều, Dec 18"
         }
       ]
     },
@@ -161,6 +161,52 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Ấn Độ và Pakistan triệu tập nhà ngoại giao của nhau sau vụ bắn chết người đàn ông ở biên giới Punjab: một bên nói kẻ xâm nhập mang 4 kg heroin, bên kia nói nông dân không vũ trang",
+          baiViet: [
+            "Ấn Độ và Pakistan hôm Chủ nhật 20/12 đồng loạt triệu tập nhà ngoại giao cấp cao của nhau để phản đối vụ lực lượng biên phòng Ấn Độ bắn chết một người đàn ông Pakistan gần biên giới quốc tế ở bang Punjab ngày 17/12, Reuters, The Economic Times và Dawn cùng đưa tin. Bộ Ngoại giao Ấn Độ trao công hàm phản đối mạnh mẽ về các vụ xâm nhập xuyên biên giới lặp đi lặp lại; phía Pakistan triệu tập phó cao ủy Ấn Độ tại Islamabad để phản đối điều họ gọi là vụ nổ súng vô cớ. Hai phiên bản về cùng một cái chết hoàn toàn trái ngược nhau.",
+            "Theo New Delhi, khoảng 4 giờ sáng 17/12, trong bóng tối và sương mù dày đặc ở khu vực Ferozepur, một kẻ xâm nhập có vũ trang đã vào sâu 180 mét trong lãnh thổ Ấn Độ và nổ súng vào đội tuần tra của Lực lượng An ninh Biên giới (BSF), buộc binh sĩ đáp trả tự vệ. Khám xét hiện trường, BSF thu 4 kg heroin, một khẩu súng ngắn, vỏ đạn đã bắn, 16.650 rupee Pakistan, một gói thuốc lá sản xuất tại Pakistan và thẻ căn cước công dân Pakistan mang tên Mohd Aslam, sinh năm 1990, trú tại Amenpura, huyện Kasur. Ấn Độ yêu cầu Islamabad điều tra các vụ xâm nhập cùng đường dây buôn lậu đứng sau, kể cả khả năng lực lượng bảo vệ biên giới Pakistan tiếp tay, và nói thi thể vẫn do BSF giữ vì phía Pakistan từ chối nhận dạng và tiếp nhận.",
+            "Islamabad bác bỏ toàn bộ: Bộ Ngoại giao Pakistan nói người thiệt mạng là Aslam, nông dân làng Nagar Amanpura, một dân thường không vũ trang, không hề vượt biên giới và không gây đe dọa nào; cảnh sát Kasur nói điều tra sơ bộ không tìm thấy bằng chứng xâm nhập. Pakistan yêu cầu Ấn Độ điều tra ngay lập tức, minh bạch và công bằng, đồng thời nhắc đây là vụ việc thứ hai cùng khu vực trong chưa đầy ba tháng, sau vụ hai dân thường Pakistan bị BSF bắn chết hồi tháng 10. Tranh cãi quanh một thi thể chưa ai nhận cho thấy đường biên giới quốc tế ở Punjab và Jammu — nơi hai nước hạt nhân vẫn thường xuyên cáo buộc nhau xâm nhập và buôn lậu — tiếp tục là điểm nóng dễ bùng phát nhất của Nam Á."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/"
+            },
+            {
+              ten: "The Economic Times",
+              link: "https://economictimes.indiatimes.com/news/india/ensure-respect-for-sanctity-of-international-border-mea-summons-pak-hc-diplomat-lodges-demarche-over-infiltration-attempt/articleshow/136892848.cms"
+            },
+            {
+              ten: "Dawn",
+              link: "https://www.dawn.com/news/print/2052559"
+            }
+          ],
+          gio: "Chiều, Dec 20"
+        },
+        {
+          tieuDe: "Hàn Quốc vào câu lạc bộ xuất khẩu 1.000 tỷ USD nhờ chip AI, nhưng hộ gia đình chỉ nhận 7% phần giá trị thặng dư: thu nhập thực giảm 2,1%",
+          baiViet: [
+            "Hàn Quốc đã trở thành quốc gia thứ tư trên thế giới — sau Đức, Mỹ và Trung Quốc — đạt mốc xuất khẩu 1.000 tỷ USD trong một năm, cán mốc ngày 19/11 và đạt 1.051,8 tỷ USD lũy kế 11 tháng với thặng dư thương mại khoảng 343,3 tỷ USD, theo số liệu hải quan được Market Times, Yonhap Infomax và Nikkei Asia dẫn lại. Riêng tháng 11, xuất khẩu tăng gấp đôi so với cùng kỳ lên kỷ lục 121,6 tỷ USD, trong đó bán dẫn chiếm hơn một nửa với khoảng 63,2 tỷ USD nhờ cơn sốt chip bộ nhớ phục vụ trí tuệ nhân tạo. Ngân hàng Trung ương Hàn Quốc nâng dự báo tăng trưởng 2026 lên 3,9%.",
+            "Nhưng phần lợi ích chảy tới hộ gia đình rất mỏng. Ngân hàng Trung ương ước tính giá trị gia tăng thặng dư mà doanh nghiệp tạo ra nhờ bùng nổ bán dẫn năm 2026 khoảng 576 nghìn tỷ won; trong đó doanh nghiệp giữ 328 nghìn tỷ won (57%), chính phủ nhận 177 nghìn tỷ (31%) qua thuế, còn hộ gia đình chỉ nhận 41 nghìn tỷ won — 7%. Thu nhập hộ gia đình bình quân tháng quý III tăng 0,8% danh nghĩa lên 5,48 triệu won nhưng thu nhập thực sau lạm phát giảm 2,1%, lần giảm đầu tiên sau 10 quý; thu nhập của nhóm 20% giàu nhất tăng 1,4% trong khi nhóm 20% nghèo nhất giảm 2,7%, theo số liệu thống kê quốc gia được No Cut News phân tích.",
+            "Khoảng cách giữa kỷ lục xuất khẩu và đời sống thường nhật đang thành vấn đề chính trị: khảo sát Realmeter đầu tháng 12 cho thấy 80% người được hỏi nói họ không cảm nhận được cải thiện trong đời sống dù xuất khẩu đạt 1.000 tỷ USD và các chỉ số kinh tế tích cực. Thống đốc Ngân hàng Trung ương Shin Hyun-song thừa nhận lợi nhuận chip sẽ chảy tới phần còn lại của nền kinh tế qua thuế doanh nghiệp, cổ tức và đầu tư — nhưng chậm. Với dân số 51,6 triệu người, Hàn Quốc là nước nhỏ nhất trong câu lạc bộ 1.000 tỷ USD và có xuất khẩu bình quân đầu người cao nhất tại thời điểm cán mốc, 19.376 USD; thách thức của năm 2027 là biến kỷ lục đó thành thu nhập thật cho các hộ gia đình."
+          ],
+          nguon: [
+            {
+              ten: "Market Times (MTIMES)",
+              link: "https://mtimes.net/article/1966"
+            },
+            {
+              ten: "No Cut News",
+              link: "https://en.nocutnews.co.kr/news/6620922"
+            },
+            {
+              ten: "Yonhap Infomax",
+              link: "https://en.infomaxai.com/news/articleView.html?idxno=151682"
+            }
+          ],
+          gio: "Sáng, Dec 20"
+        },
         {
           tieuDe: "Ngân hàng Trung ương Nga giữ lãi suất 14% lần thứ ba liên tiếp nhưng cảnh báo có thể tăng năm 2027: lạm phát 7,7–7,8% vượt dự báo, drone đánh nhà máy lọc dầu đẩy giá xăng",
           baiViet: [
@@ -183,52 +229,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Chiều, Dec 19"
-        },
-        {
-          tieuDe: "Biên bản RBI hé lộ lý do Ấn Độ tăng lãi suất 0,5 điểm lên 6%: 5–1 phiếu cho cú tăng mạnh khi lạm phát vượt trần 6%",
-          baiViet: [
-            "Phần lớn các nhà hoạch định chính sách của Ngân hàng Dự trữ Ấn Độ (RBI) ủng hộ một đợt tăng lãi suất lớn hơn thường lệ để neo giữ kỳ vọng lạm phát và củng cố uy tín chống lạm phát của ngân hàng trung ương, khi áp lực giá lan rộng, Reuters dẫn biên bản cuộc họp công bố hôm thứ Sáu 18/12. Ủy ban Chính sách Tiền tệ của RBI đầu tháng này đã nâng lãi suất repo thêm 0,5 điểm phần trăm lên 6%, sau đợt tăng 0,25 điểm hồi tháng 10, và giữ nguyên lập trường thắt chặt có kiểm soát. Fortune India cho biết cuộc bỏ phiếu là 5–1, thành viên duy nhất Nagesh Kumar ủng hộ mức tăng nhỏ hơn 0,25 điểm.",
-            "Số liệu đứng sau quyết định khá rõ: lạm phát bán lẻ Ấn Độ tăng lên 6,1% trong tháng 10 từ 5,5% trong tháng 9, vượt trần trên của khung dung sai 2–6% lần đầu tiên sau hai năm, trong khi lạm phát lõi cũng tăng lên 4,5%, theo Moneycontrol và The Hindu BusinessLine. Thống đốc Sanjay Malhotra nói lạm phát tăng nhanh hơn dự kiến, áp lực giá lan sang nhiều mặt hàng hơn, kỳ vọng lạm phát vẫn cao và dự báo mới cho thấy lạm phát quanh mức 6% trong thời gian dài, nên cần một phản ứng mạnh và quyết liệt. RBI nâng dự báo lạm phát năm tài khóa 2026–27 lên 5,3%, với các quý tới ở mức 6,3% và 6,1%, đồng thời nâng dự báo tăng trưởng GDP thực lên 7,5%.",
-            "Các thành viên còn nêu rủi ro El Niño đối với giá lương thực, tăng trưởng tín dụng mạnh và việc doanh nghiệp chuyển chi phí đầu vào sang người tiêu dùng trong nhiều ngành dịch vụ gồm vận tải và nhà hàng, theo The Economic Times. Ông Malhotra nhấn mạnh chưa có lộ trình định sẵn cho lãi suất và việc cắt giảm lãi suất chưa nằm trong kế hoạch gần, nhưng cũng lưu ý tăng trưởng vẫn vững nên đợt tăng này không dự kiến làm đà tăng trưởng chậm lại đáng kể. Với một nền kinh tế G20 tăng trưởng nhanh nhất trong nhóm lớn, cú tăng mạnh của RBI cho thấy ưu tiên đã chuyển hẳn từ hỗ trợ tăng trưởng sang đưa lạm phát về mục tiêu 4%."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/india/india-rate-panel-favoured-forceful-hike-anchor-inflation-expectations-minutes-2026-12-18/"
-            },
-            {
-              ten: "Fortune India",
-              link: "https://www.fortuneindia.com/amp/story/personal-finance/banking/rbi-mpc-minutes-six-member-panel-votes-5-1-for-50-bps-rate-hike-inflation-seen-above-or-near-6-for-three-quarters/176828"
-            },
-            {
-              ten: "Moneycontrol",
-              link: "https://www.moneycontrol.com/news/business/banks/rbi-mpc-minutes-members-flag-broadening-inflation-risks-el-ni-o-threat-differ-on-pace-of-rate-hikes-14107104.html"
-            }
-          ],
-          gio: "Sáng, Dec 19"
-        },
-        {
-          tieuDe: "BOJ chính thức nâng lãi suất lên 1,5% với tỉ lệ phiếu 7–2, lần tăng thứ ba trong một năm đầu tiên sau 37 năm: đồng yen vẫn quanh 161 yên đổi một đô la",
-          baiViet: [
-            "Ngân hàng Trung ương Nhật Bản (BOJ) hôm thứ Sáu 18/12 đã nâng lãi suất chính sách thêm 0,25 điểm phần trăm lên 1,5%, mức cao nhất kể từ năm 1995, đúng như dự báo rộng rãi của thị trường, Reuters và The Straits Times đưa tin. Quyết định được thông qua với tỉ lệ phiếu 7–2, hai thành viên Toichiro Asada và Ayano Sato bỏ phiếu giữ nguyên lãi suất. Kyodo lưu ý đây là lần tăng thứ ba của BOJ trong năm nay sau các đợt tháng 6 và tháng 9, và là lần đầu tiên sau 37 năm ngân hàng trung ương này nâng lãi suất ba lần trong một năm dương lịch.",
-            "Động lực là lạm phát và đồng yen: lạm phát lõi hằng năm của Nhật Bản tăng lên 2,6% trong tháng 11, cao hơn mục tiêu 2% của BOJ và là tốc độ nhanh nhất trong một năm, theo số liệu công bố cùng ngày được Reuters dẫn lại. BOJ giữ nguyên định hướng sẽ tiếp tục nâng lãi suất và nhận định điều kiện tài chính vẫn nới lỏng ngay cả sau đợt tăng này — tín hiệu còn dư địa thắt chặt thêm. Đồng yen mạnh lên từ đáy bốn tháng sau thông báo nhưng vẫn đứng quanh 161,15 yên đổi một đô la, cho thấy chênh lệch lãi suất với Mỹ vẫn đè nặng lên đồng tiền Nhật Bản.",
-            "Thị trường giờ dồn sự chú ý vào nhịp tăng của năm 2027: thăm dò của Reuters cho thấy các nhà kinh tế kỳ vọng BOJ nâng tiếp lên 1,75% vào cuối tháng 3 và chạm 2% trước năm 2028. Quyết định của BOJ đến sau đợt tăng lãi suất của Ngân hàng Trung ương châu Âu, trong khi Ngân hàng Anh bất ngờ đứng yên, mở ra khả năng chính sách tiền tệ của các nền kinh tế lớn phân kỳ trong năm tới giữa bất ổn toàn cầu, theo Reuters. Với các nước châu Á vay nợ bằng đồng yen hoặc phụ thuộc nhập khẩu từ Nhật Bản, chi phí vốn tăng dần của Tokyo là biến số cần theo dõi trong năm 2027."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
-            },
-            {
-              ten: "The Straits Times",
-              link: "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-31-year-high-signal-more-hikes"
-            },
-            {
-              ten: "Kyodo News",
-              link: "https://english.kyodonews.net/articles/-/94956"
-            }
-          ],
-          gio: "Chiều, Dec 18"
         }
       ]
     }
