@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "19/12/2026",
+  capNhat: "20/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -3956,6 +3956,202 @@ window.LUAT_QUOC_TE = {
             {
                 "ten": "DLA Piper — Data protection laws in Brunei",
                 "link": "https://www.dlapiperdataprotection.com/index.html?t=law&c=BN"
+            }
+        ]
+    },
+    {
+        "id": "bg-toc-do-trung-binh-2025",
+        "nuoc": "bg",
+        "tieuDe": "Bulgaria 2025: camera đo tốc độ trung bình cả đoạn đường, vượt quá 40 km/h trong khu dân cư bị tước bằng lái 2 tháng",
+        "tomTat": "Từ đầu tháng 9/2025, Bulgaria áp dụng kiểm soát tốc độ trung bình trên các đoạn đường được chứng nhận: hai camera ở đầu và cuối đoạn ghi thời gian, biển số rồi tính tốc độ trung bình, nên giảm tốc chỉ tại camera không còn tránh được phạt. Vượt tốc độ trong khu dân cư trên 40 km/h bị phạt 600 leva và tước quyền lái xe 2 tháng; ngoài khu dân cư vượt trên 50 km/h cũng bị tước bằng 2 tháng. Luật đồng thời siết xe điện cá nhân: tối thiểu 16 tuổi, tối đa 25 km/h, bắt buộc mũ bảo hiểm, phạt 50–200 leva tùy hành vi.",
+        "ngay": "20/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/National_Assembly_main_building%2C_Sofia_20180224.jpg/960px-National_Assembly_main_building%2C_Sofia_20180224.jpg",
+        "muc": [
+            {
+                "h": "Luật sửa đổi nào, ban hành và hiệu lực khi nào?",
+                "p": [
+                    "Quốc hội Bulgaria đã thông qua sửa đổi Luật Giao thông đường bộ (Закон за движението по пътищата) cho phép camera giám sát của đô thị và hệ thống thu phí quốc gia phát hiện vi phạm tốc độ, đồng thời giám sát tốc độ trung bình trên các đoạn đường chỉ định. Văn bản sửa đổi được công bố tại Công báo số 64 ngày 05/08/2025.",
+                    "Phần lớn quy định, gồm tốc độ trung bình và xe điện cá nhân, có hiệu lực từ đầu tháng 9/2025; một số nhóm quy định khác lùi tới tháng 02/2026 và tháng 5/2026, trong đó có camera đô thị và vé phạt điện tử mới. Các nguồn phân tích chênh nhau một ngày khi tính mốc đầu tháng 9/2025, vì vậy bài viết dùng cách diễn đạt “đầu tháng 9/2025” thay vì khẳng định một ngày duy nhất.",
+                    "Giới hạn tốc độ ô tô con không đổi: 50 km/h trong khu dân cư, 90 km/h ngoài khu dân cư, 120 km/h trên đường tốc hành và 140 km/h trên cao tốc, trừ khi biển báo quy định khác. Luật bổ sung quy định cho phép đô thị lập “Zone 30” với giới hạn 30 km/h."
+                ]
+            },
+            {
+                "h": "Đo tốc độ trung bình hoạt động ra sao?",
+                "p": [
+                    "Luật mở rộng hành vi cấm vượt tốc độ sang tốc độ trung bình trên một đoạn đường. Cục Thu phí quốc gia Bulgaria (BG TOLL) giải thích hệ thống đo thời gian đi hết một đoạn, ví dụ 5 hoặc 10 km: cặp camera ở đầu và cuối đoạn ghi giờ chính xác, chụp biển số, tính thời gian và tốc độ trung bình rồi so với giới hạn của đoạn đó. Nếu vi phạm, người lái nhận vé phạt điện tử như vượt tốc độ thông thường, được thông báo qua SMS, email, cổng eGov hoặc ứng dụng di động.",
+                    "Bằng chứng số gồm ảnh lúc vào và ra khỏi đoạn cùng siêu dữ liệu; địa điểm vi phạm được coi là điểm cuối đoạn kiểm soát. Báo cáo của hệ thống thu phí kèm ảnh tĩnh hoặc video là chứng cứ về xe, biển số, ngày giờ, hướng đi, tốc độ trung bình và vị trí thiết bị, đồng thời dữ liệu được trao đổi với hệ thống thông tin tự động của Bộ Nội vụ để xử phạt hành chính.",
+                    "BG TOLL công bố danh sách các đoạn được chứng nhận ở cả hai chiều, ví dụ trên cao tốc Trakia, Hemus, Struma và Maritsa; danh sách được cập nhật khi có đoạn mới được chứng nhận hoặc kiểm định lại."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/National_Assembly_main_building%2C_Sofia%2C_October_2016_02.jpg/960px-National_Assembly_main_building%2C_Sofia%2C_October_2016_02.jpg"
+            },
+            {
+                "h": "Khung phạt vượt tốc độ: mọi con số",
+                "p": [
+                    "Trong khu dân cư, mức phạt theo Điều 182 là: vượt tới 10 km/h phạt 20 leva; 11–20 km/h phạt 50 leva; 21–30 km/h phạt 100 leva; 31–40 km/h phạt 400 leva; trên 40 km/h phạt 600 leva kèm tước quyền lái xe 2 tháng; trên 50 km/h phạt 700 leva kèm tước quyền lái 3 tháng, cộng thêm 50 leva cho mỗi 5 km/h vượt thêm.",
+                    "Ngoài khu dân cư, gồm cả cao tốc, các mức thấp tương tự tới 30 km/h; vượt 31–40 km/h phạt 300 leva; 41–50 km/h phạt 400 leva; trên 50 km/h phạt 600 leva kèm tước quyền lái 2 tháng, cộng 50 leva cho mỗi 5 km/h vượt thêm. Điểm mới được hãng tin quốc gia BTA nhấn mạnh là trước đây vượt trên 50 km/h ngoài khu dân cư chỉ bị phạt tiền, nay bị thêm tước bằng 2 tháng.",
+                    "Cùng thang phạt này áp dụng cho vượt tốc độ trung bình. Tái phạm thuộc diện tước bằng bị phạt gấp đôi và tước quyền lái 3 tháng; vi phạm có hệ thống bị phạt gấp ba và tước quyền lái 6 tháng. Vi phạm do camera ghi mà không kèm tước bằng thì vé phạt điện tử gửi cho chủ xe đăng ký; người lái có 14 ngày để nộp hoặc khai người lái thật, và nếu nộp trong 14 ngày chỉ phải trả 70% tiền phạt. Liên quan, vượt đèn đỏ hoặc không nhường người đi bộ trên vạch bị phạt 150 leva, tái phạm 300 leva kèm tước bằng 1 tháng."
+                ]
+            },
+            {
+                "h": "Xe điện cá nhân bị siết chặt",
+                "p": [
+                    "Người lái xe điện cá nhân (e-scooter) phải từ 16 tuổi trở lên, đi trên hạ tầng xe đạp hoặc sát mép phải đường nếu không có hạ tầng riêng, tốc độ tối đa 25 km/h, đội mũ bảo hiểm, bật đèn khi tầm nhìn giảm, mặc áo hoặc chi tiết phản quang, xuống xe dắt bộ khi qua vạch người đi bộ và phải có bảo hiểm trách nhiệm dân sự xe cơ giới còn hiệu lực.",
+                    "Luật cấm lái xe chưa đăng ký, chạy trên 25 km/h, chạy trên đường giới hạn trên 50 km/h trừ phố có hạ tầng xe đạp, lái ban đêm, chở người khác và đi vào khu chỉ dành cho người đi bộ. Mức phạt: không đội mũ 50 leva; lái ban đêm hoặc trên đường giới hạn trên 50 km/h (trừ phố có hạ tầng xe đạp) 100 leva; xe chưa đăng ký, chạy trên 25 km/h hoặc chở người 200 leva."
+                ]
+            },
+            {
+                "h": "Camera đô thị, tiền phạt đi đâu và lưu ý cho người lái",
+                "p": [
+                    "Đô thị vận hành thiết bị tự động trao đổi dữ liệu với hệ thống thông tin của Bộ Nội vụ để xử phạt; từ tháng 5/2026 thị trưởng được xây dựng, vận hành camera tự động và chuyển dữ liệu cho cảnh sát. Tiền phạt từ vi phạm do camera đô thị phát hiện được chia đều giữa đô thị và Quỹ An toàn giao thông của Bộ Nội vụ, phần của đô thị chỉ được chi cho hoạt động cải thiện an toàn giao thông.",
+                    "Lưu ý thực tế cho du khách tự lái: phanh gấp tại camera không còn hiệu quả trên đoạn kiểm soát tốc độ trung bình, và vé phạt được gửi cho chủ xe kể cả khi không có cảnh sát tại chỗ. Số tiền trong luật gốc ghi bằng leva; khi Bulgaria dùng euro, số quy đổi theo tỷ giá cố định 1 euro = 1,95583 leva. Bài viết tổng hợp từ BG TOLL, hãng tin quốc gia BTA và phân tích luật; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "BG TOLL — Cục Thu phí quốc gia Bulgaria, hỏi đáp về tốc độ trung bình và các đoạn được chứng nhận",
+                "link": "https://bgtoll.bg/vaprosi-i-otgovori"
+            },
+            {
+                "ten": "Bulgarian News Agency (BTA) — camera thu phí và camera đô thị theo dõi vượt tốc độ theo luật mới",
+                "link": "https://www.thefreelibrary.com/UPDATED+Toll+and+Municipal+Cameras+to+Track+Speeding+under+Newly...-a0849118647"
+            },
+            {
+                "ten": "Peshkovski Law Firm — phân tích sửa đổi Luật Giao thông đường bộ, Công báo số 64/05.08.2025",
+                "link": "https://www.peshkovski.bg/en/post/analysis-of-the-amendments-to-the-road-traffic-act-rta"
+            },
+            {
+                "ten": "AvtoGear — thay đổi Luật Giao thông đường bộ Bulgaria từ tháng 9/2025, tổng hợp từ bản hợp nhất của Bộ Nội vụ và BG TOLL",
+                "link": "https://avtogear.eu/bulgaria-road-traffic-act-changes-in-force-since-september-2025/"
+            }
+        ]
+    },
+    {
+        "id": "bf-khoi-phuc-an-tu-hinh-2026",
+        "nuoc": "bf",
+        "tieuDe": "Burkina Faso khôi phục án tử hình sau 8 năm: Bộ luật Hình sự 933 điều được thông qua nhất trí",
+        "tomTat": "Ngày 20/10/2026, Hội đồng Lập pháp Nhân dân Burkina Faso gồm 71 thành viên nhất trí thông qua Bộ luật Hình sự sửa đổi gồm 933 điều, khôi phục án tử hình cho khủng bố, phản quốc, gián điệp, giết cha/mẹ và nhập khẩu sản phẩm hết hạn hoặc bị cấm gây chết người. Bộ luật cũng tăng phạt tiền, siết tội kinh tế và giao thông, đồng thời quy định 4 hình thức thi hành án tử hình. Các nguồn tới nay mới xác nhận việc thông qua, chưa xác nhận ngày hiệu lực.",
+        "ngay": "20/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Monument_aux_h%C3%A9ros_nationaux_-_Ouagadougou_-_2024.jpg/960px-Monument_aux_h%C3%A9ros_nationaux_-_Ouagadougou_-_2024.jpg",
+        "muc": [
+            {
+                "h": "Từ bãi bỏ năm 2018 đến khôi phục năm 2026",
+                "p": [
+                    "Burkina Faso bãi bỏ án tử hình đối với tội thông thường năm 2018. Vụ hành quyết tư pháp cuối cùng được biết đến diễn ra năm 1988, theo Amnesty International được Reuters dẫn lại và Human Rights Watch xác nhận.",
+                    "Dự thảo Bộ luật Hình sự mới được Hội đồng Bộ trưởng thông qua ngày 04/12/2025. Ngày 20/10/2026, Hội đồng Lập pháp Nhân dân — cơ quan lập pháp chuyển tiếp không qua bầu cử trực tiếp — thông qua văn bản với 71/71 phiếu thuận. Đây là bản sửa đổi Luật số 025-2018/AN ngày 25/05/2018 về Bộ luật Hình sự, gồm 933 điều; ủy ban phụ trách đã đưa ra hơn 700 sửa đổi về hình thức và nội dung trong quá trình thẩm tra."
+                ]
+            },
+            {
+                "h": "Những tội nào có thể bị án tử hình?",
+                "p": [
+                    "Danh sách cốt lõi được Reuters, Human Rights Watch và hãng tin nhà nước AIB thống nhất gồm: hành vi khủng bố, áp dụng cho cả người thực hiện và đồng phạm; phản quốc cấp cao; gián điệp; giết cha hoặc mẹ; và nhập khẩu sản phẩm hết hạn hoặc bị cấm gây hậu quả chết người, gồm cả người thực hiện và đồng phạm.",
+                    "Một danh sách mở rộng do Burkina24 dẫn “tài liệu được chuyển giao” còn nhắc ám sát, đầu độc, giết trẻ sơ sinh, giết người tăng nặng và một số trường hợp khác. Vì chưa có toàn văn chính thức để đối chiếu, bài viết chỉ khẳng định 5 nhóm tội đã được nhiều nguồn xác nhận ở trên. Lý do chính phủ đưa ra là luật cũ quá nhẹ, các nhóm vũ trang dùng điều này để chiêu mộ thành viên với lời hứa tối đa chỉ bị tù chung thân nếu bị kết án khủng bố."
+                ]
+            },
+            {
+                "h": "Thi hành án: 4 hình thức và các bảo đảm thủ tục",
+                "p": [
+                    "Điều 212-10 quy định án tử hình thi hành bằng xử bắn, tiêm thuốc độc, treo cổ hoặc ghế điện; địa điểm và hình thức do Bộ trưởng Tư pháp quyết định, nếu không nêu rõ thì mặc định là xử bắn. Điều 212-12 cấm thi hành án trước khi có quyết định về đơn xin ân xá và đã dùng hết các biện pháp kháng cáo trong nước; Điều 212-13 cấm thi hành vào ngày lễ, ngày kỷ niệm và ngày không làm việc.",
+                    "Theo Điều 212-14, phụ nữ bị kết án tử hình chỉ bị thi hành án khi có giấy chứng nhận y tế không mang thai; nếu có thai phải chờ sau khi sinh. Điều 212-15 cho phép giao thi thể cho gia đình nếu gia đình yêu cầu nhưng cấm tổ chức nghi lễ tang; vi phạm bị 1–5 năm tù và phạt 3–5 triệu franc CFA."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/WL-BF-Ouagadougou-Bus_et_minibus_%22CGT_Molo_Molo%22.jpg/960px-WL-BF-Ouagadougou-Bus_et_minibus_%22CGT_Molo_Molo%22.jpg"
+            },
+            {
+                "h": "Không chỉ án tử hình: tăng phạt tiền, tội kinh tế và giao thông",
+                "p": [
+                    "Trần tù có thời hạn trong lĩnh vực hình sự được giới hạn ở 30 năm, trong khi án tử hình và tù chung thân vẫn tồn tại cho các tội đặc biệt nghiêm trọng. Tội tham ô có thể bị tù chung thân từ một ngưỡng nhất định, kèm tiền phạt bằng 3 lần số tiền chiếm đoạt. Ở giai đoạn dự thảo tháng 12/2025, Bộ trưởng Tư pháp nêu ngưỡng từ 5 tỷ franc CFA và mức phạt tiền tối thiểu tăng từ 250.000 lên 500.000 franc CFA; hai con số này được công bố ở giai đoạn dự thảo nên cần đối chiếu toàn văn cuối khi văn bản được công bố.",
+                    "Hình phạt giao thông đường bộ cũng tăng mạnh; một số hành vi lái xe nguy hiểm trước đây chưa bị xử lý rõ nay có thể bị tù. Bộ trưởng Tư pháp dẫn thống kê 90–95% tai nạn giao thông gây tang thương là do lỗi người sử dụng đường, theo thông tin công bố ở giai đoạn dự thảo."
+                ]
+            },
+            {
+                "h": "Phản ứng quốc tế và tình trạng hiệu lực",
+                "p": [
+                    "Human Rights Watch phản đối việc khôi phục án tử hình, cho rằng quyết định này có nguy cơ bị dùng để trấn áp bất đồng, đồng thời nêu hệ thống tư pháp còn yếu và đơn vị tư pháp chuyên trách chống khủng bố thành lập năm 2017 còn điều tra chậm, có lỗi thủ tục. Bối cảnh là Burkina Faso do chính quyền quân sự lãnh đạo từ cuộc đảo chính năm 2022 và nhiều năm đối mặt nổi dậy vũ trang khiến hàng nghìn người chết, hàng triệu người phải di dời.",
+                    "Về hiệu lực, các nguồn tháng 10/2026 chỉ xác nhận việc thông qua ngày 20/10/2026; chưa tìm thấy bằng chứng văn bản đã được công bố trên Công báo hay ngày hiệu lực cụ thể, và chưa có thông tin về vụ hành quyết nào theo luật mới. Bài viết tổng hợp từ Reuters, Human Rights Watch, Burkina24 và Journal du Faso; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Reuters qua The Straits Times, 21/10/2026 — quốc hội Burkina Faso bỏ phiếu khôi phục án tử hình",
+                "link": "https://www.straitstimes.com/world/burkina-faso-parliament-votes-to-restore-death-penalty"
+            },
+            {
+                "ten": "Human Rights Watch, 21/10/2026 — Burkina Faso khôi phục án tử hình",
+                "link": "https://www.hrw.org/news/2026/10/21/burkina-faso-restores-death-penalty"
+            },
+            {
+                "ten": "Burkina24, 21/10/2026 — Bộ luật Hình sự mới khôi phục án tử hình cho một số tội",
+                "link": "https://burkina24.com/2026/10/21/burkina-faso-le-nouveau-code-penal-reintroduit-la-peine-de-mort-pour-certaines-infractions/"
+            },
+            {
+                "ten": "Journal du Faso, 21/10/2026 — án tử hình và Bộ luật Hình sự mới của Burkina Faso",
+                "link": "https://journaldufaso.com/peine-de-mort-burkina-faso-nouveau-code-penal/"
+            }
+        ]
+    },
+    {
+        "id": "bi-phat-ve-sinh-hut-thuoc-2026",
+        "nuoc": "bi",
+        "tieuDe": "Burundi phạt tới 500.000 franc vì xả thải, hút thuốc nơi công cộng bị phạt 100.000 franc",
+        "tomTat": "Từ ngày 06/04/2026, Burundi bắt đầu áp dụng các mức phạt trong sắc lệnh liên bộ số 1041 ngày 18/02/2026 về vệ sinh và vệ sinh môi trường công cộng. Xả rác, chất thải hoặc nước thải bừa bãi có thể bị phạt từ 5.000 đến 500.000 franc Burundi; hút thuốc nơi công cộng hoặc để người khác hít khói thuốc bị phạt 100.000 franc. Người vi phạm chỉ có 5 ngày để nộp phạt trước khi bị cộng thêm 2% mỗi ngày chậm nộp.",
+        "ngay": "20/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/BujumburaView.jpg/960px-BujumburaView.jpg",
+        "muc": [
+            {
+                "h": "Sắc lệnh mới sửa đổi quy định phạt vệ sinh năm 2025",
+                "p": [
+                    "Ngày 18/02/2026, Burundi ban hành sắc lệnh liên bộ số 1041, sửa đổi sắc lệnh liên bộ số 540/530 ngày 05/08/2025 về mức phạt đối với người vi phạm quy định vệ sinh và vệ sinh môi trường công cộng. Sắc lệnh không thay thế toàn bộ Bộ luật Vệ sinh của Burundi mà cụ thể hóa mức tiền phạt cho nhiều hành vi đã được điều chỉnh bởi Luật số 1/11 ngày 30/05/2018.",
+                    "Theo Bộ trưởng Y tế được Xinhua dẫn lời ngày 02/04/2026, việc thực thi các mức phạt bắt đầu từ ngày 06/04/2026 — cần phân biệt ngày ký sắc lệnh 18/02/2026 với ngày chính quyền thông báo bắt đầu áp dụng chế tài. Bối cảnh trực tiếp là đợt tái bùng phát dịch tả: Xinhua đưa tin Burundi ghi nhận 18 ca mới trong một ngày, hai trung tâm điều trị đang tiếp nhận 34 bệnh nhân, chi phí ứng phó dịch tả của chính phủ trong quý I/2026 lên tới 3 tỷ franc Burundi; UNICEF cho biết nước này từng ghi nhận hơn 3.500 ca tả trong năm 2025."
+                ]
+            },
+            {
+                "h": "Xả nước thải và rác thải bị phạt từ 5.000 đến 500.000 franc",
+                "p": [
+                    "Điều 2 của sắc lệnh quy định mức phạt 5.000 franc Burundi đối với người vi phạm Điều 218 của Luật số 1/11 ngày 30/05/2018, gồm hành vi để nước thải sinh hoạt hoặc nước thải nhà bếp chảy vào rãnh thoát nước, đường phố và nơi công cộng.",
+                    "Điều 3 nâng mức phạt lên 50.000 franc cho các hành vi nghiêm trọng hơn: chôn chất thải của người; đổ rác, phế liệu kim loại, xác phương tiện hoặc vật liệu phá dỡ; xả nước thải từ nhà vệ sinh, dầu mỡ và dầu thải; vứt xác động vật hoặc chất thải vào rãnh thoát nước, đường công cộng, đất tư nhân hay đất công tại khu vực đô thị; đổ chất thải dọc bờ sông hoặc trực tiếp vào sông, hồ, ao và vùng nước đọng.",
+                    "Mức cao nhất tại Điều 7 áp dụng cho cơ sở công nghiệp, thủ công và thương mại xả chất thải, nước thải trực tiếp ra môi trường tự nhiên, đặc biệt là sông, hồ, ao và vùng nước đọng, với mức phạt tới 500.000 franc. Hai nguồn Burundi diễn đạt mức này hơi khác nhau nên bài viết dùng cụm “tới 500.000 franc” thay vì khẳng định mọi trường hợp đều bị phạt đúng số tiền đó."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bujumbura_from_above_%286908379519%29.jpg/960px-Bujumbura_from_above_%286908379519%29.jpg"
+            },
+            {
+                "h": "Hút thuốc nơi công cộng bị phạt 100.000 franc",
+                "p": [
+                    "Điểm đáng chú ý nhất đối với người dân và du khách là quy định thuốc lá trong Điều 7: người hút thuốc tại không gian công cộng hoặc để người khác tiếp xúc với khói thuốc bị phạt 100.000 franc. Cả Iwacu và Burundi Eco đều ghi cùng mức tiền này.",
+                    "Mức phạt hút thuốc bằng mức phạt dành cho chủ quán bar, nhà hàng, hộp đêm, cơ sở thờ tự, chợ và cơ sở y tế không có nhà vệ sinh đạt yêu cầu theo Điều 4, cũng là 100.000 franc. Các nguồn hiện có không liệt kê đầy đủ khái niệm “không gian công cộng”, khoảng cách tối thiểu với lối ra vào, khu vực hút thuốc được phép hay ngoại lệ đối với thuốc lá điện tử, vì vậy không nên suy diễn rằng Burundi đã quy định riêng về thuốc lá điện tử trong sắc lệnh này."
+                ]
+            },
+            {
+                "h": "Chủ nhà và doanh nghiệp phải lát lối đi, trồng cây, đặt thùng rác",
+                "p": [
+                    "Tại khu vực nông thôn, Điều 5 yêu cầu người sở hữu hoặc sử dụng đất tiếp giáp đường công cộng giữ sạch, bảo trì phần đường dọc theo bất động sản; vi phạm bị phạt 5.000 franc. Tại khu vực đô thị và bán đô thị, Điều 6 yêu cầu chủ sở hữu hoặc người sử dụng công trình, kể cả đất chưa xây dựng, tự chi trả việc cải tạo và lát phần diện tích giữa ranh giới bất động sản với đường công cộng; mức phạt khi không thực hiện là 300.000–500.000 franc.",
+                    "Điều 9 yêu cầu trồng, bảo vệ và chăm sóc cây dọc tuyến đường tiếp giáp bất động sản; không tuân thủ có thể bị phạt 50.000–100.000 franc và nhận yêu cầu khắc phục trong 30 ngày theo lịch, hết hạn cơ quan chức năng có thể tự trồng cây hoặc khôi phục hiện trạng và buộc người vi phạm chịu chi phí. Doanh nghiệp mở cửa đón khách phải bố trí ít nhất một thùng rác dễ tiếp cận, sạch và được đổ thường xuyên theo Điều 10; vi phạm bị phạt 100.000–300.000 franc, ngoài khả năng bị đóng cửa cơ sở. Nhà ở, công trình thương mại và dịch vụ không được sơn, bảo trì theo tiêu chuẩn kỹ thuật bị phạt 300.000–500.000 franc theo Điều 11."
+                ]
+            },
+            {
+                "h": "Chỉ có 5 ngày để nộp phạt, chậm nộp bị cộng 2% mỗi ngày",
+                "p": [
+                    "Điều 8 quy định nhân viên vệ sinh và cán bộ hành chính lập biên bản vi phạm. Người vi phạm có 5 ngày theo lịch để nộp tiền; quá thời hạn, số tiền bị cộng thêm 2% cho mỗi ngày chậm nộp. Tiền phạt được nộp vào tài khoản trung chuyển của Cục Thuế Burundi tại các tổ chức tài chính. Burundi Eco còn cho biết cán bộ có thể giữ giấy tờ tùy thân của người vi phạm cho đến khi tiền phạt được thanh toán.",
+                    "Việc thực thi đã diễn ra trên thực tế: ngày 30/06/2026, bốn bộ trưởng Burundi kiểm tra việc áp dụng sắc lệnh tại ba xã Ntahangwa, Mukaza và Mugere thuộc tỉnh Bujumbura. Theo Bộ Nội vụ Burundi, nhà máy Afritextile bị phạt hành chính tổng cộng 505.000 franc vì xả nước thải ra đường và không quét dọn trước hàng rào; ba nhà hàng, quán bar ở xã Mukaza bị đóng cửa do điều kiện vệ sinh không đạt yêu cầu và chỉ được mở lại sau khi khắc phục. Bài viết tổng hợp từ Iwacu, Burundi Eco, Xinhua và Bộ Nội vụ Burundi; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Iwacu — dừng mọi hành vi vi phạm quy định vệ sinh và vệ sinh môi trường",
+                "link": "https://www.iwacu-burundi.org/halte-a-tout-contrevenant-aux-regles-dhygiene-et-dassainissement/"
+            },
+            {
+                "ten": "Burundi Eco — Burundi tăng chế tài về vệ sinh công cộng",
+                "link": "https://burundi-eco.com/le-burundi-renforce-les-sanctions-en-matiere-de-salubrite-publique/"
+            },
+            {
+                "ten": "Xinhua, 03/04/2026 — Burundi ghi nhận dịch tả tái bùng phát",
+                "link": "https://english.news.cn/africa/20260403/108efbc44b5141dbb2c748385a40ac4e/c.html"
+            },
+            {
+                "ten": "Bộ Nội vụ Burundi — kiểm tra thực thi tại Ntahangwa, Mukaza và Mugere",
+                "link": "https://mininterinfos.gov.bi/descente-conjointe-de-quatre-ministres-dans-les-communes-ntahangwa-mukaza-et-mugere/"
             }
         ]
     }
