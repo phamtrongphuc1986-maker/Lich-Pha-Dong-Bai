@@ -636,26 +636,7 @@ function taiThuyTrieu() {
     });
 }
 
-// ===== CAI DAT UNG DUNG (PWA) =====
-var suKienCaiApp = null;
-window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); suKienCaiApp = e; });
-window.addEventListener("load", function () {
-  var khoi = document.getElementById("khoiCaiApp");
-  if (!khoi) return;
-  if (window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone) { khoi.style.display = "none"; return; }
-  var nut = document.getElementById("nutCaiApp");
-  var hd = document.getElementById("caiAppHd");
-  if (!nut) return;
-  nut.addEventListener("click", function () {
-    if (suKienCaiApp) {
-      suKienCaiApp.prompt();
-      suKienCaiApp.userChoice.then(function () { suKienCaiApp = null; });
-    } else if (hd) {
-      hd.style.display = "block";
-      hd.textContent = "Cách cài thủ công: chạm nút ⋮ ở góc phải trên của Chrome → chọn “Cài đặt ứng dụng” (hoặc “Thêm vào màn hình chính”) → Cài đặt. Trên iPhone: bấm nút Chia sẻ → “Thêm vào Màn hình chính”.";
-    }
-  });
-});
+// ===== CAI DAT UNG DUNG: nut tai tren Google Play nam trong index.html =====
 
 // ===== NUT VE DAU TRANG (BACK TO TOP) =====
 window.addEventListener("load", function () {
@@ -684,7 +665,7 @@ var MUC_TIM_KIEM = [
   { t: "🌊 Thủy triều", kw: "thuy trieu muc nuoc dinh trieu chan trieu con nuoc", muc: "mucTrieu" },
   { t: "🧧 Thông báo Lễ – Tết", kw: "le tet lich nghi", muc: "mucLeTet" },
   { t: "⚠️ Thông báo của bến", kw: "thong bao su co tam dung bao gio dong ben", muc: "mucThongBao" },
-  { t: "📱 Cài đặt ứng dụng", kw: "cai dat ung dung app man hinh chinh tai app", muc: "khoiCaiApp" },
+  { t: "📱 Cài đặt ứng dụng", kw: "cai dat ung dung app man hinh chinh tai app google play ch play", muc: "khoiCaiApp" },
   { t: "📍 HIALO — tìm người quanh đây (web liên kết)", kw: "hialo tim nguoi quanh day ket ban nhan tin goi video", href: "https://www.hialo.vn" },
   { t: "📰 Kinh nghiệm du lịch Cát Bà tự túc", kw: "du lich cat ba kinh nghiem lich trinh dao cat ba", href: "bai-viet/du-lich-cat-ba.html", cungTrang: true },
   { t: "📰 Du lịch Hải Phòng: đi đâu, ăn gì, chơi gì", kw: "du lich hai phong an gi choi gi do son hon dau", href: "bai-viet/du-lich-hai-phong.html", cungTrang: true },
