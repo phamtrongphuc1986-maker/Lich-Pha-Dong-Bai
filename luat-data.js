@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "20/12/2026",
+  capNhat: "21/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -4152,6 +4152,199 @@ window.LUAT_QUOC_TE = {
             {
                 "ten": "Bộ Nội vụ Burundi — kiểm tra thực thi tại Ntahangwa, Mukaza và Mugere",
                 "link": "https://mininterinfos.gov.bi/descente-conjointe-de-quatre-ministres-dans-les-communes-ntahangwa-mukaza-et-mugere/"
+            }
+        ]
+    }
+,
+    {
+        "id": "cv-cap-duong-tre-em-2026",
+        "nuoc": "cv",
+        "tieuDe": "Cabo Verde siết tội không cấp dưỡng cho con: tự bỏ việc trốn cấp dưỡng cũng bị phạt tù",
+        "tomTat": "Luật số 72/X/2026 của Cabo Verde phê duyệt Quy chế Trẻ em và Thanh thiếu niên mới, đồng thời sửa đổi lần thứ bảy Bộ luật Hình sự: không cấp dưỡng cho con bị phạt tù tối đa 2 năm hoặc phạt tiền 60–150 ngày, người tự làm mình mất khả năng cấp dưỡng cũng bị xử như vậy, và Viện công tố có thể tự khởi tố không cần đơn khiếu nại.",
+        "ngay": "21/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Praia_aerial_%28cropped%29.jpg/960px-Praia_aerial_%28cropped%29.jpg",
+        "muc": [
+            {
+                "h": "Luật 72/X/2026: quy chế trẻ em mới thay bản năm 2013",
+                "p": [
+                    "Ngày 22/04/2026, Công báo Cabo Verde (Boletim Oficial, I Série, số 48) đăng Luật số 72/X/2026 phê duyệt Quy chế Trẻ em và Thanh thiếu niên (Estatuto da Criança e do Adolescente). Luật được Quốc hội thông qua ngày 27/02/2026, Tổng thống ban hành ngày 16/04/2026 và có hiệu lực 60 ngày kể từ ngày công bố, theo Điều 364 của chính luật này.",
+                    "Điều 362 của luật bãi bỏ quy chế cũ ban hành bởi Luật số 50/VIII/2013 ngày 26/12/2013. Lời mở đầu cho biết quy chế cũ đã áp dụng hơn 12 năm và bộc lộ nhiều thiếu sót; bản mới hài hòa với Luật số 19/X/2023 ngày 31/01/2023 về bảo vệ trẻ em, thanh thiếu niên trong tình trạng nguy hiểm, cùng khuyến nghị của Ủy ban Quyền trẻ em Liên Hợp Quốc. Văn bản trả lời của Cabo Verde gửi Ủy ban CEDAW của Liên Hợp Quốc (nhận ngày 02/09/2026) cũng xác nhận Luật 72/X/2026 tăng cường bảo vệ chống phân biệt đối xử đối với trẻ em, thanh thiếu niên khuyết tật."
+                ]
+            },
+            {
+                "h": "Trẻ em dưới 12 tuổi, thanh thiếu niên từ 12 đến dưới 18 tuổi",
+                "p": [
+                    "Điều 2 quy định quy chế áp dụng cho mọi trẻ em và thanh thiếu niên cư trú, có mặt tạm thời hoặc quá cảnh tại Cabo Verde, bất kể quốc tịch hay tình trạng không quốc tịch — tức trẻ em nước ngoài đi qua nước này cũng được bảo vệ như trẻ em bản địa.",
+                    "Điều 3 định nghĩa rõ các mốc tuổi: \"trẻ em\" là người chưa đủ 12 tuổi, \"thanh thiếu niên\" là người từ 12 tuổi đến khi đủ 18 tuổi. Trường hợp ngoại lệ, biện pháp can thiệp đã bắt đầu trước tuổi 18 có thể tiếp tục theo yêu cầu của người dưới 21 tuổi, và kéo dài tới 25 tuổi khi người đó còn đang học hoặc đào tạo nghề để tự lập."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Praia_Harbor.jpg/960px-Praia_Harbor.jpg"
+            },
+            {
+                "h": "Không cấp dưỡng: tù tối đa 2 năm hoặc phạt tiền 60–150 ngày",
+                "p": [
+                    "Điểm hình sự đáng chú ý nhất nằm ở Điều 363 của Luật 72/X/2026, sửa đổi lần thứ bảy Bộ luật Hình sự Cabo Verde (ban hành bởi Nghị định lập pháp số 4/2003 ngày 18/11/2003), cụ thể là Điều 284 và Điều 376.",
+                    "Theo Điều 284 khoản 1 mới, người có nghĩa vụ cấp dưỡng, có điều kiện thực hiện mà không thực hiện, bị phạt tù tối đa 2 năm hoặc phạt tiền từ 60 đến 150 ngày. Đây là hình thức phạt tiền tính theo \"ngày\" theo Bộ luật Hình sự; văn bản luật không ghi số tiền escudo tương ứng nên không thể quy đổi sẵn thành một con số cố định cho mọi trường hợp."
+                ]
+            },
+            {
+                "h": "Tự bỏ việc, tự làm mình phá sản để trốn cấp dưỡng cũng bị phạt như nhau",
+                "p": [
+                    "Khoản 2 của Điều 284 mở rộng trách nhiệm sang người tự đặt mình vào tình trạng không thể cấp dưỡng một cách vô cớ, với cùng mức phạt như khoản 1. Văn bản luật liệt kê ví dụ cụ thể: tự gây khó khăn kinh tế, tài chính cho bản thân; tự làm mình phá sản; bỏ việc đang làm trước khi mức cấp dưỡng được ấn định; hoặc không chịu tìm việc dù có khả năng.",
+                    "Nếu cấp dưỡng dành cho trẻ em hoặc thanh thiếu niên, khoản 3 quy định hình phạt được tăng nặng một phần ba ở giới hạn tối thiểu. Ngược lại, khoản 4 cho phép tòa miễn hình phạt hoặc tuyên bố chấm dứt phần hình phạt chưa thi hành nếu sau đó nghĩa vụ cấp dưỡng được thực hiện; khoản 5 cho phép thay hình phạt bằng lao động công ích, hoặc lao động phục vụ chính người được cấp dưỡng hay gia đình, cơ sở đang nuôi dưỡng người đó."
+                ]
+            },
+            {
+                "h": "Từ tội cần đơn khiếu nại thành tội công cộng",
+                "p": [
+                    "Trước đây, Điều 376 Bộ luật Hình sự xếp tội không cấp dưỡng vào nhóm tội bán công cộng, chỉ truy tố khi có đơn khiếu nại của người bị hại. Danh sách mới của Điều 376 sau sửa đổi không còn Điều 284 nữa. Theo phân tích của Viện Luật gia đình Brazil (IBDFAM), điều này biến tội không cấp dưỡng thành tội công cộng: Viện công tố Cabo Verde có thể tự khởi tố khi biết sự việc, không cần chờ đơn khiếu nại.",
+                    "Bài phân tích trên cũng lưu ý tranh luận về tính tương xứng và nguyên tắc cấm bỏ tù vì nợ, yêu cầu áp dụng thận trọng để phân biệt người thật sự mất khả năng kinh tế với người cố tình trốn tránh nghĩa vụ. Một đính chính sau đó, Đính chính số 81/2026 ngày 21/07/2026, sửa Điều 205 của quy chế: nuôi dưỡng thay thế trong gia đình chỉ là biện pháp tạm thời, bỏ chữ \"hoặc vĩnh viễn\" đăng sai trước đó. Bài viết tổng hợp từ Công báo Cabo Verde, IBDFAM và văn phòng nhân quyền Liên Hợp Quốc; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Boletim Oficial Cabo Verde — Luật số 72/X/2026 ngày 22/04/2026 (trang giới thiệu)",
+                "link": "https://boe.incv.cv/Bulletins/View?id=100928"
+            },
+            {
+                "ten": "Boletim Oficial số 48, I Série, 22/04/2026 — toàn văn Luật 72/X/2026",
+                "link": "https://boe.incv.cv/Bulletins/Download/34006"
+            },
+            {
+                "ten": "IBDFAM — Bảo vệ hiến pháp đối với trẻ em và trách nhiệm hình sự của cha mẹ không cấp dưỡng ở Cabo Verde",
+                "link": "https://ibdfam.org.br/artigos/a-protecao-constitucional-da-crianca-e-a-responsabilidade-penal-dos-progenitores-por-incumprimento-da-obrigacao-de-alimentos-em-cabo-verde"
+            },
+            {
+                "ten": "OHCHR — CEDAW/C/CPV/RQ/10, bản trả lời của Cabo Verde",
+                "link": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=yxP1Rbe0ADWgi%2FZTWz4gHEn%2FoCUfEzAjbsiQvHmwfQpixyzmjLmcN8BCaro1l9ZeBKBVBkNBG3Yk2QYpKQ9syg%3D%3D"
+            }
+        ]
+    },
+    {
+        "id": "cm-bao-ve-du-lieu-ca-nhan-2024",
+        "nuoc": "cm",
+        "tieuDe": "Luật bảo vệ dữ liệu cá nhân đầu tiên của Cameroon: pháp nhân vi phạm bị phạt tới 1 tỷ franc CFA",
+        "tomTat": "Luật số 2024/017 ngày 23/12/2024 là văn bản đầu tiên của Cameroon chuyên về bảo vệ dữ liệu cá nhân: lập Cơ quan Bảo vệ Dữ liệu Cá nhân, cấm xử lý dữ liệu nhạy cảm, chuyển dữ liệu ra nước ngoài trái phép bị phạt 3–10 năm tù, pháp nhân bị phạt tới 1 tỷ franc CFA. Thời hạn tuân thủ 18 tháng đã kết thúc ngày 23/06/2026.",
+        "ngay": "21/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Yaound%C3%A9_1.jpg/960px-Yaound%C3%A9_1.jpg",
+        "muc": [
+            {
+                "h": "Luật 2024/017: văn bản chuyên biệt đầu tiên về dữ liệu cá nhân",
+                "p": [
+                    "Ngày 23/12/2024, Tổng thống Cameroon Paul Biya ban hành Luật số 2024/017 về bảo vệ dữ liệu cá nhân. Trước đó, dự luật được trình trước Ủy ban Luật Hiến pháp của Quốc hội ngày 19/11/2024 và được Quốc hội thông qua ngày 26/11/2024, do Bộ trưởng Bưu chính và Viễn thông Minette Libom Li Likeng bảo vệ trước Quốc hội.",
+                    "Theo Bộ Bưu chính và Viễn thông Cameroon, luật nhằm bảo đảm quyền và tự do cá nhân, giám sát việc thu thập, lưu trữ, xử lý, khai thác dữ liệu cá nhân bởi Nhà nước, chính quyền địa phương và tổ chức tư nhân, đồng thời củng cố chủ quyền số của Cameroon. Đài quan sát an ninh mạng Cameroon (OBS-CC) cho biết đây là văn bản đầu tiên của nước này chuyên riêng về bảo vệ dữ liệu cá nhân, bổ sung cho Luật số 2010/012 về an ninh mạng và tội phạm mạng."
+                ]
+            },
+            {
+                "h": "Phạm vi áp dụng và dữ liệu bị cấm xử lý",
+                "p": [
+                    "Luật áp dụng đối với dữ liệu do Nhà nước, chính quyền địa phương, cá nhân hoặc pháp nhân xử lý, liên quan tới người định cư, cư trú hoặc quá cảnh tại Cameroon, cũng như bên kiểm soát, xử lý dữ liệu đặt tại Cameroon. Cá nhân có các quyền truy cập, chỉnh sửa, xóa dữ liệu, phản đối việc xử lý, chuyển dữ liệu và rút lại đồng ý.",
+                    "Một số loại dữ liệu bị cấm xử lý: dữ liệu về quan điểm, hoạt động tôn giáo, triết học, chính trị, công đoàn; nguồn gốc chủng tộc, dân tộc, ngôn ngữ hoặc vùng miền; dữ liệu di truyền và sinh trắc học trong lĩnh vực y tế. Xử lý dữ liệu cá nhân trong giao dịch ngân hàng cũng bị cấm nếu không có phép trước của cơ quan có thẩm quyền."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/YaoundeUnityPalace.png/960px-YaoundeUnityPalace.png"
+            },
+            {
+                "h": "Cơ quan Bảo vệ Dữ liệu Cá nhân và giấy phép chuyển dữ liệu ra nước ngoài",
+                "p": [
+                    "Điều 53 của luật quy định thành lập Cơ quan Bảo vệ Dữ liệu Cá nhân, một cơ quan công độc lập có nhiệm vụ cấp giấy phép theo luật, ban hành khung biện pháp kỹ thuật và tổ chức, phê duyệt cơ chế chứng nhận, tiếp nhận và điều tra khiếu nại, công bố danh sách quốc gia có mức bảo vệ dữ liệu tương đương.",
+                    "Theo Điều 32, chuyển dữ liệu cá nhân sang quốc gia nước ngoài hoặc tổ chức quốc tế phải có phép trước của cơ quan này. Điều 22 yêu cầu khi xảy ra vi phạm dữ liệu, bên kiểm soát dữ liệu phải thông báo không chậm trễ cho cơ quan và người bị ảnh hưởng. Điều 54 cho phép cơ quan yêu cầu khắc phục trong 10 ngày, sau đó áp dụng tiền phạt cưỡng chế tới 100.000 franc CFA cho mỗi ngày chậm trễ, đồng thời có thể đình chỉ hoặc thu hồi giấy phép."
+                ]
+            },
+            {
+                "h": "Chế tài: tới 10 năm tù, pháp nhân phạt tới 1 tỷ franc CFA",
+                "p": [
+                    "Khung phạt của Luật 2024/017 khá nặng. Xử lý dữ liệu không có phép trước bị phạt 5.000.000–50.000.000 franc CFA (Điều 55); chuyển dữ liệu sang nước thứ ba không có phép bị phạt 10.000.000–50.000.000 franc CFA (Điều 60). Thu thập dữ liệu bằng thủ đoạn gian lận, không trung thực hoặc bất hợp pháp bị phạt 2–5 năm tù và 200.000–5.000.000 franc CFA (Điều 63); chuyển dữ liệu ra nước ngoài trái luật bị phạt 3–10 năm tù và 2.000.000–20.000.000 franc CFA (Điều 69).",
+                    "Xử lý dữ liệu bất chấp sự phản đối của chủ thể dữ liệu, đặc biệt cho tiếp thị trực tiếp, có thể bị phạt 1–3 năm tù và/hoặc 50.000–1.000.000 franc CFA. Pháp nhân vi phạm bị phạt 50.000.000–1.000.000.000 franc CFA, không ảnh hưởng trách nhiệm hình sự riêng của lãnh đạo doanh nghiệp."
+                ]
+            },
+            {
+                "h": "Hết hạn tuân thủ 23/06/2026 nhưng cơ quan quản lý chưa vận hành",
+                "p": [
+                    "Điều 73 cho doanh nghiệp và cơ quan hành chính 18 tháng để tuân thủ luật; thời hạn chuyển đổi này kết thúc ngày 23/06/2026. Tuy nhiên, theo cập nhật tháng 07/2026 của OBS-CC, Cơ quan Bảo vệ Dữ liệu Cá nhân vẫn chưa vận hành được vì nghị định tổ chức chưa được công bố, khiến quyền xử phạt hành chính của cơ quan này trên thực tế vẫn bị treo dù luật đã quy định thành lập cơ quan.",
+                    "Nói cách khác, khung pháp lý và chế tài hình sự của Luật 2024/017 đã rõ ràng trên văn bản, nhưng cơ chế cấp phép và xử phạt hành chính còn chờ nghị định tổ chức. Bài viết tổng hợp từ Phủ Tổng thống Cameroon, Bộ Bưu chính và Viễn thông Cameroon, Digital Business Africa và OBS-CC; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Phủ Tổng thống Cameroon — Luật số 2024/017 ngày 23/12/2024 về bảo vệ dữ liệu cá nhân",
+                "link": "https://www.prc.cm/en/news/the-acts/laws/7602-law-no-2024-017-of-23-december-2024-to-authorize-the-president-of-the-republic-to-ratify-the-beijing-treaty-on-audio-visual-performances-adopted-in-beijing-china-on-24-june-2019"
+            },
+            {
+                "ten": "Bộ Bưu chính và Viễn thông Cameroon — Quốc hội thông qua dự luật bảo vệ dữ liệu cá nhân",
+                "link": "https://www.minpostel.gov.cm/index.php/fr/actualites/501-data-safety"
+            },
+            {
+                "ten": "Digital Business Africa — Cameroon thành lập Cơ quan Bảo vệ Dữ liệu Cá nhân",
+                "link": "https://www.digitalbusiness.africa/cameroun-lautorite-de-protection-des-donnees-a-caractere-personnel-creee/"
+            },
+            {
+                "ten": "Cameroon Cybersecurity Observatory (OBS-CC) — Luật bảo vệ dữ liệu cá nhân ở Cameroon",
+                "link": "https://obs-cc.org/en/gouvernance/personal-data-protection/"
+            }
+        ]
+    },
+    {
+        "id": "cf-luat-bao-chi-2025-hinh-su-hoa",
+        "nuoc": "cf",
+        "tieuDe": "Cộng hòa Trung Phi thông qua luật báo chí mới: vi phạm báo chí bị hình sự hóa trở lại",
+        "tomTat": "Ngày 26/05/2025, Quốc hội Cộng hòa Trung Phi thông qua bằng tung hô luật tự do truyền thông và báo chí mới, chấm dứt phi hình sự hóa vi phạm báo chí của luật năm 2020: cáo buộc không chứng minh được bị phạt 100.000–500.000 franc CFA, cơ quan báo chí có thể bị tịch thu ấn phẩm và đình chỉ. Tính đến báo cáo LONDA 2025, văn bản chưa được tổng thống ban hành.",
+        "ngay": "21/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bangui_Centre.jpg/960px-Bangui_Centre.jpg",
+        "muc": [
+            {
+                "h": "Thông qua bằng tung hô ngày 26/05/2025",
+                "p": [
+                    "Ngày 26/05/2025, Quốc hội Cộng hòa Trung Phi thông qua luật mới về tự do truyền thông và báo chí bằng hình thức tung hô (par acclamation), theo đài Radio Ndeke Luka của nước này và báo cáo LONDA 2025 của tổ chức Paradigm Initiative. Mục tiêu tuyên bố của luật là hiện đại hóa khung pháp lý, chống thông tin sai lệch, củng cố đạo đức báo chí và tăng cơ chế quản lý, đồng thời bảo vệ tự do biểu đạt, theo CIVICUS Monitor.",
+                    "Văn bản mới thay thế hướng đi của Luật số 20-027 ngày 21/12/2020 về tự do truyền thông, vốn được coi là tiến bộ vì phi hình sự hóa các vi phạm báo chí. Điểm gây lo ngại nhất của luật mới là chấm dứt phi hình sự hóa đó: sai phạm nghề nghiệp của nhà báo bị đưa trở lại chế tài hình sự, khiến giới báo chí Cộng hòa Trung Phi gọi đây là luật \"giết tự do\" (liberticide)."
+                ]
+            },
+            {
+                "h": "Không chỉ tác giả: giám đốc xuất bản, tổng biên tập, người dẫn chương trình đều bị truy tố",
+                "p": [
+                    "Chương II của luật dành riêng cho trách nhiệm dân sự và hình sự của nhà báo, người làm truyền thông. Điều 140 quy định những người chịu trách nhiệm hình sự chính đối với vi phạm qua báo in và truyền thông nghe nhìn, theo thứ tự luật định.",
+                    "Trách nhiệm không dừng ở tác giả nội dung: giám đốc xuất bản, tổng biên tập và người dẫn chương trình đều có thể bị truy tố; nếu thiếu các vị trí này, giám đốc đài hoặc giám đốc xuất bản cũng chịu chế tài. Điều 193 cho phép, khi có bản án kết tội, tịch thu hoặc tiêu hủy vật mang nội dung vi phạm, đình chỉ cơ quan báo chí hoặc chương trình liên quan."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bangui_Shopping_District.jpg/800px-Bangui_Shopping_District.jpg"
+            },
+            {
+                "h": "Phỉ báng mở rộng: cáo buộc không chứng minh được phạt 100.000–500.000 franc CFA",
+                "p": [
+                    "Điều 130 mở rộng định nghĩa phỉ báng: mọi cáo buộc, tố cáo không chứng minh được đều là vi phạm, bị phạt tiền từ 100.000 đến 500.000 franc CFA. Đây là khung phạt tiền cụ thể duy nhất được các nguồn đã công bố nêu rõ; các nguồn hiện có không công bố khung tù cụ thể của luật mới.",
+                    "Điều 151 cấm đưa tin về công việc của Hội đồng Tối cao Tư pháp, Hội đồng Nhà nước hoặc Tổng công tố bên Tòa Kiểm toán, trừ khi được chủ tịch hoặc phó chủ tịch các cơ quan này cho phép rõ ràng. Chuyên gia độc lập của Liên Hợp Quốc Yao Agbetse đã bày tỏ lo ngại về chế tài hình sự đối với phỉ báng và lăng mạ trong luật mới, theo CIVICUS Monitor."
+                ]
+            },
+            {
+                "h": "Bối cảnh: nhà báo bị bắt và truy tố theo Bộ luật Hình sự ngay trước khi luật thông qua",
+                "p": [
+                    "Luật mới được thông qua trong bối cảnh một vụ bắt giữ nhà báo gây chú ý. Theo Ủy ban Bảo vệ Nhà báo (CPJ), ông Landry Ulrich Nguéma Ngokpélé, biên tập viên báo tư nhân Le Quotidien de Bangui, bị bắt ngày 08/05/2025 vì bài báo ngày 22/04 về tin cựu tổng thống François Bozizé trở về thủ đô Bangui; ngày 14/05/2025 ông bị chuyển tới nhà tù Ngaragba, và ngày 19/05/2025 bị buộc tội đồng lõa nổi loạn, lan truyền thông tin gây rối trật tự công cộng, kích động thù hận, nổi dậy, lật đổ hiến pháp và nhà nước.",
+                    "CPJ nhấn mạnh cáo trạng viện dẫn các điều 11, 12, 292, 295, 381, 382 của Bộ luật Hình sự — những điều có thể dẫn tới án tù — trong khi luật báo chí hiện hành quy định vi phạm nghề báo thuộc luật báo chí và chỉ bị phạt tiền. Vụ việc diễn ra chỉ ít ngày trước khi Quốc hội thông qua luật báo chí mới ngày 26/05/2025."
+                ]
+            },
+            {
+                "h": "Chưa rõ đã ban hành hay chưa",
+                "p": [
+                    "Cần phân biệt rõ: Radio Ndeke Luka và CIVICUS Monitor gọi đây là luật mới đã được Quốc hội thông qua ngày 26/05/2025, nhưng báo cáo LONDA 2025 của Paradigm Initiative cho biết theo quy định tổng thống phải phê chuẩn trong 15 ngày sau khi Quốc hội thông qua, việc này chưa được thực hiện và văn bản chưa trở thành luật tính đến thời điểm báo cáo. Các nguồn đã công bố cũng chưa nêu số hiệu của văn bản năm 2025.",
+                    "Bối cảnh rộng hơn: Hiến pháp Cộng hòa Trung Phi năm 2023, được thông qua trong trưng cầu tháng 07/2023 với 95,3% ủng hộ, bỏ giới hạn nhiệm kỳ tổng thống và kéo dài nhiệm kỳ từ 5 lên 7 năm; Điều 23 hiến pháp bảo đảm tự do biểu đạt, Điều 24 bảo đảm tiếp cận thông tin và tự do báo chí. Nước này xếp hạng 72 trong Chỉ số Tự do Báo chí Thế giới 2025 của Tổ chức Phóng viên Không Biên giới, tăng từ hạng 76 năm 2024 và hạng 92 năm 2023. Bài viết tổng hợp từ Radio Ndeke Luka, CIVICUS Monitor, Paradigm Initiative và CPJ; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Radio Ndeke Luka — Luật tự do truyền thông: một sự kiểm duyệt theo giới truyền thông Cộng hòa Trung Phi",
+                "link": "https://www.radiondekeluka.org/85718-loi-sur-la-liberte-de-la-communication-une-censure-selon-les-medias-centrafricains"
+            },
+            {
+                "ten": "CIVICUS Monitor — Không gian dân sự Cộng hòa Trung Phi chịu áp lực",
+                "link": "https://monitor.civicus.org/explore/cars-civic-space-under-pressure-mixed-signals-on-rights-as-2025-elections-loom/"
+            },
+            {
+                "ten": "Paradigm Initiative, báo cáo LONDA 2025 — Cộng hòa Trung Phi",
+                "link": "https://paradigmhq.org/londa2025/countries/central-african-republic.html"
+            },
+            {
+                "ten": "Committee to Protect Journalists — Nhà báo Cộng hòa Trung Phi Landry Ulrich Nguéma Ngokpélé bị bắt giữ",
+                "link": "https://cpj.org/2025/05/central-african-republic-journalist-landry-ulrich-nguema-ngokpele-detained/"
             }
         ]
     }
