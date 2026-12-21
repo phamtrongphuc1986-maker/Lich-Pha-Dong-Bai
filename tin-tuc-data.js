@@ -5,12 +5,35 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  capNhat: "Thứ Hai 21/12/2026 — bản tin sáng",
+  capNhat: "Thứ Hai 21/12/2026 — bản tin chiều",
   nhom: [
     {
       id: "quoc-te",
       ten: "🌍 Tin quốc tế nổi bật",
       tin: [
+        {
+          tieuDe: "Vật thể lạ đánh trúng cầu cảng Jazan của Saudi Arabia, một công nhân Philippines thiệt mạng và hai người bị thương: liên quân cáo buộc Houthi, cảng vẫn vận hành bình thường",
+          baiViet: [
+            "Một công nhân người Philippines thiệt mạng và hai người khác bị thương khi một vật thể thù địch đánh trúng một phần cầu cảng biển tại cảng Jazan City for Primary and Downstream Industries ở tây nam Saudi Arabia hôm Chủ nhật 20/12, Reuters, Anadolu Agency và Al Jazeera cùng đưa tin dẫn lời một quan chức Bộ Năng lượng Saudi Arabia qua hãng thông tấn nhà nước SPA. Vụ đánh gây cháy hạn chế, được khống chế ngay và không ảnh hưởng hoạt động của cảng; hai người bị thương đã được chăm sóc y tế cần thiết. Bộ Năng lượng không nêu ai đứng sau vụ tấn công.",
+            "Liên quân quân sự do Saudi Arabia dẫn đầu, ủng hộ chính phủ Yemen được quốc tế công nhận, sáng thứ Hai 21/12 cho biết lực lượng Houthi liên minh với Iran ở Yemen đã tấn công một cầu cảng tại cảng công nghiệp Jazan ở phía nam vương quốc, đồng thời cảnh báo các đòn đánh vào dân thường và hạ tầng dân sự sẽ bị đáp trả. Cùng ngày Chủ nhật, Houthi tuyên bố ba chiến dịch nhằm vào các cơ sở của Saudi Arabia, trong đó có cảng Jazan, công ty khí GASCO cùng cảng Jeddah, và một trạm bơm trên đường ống dầu Đông – Tây ở vùng Riyadh, theo Anadolu; phía Saudi Arabia chưa bình luận các tuyên bố này.",
+            "Vụ Jazan diễn ra ngay sau đòn drone đánh vào cơ sở khí Khazeen ở Jeddah cùng ngày Chủ nhật và nối dài chuỗi tấn công của Houthi vào hạ tầng năng lượng, cảng biển của Saudi Arabia, trong bối cảnh giao tranh giữa Riyadh và Houthi leo thang từ khi thỏa thuận ngừng bắn kéo dài bốn năm sụp đổ. Jazan nằm gần biên giới Yemen và có nhà máy lọc dầu công suất khoảng 400.000 thùng/ngày, nên mỗi đòn đánh vào cảng này đều lập tức làm dấy lên lo ngại về an toàn tuyến vận tải Biển Đỏ và nguồn cung năng lượng vùng Vịnh."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/saudi-arabia-says-one-killed-two-wounded-attack-jazan-port-2026-12-21/"
+            },
+            {
+              ten: "Anadolu Agency",
+              link: "https://www.aa.com.tr/en/middle-east/1-killed-2-injured-as-projectile-hits-port-in-saudi-arabia-s-jazan-province/4165726"
+            },
+            {
+              ten: "Al Jazeera",
+              link: "https://www.aljazeera.com/amp/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+            }
+          ],
+          gio: "Chiều, Dec 21"
+        },
         {
           tieuDe: "Ukraine đánh hơn 20 đòn vào phần đường sắt cầu Crimea bằng trên 200 drone và tên lửa: Kyiv tuyên bố cắt đứt hoàn toàn giao thông tới bán đảo, trước thềm ba đợt ngừng bắn lễ cuối năm",
           baiViet: [
@@ -56,29 +79,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Sáng, Dec 21"
-        },
-        {
-          tieuDe: "Nạn đói có thể ập xuống Nam Sudan ngay trong tháng 12, sớm hơn cả mùa giáp hạt: 8,7 triệu người đối mặt khủng hoảng lương thực, 111.000 người ở mức thảm họa",
-          baiViet: [
-            "Nạn đói được dự báo sẽ ập xuống một số vùng của Nam Sudan sớm nhất ngay trong tháng 12 này, theo bốn nguồn thạo kết quả rà soát của các chuyên gia an ninh lương thực được Liên Hợp Quốc hậu thuẫn, Reuters và The Straits Times cùng đưa tin hôm Chủ nhật 20/12. Ủy ban Rà soát Nạn đói (FRC), cơ quan thẩm định các kết luận nghiêm trọng nhất cho hệ thống Phân loại Giai đoạn An ninh Lương thực Tích hợp (IPC), nhận định nạn đói nhiều khả năng xảy ra tại ba thành trì đối lập ở bang Jonglei — Nyirol, Uror và Akobo West — trong khoảng từ tháng 12 tới cuối tháng 3. Kết luận dự kiến công bố hôm thứ Hai 21/12; chính phủ Nam Sudan, từng bị các quan chức nhân đạo nói là dọa không công nhận tuyên bố nạn đói, lần này đã tán thành kết quả của giới chuyên gia.",
-            "Dự báo mới u ám hơn cả phân tích IPC ngày 10/12, vốn dự kiến 8,7 triệu người — 58% dân số được phân tích, tăng khoảng 900.000 người so với cùng kỳ 2026 — sẽ đối mặt mức đói khủng hoảng trở lên trong mùa giáp hạt tháng 4–7/2027, trong đó 111.000 người ở mức thảm họa, tăng từ 73.000 người năm trước, và 2,78 triệu người ở mức khẩn cấp. Số hạt bị xếp mức khẩn cấp dự kiến tăng hơn gấp đôi, từ 31 lên 64. Điểm khác biệt đáng lo là nạn đói nay được dự báo xuất hiện trước cả mùa giáp hạt, trong khi phân tích trước chỉ cảnh báo nguy cơ tại tám khu vực thuộc năm hạt nếu giao tranh leo thang và cộng đồng bị cắt viện trợ.",
-            "Mạng lưới Cảnh báo sớm Nạn đói FEWS NET do chính phủ Mỹ tài trợ cảnh báo hôm 15/12 rằng giao tranh leo thang dự kiến sẽ buộc các gia đình lại phải bỏ chạy, càng mất khả năng tiếp cận chợ, thực phẩm hoang dã và phần thu nhập còn lại; viện trợ trong tháng 12 và tháng 1 nhiều nhất chỉ rời rạc, sang tháng 2 sẽ ở mức tối thiểu. Suy dinh dưỡng cấp tính ở Uror đã vượt ngưỡng nạn đói và dự kiến vượt ngưỡng ở Nyirol, Akobo trong tháng 2–5. FAO, UNICEF và WFP cho biết khoảng 2,2 triệu trẻ em từ 6 tới 59 tháng tuổi bị hoặc sắp bị suy dinh dưỡng cấp tính cần điều trị, trong đó 681.000 trẻ suy dinh dưỡng cấp tính nghiêm trọng đe dọa tính mạng, giữa xung đột, khô hạn kéo dài liên quan El Niño, bất ổn kinh tế và viện trợ nhân đạo sụt giảm."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/business/environment/parts-south-sudan-could-face-famine-early-this-month-sources-say-2026-12-20/"
-            },
-            {
-              ten: "The Straits Times",
-              link: "https://www.straitstimes.com/world/parts-of-south-sudan-could-face-famine-as-early-as-this-month-sources-say"
-            },
-            {
-              ten: "UNICEF USA",
-              link: "https://www.unicefusa.org/press/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"
-            }
-          ],
-          gio: "Sáng, Dec 21"
         }
       ]
     },
@@ -86,6 +86,29 @@ window.TIN_TUC = {
       id: "g7",
       ten: "🔷 Tin G7",
       tin: [
+        {
+          tieuDe: "Ngân hàng Trung ương Nhật Bản có thể nâng lãi suất lên 2,0% qua hai đợt tăng nữa trước tháng 7/2027 rồi tạm dừng: cựu thành viên hội đồng Sakurai cảnh báo lạm phát ăn sâu và năm 2027 rất thách thức",
+          baiViet: [
+            "Ngân hàng Trung ương Nhật Bản (BOJ) nhiều khả năng nâng lãi suất lên 2,0% qua hai đợt tăng nữa vào khoảng tháng 7/2027, cựu thành viên hội đồng chính sách Makoto Sakurai nói hôm thứ Hai 21/12, vì ông dự báo lạm phát vẫn vượt mục tiêu 2% sâu vào năm tới, Reuters, Channel News Asia và The Straits Times cùng đưa tin. Ông Sakurai, người vẫn giữ liên lạc chặt chẽ với các nhà hoạch định chính sách đương nhiệm, nói trọng tâm của BOJ trong nửa đầu 2027 là đưa lãi suất chính sách lên 2,0% — quanh mức được coi là trung tính, không làm nguội cũng không làm nóng nền kinh tế — rồi tạm dừng khi lạm phát hạ nhiệt.",
+            "Nhận định này đến ngay sau khi BOJ hôm thứ Sáu 18/12 nâng lãi suất lên 1,5%, mức cao nhất 31 năm, và phát tín hiệu thắt chặt thêm, trong bối cảnh đồng yên trượt giá trở lại làm đội chi phí nhập khẩu vốn đã cao. Lạm phát tiêu dùng lõi hằng năm của Nhật Bản chạm 2,6% trong tháng 11, cao hơn nhiều so với mục tiêu của BOJ và là tốc độ nhanh nhất trong một năm. Ông Sakurai cho rằng lạm phát nội sinh đang ăn sâu khi doanh nghiệp ngày càng quen chuyển chi phí vận chuyển, nhiên liệu và nguyên liệu thô tăng vọt do chiến tranh Trung Đông sang giá bán; lạm phát toàn phần có thể tăng tốc lên quanh 3% và vượt mức đó trong những tháng tới, đạt đỉnh khoảng tháng 6 đến tháng 8.",
+            "Về lý thuyết, lãi suất trung tính của Nhật Bản có thể cao tới 2,5%, nhưng BOJ nhiều khả năng chờ đợi sau khi đẩy lãi suất lên 2,0% trước tháng 7, ông Sakurai nói, đồng thời gọi 2027 là năm rất thách thức đối với ngân hàng trung ương. Đối với nhóm G7, lộ trình của BOJ đáng chú ý vì Nhật Bản là nền kinh tế lớn cuối cùng rời bỏ kỷ nguyên tiền rẻ: mỗi đợt tăng lãi suất ở Tokyo đều tác động tới tỷ giá yên, dòng vốn toàn cầu và chi phí vay của doanh nghiệp châu Á trong năm tới."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/markets/currencies/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-2026-12-21/"
+            },
+            {
+              ten: "Channel News Asia (Reuters)",
+              link: "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211"
+            },
+            {
+              ten: "The Straits Times",
+              link: "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says"
+            }
+          ],
+          gio: "Chiều, Dec 21"
+        },
         {
           tieuDe: "Thượng viện Mỹ nhất trí thông qua gói kiểm soát xuất khẩu chip AI nhắm vào Trung Quốc sau bê bối Nvidia: Quốc hội giành quyền giám sát, đồng minh bị ép siết cả máy làm chip của ASML",
           baiViet: [
@@ -131,29 +154,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Sáng, Dec 21"
-        },
-        {
-          tieuDe: "Canada mở đường cho Ukraine nhận khoảng 3,15 tỷ USD hỗ trợ ngân sách 2027: Kyiv còn chờ 9,8 tỷ euro từ EU trong tuần này, giữa lỗ hổng tài chính khoảng 70 tỷ euro",
-          baiViet: [
-            "Tổng thống Ukraine Volodymyr Zelenskiy hôm Chủ nhật 20/12 cảm ơn Canada vì quyết định mà ông nói sẽ giúp Ukraine nhận khoảng 3,15 tỷ USD hỗ trợ cho ngân sách 2027, Reuters, The Kyiv Independent và Ukrinform cùng đưa tin. Ông Zelenskiy cảm ơn Thủ tướng Mark Carney, chính phủ và nhân dân Canada, cho biết kể từ khi Nga xâm lược toàn diện, Canada đã cấp hơn 6 tỷ USD hỗ trợ ngân sách trực tiếp, và Ukraine còn nhận hơn 3,5 tỷ USD từ lợi nhuận của tài sản Nga bị đóng băng tại Canada. The Kyiv Independent quy đổi gói mới tương đương 2,95 tỷ euro, trong khi Kyiv đối mặt lỗ hổng ngân sách khoảng 70 tỷ euro cho năm 2027.",
-            "Cơ chế phía Canada được hé lộ từ cuộc họp bộ trưởng tài chính G7 hôm 17/12: Bộ trưởng Tài chính François-Philippe Champagne nhấn mạnh tầm quan trọng của đoàn kết quốc tế, cho biết trong năm năm Canada sẽ cấp 891,4 triệu USD để bù lỗ hổng tài chính, qua đó mở đường huy động tổng cộng 4,4 tỷ đô la Canada viện trợ mới cho nhu cầu tài chính 2027 của Ukraine, theo Kyiv24 được các nguồn dẫn lại. Trước đó hồi tháng 10, Canada đã cam kết 500 triệu euro cho khoản vay hỗ trợ Ukraine của Liên minh châu Âu, Reuters cho biết — cho thấy Ottawa đang đóng vai trò cầu nối tài chính giữa G7 và gói hỗ trợ của EU.",
-            "Cùng ngày Chủ nhật, ông Zelenskiy cho biết Ukraine dự kiến nhận đợt giải ngân 9,8 tỷ euro từ EU trong tuần này, phần lớn dành cho nhu cầu chi quốc phòng của năm nay, trong đó hơn 8 tỷ euro cho quốc phòng theo Ukrinform. Hai dòng tiền từ Canada và EU đến đúng lúc Kyiv phải cân đối ngân sách chiến tranh năm thứ năm: vừa duy trì chi tiêu nhà nước và dịch vụ công, vừa trang trải quốc phòng trong khi đàm phán hòa bình do Mỹ dẫn dắt chưa cho kết quả cụ thể. Mức hỗ trợ 3,15 tỷ USD của Canada chỉ lấp một phần nhỏ lỗ hổng 70 tỷ euro, nhưng là tín hiệu G7 vẫn giữ cam kết tài chính dài hạn với Ukraine bước vào 2027."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/"
-            },
-            {
-              ten: "The Kyiv Independent",
-              link: "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/"
-            },
-            {
-              ten: "Ukrinform",
-              link: "https://www.ukrinform.net/rubric-economy/4197314-canada-approves-315b-in-budget-support-for-ukraine-in-2027-zelensky.html"
-            }
-          ],
-          gio: "Sáng, Dec 21"
         }
       ]
     },
@@ -161,6 +161,29 @@ window.TIN_TUC = {
       id: "g20",
       ten: "🟠 Tin G20",
       tin: [
+        {
+          tieuDe: "Sinh viên hơn 30 đại học Hàn Quốc chuẩn bị tuần hành 5.000 người phản đối luận tội Chánh án Jo Hee-de: phong trào học đường lớn nhất kể từ khủng hoảng thiết quân luật tháng 12/2024",
+          baiViet: [
+            "Hội sinh viên của hơn 30 đại học Hàn Quốc dự kiến tham gia cuộc tuần hành khoảng 5.000 người hôm thứ Tư 23/12 để phản đối việc Quốc hội luận tội Chánh án Tòa án Tối cao Jo Hee-de, Reuters, Korea JoongAng Daily và The Korea Herald cùng đưa tin. Người biểu tình sẽ tập trung lúc 17 giờ tại khu đại học Sinchon ở phía tây Seoul rồi đi qua cầu Seogang tới tòa nhà Quốc hội ở Yeongdeungpo. Đây sẽ là hành động phối hợp đầu tiên của giới sinh viên kể từ khủng hoảng thiết quân luật ngày 3/12/2024, khi các liên minh sinh viên từng tổ chức biểu tình đòi cựu Tổng thống Yoon Suk Yeol từ chức.",
+            "Quốc hội Hàn Quốc ngày 10/12 bỏ phiếu luận tội ông Jo — lần đầu tiên trong lịch sử hiện đại của nước này một chánh án đương nhiệm bị luận tội — với sáu căn cứ, gồm cáo buộc không bảo vệ độc lập tư pháp trong và sau tuyên bố thiết quân luật của ông Yoon, xử lý gấp vụ án luật bầu cử của Tổng thống Lee Jae Myung và chậm đề cử một thẩm phán Tòa án Tối cao. Việc thông qua kiến nghị lập tức đình chỉ chức vụ của ông Jo; Tòa án Hiến pháp sẽ quyết định giữ nguyên luận tội hay phục chức cho ông. Phe đối lập cáo buộc đảng Dân chủ cầm quyền luận tội vì động cơ chính trị và làm suy yếu độc lập tư pháp.",
+            "Phong trào bắt đầu ngày 18/12 khi sinh viên Đại học Korea thông qua nghị quyết lên án luận tội với 98,4% trong số 2.201 người bỏ phiếu, rồi lan sang Đại học Quốc gia Seoul, Yonsei, Chung-Ang, Pusan National và Ewha, nơi các đại hội sinh viên toàn trường — hình thức hiếm hoi, cần hàng trăm chữ ký và ít nhất 10% sinh viên tham dự — được triệu tập trong tuần này. Khảo sát của liên minh hội sinh viên với 13.803 phản hồi cho thấy 94,78% phản đối luận tội. Chủ tịch đảng Dân chủ Kim Min-seok nói đảng coi trọng lo ngại của sinh viên, trong lúc tỷ lệ ủng hộ Tổng thống Lee Jae Myung trong khảo sát Realmeter hằng tuần lần đầu rơi xuống dưới 30%, còn 29,3%."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/asia-pacific/south-korean-university-students-plan-march-against-impeachment-top-judge-2026-12-21/"
+            },
+            {
+              ten: "Korea JoongAng Daily",
+              link: "https://www.koreajoongangdaily.com/korea/students-from-30plus-universities-to-march-on-assembly-over-chief-justice-impeachment/13032304"
+            },
+            {
+              ten: "The Korea Herald",
+              link: "https://m.koreaherald.com/article/10975117"
+            }
+          ],
+          gio: "Chiều, Dec 21"
+        },
         {
           tieuDe: "Trung Quốc cam kết chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027, năm thứ ba liên tiếp nới lỏng: thâm hụt dự kiến quanh 4% GDP, nợ ẩn địa phương phải xóa sạch cuối 2028",
           baiViet: [
@@ -203,29 +226,6 @@ window.TIN_TUC = {
             {
               ten: "The Hindu BusinessLine (Reuters)",
               link: "https://www.thehindubusinessline.com/news/army-divers-join-asansol-mine-rescue-scant-hope-of-survivors-a-week-on/article71837418.ece"
-            }
-          ],
-          gio: "Sáng, Dec 21"
-        },
-        {
-          tieuDe: "Mỹ đưa 47 thực thể ở 12 nước vào danh sách đen xuất khẩu vì nguy cơ tuồn chip AI sang Trung Quốc: mạng lưới Megaspeed ở Indonesia bị nêu tên, Ấn Độ được giữ vị thế đối tác tin cậy",
-          baiViet: [
-            "Bộ Thương mại Mỹ đã bổ sung 47 thực thể thuộc khoảng một tá khu vực pháp lý vào danh sách đen kiểm soát xuất khẩu vì lo ngại chip điện toán tiên tiến bị chuyển hướng sang Trung Quốc, Moneycontrol, The Times of India và News18 cùng đưa tin. Quy định của Cục Công nghiệp và An ninh (BIS), công bố trên Federal Register và có hiệu lực từ 18/12, áp dụng với các thực thể đặt tại Brazil, Trung Quốc, Pháp, Indonesia, Nhật Bản, Malaysia, Pakistan, Singapore, Hàn Quốc, Đài Loan, Thái Lan và Các Tiểu vương quốc Ả Rập Thống nhất — nhiều nước trong số đó là thành viên G20 như Trung Quốc, Brazil, Indonesia và Hàn Quốc. Các thực thể bị liệt kê phải xin giấy phép đặc biệt để mua, nhận hoặc chuyển giao hàng hóa, phần mềm và công nghệ của Mỹ, với nguyên tắc xem xét là từ chối.",
-            "Tâm điểm là mạng lưới Megaspeed: chi nhánh Indonesia của Megaspeed International, nhà vận hành trung tâm dữ liệu đặt tại Singapore vốn nằm trong bê bối khiến Giám đốc điều hành Nvidia Jensen Huang từng tạm rời ghế tháng trước, bị đưa vào danh sách cùng các liên doanh của nhà cung cấp đám mây Aolani và nhiều nhà cung cấp đám mây Đông Nam Á khác. BIS nói các thực thể này tạo rủi ro không thể chấp nhận được về chuyển hướng hàng điện toán tiên tiến phục vụ nghiên cứu và phát triển năng lực siêu trí tuệ của Trung Quốc. Động thái được công bố một ngày sau phiên điều trần căng thẳng tại Ủy ban Ngân hàng Thượng viện, nơi các nhà lập pháp chất vấn Bộ trưởng Thương mại Howard Lutnick về nạn buôn lậu chip.",
-            "Đáng chú ý, Ấn Độ không nằm trong danh sách đen và giữ nguyên vị thế Nhóm Quốc gia A:5, cho phép nhà xuất khẩu Mỹ gửi một số công nghệ nhạy cảm theo ngoại lệ giấy phép Ủy quyền Thương mại Chiến lược mà không cần giấy phép riêng cho từng giao dịch. Một quan chức cấp cao Ấn Độ nói việc được loại trừ khẳng định vị thế đối tác an toàn, tin cậy của New Delhi và hỗ trợ Sứ mệnh IndiaAI trị giá 10.372 crore rupee. Vị thế này dựa trên việc Ấn Độ được chỉ định là Đối tác Quốc phòng Lớn của Mỹ năm 2016, là thành viên Thỏa thuận Wassenaar và tham gia sáng kiến chuỗi cung ứng Pax Silica do Mỹ dẫn dắt từ tháng 2/2026 — trong khi các nhà cung cấp đám mây Đông Nam Á đối mặt giao dịch đình trệ và phải tính lại kế hoạch mở rộng."
-          ],
-          nguon: [
-            {
-              ten: "Moneycontrol",
-              link: "https://www.moneycontrol.com/world/us-blacklists-47-entities-including-megaspeed-linked-firms-over-alleged-nvidia-chip-diversion-to-china-article-14107388.html"
-            },
-            {
-              ten: "The Times of India",
-              link: "https://timesofindia.indiatimes.com/technology/tech-news/us-government-adds-47-more-companies-to-its-trade-blacklist-on-national-security-ground-heres-the-full-list-of-barred-entities/articleshow/136862807.cms"
-            },
-            {
-              ten: "News18",
-              link: "https://www.news18.com/world/in-us-ai-crackdown-india-is-trusted-partner-while-china-pakistan-firms-on-blacklist-ws-l-10475234.html"
             }
           ],
           gio: "Sáng, Dec 21"
