@@ -1,4 +1,4 @@
-const CACHE = "pha-dong-bai-v125";
+const CACHE = "pha-dong-bai-v126";
 self.addEventListener("install", (event) => {
   self.skipWaiting();
   event.waitUntil(
