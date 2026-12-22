@@ -5,12 +5,34 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Ba 22/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Ba 22/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "tieuDe": "Nga đánh trúng cầu ở Zaporizhzhia và hai tàu hàng hướng về cảng Chornomorsk: hai người bị thương, Moscow tiếp tục dồn đòn vào hạ tầng giao thông – năng lượng của thành phố hơn 700.000 dân",
+          "baiViet": [
+            "Quân đội Nga hôm thứ Ba 22/12 đánh trúng một cây cầu ở thành phố Zaporizhzhia miền nam Ukraine, một tàu hàng trong cảng Chornomorsk bên Biển Đen và một tàu khác đang trên đường tới cảng này, Reuters và Straits Times cùng đưa tin dẫn thông báo của Bộ Quốc phòng Nga trên Telegram. Thống đốc vùng Zaporizhzhia Mykhailo Semikin cho biết hai người bị thương trong thành phố, còn dịch vụ điện thoại di động và internet đã được khôi phục một phần sau các đợt tấn công gần đây. Reuters cho biết chưa kiểm chứng độc lập được các báo cáo, trong khi Moscow phủ nhận cố ý nhắm vào dân thường.",
+            "Các đòn đánh mới nối tiếp chiến dịch tăng cường tấn công vào vùng Zaporizhzhia những tuần gần đây, nơi Nga chỉ kiểm soát một phần lãnh thổ: cầu, điện và hạ tầng khác liên tục bị nhắm tới, gây thương vong cho cư dân. Một ngày trước đó, các đòn đánh vào hạ tầng năng lượng Ukraine gây mất điện diện rộng ở nhiều vùng, trong đó có Sumy ở phía bắc và Ternopil ở phía tây, buộc Tổng thống Volodymyr Zelenskiy kêu gọi tăng nhập khẩu điện; đường dây khẩn cấp 103 ở Zaporizhzhia cũng từng ngừng hoạt động vì sự cố kỹ thuật sau khi đường truyền thông bị hư hại.",
+            "Ngoại trưởng Ukraine Andrii Sybiha cáo buộc Nga tấn công có hệ thống vào cầu, giao thông công cộng, nhà ở và hạ tầng năng lượng nhằm làm tê liệt thành phố hơn 700.000 dân. Việc tàu hàng ở Chornomorsk bị đánh trúng cùng ngày cho thấy áp lực không chỉ dồn lên lưới điện và cầu đường bộ mà còn lên tuyến hàng hải Biển Đen — mạch xuất khẩu ngũ cốc và hàng hóa của Ukraine — đúng lúc Kyiv đang phải xoay xở nhập thêm điện để giữ hệ thống vận hành qua mùa đông."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://www.straitstimes.com/world/europe/russia-hits-bridge-in-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says"
+            },
+            {
+              "ten": "Reuters (mất điện)",
+              "link": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+            }
+          ]
+        },
         {
           "tieuDe": "Hội đồng Bảo an đề cử Catherine Pollard làm Tổng thư ký Liên Hợp Quốc lâm thời hai tháng: lần đầu từ năm 1961 không chọn được người kế nhiệm, bà sẽ là phụ nữ đầu tiên dẫn dắt tổ chức 81 năm tuổi",
           "baiViet": [
@@ -55,29 +77,6 @@ window.TIN_TUC = {
             }
           ],
           "gio": "Chiều, Dec 21"
-        },
-        {
-          "tieuDe": "Ukraine đánh hơn 20 đòn vào phần đường sắt cầu Crimea bằng trên 200 drone và tên lửa: Kyiv tuyên bố cắt đứt hoàn toàn giao thông tới bán đảo, trước thềm ba đợt ngừng bắn lễ cuối năm",
-          "baiViet": [
-            "Quân đội Ukraine hôm Chủ nhật 20/12 cho biết một chiến dịch nhiều giai đoạn đã giáng hơn 20 đòn đánh vào phần đường sắt của cầu Crimea nối Nga với bán đảo Biển Đen bị chiếm đóng, làm hư hại vòm cầu, một trụ đỡ, khớp nối kết cấu và đường ray, Reuters, The Straits Times và The Hindu cùng đưa tin. Bộ Tổng tham mưu Ukraine tuyên bố mọi tuyến giao thông tới Crimea tạm thời bị chiếm đóng đã bị cắt đứt hoàn toàn. Phía Nga, lãnh đạo Crimea do Moskva bổ nhiệm Sergei Aksyonov nói Ukraine phóng hơn 200 máy bay không người lái và tên lửa vào cây cầu dài 19 km, giao thông đã bị đình chỉ; Moskva chưa công khai bình luận về thiệt hại cụ thể của đợt đánh mới nhất này.",
-            "Đây là đòn đánh thứ hai trong ba ngày: hôm thứ Sáu 18/12, Ukraine cũng tấn công cây cầu khiến giao thông đường sắt dừng vài giờ. Từ tháng 11, các đòn đánh đã phá hủy phần đường bộ, làm sập một nhịp vòm chính và cắt đứt lưu thông xe cộ, chỉ còn tàu hỏa qua lại; ảnh vệ tinh ngày 19/12 cho thấy công tác sửa chữa đã bắt đầu nhưng phần đường bộ vẫn bị chia cắt, theo The Straits Times. Bộ trưởng Quốc phòng Ukraine Yevhenii Khmara nói mục tiêu của Kyiv là đưa cây cầu Kerch xuống đáy Biển Đen, còn Bộ Tổng tham mưu cho biết các hệ thống phòng không Pantsir và S-400 của Nga cũng bị đánh trúng trong chiến dịch dùng toàn vũ khí do Ukraine sản xuất, trong đó có tên lửa hành trình FP-5 Flamingo.",
-            "Cây cầu khánh thành năm 2018 là biểu tượng uy quyền của Tổng thống Vladimir Putin đối với bán đảo bị sáp nhập năm 2014, đồng thời là tuyến hậu cần then chốt của Nga; các đòn đánh dồn dập vào tuyến tiếp tế đang gây thêm sức ép lên đà tiến công vốn đã ì ạch trên chiến trường khi cuộc chiến toàn diện sắp bước sang năm thứ năm vào tháng 2/2027, Reuters nhận định. Đợt tấn công diễn ra ngay trước ba đợt ngừng bắn lễ do Mỹ làm trung gian — 24–26/12 dịp Giáng sinh, 31/12–2/1 dịp năm mới và 6–8/1 dịp Giáng sinh Chính thống giáo — trong khi thị trưởng Sloviansk, thành phố tiền tuyến ở miền đông, kêu gọi hàng trăm gia đình có trẻ em tranh thủ đợt ngừng bắn Giáng sinh để sơ tán."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/world/europe/ukraine-stages-new-attack-on-crimea-bridge-russia"
-            },
-            {
-              "ten": "The Hindu",
-              "link": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece"
-            }
-          ],
-          "gio": "Sáng, Dec 21"
         }
       ]
     },
@@ -85,6 +84,24 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "tieuDe": "Phe đối lập trung tả Italy chốt cương lĩnh chung thách thức Thủ tướng Meloni trong bầu cử 2027: thỏa hiệp về Ukraine và thuế tài sản trên 30 triệu euro, khối đối lập đang dẫn 44,2% so với 40,1%",
+          "baiViet": [
+            "Các đảng đối lập trung tả Italy hôm thứ Ba 22/12 thông báo đã nhất trí cương lĩnh chung cho cuộc bầu cử quốc hội năm tới, khép lại nhiều tháng bất đồng và mở đường cho vòng bầu chọn nội bộ để tìm ứng viên thách thức Thủ tướng Giorgia Meloni, Reuters và Straits Times cùng đưa tin. Thỏa thuận ký trong đêm quy tụ Đảng Dân chủ (PD), Phong trào Năm Sao (M5S), Liên minh Xanh – Cánh tả (AVS) cùng các đồng minh trung dung nhỏ hơn. Khối đối lập tuyên bố đã xây dựng một cương lĩnh chính sách chung tiên tiến, phản ánh các truyền thống chính trị khác nhau nhưng thống nhất bởi mong muốn tạo lựa chọn thay thế phe cánh hữu.",
+            "Đàm phán từng bế tắc ở hai điểm: hỗ trợ quân sự cho Ukraine, điều M5S phản đối, và đề xuất thuế tài sản, yêu cầu then chốt của AVS mà các đảng trung tả khác ban đầu ngần ngại. Thỏa hiệp cuối cùng cam kết viện trợ cho Kyiv phù hợp với Hiến chương Liên Hợp Quốc và Hiến pháp Italy — không nhắc tới vũ khí — đồng thời kêu gọi một sáng kiến ngoại giao nghiêm túc để chấm dứt chiến tranh. Về thuế, các đảng đồng ý đánh thuế tài sản trên 30 triệu euro, cao hơn nhiều so với ngưỡng 5 triệu euro AVS đề xuất ban đầu, theo phần thỏa thuận Reuters được xem.",
+            "Bước tiếp theo là vòng bầu chọn nội bộ đầu năm tới để chọn ứng viên thủ tướng, với hai gương mặt chính là lãnh đạo PD Elly Schlein và cựu thủ tướng Giuseppe Conte của M5S — yêu cầu bắt buộc theo luật bầu cử mới do liên minh của bà Meloni ban hành, theo đó mỗi khối phải nêu tên ứng viên thủ tướng trước khi bỏ phiếu. Nhiệm kỳ quốc hội hiện tại hết hạn vào tháng 10, nhưng các nghị sĩ liên minh cầm quyền nói với Reuters rằng bà Meloni có thể tìm cách bầu cử sớm trước mùa hè. Khảo sát Ipsos công bố tuần trước đặt khối đối lập ở 44,2% so với 40,1% của liên minh Meloni, bên đang mất một phần ủng hộ vào tay đảng cực hữu mới của cựu tướng Roberto Vannacci — nghĩa là nếu giữ được đoàn kết, khối trung tả là mối đe dọa nghiêm trọng cho cơ hội tái cử của bà Meloni."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/europe/italys-opposition-agrees-common-platform-challenge-meloni-2027-election-2026-12-22/"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://WWW.STRAITSTIMES.COM/world/europe/italys-opposition-agrees-common-platform-to-challenge-meloni-in-2027-election"
+            }
+          ]
+        },
         {
           "tieuDe": "Đạn pháo Israel đánh trúng kho viện trợ Liên Hợp Quốc ở Gaza, ba người chết gồm một trẻ em: vụ việc xảy ra ngay trước cuộc gặp Eisenkot – Trump tại Florida bàn kế hoạch hòa bình 20 điểm",
           "baiViet": [
@@ -129,29 +146,6 @@ window.TIN_TUC = {
             }
           ],
           "gio": "Chiều, Dec 21"
-        },
-        {
-          "tieuDe": "Thượng viện Mỹ nhất trí thông qua gói kiểm soát xuất khẩu chip AI nhắm vào Trung Quốc sau bê bối Nvidia: Quốc hội giành quyền giám sát, đồng minh bị ép siết cả máy làm chip của ASML",
-          "baiViet": [
-            "Thượng viện Mỹ rạng sáng Chủ nhật 20/12 nhất trí thông qua gói luật siết kiểm soát xuất khẩu chip tiên tiến, trong bối cảnh áp lực ngày càng lớn lên các nhà lập pháp phải trấn áp nguy cơ chip bị tuồn sang Trung Quốc, Reuters, Anadolu và The Hindu cùng đưa tin. Gói luật hợp nhất ba dự luật lưỡng đảng từng được thúc đẩy riêng lẻ — Đạo luật AI Overwatch, Đạo luật An ninh Chip và Đạo luật MATCH — và dự kiến được Hạ viện xem xét hôm thứ Hai 21/12 theo thủ tục nhanh cần hai phần ba số thành viên có mặt tán thành, trước khi trình tổng thống ký nếu được thông qua. Đây là phần việc được tách ra làm riêng sau khi dự luật chính sách quốc phòng thường niên mà nó dự định đi kèm bị đình lại tại Quốc hội.",
-            "Nội dung gói luật trao cho Quốc hội quyền lực lớn hơn đối với xuất khẩu chip tiên tiến: AI Overwatch, do các thượng nghị sĩ Jim Banks và Elizabeth Warren bảo trợ, siết giấy phép xuất khẩu chip AI hiệu năng cao sang Trung Quốc, Iran, Triều Tiên và Cuba, đồng thời tăng giám sát của Quốc hội đối với quyết định của Bộ Thương mại. Đạo luật An ninh Chip của Thượng nghị sĩ Tom Cotton yêu cầu cơ chế xác minh vị trí vật lý hoặc kỹ thuật trên chip xuất khẩu để phát hiện tuồn lậu, buộc nhà xuất khẩu báo cáo nghi ngờ chuyển hướng. Đạo luật MATCH của các thượng nghị sĩ Pete Ricketts và Andy Kim ép các đồng minh của Mỹ hạn chế thêm việc bán và bảo trì thiết bị làm chip tiên tiến cho Trung Quốc, kể cả máy quang khắc DUV immersion của ASML.",
-            "Cuộc bỏ phiếu diễn ra sau hàng loạt soi xét về khả năng chip bị chuyển hướng sang Trung Quốc, gồm việc hội đồng quản trị Nvidia điều tra các vi phạm xuất khẩu tiềm tàng và các câu hỏi của Quốc hội về khách hàng Megaspeed đặt tại Singapore. Thượng nghị sĩ Banks tuyên bố đây là đạo luật kiểm soát xuất khẩu mạnh nhất lịch sử và sẽ ngăn chất bán dẫn tiên tiến nhất của Mỹ bị xuất sang Trung Quốc. The Hindu lưu ý các biện pháp này chắc chắn khiến Bắc Kinh tức giận và có nguy cơ châm ngòi trả đũa cùng một đợt căng thẳng thương mại mới giữa hai cường quốc, trong khi các nhà cung cấp thiết bị và vật liệu của Hàn Quốc cũng có thể bị ảnh hưởng khi đồng minh phải đồng bộ quy định với Washington."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
-            },
-            {
-              "ten": "Anadolu",
-              "link": "https://www.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357"
-            },
-            {
-              "ten": "The Hindu",
-              "link": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece"
-            }
-          ],
-          "gio": "Sáng, Dec 21"
         }
       ]
     },
@@ -159,6 +153,24 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "tieuDe": "Hàn Quốc và Mỹ nối lại đàm phán cấp làm việc về tàu ngầm hạt nhân sau thượng đỉnh Mar-a-Lago: Washington bỏ gắn kết với đầu tư và quy định công nghệ, Seoul đã rót 10 tỷ USD vào Mỹ trong năm nay",
+          "baiViet": [
+            "Hàn Quốc và Mỹ sẽ nối lại đàm phán cấp làm việc về các vấn đề an ninh, trong đó có tàu ngầm chạy bằng năng lượng hạt nhân, sau cuộc gặp giữa lãnh đạo hai nước tuần trước, Reuters và Straits Times cùng đưa tin dẫn lời một quan chức cấp cao Hàn Quốc hôm thứ Ba 22/12. Theo quan chức này, đàm phán đã bị đình chỉ hai lần trong năm qua vì Washington gắn chúng với cảm nhận về chậm trễ đầu tư của Hàn Quốc vào Mỹ, lo ngại về hợp tác tình báo và việc Seoul quy định các công ty công nghệ Mỹ; tiến triển xử lý các vấn đề đó đã khiến Washington bỏ mối gắn kết với đàm phán an ninh.",
+            "Đàm phán về làm giàu và tái chế uranium cũng sẽ nối lại khi các nhà đàm phán cấp làm việc theo đuổi các mục tiêu trong bản ghi nhớ chung tháng 11/2025 của hai nước, và phía Mỹ ủng hộ tiến trình này, quan chức Hàn Quốc cho biết với điều kiện giấu tên vì tính nhạy cảm. Ông cũng nói những phát biểu của Tổng thống Donald Trump về mất cân bằng thương mại và chi phí đóng quân Mỹ tại Hàn Quốc, vốn chiếm sóng truyền thông quanh cuộc gặp Mar-a-Lago tuần trước, nên được xem là phong cách mặc cả hơn là chính sách sắp xảy ra.",
+            "Dòng đầu tư của Hàn Quốc vào Mỹ trong năm nay đạt 10 tỷ USD, so với con số tối đa 20 tỷ USD mỗi năm nêu trong bản ghi nhớ, theo cùng quan chức. Việc nối lại đàm phán tàu ngầm hạt nhân và chu trình nhiên liệu hạt nhân cho thấy liên minh Seoul – Washington đang tách các hồ sơ an ninh chiến lược khỏi tranh chấp thương mại – công nghệ, dù mức đầu tư thực tế mới bằng một nửa trần cam kết hằng năm vẫn là điểm Washington có thể quay lại gây sức ép trong các vòng đàm phán tới."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/asia-pacific/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-2026-12-22/"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://WWW.STRAITSTIMES.COM/asia/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says"
+            }
+          ]
+        },
         {
           "tieuDe": "Phó Thủ tướng Trung Quốc Hà Lập Phong nói quan hệ kinh tế với Nhật Bản cần “nền tảng chính trị lành mạnh”: đoàn doanh nghiệp Kansai lần đầu tới Bắc Kinh sau hai năm, đề nghị nới thủ tục xuất khẩu đất hiếm",
           "baiViet": [
@@ -203,29 +215,6 @@ window.TIN_TUC = {
             }
           ],
           "gio": "Chiều, Dec 21"
-        },
-        {
-          "tieuDe": "Trung Quốc cam kết chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027, năm thứ ba liên tiếp nới lỏng: thâm hụt dự kiến quanh 4% GDP, nợ ẩn địa phương phải xóa sạch cuối 2028",
-          "baiViet": [
-            "Trung Quốc sẽ theo đuổi chính sách tài khóa chủ động và hiệu quả hơn trong năm 2027, đồng thời duy trì mức thâm hụt, quy mô nợ và cường độ chi tiêu phù hợp, Bộ Tài chính nước này khẳng định sau Hội nghị Công tác Kinh tế Trung ương ngày 9–10/12, China Daily và Yicai Global cùng đưa tin. Đây là năm thứ ba liên tiếp Bắc Kinh cam kết tài khóa chủ động hơn, nhưng lần này thêm chữ hiệu quả — tín hiệu hỗ trợ tài khóa không chỉ giữ cường độ mà phải cho kết quả cụ thể, theo các chuyên gia được Yicai dẫn lời. Trung Quốc sẽ tiếp tục phát hành trái phiếu kho bạc đặc biệt siêu dài hạn cho các chiến lược quốc gia trọng điểm, nâng cấp thiết bị quy mô lớn và chương trình đổi hàng tiêu dùng cũ lấy mới.",
-            "Các con số nền cho thấy quy mô nới lỏng: năm 2026, tỷ lệ thâm hụt ngân sách của Trung Quốc được đặt ở 4%, tương đương 5,89 nghìn tỷ nhân dân tệ, chi ngân sách công chung dự kiến đạt kỷ lục 30 nghìn tỷ nhân dân tệ. Giới phân tích dự báo tỷ lệ thâm hụt 2027 khó xuống dưới 4%, có thể quanh 4,2% với thâm hụt khoảng 6,6 nghìn tỷ nhân dân tệ, kèm khoảng 4,4 nghìn tỷ nhân dân tệ trái phiếu đặc biệt của chính quyền địa phương và 1,6 nghìn tỷ nhân dân tệ trái phiếu kho bạc đặc biệt, đưa thâm hụt tài khóa mở rộng lên trên 12 nghìn tỷ nhân dân tệ. Tuy vậy, mục tiêu thâm hụt chính thức chỉ được công bố tại kỳ họp Quốc hội tháng 3/2027.",
-            "Ông Han Wenxiu, phó giám đốc điều hành Văn phòng Ủy ban Tài chính và Kinh tế Trung ương, hôm Chủ nhật 20/12 nhắc lại định hướng tại Hội nghị Kinh tế Trung Quốc thường niên lần thứ 18 ở Bắc Kinh, đồng thời đặt hai mốc xử lý nợ: các phương tiện tài chính của chính quyền địa phương phải rút lui cuối tháng 6/2027 và nợ ẩn của chính quyền địa phương phải xóa sạch cuối năm 2028, kèm cảnh báo không vay ẩn mới. Lương hưu cơ bản cho cư dân thành thị, nông thôn và người nghỉ hưu sẽ được tăng phù hợp. Bắc Kinh cũng ghi nhận nhập khẩu hàng hóa tăng 24,6% và xuất khẩu tăng 18,1% trong 11 tháng đầu năm tính theo nhân dân tệ, cùng đồng nhân dân tệ lên giá có trật tự — nền tảng để dựa vào cầu nội địa thay vì đồng tiền yếu."
-          ],
-          "nguon": [
-            {
-              "ten": "China Daily",
-              "link": "https://govt.chinadaily.com.cn/s/202612/14/WS6b1f6286498e368550342ae5/china-to-pursue-a-more-proactive-effective-fiscal-policy-in-2027.html"
-            },
-            {
-              "ten": "Yicai Global",
-              "link": "https://www.yicaiglobal.com/news/chinas-finance-ministry-to-continue-implementing-more-proactive-and-effective-fiscal-policy-in-2027"
-            },
-            {
-              "ten": "FinancialMarkets.com",
-              "link": "https://www.financialmarkets.com/article/china-signals-a-more-generous-2027-budget-but-leaves-the-deficit-target-unstated"
-            }
-          ],
-          "gio": "Sáng, Dec 21"
         }
       ]
     }
