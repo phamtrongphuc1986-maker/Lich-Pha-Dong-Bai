@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "21/12/2026",
+  capNhat: "22/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -4345,6 +4345,200 @@ window.LUAT_QUOC_TE = {
             {
                 "ten": "Committee to Protect Journalists — Nhà báo Cộng hòa Trung Phi Landry Ulrich Nguéma Ngokpélé bị bắt giữ",
                 "link": "https://cpj.org/2025/05/central-african-republic-journalist-landry-ulrich-nguema-ngokpele-detained/"
+            }
+        ]
+    }    ,
+    {
+        "id": "td-sua-hien-phap-2025-nhiem-ky-7-nam",
+        "nuoc": "td",
+        "tieuDe": "Chad sửa Hiến pháp 2025: nhiệm kỳ tổng thống 7 năm, bỏ giới hạn số lần tái cử",
+        "tomTat": "Tháng 10/2025, Chad thông qua sửa đổi Hiến pháp nâng nhiệm kỳ tổng thống từ 5 năm lên 7 năm và bỏ giới hạn số lần tái cử; nhiệm kỳ đại biểu Quốc hội cũng tăng từ 5 lên 6 năm. Cuộc bỏ phiếu đạt 236 phiếu thuận, không phiếu chống, nhưng phe đối lập tẩy chay và cho rằng sửa đổi lẽ ra phải đưa ra trưng cầu dân ý.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Building_of_National_Assembly_DJAMENA.jpg/960px-Building_of_National_Assembly_DJAMENA.jpg",
+        "muc": [
+            {
+                "h": "Thông qua ngày 03/10/2025, công bố ngày 08/10/2025",
+                "p": [
+                    "Ngày 03/10/2025, Quốc hội và Thượng viện Chad họp chung thành Quốc hội lưỡng viện (Congrès) tại Cung Dân chủ ở thủ đô N'Djamena và thông qua luật sửa đổi Hiến pháp ngày 29/12/2023. Theo cơ quan truyền thông nhà nước Chad ONAMA, kết quả là 236 phiếu thuận, 0 phiếu chống và 3 phiếu trắng, vượt yêu cầu đa số ba phần năm. Hãng tin AFP cũng xác nhận 236 trong tổng số 257 nghị sĩ hai viện bỏ phiếu thuận, không có phiếu chống, đồng thời cho biết cuộc bỏ phiếu được đẩy sớm hơn lịch dự kiến 13/10/2025 và nghị sĩ đối lập RNDT đã rời phòng họp trước khi bỏ phiếu.",
+                    "Ngày 08/10/2025, Tổng thống Mahamat Idriss Déby Itno ký sắc lệnh công bố luật hiến pháp sửa đổi; ONAMA cho biết bản Hiến pháp sửa đổi chính thức có hiệu lực từ việc công bố này. Liên đoàn Quốc tế vì Nhân quyền (FIDH) bổ sung rằng dự thảo mới được trình ủy ban hỗn hợp ngày 26/09/2025, chỉ khoảng một tuần trước cuộc bỏ phiếu."
+                ]
+            },
+            {
+                "h": "Thay đổi cốt lõi: 7 năm một nhiệm kỳ, tái cử không giới hạn",
+                "p": [
+                    "Trước sửa đổi, Hiến pháp được thông qua bằng trưng cầu dân ý tháng 12/2023 quy định nhiệm kỳ tổng thống 5 năm và chỉ được tái cử một lần. Sau sửa đổi, nhiệm kỳ tăng lên 7 năm và bỏ hẳn giới hạn số lần tái cử. FIDH trích Điều 67 mới: Tổng thống được bầu với nhiệm kỳ bảy năm bằng phổ thông đầu phiếu trực tiếp và có thể tái cử. Cả ONAMA, AFP, Human Rights Watch và FIDH đều thống nhất về điểm này.",
+                    "Theo AFP, nhiệm kỳ 7 năm chỉ áp dụng từ kỳ bầu cử tổng thống tiếp theo, không kéo dài ngay nhiệm kỳ hiện tại của tổng thống đương nhiệm."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ciad-N%27Djamena.jpg/960px-Ciad-N%27Djamena.jpg"
+            },
+            {
+                "h": "Các thay đổi khác: nghị sĩ 6 năm, thêm chức Phó Thủ tướng",
+                "p": [
+                    "Sửa đổi đồng thời nâng nhiệm kỳ đại biểu Quốc hội từ 5 năm lên 6 năm và tạo chức Phó Thủ tướng, theo ONAMA và AFP. ONAMA còn cho biết Điều 77 được sửa theo hướng nới lỏng quy định bất kiêm nhiệm của Tổng thống, trong đó có lệnh cấm lãnh đạo đảng chính trị và kiêm nhiệm chức vụ khác, nhằm tạo linh hoạt thể chế hơn.",
+                    "FIDH nêu thêm một điểm mà ONAMA không nhắc: Điều 285 mới cho phép Tổng thống viện dẫn trường hợp bất khả kháng để không tổ chức bầu cử trong thời hạn hiến định. Một chi tiết khác còn trái ngược giữa các nguồn là miễn trừ của thành viên chính phủ: ONAMA nói họ trở thành đối tượng xét xử trước tòa án thường về tội phạm kinh tế, tài chính khi thi hành công vụ, trong khi AFP nói sửa đổi khôi phục miễn trừ cho thành viên chính phủ. Chưa đọc được nguyên văn luật sửa đổi nên bài viết không khẳng định một chiều về điểm này."
+                ]
+            },
+            {
+                "h": "Tranh cãi thủ tục: sửa đổi kỹ thuật hay phải trưng cầu dân ý?",
+                "p": [
+                    "Chính phủ Chad gọi đây là sửa đổi kỹ thuật của Hiến pháp nên không cần trưng cầu dân ý, chỉ cần đa số ba phần năm ở Quốc hội lưỡng viện, theo ONAMA. Ngược lại, FIDH và phe đối lập cho rằng Điều 281 của Hiến pháp 2023 quy định sửa đổi phải được phê chuẩn bằng trưng cầu dân ý, nên thủ tục vừa qua vi phạm Hiến pháp. Human Rights Watch gọi sửa đổi này là bước lùi đối với nhà nước pháp quyền và dân chủ."
+                ]
+            },
+            {
+                "h": "Bối cảnh: không phải lần đầu Chad bỏ giới hạn nhiệm kỳ",
+                "p": [
+                    "Mahamat Idriss Déby Itno nắm quyền từ năm 2021 sau khi cha ông là Idriss Déby Itno, người cầm quyền 30 năm, thiệt mạng; ông được bầu làm tổng thống dân sự tháng 5/2024, theo AFP, Human Rights Watch và FIDH. Human Rights Watch nhắc lại rằng Idriss Déby Itno từng bỏ giới hạn nhiệm kỳ vào năm 2005, giới hạn hai nhiệm kỳ được khôi phục năm 2018 khi mỗi nhiệm kỳ tăng từ 5 lên 6 năm. Sửa đổi tháng 10/2025 vì thế đưa Chad quay lại mô hình tổng thống không bị giới hạn số nhiệm kỳ. Bài viết tổng hợp từ ONAMA, AFP, Human Rights Watch và FIDH; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "ONAMA (truyền thông nhà nước Chad) — Sửa đổi kỹ thuật Hiến pháp 29/12/2023 được Quốc hội lưỡng viện thông qua",
+                "link": "https://www.onama.td/tchad-la-revision-technique-de-la-constitution-du-29-decembre-2023-adoptee-par-le-parlement-reuni-en-congres/"
+            },
+            {
+                "ten": "ONAMA — Nguyên thủ quốc gia công bố luật hiến pháp sửa đổi (08/10/2025)",
+                "link": "https://www.onama.td/revision-constitutionnelle-le-chef-de-letat-promulgue-la-loi-fondamentale-revisee/"
+            },
+            {
+                "ten": "AFP qua Punch — Quốc hội Chad thông qua nhiệm kỳ tổng thống 7 năm không giới hạn",
+                "link": "https://punchng.com/chad-parliament-adopts-unlimited-seven-year-presidential-terms/"
+            },
+            {
+                "ten": "Human Rights Watch — Thay đổi hiến pháp ở Chad đe dọa nhà nước pháp quyền, dân chủ (16/10/2025)",
+                "link": "https://www.hrw.org/news/2025/10/16/chad-constitutional-change-threatens-rule-of-law-democracy"
+            },
+            {
+                "ten": "FIDH — Chad: đòn nặng vào chuyển giao quyền lực hòa bình (17/10/2025)",
+                "link": "https://www.fidh.org/en/region/Africa/chad/chad-hard-blow-to-the-peaceful-transfer-of-power"
+            }
+        ]
+    },
+    {
+        "id": "km-luat-thuong-mai-noi-dia-2026-von-75",
+        "nuoc": "km",
+        "tieuDe": "Comoros dành buôn bán nhỏ cho người gốc Comoros: vốn địa phương phải nắm ít nhất 75%",
+        "tomTat": "Luật Thương mại nội địa Comoros số 26-002/AU, thông qua ngày 15/06/2026, dành một số nghề buôn bán nhỏ như tạp hóa, bán hàng rong, cắt tóc, may vá cho công dân Comoros theo huyết thống; doanh nghiệp trong ngành dành riêng phải có ít nhất 75% vốn do người Comoros nắm. Người nước ngoài đang kinh doanh có 3 tháng chuyển tiếp, nhưng văn bản hướng dẫn chưa đầy đủ nên việc thực thi còn gây tranh cãi.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Volo_Volo_Market_%2810912886835%29.jpg/960px-Volo_Volo_Market_%2810912886835%29.jpg",
+        "muc": [
+            {
+                "h": "Luật số 26-002/AU thông qua tháng 6/2026, công bố cuối tháng 7/2026",
+                "p": [
+                    "Theo phân tích pháp lý của hãng luật IAA, văn bản mang số hiệu Loi n°26-002/AU ngày 15/06/2026. Afrikactus cho biết Hội đồng Liên bang Comoros thông qua luật ngày 15/06/2026 và luật được công bố trong tháng 7/2026. AFP ghi ngày công bố là 21/7, trong khi một nguồn khác được Afrikactus dẫn lại ghi 27/7; chưa có toàn văn chính thức truy cập được để phân định, nên mốc chắc chắn nhất là công bố cuối tháng 7/2026, đa số nguồn ghi 21/7.",
+                    "AFP, trong bài viết ngày 05/10/2026, cho biết luật dành một số hoạt động thương mại quy mô nhỏ riêng cho người Comoros bẩm sinh và khi đó chưa được thực thi."
+                ]
+            },
+            {
+                "h": "Nghề nào được dành riêng, và ai bị loại?",
+                "p": [
+                    "Điều 26 dành một số hoạt động thương mại, công nghiệp thuộc nhóm buôn bán nhỏ cho công dân Comoros gốc, với lý do trật tự công cộng, an ninh lương thực và chủ quyền kinh tế, theo IAA. Điểm gây tranh cãi nhất là cách hiểu người Comoros gốc: đó là người có quốc tịch theo huyết thống. Cả Afrikactus và AFP đều cho biết người nhập tịch cũng bị loại khỏi nhóm được dành riêng, không chỉ người nước ngoài.",
+                    "Các nghề được nêu gồm tiệm tạp hóa khu dân cư, bán hàng rong, cắt tóc, may vá, salon làm đẹp và một số quán ăn nhỏ, theo Afrikactus. Báo Al-watwan của Comoros trích quan chức Bộ Kinh tế cũng nêu hạn chế trong các lĩnh vực may vá, cắt tóc và bán lẻ."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Women_selling_colourful_dress_in_Comoros.jpg/960px-Women_selling_colourful_dress_in_Comoros.jpg"
+            },
+            {
+                "h": "Ngưỡng vốn 75% và ngoại lệ cấp phép",
+                "p": [
+                    "Điều 28 quy định pháp nhân chỉ được hoạt động trong ngành dành riêng khi vốn do người Comoros nắm ít nhất 75%, theo bản phân tích tiếng Pháp của IAA. Báo chí tháng 12/2026 diễn đạt điều này thành yêu cầu người nước ngoài buôn bán nhỏ phải liên doanh với đối tác Comoros nắm tối thiểu 75% vốn, tức phía nước ngoài tối đa 25%; cần lưu ý con số 25% là phép suy ra, không phải nguyên văn luật. IAA cũng chỉ ra một điểm mơ hồ: Điều 28 dùng từ người bản xứ khác với thuật ngữ ở Điều 26, nên chưa rõ người nhập tịch có được tính vào ngưỡng 75% hay không.",
+                    "Điều 30 mở ngoại lệ: cá nhân, pháp nhân nước ngoài có thể được cấp phép nếu dự án mang lại kỹ thuật, công nghệ không có trong nước, đầu tư đáng kể, tạo số lượng lớn việc làm trực tiếp cho người bản xứ, hoặc góp phần hiện đại hóa ngành và chuyển giao kỹ năng. Thẩm quyền cấp phép thuộc Bộ trưởng phụ trách Thương mại, sau khi tham vấn Phòng Thương mại, theo IAA."
+                ]
+            },
+            {
+                "h": "Chuyển tiếp 3 tháng và chế tài",
+                "p": [
+                    "Điều 54 cho người nước ngoài đã hoạt động trước khi luật có hiệu lực trong ngành nay thuộc nhóm buôn bán nhỏ thời hạn 3 tháng để tuân thủ quy định mới hoặc chấm dứt hoạt động không còn phù hợp, theo IAA. Tuy nhiên mốc bắt đầu tính 3 tháng phụ thuộc ngày luật có hiệu lực, mà ngày cụ thể này chưa xác định được từ các nguồn đã công bố.",
+                    "Về chế tài, Điều 32 cho phép thu hồi giấy phép, chứng chỉ hành nghề đối với một số vi phạm. Từ chối hoặc che giấu giấy tờ, cản trở kiểm tra và một số vi phạm khác có thể bị chế tài hình sự; tòa có thể tuyên biện pháp bổ sung như tịch thu, công bố bản án, đóng cửa cơ sở, cấm hành nghề. Điều 51 quy định tiền phạt lên tới vài triệu franc Comoros cho một số hành vi, nhưng nguồn phân tích không cho con số trần chính xác nên bài viết không nêu mức cụ thể."
+                ]
+            },
+            {
+                "h": "Thực thi còn dang dở và phản ứng của Madagascar",
+                "p": [
+                    "Tình trạng thực thi còn trái ngược giữa các nguồn. AFP tháng 10/2026 và Alama Report ngày 20/12/2026 nói luật chưa thực thi, chưa có hiệu lực thực tế vì nghị định hướng dẫn chưa ký. Trong khi đó, Tổng thư ký Bộ Kinh tế Djamil Boinali nói với Al-watwan ngày 16/12/2026 rằng luật đang có hiệu lực nhưng đang ở giai đoạn tuyên truyền trước khi ban hành văn bản hướng dẫn; mọi thương nhân phải có đăng ký thương mại và thẻ thương nhân gia hạn hằng năm, kinh doanh tại địa điểm cố định xác định được. Ông cho biết trong một đợt kiểm tra gần đây, chỉ 4 trong 60 người nước ngoài buôn bán phi chính thức có giấy tờ hợp lệ.",
+                    "AFP cho biết khoảng 20.000 người Madagascar sống ở Comoros, là cộng đồng nước ngoài lớn nhất, phần lớn là phụ nữ mưu sinh bằng bán rau quả hoặc làm tóc, đúng nhóm nghề bị nhắm tới. Tháng 12/2026, Madagascar yêu cầu giải thích sau các vụ đóng cửa cửa hàng và phạt tiền nhắm vào người Madagascar, theo L'Express de Madagascar ngày 15/12/2026. Người ủng hộ viện dẫn chủ quyền kinh tế và công bằng xã hội; giới luật gia chỉ trích tính phân biệt đối xử và xung đột nguyên tắc bình đẳng công dân trước pháp luật, theo AFP. Bài viết tổng hợp từ AFP, IAA, Al-watwan, Afrikactus và L'Express de Madagascar; chưa tìm thấy toàn văn chính thức của luật trên trang chính phủ Comoros nên chi tiết điều khoản dựa trên phân tích pháp lý đã công bố, nội dung chỉ mang tính thông tin."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "AFP qua eNCA — Luật việc làm mới của Comoros đe dọa sinh kế người Madagascar nhập cư (05/10/2026)",
+                "link": "https://www.enca.com/opinion/new-comoros-jobs-law-threatens-livelihoods-madagascar-migrants"
+            },
+            {
+                "ten": "IAA — ITIBAR & Avocats Associés: Luật Thương mại nội địa mới của Comoros, chủ quyền kinh tế và an toàn pháp lý",
+                "link": "https://iaa-avocats.com/en/insights/new-law-domestic-trade-comoros-economic-sovereignty-legal-certainty"
+            },
+            {
+                "ten": "Al-watwan — Luật Thương mại nội địa: phát biểu của quan chức Bộ Kinh tế Comoros (16/12/2026)",
+                "link": "https://alwatwan.net/societe/loi-sur-le-commerce-int%C3%A9rieur-i-%C2%ABc%E2%80%99est-une-loi-qui-s%E2%80%99applique-%C3%A0-tous-sans-distinction-de-nationalit%C3%A9%C2%BB.html"
+            },
+            {
+                "ten": "Afrikactus — Quy định buôn bán gần dân ở Comoros và thu nhập các gia đình Madagascar",
+                "link": "https://afrikactus.com/aux-comores-la-regle-du-commerce-de-proximite-place-les-revenus-des-familles-malgaches-face-a-une-nouvelle-incertitude-26665/"
+            },
+            {
+                "ten": "L'Express de Madagascar — Cộng đồng hải ngoại: các cửa hàng nhỏ bị đe dọa (15/12/2026)",
+                "link": "https://www.lexpress.mg/2026/12/diaspora-les-petits-commerces-menaces.html"
+            }
+        ]
+    },
+    {
+        "id": "cg-luat-ma-tuy-30-2025",
+        "nuoc": "cg",
+        "tieuDe": "Cộng hòa Congo ban hành Luật ma túy 30-2025: dùng lượng nhỏ cũng có thể bị tù tới 1 năm",
+        "tomTat": "Luật số 30-2025 ngày 22/08/2025 của Cộng hòa Congo, đăng Công báo ngày 25/09/2025, siết toàn diện ma túy và chất hướng thần: sản xuất, nhập khẩu ma túy nguy cơ cao bị 5–10 năm tù, tàng trữ để dùng cá nhân 1–12 tháng, lượng nhỏ cần sa 1–6 tháng, cung cấp cho người chưa thành niên 5–10 năm, và mức tối đa tăng gấp đôi khi có tình tiết tăng nặng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Memorial_pierre_Savorgnan_de_Brazza_27.jpg/960px-Memorial_pierre_Savorgnan_de_Brazza_27.jpg",
+        "muc": [
+            {
+                "h": "Luật 86 điều, đăng Công báo số 39-2025",
+                "p": [
+                    "Luật số 30-2025 ghi ngày 22/08/2025, do Quốc hội và Thượng viện Cộng hòa Congo thông qua, Tổng thống ban hành, đăng trên Công báo số 39-2025 ngày 25/09/2025 từ trang 1331, theo văn bản gốc trên trang của Tổng thư ký Chính phủ Congo. Điều 1 quy định luật điều chỉnh việc sản xuất, tàng trữ, chế tạo, vận chuyển, buôn bán và sử dụng trái phép chất ma túy, chất hướng thần và tiền chất tại Cộng hòa Congo.",
+                    "Theo ADIAC, tức Les Dépêches de Brazzaville, luật gồm 4 thiên và 86 điều, nhằm lấp khoảng trống pháp lý về quản lý chất hướng thần, hài hòa luật trong nước với các công ước quốc tế, tăng chế tài hình sự đối với buôn bán ma túy và khuyến khích kê đơn y tế đúng quy định. Nghị sĩ đề xuất là Yves Fortuné Moundélé-Ngollo Ehourossia; ông liên hệ buôn bán, sử dụng ma túy trái phép với tội phạm có tổ chức, rửa tiền, bạo lực, đồng thời nhắc thuốc tramadol và các nhóm thanh thiếu niên bạo lực được gọi là bébés noirs."
+                ]
+            },
+            {
+                "h": "Bốn bảng phân loại và lệnh cấm trồng cây ma túy",
+                "p": [
+                    "Điều 3 chia chất kiểm soát thành bốn bảng: Bảng I gồm cây và chất nguy cơ cao, không có giá trị y học; Bảng II nguy cơ cao nhưng có giá trị y học; Bảng III có nguy cơ nhưng có giá trị y học; Bảng IV gồm hóa chất, sản phẩm dùng để chế tạo ma túy và chất hướng thần. Điều 6 cấm sản xuất, chế tạo, thương mại, phân phối, vận chuyển, tàng trữ, chào bán, chuyển giao, mua, sử dụng, nhập khẩu, xuất khẩu và quá cảnh đối với cây, chất, chế phẩm thuộc Bảng I, trừ khi có giấy phép minh thị.",
+                    "Điều 7 cấm trồng cây được các công ước quốc tế xếp là cây ma túy trên lãnh thổ Congo; chủ đất, người khai thác hoặc người chiếm giữ đất phải tiêu hủy các cây đó nếu mọc trên đất của mình. Điều 52 cấm sử dụng chất thuộc diện kiểm soát ngoài đơn thuốc y tế, và ma túy tìm thấy ở người sử dụng trái phép bị thu giữ, tịch thu theo quyết định tư pháp ngay cả khi người đó không bị truy tố. Danh mục chất cụ thể trong các bảng dẫn chiếu phụ lục công ước Liên Hợp Quốc, nên không nên tự khẳng định một chất cụ thể thuộc nhóm nguy cơ cao nếu chưa kiểm chứng bảng phân loại chính thức."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Brazzaville_vue_a%C3%A9rienne_28.jpg/960px-Brazzaville_vue_a%C3%A9rienne_28.jpg"
+            },
+            {
+                "h": "Khung phạt chính: sản xuất, buôn bán 2–10 năm, dùng cá nhân 1–12 tháng",
+                "p": [
+                    "Trồng, sản xuất, chế tạo, chiết xuất, bào chế hoặc biến đổi ma túy nguy cơ cao bị phạt 5–10 năm tù và 5–20 triệu franc CFA, hoặc một trong hai hình phạt, theo Điều 37. Nhập khẩu, xuất khẩu và vận chuyển quốc tế ma túy nguy cơ cao bị 5–10 năm tù và 5–50 triệu franc CFA, hoặc một trong hai hình phạt, theo Điều 38. Chào bán, phân phối, môi giới, bán, giao, gửi, vận chuyển, mua hoặc tàng trữ ma túy nguy cơ cao bị 2–10 năm tù và 5–20 triệu franc CFA, hoặc một trong hai hình phạt, theo Điều 39.",
+                    "Sử dụng hoặc tàng trữ ma túy nguy cơ cao cho tiêu dùng cá nhân bị 1–12 tháng tù và 1–2 triệu franc CFA, hoặc một trong hai hình phạt, theo Điều 40. Cho hoặc tặng ma túy nguy cơ cao để người khác dùng cá nhân bị 1–2 năm tù và 500.000–1.000.000 franc CFA, hoặc một trong hai hình phạt, theo Điều 43. Rửa tiền liên quan đến tội phạm ma túy bị 5–10 năm tù và 1–10 triệu franc CFA theo Điều 48."
+                ]
+            },
+            {
+                "h": "Lượng nhỏ, người chưa thành niên và lái xe dưới tác dụng ma túy",
+                "p": [
+                    "Điều 53 quy định riêng lượng nhỏ cho tiêu dùng cá nhân: ma túy nguy cơ cao, kể cả dầu cần sa, bị 2 tháng–1 năm tù và 100.000–500.000 franc CFA; dẫn xuất cây cần sa khác dầu cần sa bị 1–6 tháng tù và 50.000–250.000 franc CFA; ma túy thuộc nhóm có nguy cơ bị 15 ngày–3 tháng tù và 50.000–250.000 franc CFA, đều kèm lựa chọn hoặc một trong hai hình phạt. Người chưa đủ tuổi chịu trách nhiệm hình sự có thể được miễn hình phạt hoặc miễn thi hành, còn tái phạm có thể bị biện pháp nghiêm khắc hơn.",
+                    "Cung cấp ma túy, chất hướng thần hoặc tiền chất cho người chưa thành niên, khi biết rõ đối tượng là người chưa thành niên, bị 5–10 năm tù và 1–10 triệu franc CFA, hoặc một trong hai hình phạt, theo Điều 55. Lái phương tiện đường bộ, đường sông hoặc hàng không dưới tác dụng ma túy bị 3 tháng–5 năm tù và 500.000–5.000.000 franc CFA, hoặc một trong hai hình phạt, ngay cả khi không có dấu hiệu bên ngoài; từ chối xét nghiệm cũng chịu cùng khung, và nếu đồng thời gây chết người hoặc thương tích do vô ý thì hình phạt tăng gấp đôi, theo Điều 54."
+                ]
+            },
+            {
+                "h": "Tăng nặng gấp đôi, tạm giữ thêm 48 giờ và điều trị thay hình phạt",
+                "p": [
+                    "Điều 56 quy định mức tối đa của hình phạt tại các Điều 37–51 tăng gấp đôi trong nhiều trường hợp: phạm tội có đồng phạm, dùng bạo lực hoặc vũ khí, là công chức, nhân viên y tế hay người làm nhiệm vụ chống ma túy, giao cho người chưa thành niên, người khuyết tật tâm thần hoặc người đang cai nghiện, gây chết người hay tổn hại nghiêm trọng sức khỏe, phạm tội trong hoặc gần trường học, bệnh viện, nhà tù, cơ sở quân sự, nơi thờ tự, pha thêm chất làm tăng nguy hiểm, hoặc tái phạm. Án kết tội ở nước ngoài cũng được tính để xác định tái phạm.",
+                    "Về thủ tục, Điều 65 cho phép cơ quan tư pháp cấp thêm 48 giờ tạm giữ trong các vụ thuộc Điều 37–55, và người liên quan có thể bị khám y tế mỗi 24 giờ. Nếu có dấu hiệu nghiêm trọng cho thấy một người giấu ma túy trong cơ thể, cảnh sát tư pháp và hải quan có thể yêu cầu khám, xét nghiệm y tế; từ chối bị 1–5 năm tù và 1–10 triệu franc CFA, hoặc một trong hai hình phạt, theo Điều 67. Ngược lại, Điều 63 cho phép tòa án ra lệnh điều trị hoặc chăm sóc phù hợp cho người nghiện bị kết án trong một số trường hợp, thay thế hoặc bổ sung hình phạt. ADIAC lưu ý vào thời điểm ban hành, các văn bản hướng dẫn thi hành còn phải được ban hành; tình trạng các văn bản này tới tháng 12/2026 chưa được xác minh trong bài viết này. Bài viết tổng hợp từ Công báo Cộng hòa Congo, ADIAC và bản chép luật của Mibeko; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Công báo Cộng hòa Congo / Tổng thư ký Chính phủ — Luật số 30-2025 ngày 22/08/2025 (PDF gốc)",
+                "link": "https://sgg.cg/textes-officiels/lois/2025/congo-loi-2025-30.pdf"
+            },
+            {
+                "ten": "ADIAC / Les Dépêches de Brazzaville — Ban hành luật cấm sử dụng trái phép chất ma túy, chất hướng thần",
+                "link": "https://www.adiac-congo.com/print/content/delinquance-juvenile-promulgation-de-la-loi-interdisant-lusage-illicite-des-stupefiants-des"
+            },
+            {
+                "ten": "Mibeko — Bản chép toàn văn Luật số 30-2025 ngày 22/08/2025",
+                "link": "https://mibeko.fr/textes/loi-n-30-2025-du-22-aout-2025-relative-a-la"
             }
         ]
     }
