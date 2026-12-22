@@ -4541,6 +4541,6501 @@ window.LUAT_QUOC_TE = {
                 "link": "https://mibeko.fr/textes/loi-n-30-2025-du-22-aout-2025-relative-a-la"
             }
         ]
+    },
+    {
+        "id": "cd-luat-quy-hoach-su-dung-dat-2025",
+        "nuoc": "cd",
+        "tieuDe": "CHDC Congo ban hành Luật Quy hoạch sử dụng đất đầu tiên năm 2025: lần đầu công nhận quyền đất tập quán của cộng đồng",
+        "tomTat": "Tháng 7/2025, Tổng thống CHDC Congo ban hành Luật số 25/045 ngày 1/7/2025, văn bản quy hoạch sử dụng đất đầu tiên của nước này. Luật lần đầu ghi nhận quyền đất theo tập quán của cộng đồng, yêu cầu đồng thuận tự do, trước và có đầy đủ thông tin (FPIC) và tăng bảo vệ vùng đất ngập nước, đất than bùn.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/960px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+        "muc": [
+            {
+                "h": "Luật đầu tiên về quy hoạch lãnh thổ, chấm dứt sắc lệnh thời thuộc địa",
+                "p": [
+                    "Theo Rights and Resources Initiative (RRI), Quốc hội CHDC Congo đã thông qua văn bản tại Thượng viện và Hạ viện vào tháng 10/2023, và Tổng thống ban hành Luật số 25/045 ngày 1/7/2025. Đây được mô tả là đạo luật quy hoạch sử dụng đất đầu tiên trong lịch sử nước này, tạo nền tảng cho một hệ thống quy hoạch quốc gia dựa trên nguyên tắc bao trùm và quyền.",
+                    "Sáng kiến Rừng Trung Phi (CAFI) cho biết cải cách này chấm dứt sắc lệnh thời thuộc địa năm 1957 và đặt ra quy tắc rõ ràng để quy hoạch, tổ chức và phát triển lãnh thổ công bằng, bền vững hơn. CAFI ghi nhận việc ban hành vào đầu tháng 7/2025 và cho rằng luật đã có hiệu lực; ngày cụ thể được RRI nêu là 1/7/2025."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aerial_view_of_the_Congo_River_near_Kisangani.jpg/960px-Aerial_view_of_the_Congo_River_near_Kisangani.jpg"
+            },
+            {
+                "h": "Bối cảnh: lưu vực Congo và xung đột đất đai kéo dài",
+                "p": [
+                    "CHDC Congo chứa khoảng 60% diện tích lưu vực Congo, được RRI gọi là bể chứa carbon lớn nhất thế giới, với hàng nghìn cộng đồng bản địa và địa phương sống phụ thuộc vào rừng. Thiếu khung pháp lý và thể chế về quy hoạch trong nhiều thập kỷ bị cho là đã nuôi dưỡng xung đột, phá rừng và bất an, đặc biệt với các nhóm dễ bị tổn thương nhất.",
+                    "Quá trình xây dựng luật có tham vấn ở cấp địa phương, tỉnh và quốc gia, với sự tham gia của liên minh tổ chức xã hội dân sự. Cách làm này được các nguồn đánh giá là giúp cộng đồng trực tiếp định hình tầm nhìn và nội dung, thay vì chỉ nhận quy hoạch áp đặt từ trên xuống."
+                ]
+            },
+            {
+                "h": "Quyền đất tập quán và nguyên tắc FPIC",
+                "p": [
+                    "Điểm nổi bật nhất là lần đầu tiên quyền đất tập quán của cộng đồng được ghi nhận rõ ràng trong khung quy hoạch sử dụng đất quốc gia. Trước đây, các hệ thống tập quán thường tồn tại song song nhưng ít được pháp luật chính thức thừa nhận, khiến cộng đồng khó bảo vệ đất khi có dự án khai thác hoặc quy hoạch chồng lấn.",
+                    "Luật cũng đưa vào nguyên tắc đồng thuận tự do, trước và có đầy đủ thông tin (FPIC): cộng đồng có quyền được tham vấn và có quyền đồng ý hoặc không đồng ý đối với các hoạt động ảnh hưởng đến đất của họ. Đây là thay đổi quan trọng về thủ tục, dù hiệu quả thực tế còn phụ thuộc vào văn bản hướng dẫn và cách cơ quan địa phương áp dụng."
+                ]
+            },
+            {
+                "h": "Quy hoạch phân cấp, giải quyết tranh chấp và bảo vệ môi trường",
+                "p": [
+                    "Luật thúc đẩy quy hoạch từ dưới lên, trao quyền cho cộng đồng cùng xây dựng kế hoạch sử dụng đất, đồng thời đưa hướng dẫn hài hòa chính sách ngành và giải quyết tranh chấp đất đai. Cách tiếp cận phân cấp này nhằm giảm chồng chéo giữa các lĩnh vực như nông nghiệp, rừng, khai khoáng và bảo tồn.",
+                    "Về môi trường, luật yêu cầu đánh giá tác động môi trường và có biện pháp bảo vệ mạnh đối với vùng đất ngập nước, đất than bùn và các hệ sinh thái nhạy cảm khác, nhiều nơi nằm trên đất tập quán. CAFI cũng nhấn mạnh bảo vệ các loài biểu tượng của đa dạng sinh học và tăng khả năng chống chịu biến đổi khí hậu."
+                ]
+            },
+            {
+                "h": "Thách thức triển khai và luật đất đai quốc gia còn chờ",
+                "p": [
+                    "Các nguồn đều lưu ý hiệu quả của luật phụ thuộc vào triển khai: phối hợp giữa các cấp chính quyền, huy động nguồn lực, giám sát và sự tham gia bền vững của cộng đồng. Xã hội dân sự được kỳ vọng tiếp tục giữ vai trò buộc các thể chế chịu trách nhiệm và hỗ trợ năng lực địa phương.",
+                    "RRI cho rằng để luật phát huy tác dụng, đặc biệt trong bảo đảm quyền đất tập quán, Luật Đất đai quốc gia đang sửa đổi cũng cần được thông qua khẩn cấp nhằm lấp khoảng trống pháp lý. Vì vậy, người đọc cần phân biệt rõ: Luật Quy hoạch 2025 đã ban hành, nhưng khung đất đai đầy đủ vẫn chưa hoàn thiện. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Rights and Resources Initiative — Victory for inclusive land governance in the DRC: President promulgates groundbreaking Land-Use Planning Law",
+                "link": "https://rightsandresources.org/blog/victory-for-inclusive-land-governance-in-the-drc-president-promulgates-groundbreaking-land-use-planning-law/"
+            },
+            {
+                "ten": "CAFI — Major milestone: DRC President Promulgates first ever Land use Planning Law",
+                "link": "https://cafi.org/news/major-milestone-drc-president-promulgates-first-ever-land-use-planning-law/"
+            }
+        ]
+    },
+    {
+        "id": "cr-bang-lai-nuoc-ngoai-theo-thoi-han-luu-tru",
+        "nuoc": "cr",
+        "tieuDe": "Costa Rica sửa Luật Giao thông: khách nước ngoài lái xe theo đúng thời hạn lưu trú được cấp, tối đa thường 180 ngày",
+        "tomTat": "Từ cải cách năm 2024 đối với Điều 91 Luật Giao thông số 9078, người nước ngoài được lái loại xe mà bằng lái còn hiệu lực của họ cho phép, trong thời gian bằng thời hạn lưu trú hợp pháp được cơ quan di trú cấp. Con số 180 ngày là mức tối đa thường gặp, không phải quyền tự động cho mọi người nhập cảnh.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/National_Theatre_of_Costa_Rica_-_October_2023.jpg/960px-National_Theatre_of_Costa_Rica_-_October_2023.jpg",
+        "muc": [
+            {
+                "h": "Quy tắc mới gắn quyền lái xe với dấu nhập cảnh",
+                "p": [
+                    "Điều 91 của Luật Giao thông Costa Rica (Ley 9078) quy định khách thăm và người quá cảnh có bằng lái nước ngoài còn hiệu lực được lái cùng loại phương tiện mà bằng đó cho phép, trong thời gian bằng thời gian lưu trú hợp pháp được cấp trên lãnh thổ Costa Rica. Như vậy, mốc quyết định không còn là một con số cố định chung cho mọi người mà là thời hạn ghi khi nhập cảnh.",
+                    "Các hướng dẫn tổng hợp từ nguồn chính thức nước ngoài cho biết chính phủ Anh và Canada đều nêu mức tối đa 180 ngày, tùy thời hạn lưu trú được cấp. Nếu được đóng dấu lưu trú 90 ngày thì quyền lái bằng bằng nước ngoài cũng chỉ kéo dài 90 ngày; hết thời hạn đó, bằng nước ngoài không còn đủ căn cứ để lái xe tại Costa Rica."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Arenal_volcano_%2870785p%29_%28cropped%29.jpg/960px-Arenal_volcano_%2870785p%29_%28cropped%29.jpg"
+            },
+            {
+                "h": "Số hiệu luật sửa đổi: nguồn chưa thống nhất, cần kiểm tra văn bản gốc",
+                "p": [
+                    "Hai nguồn đã đọc đều thống nhất về nội dung Điều 91 và thời điểm cải cách năm 2024, nhưng khác nhau về số hiệu luật sửa đổi: một nguồn dẫn Ley 10591 ngày 5/11/2024, nguồn còn lại dẫn Ley 10470 năm 2024, cùng trỏ tới hệ thống văn bản của Viện Công tố Costa Rica (SCIJ/PGR). Bài viết này chưa khẳng định số hiệu nào là chính xác tuyệt đối và khuyến nghị kiểm tra trực tiếp văn bản gốc tại SCIJ trước khi trích dẫn trong hồ sơ.",
+                    "Dù số hiệu còn cần đối chiếu, nội dung cốt lõi được cả hai nguồn mô tả giống nhau: quyền lái xe theo thời hạn lưu trú, khả năng chuyển đổi bằng cho người cư trú và quy định về xe máy nhỏ. Việc ghi rõ điểm chưa thống nhất giúp tránh biến một chi tiết trích dẫn thành khẳng định sai."
+                ]
+            },
+            {
+                "h": "Bằng lái số, xe máy 125cc và nghĩa vụ như người bản địa",
+                "p": [
+                    "Cải cách cũng ghi nhận bằng lái dạng số: cảnh sát không thể đòi bản vật lý nếu người lái xuất trình dạng số vì nước cấp bằng phát hành theo hình thức đó. Tuy nhiên, hãng cho thuê xe có thể đặt yêu cầu riêng, nên mang theo thẻ vật lý và hộ chiếu có dấu nhập cảnh vẫn là cách an toàn khi bị kiểm tra.",
+                    "Người có bằng tương đương hạng B-1 (ô tô) trở lên còn được lái xe gắn máy, mô tô tới 125cc (điện hoặc hybrid tới 11kW) trên đường không phải đường chính, và xe ba, bốn bánh tới 500cc trong thời gian được phép. Người lái bằng bằng nước ngoài chịu cùng quy tắc giao thông như người có bằng Costa Rica."
+                ]
+            },
+            {
+                "h": "Chuyển đổi bằng khi cư trú: bỏ thời gian chờ tối thiểu",
+                "p": [
+                    "Người đã có tình trạng cư trú được phê duyệt hoặc đang chờ phê duyệt có thể chuyển đổi (homologate) bằng lái nước ngoài còn hiệu lực mà không phải học khóa cơ bản hay thi thực hành, và không còn thời gian lưu trú tối thiểu trước khi nộp hồ sơ. Thủ tục do cơ quan Giáo dục An toàn Đường bộ thuộc Bộ Giao thông (MOPT) thực hiện trực tiếp theo lịch hẹn.",
+                    "Hồ sơ thường gồm bản dịch chính thức, chứng nhận bằng lái, tình trạng di trú hiện hành, giấy khám sức khỏe, hộ chiếu hoặc giấy tờ tùy thân và không còn tiền phạt chưa nộp. Một nguồn nêu chi phí in bằng tại ngân hàng BCR là 5.000 colones cộng phí ngân hàng; mức phí có thể thay đổi nên cần xác nhận tại MOPT khi làm thủ tục."
+                ]
+            },
+            {
+                "h": "Giấy tờ xe, bảo hiểm bắt buộc và lưu ý khi xảy ra tai nạn",
+                "p": [
+                    "Ngoài bằng lái và hộ chiếu, xe phải có giấy tờ theo Điều 4 Luật Giao thông như chứng nhận quyền sở hữu, bằng chứng nộp phí lưu hành (marchamo) và kiểm định kỹ thuật, chứng nhận bảo hiểm bắt buộc và biển số. Bảo hiểm bắt buộc SOA đi kèm marchamo, chi trả thương tích và tử vong cho người với hạn mức tới 6.000.000 colones theo nguồn đã đọc; thiệt hại xe và tài sản thuộc bảo hiểm tự nguyện.",
+                    "Sau tai nạn, Điều 68 cho 10 ngày làm việc để thông báo cho Viện Bảo hiểm Quốc gia (INS). Các hướng dẫn của chính phủ nước ngoài cũng khuyên không di chuyển xe khi có người bị thương hoặc bên kia không nhận lỗi, và chờ cảnh sát giao thông tới hiện trường. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "IDP Rules — Costa Rica international driving permit: foreign licences and the 90/180-day rule",
+                "link": "https://idprules.com/costa-rica-international-driving-permit/"
+            },
+            {
+                "ten": "Trámite CR — Driving in Costa Rica with a US or foreign license (2026)",
+                "link": "https://tramitecr.com/en/guides/driving-costa-rica-foreign-license/"
+            }
+        ]
+    },
+    {
+        "id": "ci-hoa-don-dien-tu-fne-bat-buoc-2025",
+        "nuoc": "ci",
+        "tieuDe": "Bờ Biển Ngà bắt buộc hóa đơn điện tử chuẩn hóa FNE từ 2025: hóa đơn phải qua xác thực thời gian thực của cơ quan thuế",
+        "tomTat": "Từ tháng 6 đến tháng 9/2025, Bờ Biển Ngà triển khai theo lộ trình hệ thống Facture Normalisée Électronique (FNE) cho mọi chế độ thuế. Hóa đơn chỉ hợp lệ sau khi được Tổng cục Thuế (DGI) xác thực, mang số tài chính, mã QR và dấu điện tử; hóa đơn giấy chuẩn hóa bị chấm dứt theo từng nhóm vào cuối năm 2025.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cath%C3%A9drale_Saint-Paul_3.jpg/960px-Cath%C3%A9drale_Saint-Paul_3.jpg",
+        "muc": [
+            {
+                "h": "Căn cứ pháp lý và cơ quan vận hành",
+                "p": [
+                    "Cải cách dựa trên Điều 6 phụ lục thuế năm 2025 (Luật Tài chính số 2024-1109 ngày 18/12/2024), mở rộng FNE tới mọi người nộp thuế, và Quyết định số 0337 ngày 9/5/2025 quy định chi tiết triển khai. Cơ quan vận hành là Tổng cục Thuế (Direction Générale des Impôts, DGI) thuộc Bộ Tài chính và Ngân sách, qua cổng FNE của DGI.",
+                    "FNE thay thế hóa đơn giấy chuẩn hóa dùng từ năm 2005 và nằm trong chương trình hiện đại hóa tài chính 2024–2028 nhằm tăng thu, giảm gian lận và đơn giản hóa thu thuế. Hệ thống gồm hóa đơn điện tử FNE và biên lai điện tử RNE cho bán lẻ, có thể phát hành qua cổng DGI, thiết bị được phê duyệt hoặc phần mềm doanh nghiệp kết nối API."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Yamoussoukro_panorama.jpg/960px-Yamoussoukro_panorama.jpg"
+            },
+            {
+                "h": "Lộ trình bắt buộc theo chế độ thuế trong năm 2025",
+                "p": [
+                    "Lộ trình được chia theo chế độ thuế của bên bán, không theo loại khách hàng: doanh nghiệp chế độ thực tế thông thường (RNI) từ 1/6/2025, chế độ thực tế đơn giản (RSI) từ 1/7/2025, doanh nghiệp siêu nhỏ (RME) từ 1/8/2025 và nhóm entreprenant (TCE, TEE) từ 1/9/2025. Từ mốc cuối này, nghĩa vụ bao phủ rộng khắp các doanh nghiệp đăng ký thuế giá trị gia tăng.",
+                    "Một nguồn tóm tắt nêu FNE bắt buộc với mọi doanh nghiệp đăng ký VAT từ 1/9/2025, trong khi nguồn chi tiết hơn cho thấy các mốc sớm hơn theo từng chế độ. Hai cách diễn đạt không mâu thuẫn nếu hiểu 1/9/2025 là mốc hoàn tất lộ trình, còn doanh nghiệp lớn đã phải áp dụng từ tháng 6."
+                ]
+            },
+            {
+                "h": "Cơ chế xác thực trước khi gửi khách hàng",
+                "p": [
+                    "Theo mô hình xác thực (clearance), mỗi hóa đơn phải được gửi tới DGI để phê duyệt theo thời gian thực trước khi chuyển cho khách hàng. Hóa đơn hợp lệ mang số tài chính duy nhất, mã QR để kiểm chứng và dấu tài chính điện tử xác nhận tính xác thực, giúp mọi giao dịch chịu thuế có thể truy vết và kiểm tra.",
+                    "Nghĩa vụ áp dụng cho giao dịch giữa doanh nghiệp, với cơ quan nhà nước, với người tiêu dùng và cả khách hàng nước ngoài trên cùng nền tảng. Người mua cũng có trách nhiệm yêu cầu hóa đơn khi giao dịch hoàn tất, theo quy định được nguồn chi tiết trích dẫn từ Bộ luật Thủ tục Thuế."
+                ]
+            },
+            {
+                "h": "Chấm dứt hóa đơn giấy và hệ quả với khấu trừ thuế",
+                "p": [
+                    "Sau giai đoạn song song ngắn, DGI chấm dứt hóa đơn giấy chuẩn hóa: nhóm RNI và RSI từ 1/12/2025, nhóm RME từ 11/12/2025, còn một số người nộp thuế TEE được dùng giấy cho giao dịch với doanh nghiệp và Nhà nước tới 13/2/2026. Các mốc này được gia hạn nhiều lần bằng thông cáo của DGI, nên doanh nghiệp cần theo dõi thông báo mới nhất thay vì chỉ dựa vào kế hoạch ban đầu.",
+                    "Từ khi giấy bị chấm dứt, chỉ FNE mới được chấp nhận để chứng minh chi phí và khấu trừ thuế giá trị gia tăng đầu vào. Đây là hệ quả thực tế quan trọng nhất: hóa đơn không qua hệ thống không chỉ sai thủ tục mà còn có thể làm mất quyền khấu trừ của bên mua."
+                ]
+            },
+            {
+                "h": "Miễn trừ, gánh nặng tuân thủ và lưu ý còn chưa rõ",
+                "p": [
+                    "Một số lĩnh vực được miễn hoặc loại trừ, gồm đơn vị nhượng quyền dịch vụ công như điện, nước, viễn thông, ngân hàng, bảo hiểm, hàng không, nhà thuốc, bưu điện và doanh nghiệp nước ngoài không có cơ sở tại Bờ Biển Ngà. Danh sách chi tiết có thể thay đổi theo văn bản thuế từng năm, vì vậy cần kiểm tra điều khoản miễn trừ hiện hành trước khi kết luận một doanh nghiệp nằm ngoài phạm vi.",
+                    "Doanh nghiệp phải bảo đảm hệ thống kế toán tương thích với hạ tầng số của DGI, dùng công cụ lập hóa đơn tuân thủ và đào tạo nhân viên; gánh nặng ban đầu đặc biệt rõ với doanh nghiệp nhỏ và vừa. Đổi lại, xác thực thời gian thực được kỳ vọng giảm tranh chấp kê khai VAT và thu hẹp kẽ hở trốn thuế, hóa đơn giả. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Lawyard — Côte d’Ivoire Electronic Invoicing (FNE) Reform 2025",
+                "link": "https://www.lawyard.org/lawyard-spotlight/cote-divoire-electronic-invoicing-fne-reform-2025/"
+            },
+            {
+                "ten": "LookupTax — E-Invoicing in Côte d’Ivoire: the DGI’s Facture Normalisée Électronique (FNE), Deadlines and API Rules",
+                "link": "https://www.lookuptax.com/docs/einvoicing/fne-einvoicing-cote-divoire"
+            }
+        ]
+    },
+    {
+        "id": "hr-sua-luat-nguoi-nuoc-ngoai-2025",
+        "nuoc": "hr",
+        "tieuDe": "Croatia sửa Luật Người nước ngoài năm 2025: Thẻ Xanh EU kéo dài 4 năm, giấy phép lao động tối đa 3 năm, siết điều kiện với chủ sử dụng",
+        "tomTat": "Sửa đổi Luật Người nước ngoài được ban hành ngày 21/2/2025 và có hiệu lực từ 15/3/2025, một số điều khoản từ 1/1/2026. Croatia kéo dài thời hạn Thẻ Xanh EU và giấy phép cư trú lao động, đồng thời đặt hạn mức lao động nước ngoài và yêu cầu chặt hơn về lương, nhà ở, bảo lãnh tài chính.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Zagreb_%2829255640143%29.jpg/960px-Zagreb_%2829255640143%29.jpg",
+        "muc": [
+            {
+                "h": "Hiệu lực và mục tiêu của sửa đổi năm 2025",
+                "p": [
+                    "Lexology cho biết sửa đổi Luật Người nước ngoài được ban hành ngày 21/2/2025 sau gần một năm chuẩn bị, có hiệu lực từ 15/3/2025, một số quy định áp dụng từ 1/1/2026. Mục tiêu là đơn giản hóa thủ tục nhập cư, thu hút nhân lực chất lượng cao và siết tuân thủ đối với chủ sử dụng lao động.",
+                    "Bối cảnh là số giấy phép lao động và cư trú tăng hơn 50% kể từ năm 2021, riêng năm 2024 tăng khoảng 20%, gây quá tải cho cơ quan nhập cư vào mùa hè. Cải cách vì vậy vừa mở rộng thời hạn giấy phép để giảm thủ tục lặp lại, vừa tăng kiểm soát để bảo vệ thị trường lao động trong nước."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg/960px-The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg"
+            },
+            {
+                "h": "Thẻ Xanh EU, du mục số và giấy phép 3 năm",
+                "p": [
+                    "Thời hạn Thẻ Xanh EU được kéo dài từ 24 tháng lên 48 tháng, cộng thêm tối đa ba tháng nếu hợp đồng lao động ngắn hơn. Người có Thẻ Xanh EU của nước EEA khác được vào Croatia tối đa 90 ngày trong mỗi giai đoạn 180 ngày cho hoạt động kinh doanh mà không cần giấy phép bổ sung.",
+                    "Giấy phép cư trú tạm thời đặc biệt cho người du mục số (digital nomad) tăng từ 12 lên 18 tháng. Giấy phép lao động và cư trú thông thường có thể cấp tới ba năm thay vì giới hạn một năm trước đây và nay ở dạng sinh trắc học; lao động thời vụ được nêu có thể nhận giấy phép tới chín tháng."
+                ]
+            },
+            {
+                "h": "Hạn mức lao động nước ngoài và điều kiện của doanh nghiệp",
+                "p": [
+                    "Chủ sử dụng lao động nước thứ ba phải qua kiểm tra ổn định tài chính, xác minh điều kiện lương và phải đã sử dụng ít nhất một công dân Croatia hoặc EU theo hợp đồng toàn thời gian không xác định thời hạn trong năm trước. Lương của lao động nước ngoài không được thấp hơn lao động Croatia tương đương, và doanh nghiệp phải có bảo lãnh tài chính, gồm giấy cam kết chi trả chi phí hồi hương khi giấy phép cần kiểm tra thị trường lao động.",
+                    "Hệ thống hạn mức quy định lao động nước ngoài không vượt quá 16% lực lượng lao động ở nghề không thiếu hụt và 8% ở nghề thiếu hụt, theo cách diễn đạt của nguồn đã đọc. Doanh nghiệp cũng phải thông báo cho cơ quan chức năng trong năm ngày làm việc khi chấm dứt lao động hoặc có tình tiết ảnh hưởng hiệu lực giấy phép."
+                ]
+            },
+            {
+                "h": "Quyền ở lại tìm việc và chuyển chủ sử dụng",
+                "p": [
+                    "Người có giấy phép lao động và cư trú nay được ở lại trong tình trạng thất nghiệp tối đa 60 ngày để tìm việc mới, thay vì phải rời đi ngay khi hợp đồng kết thúc. Trong thời gian này, một nguồn cho biết họ có thể đăng ký tại cơ quan việc làm và hưởng trợ cấp thất nghiệp nếu đủ điều kiện.",
+                    "Người đã có giấy phép ít nhất một năm có thể chuyển sang chủ sử dụng mới trong cùng nghề; làm thêm cho chủ sử dụng khác được phép nhưng phụ thuộc yêu cầu kiểm tra thị trường lao động. Chứng nhận lao động chỉ cấp cho công dân nước thứ ba đang hiện diện hợp pháp ngắn hạn tại Croatia."
+                ]
+            },
+            {
+                "h": "Nhà ở, khấu trừ tiền thuê và yêu cầu ngôn ngữ",
+                "p": [
+                    "Chủ sử dụng cung cấp chỗ ở cho lao động nước thứ ba phải đáp ứng tiêu chuẩn tối thiểu về sức khỏe và an toàn, đồng thời cung cấp hợp đồng thuê hoặc giấy tờ tương đương. Việc tự động khấu trừ tiền thuê từ lương bị cấm, nhằm tránh biến nhà ở thành khoản trừ không minh bạch.",
+                    "Một nguồn tổng hợp còn nêu yêu cầu học tiếng Croatia đối với người xin cư trú dài hạn. Chi tiết mức độ ngôn ngữ và văn bản hướng dẫn về nhà ở cần kiểm tra quy định hiện hành, vì nguồn đã đọc cho biết quy định chi tiết về chỗ ở sẽ được ban hành thêm. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Lexology — Year in review: corporate immigration in Croatia",
+                "link": "https://www.lexology.com/library/detail.aspx?g=e81313e5-430f-484b-a4da-6bca10701179"
+            },
+            {
+                "ten": "CroBiz — Changes in Croatian Law in 2025: What Entrepreneurs Need to Know",
+                "link": "https://zielinskacrobiz.eu/croatian-law-changes-2025/"
+            }
+        ]
+    },
+    {
+        "id": "cu-luat-di-tru-quoc-tich-nguoi-nuoc-ngoai-2026",
+        "nuoc": "cu",
+        "tieuDe": "Cuba đưa ba luật di trú, quốc tịch và người nước ngoài vào hiệu lực từ 1/11/2026: bỏ giới hạn 24 tháng ở nước ngoài",
+        "tomTat": "Luật 171 về Di trú, Luật 172 về Quốc tịch và Luật 173 về Người nước ngoài, được Quốc hội thông qua ngày 19/7/2024 và công bố cùng nghị định hướng dẫn ngày 5/5/2026, đã có hiệu lực từ 1/11/2026. Cải cách bỏ giới hạn 24 tháng cư trú ở nước ngoài, định nghĩa cư trú di trú hiệu quả theo mốc 180 ngày và mở rộng căn cứ cư trú cho người nước ngoài.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
+        "muc": [
+            {
+                "h": "Ba đạo luật và mốc hiệu lực 180 ngày sau công bố",
+                "p": [
+                    "Quốc hội Cuba thông qua ba luật nền tảng ngày 19/7/2024: Luật 171 Di trú, Luật 172 Quốc tịch và Luật 173 Người nước ngoài. Các văn bản hướng dẫn gồm Nghị định 136/2025, Nghị định 137/2025 và Quyết định 24/2025 về Sổ đăng ký Quốc tịch được công bố trên Công báo số 39 ngày 5/5/2026.",
+                    "Gói văn bản có hiệu lực sau 180 ngày kể từ công bố; báo Granma, cơ quan ngôn luận chính thức của Đảng Cộng sản Cuba, cho biết khung pháp lý mới bắt đầu áp dụng từ Chủ nhật 1/11/2026. Người đọc cần lưu ý một số thủ tục chi tiết, biểu mẫu và lệ phí có thể vẫn đang được cơ quan chức năng hoàn thiện trong giai đoạn đầu."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Havana_Capitol_side.jpg/960px-Havana_Capitol_side.jpg"
+            },
+            {
+                "h": "Cư trú di trú hiệu quả và việc bỏ giới hạn 24 tháng",
+                "p": [
+                    "Khái niệm trung tâm là cư trú di trú hiệu quả: công dân Cuba và người nước ngoài cư trú tích lũy hơn 180 ngày hiện diện tại Cuba trong một năm, theo một nguồn; Granma diễn đạt là ít nhất 180 ngày cộng dồn, không nhất thiết liên tục, trong năm trước. Người chưa đạt mốc này vẫn có thể xin công nhận nếu chứng minh mối liên hệ với Cuba như gia đình bậc một, việc làm có lương, đầu tư, nhà ở, tài khoản ngân hàng hoặc nghĩa vụ thuế.",
+                    "Thay đổi được chú ý nhất là bãi bỏ giới hạn 24 tháng ở nước ngoài, vốn trước đây có thể khiến một người bị coi là người di cư. Nay công dân Cuba được chia thành cư dân trong lãnh thổ và cư dân ở nước ngoài, trong đó có tình trạng nhà đầu tư và doanh nhân cho người Cuba ở nước ngoài tham gia kinh tế trong nước."
+                ]
+            },
+            {
+                "h": "Tài sản của người Cuba ở nước ngoài và quyền hồi hương",
+                "p": [
+                    "Điều 31 Luật Di trú khẳng định công dân Cuba cư trú ở nước ngoài, theo Điều 58 Hiến pháp, có quyền sử dụng, hưởng thụ và tự do định đoạt tài sản của mình theo quy định pháp luật. Đây là bảo vệ minh thị nhằm củng cố niềm tin của cộng đồng Cuba ở nước ngoài khi họ đầu tư, lập doanh nghiệp hoặc giữ nhà, tài khoản tại Cuba.",
+                    "Công dân Cuba cũng có quyền nhập cảnh, ở lại, đi lại và xuất cảnh theo quy định, xin đoàn tụ gia đình với thân nhân nước ngoài, tái lập cư trú và nhập khẩu đồ dùng gia đình trong giới hạn luật định. Người xin đoàn tụ gia đình tại Cuba phải đang có cư trú di trú hiệu quả trong lãnh thổ tại thời điểm nộp hồ sơ."
+                ]
+            },
+            {
+                "h": "Luật Quốc tịch 172 và Sổ đăng ký Quốc tịch",
+                "p": [
+                    "Luật 172 lấp khoảng trống khi quốc tịch Cuba trước đây thiếu một đạo luật tổng thể, chủ yếu dựa trên các quy định rời rạc. Luật quy định quốc tịch theo nơi sinh hoặc nhập tịch, cùng thủ tục từ bỏ, mất, tước và khôi phục quốc tịch, đồng thời tạo Sổ đăng ký Quốc tịch để ghi nhận các sự kiện pháp lý liên quan.",
+                    "Nguyên tắc quốc tịch hiệu quả quy định việc có thêm quốc tịch khác không làm mất quốc tịch Cuba, nhưng khi ở trong lãnh thổ Cuba, công dân phải hành xử theo tư cách Cuba và không được viện dẫn quốc tịch nước ngoài. Nhập tịch thường yêu cầu cư trú thường trú ít nhất năm năm, hoặc hai năm nếu là vợ, chồng, cha, mẹ của công dân Cuba theo nơi sinh, cùng điều kiện hòa nhập, hoạt động kinh tế hợp pháp, lý lịch và kỳ thi quốc tịch."
+                ]
+            },
+            {
+                "h": "Người nước ngoài: cư trú tạm thời, thường trú và nhân đạo",
+                "p": [
+                    "Luật 173 tổ chức lại hệ thống người nước ngoài, phân loại cư dân gồm tạm thời, bất động sản, nhân đạo, dự bị (provisional) và thường trú, cùng nhóm không cư trú như khách thăm, nhân viên ngoại giao và khách mời. Mọi hoạt động lao động, học tập, thương mại hay gia đình phải khớp với phân loại và thời hạn được cấp.",
+                    "Căn cứ xin cư trú thường trú được mở rộng: kết hôn hoặc chung sống thực tế với công dân Cuba đang cư trú hiệu quả, là cha mẹ của công dân Cuba theo nơi sinh, đã cư trú hợp pháp hơn năm năm, có chuyên môn cao hoặc danh tiếng quốc tế, hoặc có tài sản đáng kể. Cư trú nhân đạo dành cho người cần bảo vệ đặc biệt, gồm trường hợp liên quan UNHCR, người dễ bị tổn thương và nạn nhân buôn người. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Dávalos Abogados — Migration, citizenship and immigration status in Cuba: key aspects of the new legislative framework",
+                "link": "https://davalosabogados.com/en/migration-citizenship-and-immigration-status-in-cuba-key-aspects-of-the-new-legislative-framework/"
+            },
+            {
+                "ten": "Granma — New legal framework on Migration, Foreign Nationals, and Citizenship comes into effect",
+                "link": "http://en.granma.cu/cuba/2026-11-03/new-legal-framework-on-migration-foreign-nationals-and-citizenship-comes-into-effect"
+            }
+        ]
+    },
+    {
+        "id": "cy-cai-cach-thue-2026",
+        "nuoc": "cy",
+        "tieuDe": "Síp cải cách thuế từ 1/1/2026: thuế doanh nghiệp tăng lên 15%, ngưỡng miễn thuế cá nhân lên 22.000 euro, bỏ lệ phí trước bạ",
+        "tomTat": "Gói sáu luật sửa đổi công bố ngày 31/12/2025 và áp dụng chủ yếu từ 1/1/2026 là cải cách thuế lớn nhất của Síp trong khoảng hai thập kỷ. Thuế thu nhập doanh nghiệp tăng từ 12,5% lên 15%, ngưỡng miễn thuế cá nhân tăng từ 19.500 lên 22.000 euro và lệ phí trước bạ bị bãi bỏ hoàn toàn.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nicosia%27s_skyline_2024.jpg/960px-Nicosia%27s_skyline_2024.jpg",
+        "muc": [
+            {
+                "h": "Gói sáu luật và thời điểm áp dụng",
+                "p": [
+                    "Hạ viện Síp thông qua các dự luật thuế ngày 22/12/2025; văn bản được công bố trên Công báo ngày 31/12/2025 và phần lớn thay đổi có hiệu lực từ 1/1/2026. Gói gồm sửa đổi luật thuế thu nhập, đóng góp quốc phòng đặc biệt (SDC), thuế lãi vốn, đánh giá và thu thuế, cùng luật bãi bỏ lệ phí trước bạ.",
+                    "EY mô tả đây là cải cách thuế quan trọng nhất trong 20 năm, nhằm thúc đẩy tăng trưởng, tăng tuân thủ, trao thêm quyền kiểm toán và thu nợ cho cơ quan thuế, đồng thời hướng tới hệ thống công bằng hơn. Một nguồn luật khác nhấn mạnh việc căn chỉnh với chuẩn thuế tối thiểu toàn cầu của OECD."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Skyscrapers_in_Limassol.jpg/960px-Skyscrapers_in_Limassol.jpg"
+            },
+            {
+                "h": "Thuế doanh nghiệp 15% và các ưu đãi đi kèm",
+                "p": [
+                    "Thuế suất thu nhập doanh nghiệp tăng từ 12,5% lên 15% từ năm tính thuế 2026, bằng ngưỡng thuế tối thiểu toàn cầu của OECD. Để giữ sức cạnh tranh, thời gian chuyển lỗ được kéo dài từ năm lên bảy năm, khấu trừ siêu mức 120% cho chi nghiên cứu và phát triển đủ điều kiện được duy trì tới năm 2030, và trần chi tiếp khách được khấu trừ tăng lên 30.000 euro.",
+                    "Lợi nhuận từ chuyển nhượng tài sản tiền mã hóa chịu thuế suất phẳng 8%, lỗ tiền mã hóa chỉ được bù với lợi nhuận tiền mã hóa cùng năm theo điều kiện luật định. Quyền chọn cổ phiếu theo chương trình khuyến khích nhân viên được phê duyệt cũng chịu 8%, với trần lợi ích 1 triệu euro trong mười năm."
+                ]
+            },
+            {
+                "h": "Thuế cá nhân: ngưỡng 22.000 euro và biểu thuế mới",
+                "p": [
+                    "Ngưỡng thu nhập miễn thuế cá nhân tăng từ 19.500 lên 22.000 euro. Biểu thuế lũy tiến mới là 20% cho phần thu nhập 22.001–32.000 euro, 25% cho 32.001–42.000 euro, 30% cho 42.001–72.000 euro và 35% cho phần trên 72.000 euro.",
+                    "Cải cách bổ sung trợ cấp theo gia đình tùy số con và thu nhập hộ, khấu trừ tối đa 2.000 euro lãi vay thế chấp hoặc tiền thuê nhà ở chính, 1.000 euro đầu tư xanh hoặc xe điện và 500 euro bảo hiểm nhà, nhân thọ, mất khả năng lao động theo điều kiện. Khoản chi trả thiện chí khi chấm dứt lao động được miễn tới 200.000 euro, phần vượt chịu 20%."
+                ]
+            },
+            {
+                "h": "Cổ tức, SDC và bãi bỏ lệ phí trước bạ",
+                "p": [
+                    "Quy tắc phân phối cổ tức giả định bị bãi bỏ đối với lợi nhuận phát sinh sau 1/1/2026, cho phép doanh nghiệp giữ lại lợi nhuận tự do hơn. Thuế SDC trên cổ tức thực tế giảm từ 17% xuống 5% đối với lợi nhuận từ năm 2026, SDC trên thu nhập cho thuê bị bãi bỏ và cổ tức trả cho công ty ở vùng thuế thấp chịu khấu trừ 5% theo điều kiện.",
+                    "Luật Bãi bỏ Lệ phí Trước bạ số 221(I)/2025 bãi bỏ toàn bộ lệ phí trước bạ từ 1/1/2026 đối với văn kiện và giao dịch thực hiện từ ngày này. Văn kiện ký vào hoặc trước 31/12/2025 vẫn chịu lệ phí theo luật cũ và phải đóng dấu theo thủ tục khi đó."
+                ]
+            },
+            {
+                "h": "Thuế lãi vốn, kê khai và quyền cưỡng chế mạnh hơn",
+                "p": [
+                    "Miễn trừ trọn đời thuế lãi vốn tăng lên 30.000 euro nói chung, 50.000 euro đất nông nghiệp và 150.000 euro nhà ở chính. Ngưỡng sở hữu gián tiếp bất động sản qua cổ phần giảm từ 50% xuống 20% giá trị công ty, mở rộng phạm vi đánh thuế chuyển nhượng gián tiếp.",
+                    "Người cư trú từ 25 tuổi trở lên phải nộp tờ khai thuế hằng năm bất kể thu nhập, hạn nộp tờ khai doanh nghiệp kéo dài tới 31/1 của năm thứ hai sau năm tính thuế, và ngưỡng kiểm toán bắt buộc tăng lên 120.000 euro thu nhập gộp. Cơ quan thuế có thêm quyền thực thi, gồm khả năng đăng ký biện pháp bảo đảm trên cổ phần khi nợ thuế vượt 100.000 euro theo thủ tục luật định. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Aptus Legal — Cyprus Tax Reform 2026: A Comprehensive Legal Update",
+                "link": "https://www.aptuslegal.com/insights/cyprustaxreform"
+            },
+            {
+                "ten": "EY Cyprus — TaxLegi 30.01.2026: Cyprus tax reform measures effective 1 January 2026",
+                "link": "https://www.ey.com/en_cy/technical/tax-alert/tax-legi-january-2026"
+            }
+        ]
+    },
+    {
+        "id": "dj-bo-luat-so-2025",
+        "nuoc": "dj",
+        "tieuDe": "Djibouti thông qua Bộ luật Số năm 2025 với gần 800 điều: gộp bảo vệ dữ liệu, thương mại điện tử, an ninh mạng vào một bộ luật",
+        "tomTat": "Quốc hội Djibouti thông qua luật phê chuẩn Bộ luật Số ngày 30/6/2025 và văn bản được ban hành đầu tháng 7/2025. Gần 800 điều trong tám quyển sách gộp truyền thông điện tử, chữ ký điện tử, thương mại điện tử, bảo vệ dữ liệu cá nhân, quyền người tiêu dùng, an ninh mạng và tội phạm mạng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Djibcapital.jpg/960px-Djibcapital.jpg",
+        "muc": [
+            {
+                "h": "Thông qua ngày 30/6/2025 và ban hành đầu tháng 7",
+                "p": [
+                    "Theo phân tích của hãng luật Jones Day đăng trên Lexology, Quốc hội Djibouti thông qua luật phê chuẩn Bộ luật Số ngày 30/6/2025, do Bộ phụ trách Kinh tế Số và Đổi mới xây dựng. Tại thời điểm bài viết ngày 9/7/2025, văn bản còn chờ Tổng thống ban hành và công bố trên Công báo.",
+                    "Digital Watch Observatory cho biết Bộ luật được Quốc hội phê chuẩn ngày 30/6 và ban hành ngày 6/7/2025 theo Công báo, gồm gần 800 điều. Hai nguồn khớp nhau về mốc thông qua; mốc ban hành cụ thể lấy theo nguồn thứ hai và cần đối chiếu Công báo nếu dùng trong hồ sơ chính thức."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jetty_of_the_Port_of_Djibouti.jpg/960px-Jetty_of_the_Port_of_Djibouti.jpg"
+            },
+            {
+                "h": "Một bộ luật cho toàn bộ lĩnh vực số",
+                "p": [
+                    "Mục tiêu của pháp điển hóa là đưa mọi quy định áp dụng cho lĩnh vực số vào một bộ luật duy nhất, trình bày có trật tự và nhất quán, nhằm tăng khả năng tiếp cận, tính dễ đọc và an toàn pháp lý. Cách làm này được kỳ vọng củng cố niềm tin công chúng vào dịch vụ công nghệ thông tin và truyền thông.",
+                    "Bộ luật là một phần trong cam kết phát triển kinh tế số gắn với lộ trình chuyển đổi số và Tầm nhìn Djibouti 2035. Phần lập pháp đã được thông qua sẽ được bổ sung bằng các quy định hướng dẫn ban hành sau, vì vậy một số nghĩa vụ chi tiết có thể chưa đầy đủ ngay khi bộ luật ra đời."
+                ]
+            },
+            {
+                "h": "Truyền thông điện tử, chữ ký điện tử và thương mại điện tử",
+                "p": [
+                    "Về truyền thông điện tử, bộ luật hướng tới phát triển hạ tầng và dịch vụ chất lượng, hiện đại hóa chế độ pháp lý, khuyến khích dùng chung hạ tầng và cải thiện điều tiết thị trường. Đây là nền tảng quan trọng với Djibouti, nước có vị trí cáp biển chiến lược ở vùng Sừng châu Phi.",
+                    "Về công cụ điện tử và thương mại điện tử, bộ luật tạo khung cho văn bản điện tử, chữ ký điện tử và hợp đồng trực tuyến, nhằm bảo đảm an toàn pháp lý cho giao dịch không giấy tờ và tăng niềm tin vào dịch vụ số. Quyền người tiêu dùng trong môi trường số cũng nằm trong phạm vi điều chỉnh."
+                ]
+            },
+            {
+                "h": "Bảo vệ dữ liệu cá nhân và cơ quan chuyên trách",
+                "p": [
+                    "Bộ luật đặt mục tiêu bảo đảm mức bảo vệ cao cho dữ liệu cá nhân của công dân và doanh nghiệp Djibouti. Digital Watch Observatory cho biết bộ luật lập ủy ban quốc gia về bảo vệ dữ liệu cá nhân, đặt quy tắc cho bên kiểm soát và bên xử lý dữ liệu, điều chỉnh dữ liệu nhạy cảm và chuyển dữ liệu xuyên biên giới.",
+                    "Việc có cơ quan chuyên trách và quy tắc rõ ràng giúp doanh nghiệp biết phải xin phép, thông báo hay áp dụng biện pháp bảo mật nào khi xử lý dữ liệu. Tuy nhiên, mức phạt cụ thể và thời hạn chuyển tiếp cho từng nghĩa vụ cần tra cứu toàn văn bộ luật và văn bản hướng dẫn, bài viết này không khẳng định các con số chưa đọc được từ nguồn."
+                ]
+            },
+            {
+                "h": "An ninh mạng, tội phạm mạng và cơ quan an ninh mạng quốc gia",
+                "p": [
+                    "Phần an ninh mạng và tội phạm mạng điều chỉnh hoạt động của nhà cung cấp dịch vụ trực tuyến, nhà xuất bản dịch vụ truyền thông điện tử công cộng, dịch vụ lưu trữ và một số nhà cung cấp liên quan mật mã. Bộ luật xác định rõ các hành vi phạm tội trực tuyến có thể bị trừng phạt, gồm xâm phạm hệ thống và mạng thông tin.",
+                    "Bộ luật cũng lập cơ quan an ninh mạng phụ trách triển khai biện pháp bảo vệ không gian mạng và hạ tầng trọng yếu, giám sát tiêu chuẩn kỹ thuật và xử lý vấn đề mật mã. Nguồn thứ hai nêu thêm Luật số 195/AN/25/9ème L lập Cơ quan An ninh Mạng Quốc gia có tư cách pháp nhân và tự chủ hành chính, tài chính. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Lexology / Jones Day — National Assembly of the Republic of Djibouti Approves Digital Code",
+                "link": "https://www.lexology.com/library/detail.aspx?g=0ed188a0-d7aa-413c-bc93-b5f83ab2df52"
+            },
+            {
+                "ten": "Digital Watch Observatory — Djibouti: Digital Code adopted in 2025",
+                "link": "https://dig.watch/countries/djibouti"
+            }
+        ]
+    },
+    {
+        "id": "dm-co-quan-quan-ly-quoc-tich-dau-tu-eccira-2025",
+        "nuoc": "dm",
+        "tieuDe": "Dominica thông qua luật lập cơ quan quản lý khu vực ECCIRA năm 2025: phạt hành chính tới 250.000 USD trong chương trình quốc tịch đầu tư",
+        "tomTat": "Ngày 14/10/2025, Quốc hội Dominica thông qua dự luật Thỏa thuận Cơ quan Quản lý Quốc tịch Đầu tư Đông Caribe (ECCIRA) 2025, đưa thỏa thuận khu vực của năm nước OECS vào luật trong nước. Cơ quan mới đặt chuẩn ràng buộc về thẩm định, sinh trắc học, tài khoản ký quỹ và khung phạt hành chính tới 250.000 USD.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Roseau_Dominica.jpg/960px-Roseau_Dominica.jpg",
+        "muc": [
+            {
+                "h": "Dự luật được thông qua ngày 14/10/2025",
+                "p": [
+                    "Văn phòng Thủ tướng Dominica cho biết Quốc hội nước này ngày 14/10/2025 thông qua dự luật Thỏa thuận ECCIRA 2025, mở đường lập cơ quan quản lý khu vực giám sát các chương trình Quốc tịch Đầu tư (CBI) của năm nước thành viên OECS. Thủ tướng Roosevelt Skerrit trình dự luật và gọi đây là bước quan trọng củng cố quản trị và tính liêm chính của chương trình Dominica.",
+                    "Luật đưa Thỏa thuận ECCIRA ký tháng 9/2025 bởi Dominica, Antigua và Barbuda, Grenada, Saint Kitts và Nevis và Saint Lucia vào hiệu lực pháp lý tại Dominica. Mục tiêu là tăng hợp tác, chuẩn thống nhất và bảo vệ uy tín các chương trình CBI trong tiểu vùng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Hillsborough_St_in_Roseau_%282%29.jpg/960px-Hillsborough_St_in_Roseau_%282%29.jpg"
+            },
+            {
+                "h": "Quyền đặt chuẩn ràng buộc của ECCIRA",
+                "p": [
+                    "ECCIRA có quyền đặt và ban hành tiêu chuẩn ràng buộc cho mọi đơn vị CBI và nhà cung cấp dịch vụ tham gia, đồng thời điều tiết xử lý hồ sơ, thẩm định và tuân thủ giữa các nước thành viên. Cách quản lý khu vực này nhằm tránh tình trạng mỗi nước áp chuẩn khác nhau khiến hồ sơ rủi ro chuyển sang nơi lỏng lẻo nhất.",
+                    "Cơ quan cũng lập khung khu vực về hành vi vi phạm, chế tài và phạt hành chính tới 250.000 USD để răn đe sai phạm và bảo đảm trách nhiệm giải trình. Con số này là mức tối đa được nguồn chính phủ nêu; cách áp dụng cho từng hành vi cụ thể cần xem văn bản thỏa thuận và quy định chi tiết."
+                ]
+            },
+            {
+                "h": "Sinh trắc học, thẩm định độc lập và tài khoản ký quỹ",
+                "p": [
+                    "Dự luật quy định thu thập dữ liệu sinh trắc học, kiểm tra lý lịch bởi các hãng thẩm định được công nhận quốc tế và sử dụng tài khoản ký quỹ (escrow) chỉ định để tăng minh bạch tài chính, ngăn lạm dụng. Đây là các biện pháp nhắm trực tiếp vào lo ngại quốc tế về rửa tiền, trốn tránh kiểm tra và dòng tiền đầu tư không rõ nguồn.",
+                    "Yêu cầu mới về cư trú và quy định đổi tên nhằm tăng tính hợp pháp, khả năng truy vết và mối liên hệ của người được cấp quốc tịch với nước cấp. Chính phủ Dominica sau đó mô tả gói cải cách gồm yêu cầu cư trú tăng cường, kiểm soát đổi tên chặt hơn, thẩm định mạnh hơn và minh bạch tài chính cao hơn."
+                ]
+            },
+            {
+                "h": "Quá trình tham vấn và vai trò của Ngân hàng Trung ương Đông Caribe",
+                "p": [
+                    "Theo Văn phòng Thủ tướng, dự luật là kết quả tham vấn rộng rãi trong nước và khu vực với các bên liên quan CBI, đảng phái, nhà phát triển, ngân hàng và xã hội dân sự, cùng đối tác quốc tế gồm Hoa Kỳ, Vương quốc Anh và Ủy ban châu Âu. Ủy ban Quản lý Lâm thời do Ngân hàng Trung ương Đông Caribe điều phối đã chuẩn bị thỏa thuận.",
+                    "Chương trình CBI được chính phủ nêu là nguồn đóng góp quan trọng cho chuyển đổi kinh tế, xã hội, hạ tầng chống chịu khí hậu và phục hồi thiên tai. Vì vậy cải cách được trình bày không phải để chấm dứt chương trình mà để bảo vệ chương trình bằng chuẩn quản trị cao hơn."
+                ]
+            },
+            {
+                "h": "Phản ứng trước hạn chế nhập cảnh của Hoa Kỳ cuối năm 2025",
+                "p": [
+                    "Ngày 17/12/2025, chính phủ Dominica cho biết đã viết thư cho Tổng thống Hoa Kỳ xin làm rõ và đối thoại khẩn sau tuyên bố ngày 16/12/2025 về hạn chế một phần nhập cảnh đối với công dân Dominica. Dominica bày tỏ quan ngại vì nước này đã hợp tác nhiều năm với Hoa Kỳ và triển khai cải cách CBI sâu rộng trong 2024–2025.",
+                    "Chính phủ nhấn mạnh Dominica là nước OECS đầu tiên ban hành cải cách lập pháp CBI toàn diện ngày 14/10/2025 và đề nghị trao đổi trước mốc triển khai 1/1/2026 của phía Hoa Kỳ. Kết quả đối thoại không được nêu trong nguồn đã đọc, nên bài viết không khẳng định hạn chế đã được gỡ hay thay đổi. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "OPM Pressroom Dominica — Dominica Parliament Passes Bill to Establish Eastern Caribbean Citizenship by Investment Regulatory Authority",
+                "link": "https://pressroomopm.gov.dm/dominica-parliament-passes-bill-to-establish-eastern-caribbean-citizenship-by-investment-regulatory-authority/"
+            },
+            {
+                "ten": "OPM Pressroom Dominica — Government of Dominica Seeks Clarification and Dialogue with United States on Presidential Proclamation",
+                "link": "https://pressroomopm.gov.dm/government-of-dominica-seeks-clarification-and-dialogue-with-united-states-on-presidential-proclamation/"
+            }
+        ]
+    },
+    {
+        "id": "do-bo-luat-hinh-su-74-25",
+        "nuoc": "do",
+        "tieuDe": "Cộng hòa Dominica ban hành Bộ luật Hình sự mới Luật 74-25: án tối đa 40 năm, cộng dồn tới 60 năm, thêm khoảng 70 tội danh",
+        "tomTat": "Ngày 3/8/2025, Tổng thống Luis Abinader ký Luật 74-25 thay thế Bộ luật Hình sự từ năm 1884, dự kiến có hiệu lực tháng 8/2026 sau thời gian đào tạo hệ thống tư pháp. Bộ luật nâng án tối đa từ 30 lên 40 năm, cho phép cộng dồn tới 60 năm và lần đầu quy định trách nhiệm hình sự của pháp nhân.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Fortaleza_Ozama_CCSD_11_2017_7145.jpg/960px-Fortaleza_Ozama_CCSD_11_2017_7145.jpg",
+        "muc": [
+            {
+                "h": "Thay thế bộ luật từ năm 1884 sau hơn 20 năm tranh luận",
+                "p": [
+                    "Luật 74-25 thay thế Bộ luật Hình sự có hiệu lực từ năm 1884 và được mô tả là một trong những cải cách lịch sử nhất của hệ thống tư pháp Cộng hòa Dominica, sau hơn 20 năm tranh luận và sửa đổi tại Quốc hội. Tổng thống Luis Abinader ký ban hành ngày 3/8/2025.",
+                    "Mặc dù đã ban hành, bộ luật dự kiến có hiệu lực vào tháng 8/2026, tức khoảng 12 tháng sau, để đào tạo người vận hành hệ thống tư pháp. Khoảng chờ này quan trọng: hành vi xảy ra trước ngày hiệu lực vẫn cần xác định luật áp dụng theo nguyên tắc chuyển tiếp, không tự động áp dụng bộ luật mới."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Maison_du_gouverneur_Don_Diego_Colomb.jpg/960px-Maison_du_gouverneur_Don_Diego_Colomb.jpg"
+            },
+            {
+                "h": "Nâng khung hình phạt và thêm khoảng 70 tội danh mới",
+                "p": [
+                    "Án tù tối đa cho tội đặc biệt nghiêm trọng tăng từ 30 lên 40 năm, đồng thời cho phép cộng dồn hình phạt tới tối đa 60 năm khi có nhiều tội nghiêm trọng. Bộ luật đưa vào khoảng 70 tội danh mới hoặc mới được quy định rõ, gồm giết phụ nữ (femicide), giết người thuê, bắt nạt mạng, mất tích cưỡng bức và tham nhũng.",
+                    "Giết phụ nữ và giết người thuê bị phạt 30–40 năm tù; hiếp dâm bị phạt 20–30 năm và lần đầu ghi rõ hiếp dâm trong hôn nhân. Tham nhũng công và tư bị phạt 5–15 năm kèm phạt tiền nặng, còn xâm phạm bất hợp pháp tài sản tư nhân có thể tới 10 năm tù theo nguồn đã đọc."
+                ]
+            },
+            {
+                "h": "Tội phạm số, deepfake và trách nhiệm hình sự của công ty",
+                "p": [
+                    "Bộ luật quy định tội phạm số như bắt nạt mạng, đánh cắp danh tính, gian lận máy tính, phát tán nội dung thân mật không có đồng ý và dùng deepfake phạm tội, với khung tù 3–10 năm theo nguồn phân tích luật. Đây là phần đáp ứng các hình thức phạm tội chưa được bộ luật thế kỷ 19 bao quát.",
+                    "Lần đầu tiên, pháp nhân như công ty có thể chịu trách nhiệm hình sự đối với tội phạm thực hiện vì lợi ích của doanh nghiệp hoặc dùng cấu trúc doanh nghiệp để phạm tội. Thay đổi này buộc doanh nghiệp phải chú ý hệ thống tuân thủ nội bộ, vì trách nhiệm không còn chỉ dừng ở cá nhân trực tiếp thực hiện hành vi."
+                ]
+            },
+            {
+                "h": "Thời hiệu, tự vệ và trách nhiệm y tế",
+                "p": [
+                    "Bộ luật phân loại tội thành nhẹ, nghiêm trọng và đặc biệt nghiêm trọng, đồng thời kéo dài thời hiệu truy cứu tội xâm hại tình dục lên 20 năm với nạn nhân trưởng thành và 30 năm với nạn nhân chưa thành niên. Phạm vi tự vệ cũng được mở rộng để bảo vệ bên thứ ba khi có hành vi tấn công.",
+                    "Về y tế, luật phân biệt sơ suất y khoa với biến chứng không do sơ suất; biến chứng không sơ suất không làm phát sinh trách nhiệm hình sự. Điều 112 định nghĩa sơ suất gồm lỗi phẫu thuật, chẩn đoán sai rõ ràng, bỏ qua điều trị, vi phạm nghiêm trọng quy trình và thiếu theo dõi sau mổ, đồng thời quy định trách nhiệm do bỏ mặc như từ chối cấp cứu vô căn cứ."
+                ]
+            },
+            {
+                "h": "Tranh luận về tự do biểu đạt, phá thai và năng lực triển khai",
+                "p": [
+                    "Cải cách gây tranh luận về tội vu khống mang tính tống tiền, bị một số bên gọi là điều khoản bịt miệng và lo ngại ảnh hưởng điều tra báo chí vì lợi ích công cộng. Bộ luật cũng bị phê phán vì duy trì cấm phá thai toàn diện, kể cả hiếp dâm, loạn luân hoặc thai kỳ đe dọa tính mạng, và thiếu bảo vệ minh thị chống phân biệt theo xu hướng tính dục, bản dạng giới theo nguồn theo dõi dân chủ.",
+                    "Thách thức triển khai gồm khối lượng án tồn đọng lớn, nhu cầu tăng năng lực kỹ thuật của cơ quan giám định và công tố để xử lý chứng cứ tội phạm mạng, tài chính. Việc thêm hơn 70 tội danh có thể làm tăng áp lực lên tòa án nếu nhân lực và hạ tầng không theo kịp. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Castillo y Castillo — New Dominican Penal Code: key changes, debates, and implementation challenges",
+                "link": "https://castillo.com.do/new-dominican-penal-code-key-changes-debates-and-implementation-challenges/"
+            },
+            {
+                "ten": "International IDEA — Dominican Republic, September 2025: President promulgates new penal code",
+                "link": "https://www.idea.int/democracytracker/report/dominican-republic/september-2025"
+            }
+        ]
+    },
+    {
+        "id": "tl-bai-bo-luong-huu-tron-doi-2025",
+        "nuoc": "tl",
+        "tieuDe": "Timor-Leste bãi bỏ lương hưu trọn đời cho cựu nghị sĩ và lãnh đạo năm 2025 sau biểu tình của sinh viên",
+        "tomTat": "Cuối tháng 9/2025, Quốc hội Timor-Leste nhất trí bãi bỏ lương hưu và phúc lợi trọn đời cho cựu nghị sĩ, quan chức chính phủ và người giữ chức vụ chủ quyền; Tổng thống José Ramos-Horta ban hành luật ngày 29/9/2025 với hiệu lực hồi tố từ 20/5/2002. Quyết định diễn ra sau biểu tình sinh viên phản đối đặc quyền và kế hoạch mua xe SUV cho nghị sĩ.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Government_Palace%2C_Dili%2C_2023_%2802%29.jpg/960px-Government_Palace%2C_Dili%2C_2023_%2802%29.jpg",
+        "muc": [
+            {
+                "h": "Luật cũ năm 2006 và đặc quyền gây tranh cãi",
+                "p": [
+                    "Theo AFP, cựu nghị sĩ và một số quan chức theo luật ban hành năm 2006 được hưởng lương hưu tương đương tiền lương. Trong bối cảnh Timor-Leste là một trong những nước nghèo nhất Đông Nam Á và hơn 40% dân số sống trong nghèo đói theo Ngân hàng Thế giới, đặc quyền này trở thành tâm điểm chỉ trích.",
+                    "Căng thẳng bùng lên khi sinh viên biểu tình tại thủ đô Dili phản đối kế hoạch 4,2 triệu USD mua xe SUV cho nghị sĩ, cụ thể là xe Toyota Prado cho mỗi người trong số 65 nghị sĩ theo ngân sách. Biểu tình sau đó mở rộng sang yêu cầu bãi bỏ lương hưu trọn đời cho cựu nghị sĩ và quan chức."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Christ_Dili.jpg/960px-Christ_Dili.jpg"
+            },
+            {
+                "h": "Quốc hội bỏ phiếu nhất trí cuối tháng 9/2025",
+                "p": [
+                    "AFP đưa tin 62 nghị sĩ bỏ phiếu nhất trí thông qua luật mới bãi bỏ lương hưu trọn đời cho nghị sĩ, cựu tổng thống, cựu thủ tướng và bộ trưởng. Quốc hội cũng nhất trí thông qua nghị quyết hủy quy trình mua xe mới trong ngân sách 2025 dưới sức ép công chúng.",
+                    "Một nghị sĩ kêu gọi sinh viên dừng biểu tình vì yêu cầu đã được đáp ứng, trong khi sinh viên tham gia biểu tình cho rằng nguồn lực tiết kiệm được nên dành cho nông nghiệp, y tế và giáo dục. Hai ngày biểu tình trước đó từng có ném đá và cảnh sát dùng hơi cay, cho thấy mức độ căng thẳng xã hội quanh vấn đề đặc quyền."
+                ]
+            },
+            {
+                "h": "Tổng thống ban hành ngày 29/9/2025, hiệu lực hồi tố từ 2002",
+                "p": [
+                    "Hãng thông tấn nhà nước TATOLI cho biết ngày 29/9/2025, Tổng thống José Ramos-Horta ban hành luật mới bãi bỏ lương hưu và phúc lợi trọn đời cho cựu nghị sĩ, quan chức chính phủ và người giữ chức vụ chủ quyền, với hiệu lực hồi tố từ 20/5/2002. Đây là ngày Timor-Leste khôi phục độc lập, nên mốc hồi tố bao phủ toàn bộ thời kỳ nhà nước hiện đại.",
+                    "Tổng thống gọi đây là một trong những khoảnh khắc quan trọng nhất của nền dân chủ trẻ, vì luật được Quốc hội thông qua nhất trí, điều mà ông nói ngay cả Hiến pháp, Kế hoạch Phát triển Chiến lược và Hiệp ước Biên giới Biển 2018 với Australia cũng không đạt được. Luật được mô tả vừa mang tính sửa sai về công bằng, vừa mang tính giáo dục về trách nhiệm giải trình."
+                ]
+            },
+            {
+                "h": "Quyền cựu chiến binh và hưu trí xứng đáng vẫn được giữ",
+                "p": [
+                    "Tổng thống thừa nhận quyết định ảnh hưởng đời sống của nhiều lãnh đạo và chiến sĩ trong cuộc đấu tranh giành độc lập kéo dài. Ông khẳng định luật không tước quyền cựu chiến binh, cũng không tước quyền hưu trí công bằng và xứng đáng của những người bị ảnh hưởng.",
+                    "Chính phủ được kêu gọi triển khai với giai đoạn chuyển tiếp hợp lý và công bằng. Tổng thống cho biết đã trao đổi hai lần với Thủ tướng Xanana Gusmão và nhận bảo đảm đang cân nhắc giải pháp xứng đáng, đồng thời tham vấn lãnh đạo tòa án, viện công tố, thanh tra nhân quyền, bộ trưởng cựu chiến binh, chỉ huy quốc phòng và đại diện sinh viên, kháng chiến."
+                ]
+            },
+            {
+                "h": "Ý nghĩa chính trị và điểm cần theo dõi khi triển khai",
+                "p": [
+                    "Việc bãi bỏ đặc quyền cho thấy áp lực đường phố có thể buộc Quốc hội thay đổi chính sách phúc lợi cho chính giới chính trị, nhất là khi yêu cầu gắn với công bằng xã hội và sử dụng ngân sách. Nhiều lãnh đạo từng hứa trong chiến dịch bầu cử 2023 sẽ bãi bỏ luật lương hưu trọn đời, nên quyết định cũng được trình bày là thực hiện cam kết đó.",
+                    "Điểm cần theo dõi là cách tính chuyển tiếp cho từng nhóm đối tượng, thời điểm ngừng chi trả thực tế và chế độ hưu trí thay thế theo quy định chung. Các nguồn đã đọc chưa nêu số tiền tiết kiệm ngân sách hằng năm hay danh sách cá nhân bị ảnh hưởng, nên bài viết không khẳng định các con số này. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "TATOLI — Ramos-Horta Promulgates Law Ending Lifetime Pensions for Ex-MPs and Leaders",
+                "link": "https://en.tatoli.tl/2025/09/29/ramos-horta-promulgates-law-ending-lifetime-pensions-for-ex-mps-and-ex-leaders/22/"
+            },
+            {
+                "ten": "GMA News / AFP — Timor-Leste scraps lifetime pensions after protests",
+                "link": "https://www.gmanetwork.com/news/topstories/world/960478/timor-leste-scraps-lifetime-pensions-after-protests/story/"
+            }
+        ]
+    },
+    {
+        "id": "ec-can-cu-quoc-te-ecuador-trung-cau-dan-y",
+        "nuoc": "ec",
+        "tieuDe": "Ecuador: dân bác đề xuất cho phép căn cứ quân sự nước ngoài, lệnh cấm hiến định từ 2008 vẫn đứng vững",
+        "tomTat": "Năm 2025 Ecuador thử sửa Điều 5 Hiến pháp để gỡ lệnh cấm căn cứ quân sự nước ngoài nhằm chống tội phạm ma túy xuyên quốc gia. Quốc hội thông qua đề xuất với 82 phiếu, nhưng cử tri bác bỏ trong trưng cầu dân ý tháng 11/2025, nên lệnh cấm ban hành từ năm 2008 tiếp tục có hiệu lực.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Quito_calle_Garc%C3%ADa_Moreno.jpg/960px-Quito_calle_Garc%C3%ADa_Moreno.jpg",
+        "muc": [
+            {
+                "h": "Lệnh cấm trong Điều 5 Hiến pháp 2008",
+                "p": [
+                    "Hiến pháp Ecuador năm 2008 tuyên bố nước này là lãnh thổ hòa bình và cấm thiết lập căn cứ quân sự nước ngoài hoặc cơ sở nước ngoài phục vụ mục đích quân sự, đồng thời cấm chuyển giao căn cứ quân sự quốc gia cho lực lượng vũ trang hay an ninh nước ngoài. Quy định này gắn với quyết định không gia hạn thỏa thuận cho Mỹ sử dụng căn cứ không quân Eloy Alfaro ở Manta, nơi lực lượng Mỹ từng hoạt động từ năm 1999 và rời đi năm 2009.",
+                    "Vì lệnh cấm nằm ngay trong Hiến pháp, chính phủ không thể tự cho phép căn cứ nước ngoài bằng một thỏa thuận hành chính đơn thuần. Muốn thay đổi, Ecuador phải đi qua thủ tục sửa đổi hiến pháp và, trong trường hợp sửa đổi một phần như vụ này, phải được Quốc hội thông qua rồi đưa ra trưng cầu dân ý."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ecuador_Manta_Murci%C3%A9lago_beach_01.jpg/960px-Ecuador_Manta_Murci%C3%A9lago_beach_01.jpg"
+            },
+            {
+                "h": "Đề xuất của Tổng thống Noboa và cuộc bỏ phiếu 82–60",
+                "p": [
+                    "Ngày 16/9/2024, Tổng thống Daniel Noboa đề xuất sửa Điều 5 bằng cách bỏ câu cấm căn cứ nước ngoài, chỉ giữ lại tuyên bố Ecuador là lãnh thổ hòa bình. Tòa Hiến pháp xác định đây là sửa đổi một phần, cần Quốc hội phê chuẩn và trưng cầu dân ý. Sau hai vòng thảo luận, ngày 3/6/2025 Quốc hội thông qua đề xuất với 82 trên tổng số 151 nghị sĩ ủng hộ.",
+                    "Chính phủ lập luận Ecuador không thể tự mình đối phó các mạng lưới ma túy và tội phạm có tổ chức xuyên quốc gia, nhất là khi nước này thành điểm trung chuyển cocaine từ Colombia và Peru. Phe ủng hộ cho rằng hiện diện của lực lượng đồng minh giúp bảo vệ cảng biển, tuyến hàng hải và chia sẻ tình báo; phe phản đối cảnh báo nguy cơ lệ thuộc chiến lược và xâm phạm chủ quyền."
+                ]
+            },
+            {
+                "h": "Bối cảnh bạo lực thúc đẩy tranh luận",
+                "p": [
+                    "Cuộc tranh luận diễn ra khi bạo lực băng đảng ở Ecuador ở mức chưa từng có. Al Jazeera dẫn số liệu của Đài quan sát Tội phạm có tổ chức Ecuador cho biết chỉ riêng nửa đầu năm 2025 đã có 4.619 vụ giết người, được mô tả là cao nhất trong lịch sử gần đây. Các băng đảng tranh giành cảng và thành phố ven biển, tấn công cả ứng viên tổng thống, thị trưởng và nhà báo.",
+                    "Từ khi nhậm chức tháng 11/2023, ông Noboa đã triển khai binh sĩ xuống đường phố và vào nhà tù, mở các đợt truy quét và nhiều lần ban bố tình trạng khẩn cấp. Đầu năm 2024, cử tri cũng đã thông qua sửa đổi hiến pháp cho phép quân đội hỗ trợ lực lượng thực thi pháp luật trong các vai trò bổ sung, nhưng điều đó khác với việc cho phép căn cứ nước ngoài thường trực."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Museo_de_la_Catedral_de_Quito%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_94-96_HDR.JPG/960px-Museo_de_la_Catedral_de_Quito%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_94-96_HDR.JPG"
+            },
+            {
+                "h": "Trưng cầu dân ý tháng 11/2025: cử tri nói không",
+                "p": [
+                    "Trong cuộc trưng cầu dân ý ngày 16/11/2025, khi gần 90% số phiếu được kiểm, gần hai phần ba cử tri bỏ phiếu chống việc cho phép căn cứ quân sự nước ngoài trở lại. Ba câu hỏi khác của chính phủ — lập hội đồng soạn hiến pháp mới, cắt tài trợ công cho đảng phái và giảm số nghị sĩ từ 151 xuống 73 — cũng bị bác bỏ với cách biệt lớn; riêng đề xuất hội đồng lập hiến bị hơn 61% cử tri phản đối khi khoảng 88% phiếu đã kiểm.",
+                    "Ông Noboa thừa nhận thất bại và tuyên bố tôn trọng ý chí nhân dân Ecuador, đồng thời nói cam kết chống tội phạm không thay đổi. Kết quả này chặn khả năng quân đội Mỹ quay lại căn cứ ở Manta trên bờ Thái Bình Dương, từng là trung tâm chống ma túy của Washington, ít nhất theo con đường sửa hiến pháp lần này."
+                ]
+            },
+            {
+                "h": "Hợp tác an ninh vẫn còn, nhưng trong giới hạn cũ",
+                "p": [
+                    "Việc cử tri nói không không đồng nghĩa Ecuador chấm dứt hợp tác an ninh với nước ngoài. Trước trưng cầu, giới chức Ecuador nói kết quả phủ quyết sẽ không làm đổ vỡ kế hoạch an ninh; hai thỏa thuận về hoạt động quân sự chung với Mỹ đã được phê chuẩn năm trước đó và thỏa thuận đánh chặn trên không phục vụ thu giữ ma túy, vũ khí trên biển vẫn tồn tại theo Al Jazeera.",
+                    "Điểm pháp lý cốt lõi vì thế rất rõ: hợp tác, huấn luyện hay hoạt động chung theo thỏa thuận vẫn có thể diễn ra, nhưng thiết lập căn cứ quân sự nước ngoài trên lãnh thổ Ecuador vẫn bị Điều 5 Hiến pháp 2008 cấm. Muốn thay đổi giới hạn đó, một chính phủ tương lai sẽ phải lại thuyết phục được cả Quốc hội lẫn cử tri trong trưng cầu dân ý. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Al Jazeera — Voters in Ecuador reject return of foreign military bases",
+                "link": "https://www.aljazeera.com/news/2025/11/17/no-vote-leads-in-ecuador-referendum-on-hosting-foreign-military-bases"
+            },
+            {
+                "ten": "ConstitutionNet (International IDEA) — Sovereignty Reimagined: Constitutional Implications of Allowing Foreign Military Bases in Ecuador",
+                "link": "http://constitutionnet.org/news/voices/sovereignty-reimagined-constitutional-implications-allowing-foreign-military-bases-ecuador"
+            }
+        ]
+    },
+    {
+        "id": "sv-tai-dac-cu-tong-thong-khong-gioi-han",
+        "nuoc": "sv",
+        "tieuDe": "El Salvador sửa Hiến pháp: tổng thống được tái đắc cử vô hạn, nhiệm kỳ kéo dài thành 6 năm",
+        "tomTat": "Ngày 31/7/2025, Quốc hội El Salvador thông qua sửa đổi hiến pháp với 57 phiếu thuận, 3 phiếu chống, cho phép tổng thống tái đắc cử không giới hạn, kéo dài nhiệm kỳ từ 5 lên 6 năm và bỏ vòng hai bầu cử. Nhiệm kỳ hiện tại của Tổng thống Nayib Bukele được rút ngắn để bầu cử đồng bộ vào năm 2027.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/San_Salvador_Panorama_2013.jpg/960px-San_Salvador_Panorama_2013.jpg",
+        "muc": [
+            {
+                "h": "Cuộc bỏ phiếu 57–3 ngày 31/7/2025",
+                "p": [
+                    "Đảng Nuevas Ideas (Ý tưởng Mới) của Tổng thống Nayib Bukele cùng các đồng minh đã thông qua thay đổi hiến pháp tại Quốc hội El Salvador ngày 31/7/2025 với 57 phiếu thuận và 3 phiếu chống. Đề xuất do nghị sĩ Ana Figueroa trình, sửa năm điều của Hiến pháp, và được thông qua nhanh chóng nhờ thế đa số áp đảo của đảng cầm quyền.",
+                    "Nội dung chính gồm ba điểm: cho phép tái đắc cử tổng thống không giới hạn, kéo dài nhiệm kỳ tổng thống từ 5 năm lên 6 năm, và xóa bỏ vòng hai — vòng bầu cử giữa hai ứng viên dẫn đầu vòng một. Đây là thay đổi cấu trúc lớn nhất đối với luật bầu cử tổng thống của El Salvador trong nhiều thập niên."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/CFG_San_Salvador.jpg/960px-CFG_San_Salvador.jpg"
+            },
+            {
+                "h": "Nhiệm kỳ hiện tại rút ngắn để bầu cử năm 2027",
+                "p": [
+                    "Sửa đổi cũng rút ngắn nhiệm kỳ hiện tại của ông Bukele, vốn dự kiến kết thúc ngày 1/6/2029, thành kết thúc ngày 1/6/2027. Mục đích được nêu là đưa bầu cử tổng thống, quốc hội và địa phương về cùng một lịch, thay vì tổ chức lệch nhau như hiện nay, với tổng tuyển cử dự kiến vào tháng 3/2027.",
+                    "Hệ quả thực tế là ông Bukele có thể ra tái tranh cử sớm hơn hai năm cho một nhiệm kỳ dài hơn, 6 năm. Bà Figueroa lập luận nghị sĩ và thị trưởng vốn đã được tái đắc cử không giới hạn qua lá phiếu phổ thông, và tổng thống là ngoại lệ duy nhất cho tới nay; lãnh đạo Quốc hội Ernesto Castro cảm ơn các nghị sĩ vì đã làm nên lịch sử."
+                ]
+            },
+            {
+                "h": "Từ lệnh cấm tái đắc cử tới phán quyết năm 2021",
+                "p": [
+                    "Trước sửa đổi này, Hiến pháp El Salvador cấm rõ ràng việc tổng thống tái đắc cử nhiệm kỳ liên tiếp. Tuy vậy, ông Bukele vẫn tái đắc cử năm 2024 sau khi Tòa án Tối cao — với các thẩm phán do đảng của ông lựa chọn — phán quyết năm 2021 rằng việc tái tranh cử là quyền con người của đương kim tổng thống và cho phép ông tranh cử nhiệm kỳ 5 năm thứ hai.",
+                    "Sau khi tái đắc cử, ông Bukele từng nói không nghĩ cần sửa hiến pháp và tránh trả lời có tranh cử nhiệm kỳ ba hay không. Sửa đổi năm 2025 vì thế hợp thức hóa ngay trong văn bản hiến pháp con đường mà phán quyết năm 2021 đã mở ra, đồng thời bỏ luôn mọi giới hạn số nhiệm kỳ trong tương lai."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Catedral_de_San_Salvador_2023.jpg/960px-Catedral_de_San_Salvador_2023.jpg"
+            },
+            {
+                "h": "Lập luận của phe ủng hộ và phe phản đối",
+                "p": [
+                    "Phe cầm quyền nhấn mạnh tính phổ thông của lá phiếu: người dân được quyết định giữ tổng thống bao lâu. Ông Bukele rất được lòng dân nhờ chiến dịch mạnh tay chống các băng đảng đường phố, trong đó tình trạng khẩn cấp đình chỉ một số quyền hiến định và cho phép bắt giam hàng chục nghìn người; AP ghi nhận cử tri sẵn sàng bỏ qua nhiều tranh cãi để đổi lấy an ninh.",
+                    "Phe đối lập phản ứng gay gắt. Nghị sĩ Marcela Villatoro của đảng ARENA, một trong ba phiếu chống, tuyên bố nền dân chủ ở El Salvador đã chết và cảnh báo tái đắc cử vô hạn dẫn tới tích tụ quyền lực, tham nhũng và thân hữu. Nghị sĩ Claudia Ortiz của đảng Vamos gọi sửa đổi là lạm quyền, còn các tổ chức nhân quyền quốc tế chỉ trích việc thay đổi hệ thống chính trị trong một cuộc bỏ phiếu duy nhất, không tranh luận và không thông tin cho công chúng."
+                ]
+            },
+            {
+                "h": "Ý nghĩa pháp lý lâu dài",
+                "p": [
+                    "Về mặt pháp lý, El Salvador chuyển từ mô hình giới hạn nhiệm kỳ tổng thống sang mô hình không giới hạn, đồng thời bỏ cơ chế vòng hai vốn buộc ứng viên thắng cử phải giành đa số tuyệt đối ở vòng quyết định. Kết hợp với nhiệm kỳ 6 năm, một tổng thống được lòng dân có thể cầm quyền rất lâu mà không cần thay đổi hiến pháp thêm lần nữa.",
+                    "Tranh luận còn lại nằm ở tính đối trọng: người ủng hộ xem đây là chủ quyền của cử tri, người phê phán xem đây là bước tập trung quyền lực. Dù đứng ở phía nào, mốc pháp lý cần nhớ là cuộc bỏ phiếu 57–3 ngày 31/7/2025 và lịch bầu cử đồng bộ năm 2027 mà sửa đổi đặt ra. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Al Jazeera — El Salvador approves indefinite presidential re-election",
+                "link": "https://www.aljazeera.com/news/2025/8/1/el-salvador-approves-indefinite-presidential-re-election"
+            },
+            {
+                "ten": "Associated Press qua WHRO/NPR — El Salvador approves indefinite presidential reelection, extends presidential terms",
+                "link": "https://www.whro.org/2025-07-31/el-salvador-approves-indefinite-presidential-reelection-extends-presidential-terms"
+            }
+        ]
+    },
+    {
+        "id": "gq-luat-thue-tong-quat-2024",
+        "nuoc": "gq",
+        "tieuDe": "Guinea Xích Đạo: Luật Thuế Tổng quát 1/2024 hạ thuế doanh nghiệp từ 35% xuống 25% từ năm 2025",
+        "tomTat": "Luật số 1/2024 ngày 19/11/2024 thay thế luật thuế năm 2004 của Guinea Xích Đạo và được áp dụng từ 1/1/2025. Thuế thu nhập doanh nghiệp giảm từ 35% xuống 25%, nhưng luật bổ sung thuế tối thiểu 1,5% doanh thu, siết ưu đãi và tăng chế tài chậm nộp.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Panoramic_view_of_Malabo.jpg/960px-Panoramic_view_of_Malabo.jpg",
+        "muc": [
+            {
+                "h": "Một bộ luật thuế mới thay luật năm 2004",
+                "p": [
+                    "Luật Thuế Tổng quát (Ley General Tributaria) số 1/2024, ban hành ngày 19/11/2024, là bộ luật thuế mới của Guinea Xích Đạo, thay thế Luật số 4/2004. Luật được công bố trên Công báo ngày 6/12/2024; dù có hiệu lực từ khi công bố, cơ quan thuế áp dụng các quy tắc mới từ ngày 1/1/2025.",
+                    "Phạm vi của luật rất rộng: thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân, thuế giá trị gia tăng, thuế tài sản và chuyển nhượng, thuế tiêu thụ đặc biệt cùng thủ tục thuế. Luật áp dụng cho mọi người nộp thuế bất kể quy mô hay quốc tịch, và doanh nghiệp giữ sổ sách theo hệ thống kế toán OHADA SYSCOHADA."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Malabo_a_13-oct-01.jpg/960px-Malabo_a_13-oct-01.jpg"
+            },
+            {
+                "h": "Thuế suất chính giảm xuống 25%",
+                "p": [
+                    "Điểm được chú ý nhất là thuế thu nhập doanh nghiệp giảm từ 35% xuống 25%; thuế lợi nhuận kinh doanh cũng ở mức 25%. Thuế thu nhập cá nhân trên tiền lương được giới hạn tối đa 25% đối với thu nhập trên 20.000.000 franc CFA mỗi năm, còn VAT áp dụng mức chuẩn 15%, mức giảm 5% và mức 0% cho một số hàng hóa được xác định.",
+                    "Tuy nhiên, giảm thuế suất không đồng nghĩa giảm gánh nặng cho mọi doanh nghiệp. Luật đồng thời siết điều kiện hưởng ưu đãi, nên các thỏa thuận từng đủ điều kiện theo luật cũ có thể không còn áp dụng; giới tư vấn thuế khuyến cáo rà soát toàn bộ ưu đãi và kỳ nghỉ thuế trước khi nộp tờ khai năm 2025."
+                ]
+            },
+            {
+                "h": "Thuế tối thiểu 1,5% doanh thu, nộp hai lần mỗi năm",
+                "p": [
+                    "Luật duy trì một khoản thuế thu nhập tối thiểu bằng 1,5% tổng doanh thu — tính trên doanh thu chứ không phải lợi nhuận — nộp hai lần mỗi năm vào ngày 15/7 và 15/1. Khoản này áp dụng cho người nộp thuế doanh nghiệp và thuế lợi nhuận kinh doanh bất kể doanh nghiệp có lãi hay không, nên doanh nghiệp lỗ vẫn phải dự trù dòng tiền cho hai mốc này.",
+                    "Đối với cá nhân, thuế thu nhập cá nhân được đổi tên thành Thuế trên Tiền lương và Tiền công (ISS). Luật bỏ khoản khấu trừ 20% chi phí nghề nghiệp trước đây, đưa ra biểu thuế năm mới, mức cố định cho lao động nước ngoài và cách tính mới với thu nhập bất thường; PaySpace lưu ý cơ quan thuế còn phải hướng dẫn thêm cách tính khoản thu nhập bất thường vì luật chưa rõ."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Malabo_%2816511251451%29.jpg/960px-Malabo_%2816511251451%29.jpg"
+            },
+            {
+                "h": "Chuyển giá, khấu trừ tại nguồn và chi nhánh nước ngoài",
+                "p": [
+                    "Điều 74 của luật ghi nhận nguyên tắc giá giao dịch độc lập và yêu cầu hồ sơ chuyển giá đầy đủ, lập cùng thời điểm, cho mọi giao dịch liên kết. Cơ quan thuế xác định chuyển giá là trọng tâm kiểm tra, đặc biệt với ngành dầu khí, nên hồ sơ không còn là thủ tục làm sau khi nộp tờ khai.",
+                    "Mọi khoản thanh toán của một thực thể tại Guinea Xích Đạo cho nhà cung cấp không cư trú đối với dịch vụ có nguồn gốc trong nước chịu thuế khấu trừ tại nguồn 10%, và nghĩa vụ khấu trừ, nộp, báo cáo thuộc về bên trả tiền trong nước. Luật cũng lần đầu đưa vào thuế trên lợi nhuận chi nhánh chuyển về nước ngoài, được nêu ở mức 15% đối với người không cư trú, khiến mô hình chi nhánh kém hấp dẫn hơn so với thành lập công ty trong nước chịu thuế 25%."
+                ]
+            },
+            {
+                "h": "Chế tài chậm nộp và lưu ý khi áp dụng",
+                "p": [
+                    "Khung chế tài được thiết kế để thưởng việc tự sửa sớm: tự điều chỉnh trong 15 ngày chịu phụ thu 5%, sau một tháng nhưng trước khi có yêu cầu chính thức là 10%, còn sau yêu cầu chính thức là 15%, cộng lãi chậm nộp 5% mỗi tháng tính từ hạn gốc mà không có trần theo Điều 315. Cửa sổ tự sửa 15 ngày theo Điều 410 đóng lại khi đã có thông báo kiểm tra.",
+                    "Vì một số chi tiết — như cách tính thu nhập bất thường của người lao động — còn chờ hướng dẫn của cơ quan thuế, doanh nghiệp và người lao động nước ngoài tại Guinea Xích Đạo không nên chỉ nhìn vào mức 25% headline. Thuế tối thiểu trên doanh thu, khấu trừ tại nguồn và lãi chậm nộp mới là các khoản dễ phát sinh chi phí bất ngờ nhất. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "PaySpace — Equatorial Guinea: New General Tax Law for 2025",
+                "link": "https://support.payspace.com/portal/en/kb/articles/equatorial-guinea-new-general-tax-law-for-2025"
+            },
+            {
+                "ten": "BER-Global — Navigating Equatorial Guinea's New Tax Landscape",
+                "link": "https://ber-global.com/navigating-equatorial-guineas-new-tax-landscape/"
+            },
+            {
+                "ten": "Tasdi — Laws of Equatorial Guinea (General Tax Law No. 1/2024)",
+                "link": "https://www.tasdi.foo/laws/equatorial-guinea"
+            }
+        ]
+    },
+    {
+        "id": "er-nghia-vu-quoc-gia-18-thang",
+        "nuoc": "er",
+        "tieuDe": "Eritrea: luật ghi nghĩa vụ quốc gia 18 tháng, thực tế kéo dài vô thời hạn từ 1998",
+        "tomTat": "Tuyên cáo Nghĩa vụ Quốc gia số 82/1995 của Eritrea quy định phục vụ 18 tháng cho công dân 18–40 tuổi. Nhưng từ tình trạng khẩn cấp năm 1998, thời gian phục vụ bị kéo dài vô thời hạn trong thực tế, nhiều người phục vụ nhiều năm, có trường hợp tới hàng chục năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Asmara_Montage.jpg/960px-Asmara_Montage.jpg",
+        "muc": [
+            {
+                "h": "Văn bản luật: Tuyên cáo số 82/1995",
+                "p": [
+                    "Nghĩa vụ quốc gia của Eritrea được quy định trong Tuyên cáo số 82/1995, ban hành ngày 23/10/1995. Văn bản định nghĩa phục vụ quốc gia chủ động là quá trình huấn luyện và phục vụ trong 18 tháng, trong đó học viên trải qua sáu tháng huấn luyện quân sự tại trung tâm huấn luyện, sau đó được phân công vào vai trò quân sự hoặc dân sự.",
+                    "Nghĩa vụ này áp dụng bắt buộc cho mọi công dân từ 18 đến 40 tuổi, cả nam và nữ. Luật cũng liệt kê một số miễn trừ hạn chế, chẳng hạn vì khuyết tật hoặc lý do sức khỏe, nhưng việc miễn phục vụ quân sự không nhất thiết đồng nghĩa được miễn phục vụ dân sự bắt buộc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Piccola_Roma_%28Asmara%29.jpg/960px-Piccola_Roma_%28Asmara%29.jpg"
+            },
+            {
+                "h": "Khoảng cách giữa luật và thực tế từ năm 1998",
+                "p": [
+                    "Dù luật giới hạn ở 18 tháng, từ khi chính phủ tuyên bố tình trạng khẩn cấp năm 1998, thời gian phục vụ bắt buộc đã bị kéo dài vô thời hạn. Human Rights Watch ghi nhận hầu hết người Eritrea phục vụ nhiều năm, một số tới hàng chục năm, với lương rất thấp và hình phạt tùy tiện; độ dài phục vụ không theo tiêu chí rõ ràng nào.",
+                    "Báo cáo thông tin quốc gia tháng 12/2025 của Bộ Nội vụ Anh kết luận Eritrea chưa thực hiện biện pháp cải cách nghĩa vụ quốc gia và hệ thống vẫn không có điểm kết thúc, gồm cả vị trí quân sự lẫn dân sự. Trong trường hợp cực đoan, một người có thể phục vụ tới 30 năm, và giấy tờ xuất ngũ chính thức thường khó xin, ảnh hưởng tới việc làm, giấy tờ tùy thân và khả năng xuất cảnh hợp pháp."
+                ]
+            },
+            {
+                "h": "Trường học năm cuối tại trại Sawa",
+                "p": [
+                    "Hệ thống giáo dục được thiết kế để đưa học sinh vào nghĩa vụ quốc gia: mọi học sinh, kể cả trẻ vị thành niên, phải học năm cuối trung học tại Trường Trung học Warsai Yekalo nằm trong trại quân sự Sawa. Human Rights Watch cho rằng điều này đẩy học sinh vào phục vụ quân sự trước khi hoàn thành trung học và gây tác động nặng nề lên giáo dục của các em.",
+                    "Những người bỏ học trước lớp 12 bị tuyển qua các kênh khác như giấy triệu tập của chính quyền địa phương, các đợt truy quét hoặc sau khi bị bắt, và thường được phân vào thành phần quân sự. Báo cáo của Anh cũng ghi nhận trong xung đột Tigray 2020–2022 và sau đó có báo cáo tuyển cả người 15–18 tuổi và trên 60 tuổi, dù chưa rõ mức độ phổ biến."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Massawa_%2C_Eritrea_%2830129478664%29.jpg/960px-Massawa_%2C_Eritrea_%2830129478664%29.jpg"
+            },
+            {
+                "h": "Trừng phạt trốn tránh và điều kiện phục vụ",
+                "p": [
+                    "Luật liệt kê hình phạt cho hành vi trốn tránh hoặc đào ngũ, nhưng các vụ việc không được xử lý qua hệ thống tư pháp chính thức; hình phạt do chỉ huy quân sự áp đặt một cách tùy tiện và không nhất quán, từ đưa trở lại vị trí cũ tới giam giữ biệt lập, thẩm vấn và tra tấn. Người phản đối vì lương tâm, đặc biệt là Nhân chứng Jehovah, bị bỏ tù vì từ chối phục vụ quân sự.",
+                    "Đặc phái viên Liên Hợp Quốc đã nhận được báo cáo liên tục về điều kiện và hình phạt trong phục vụ có thể cấu thành đối xử vô nhân đạo, hạ nhục và tra tấn, và cho rằng hoàn cảnh lao động trong phục vụ tương đương lao động cưỡng bức. Số người phục vụ chính xác không có dữ liệu cập nhật; ước tính năm 2019 là khoảng 300.000–400.000 người."
+                ]
+            },
+            {
+                "h": "Vì sao đây vẫn là luật nổi bật nhất của Eritrea",
+                "p": [
+                    "Eritrea chưa tổ chức bầu cử kể từ khi độc lập năm 1993 và Hiến pháp năm 1997 được trưng cầu thông qua vẫn chưa được thực thi, nên nghĩa vụ quốc gia là thiết chế pháp lý chạm tới đời sống hằng ngày của gần như mọi gia đình. Năm 2025, ước tính 679.346 người Eritrea, tương đương 11% dân số ước tính 6,4 triệu, sống ngoài nước với tư cách người tị nạn hoặc xin tị nạn.",
+                    "Điểm cần phân biệt khi đọc tin về Eritrea là hai lớp: trên giấy tờ, nghĩa vụ là 18 tháng theo Tuyên cáo 82/1995; trong thực tế được các tổ chức quốc tế ghi nhận, nó không có ngày kết thúc xác định. Bất kỳ tuyên bố cải cách nào trong tương lai cũng cần được kiểm chứng bằng việc xuất ngũ thực tế và giấy tờ giải ngũ, không chỉ bằng văn bản. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Human Rights Watch — World Report 2025: Eritrea",
+                "link": "https://www.hrw.org/world-report/2025/country-chapters/eritrea"
+            },
+            {
+                "ten": "UK Home Office (GOV.UK) — Country policy and information note: national service and illegal exit, Eritrea, December 2025",
+                "link": "https://www.gov.uk/government/publications/eritrea-country-policy-and-information-notes/country-policy-and-information-note-national-service-and-illegal-exit-eritrea-december-2025-accessible"
+            }
+        ]
+    },
+    {
+        "id": "ee-tuoc-quyen-bau-cu-dia-phuong",
+        "nuoc": "ee",
+        "tieuDe": "Estonia sửa Hiến pháp năm 2025: công dân ngoài EU mất quyền bầu cử địa phương",
+        "tomTat": "Ngày 26/3/2025, Quốc hội Estonia thông qua sửa đổi hiến pháp với 93 phiếu thuận, 7 phiếu chống, tước quyền bầu cử hội đồng địa phương của công dân nước thứ ba ngay từ kỳ bầu cử 19/10/2025. Người không quốc tịch được bỏ phiếu lần cuối năm 2025 và mất quyền từ năm 2026.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Old_town_of_Tallinn_06-03-2012.jpg/960px-Old_town_of_Tallinn_06-03-2012.jpg",
+        "muc": [
+            {
+                "h": "Quyền bầu cử địa phương trước sửa đổi",
+                "p": [
+                    "Trước sửa đổi, ngoài công dân Estonia và Liên minh châu Âu (EU), quyền tham gia bầu cử địa phương ở Estonia còn mở rộng cho người nước ngoài cư trú theo giấy phép cư trú dài hạn hoặc quyền cư trú vĩnh viễn, đủ 16 tuổi vào ngày bầu cử và có nơi cư trú thường xuyên tại thành phố hoặc xã tương ứng. Đây là quyền chỉ ở cấp địa phương, không phải bầu cử quốc hội.",
+                    "Quy mô nhóm bị ảnh hưởng không nhỏ: tại bầu cử địa phương năm 2021, hơn 139.281 người không phải công dân (không kể công dân EU) có tên trong danh sách cử tri trên tổng số 1.074.046 người, trong đó có 70.446 công dân Nga, theo International IDEA."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tallinn_skyline_2025.jpg/960px-Tallinn_skyline_2025.jpg"
+            },
+            {
+                "h": "Cuộc bỏ phiếu 93–7 theo thủ tục khẩn cấp",
+                "p": [
+                    "Ngày 26/3/2025, Riigikogu (Quốc hội Estonia) thông qua Đạo luật Sửa đổi Hiến pháp do 61 nghị sĩ khởi xướng. Tại cuộc bỏ phiếu cuối, 93 nghị sĩ ủng hộ và 7 nghị sĩ phản đối, vượt xa ngưỡng hai phần ba, tức tối thiểu 68 phiếu, cần thiết để sửa hiến pháp; quyết định sửa theo thủ tục khẩn cấp trước đó được 92 nghị sĩ ủng hộ.",
+                    "Văn bản cuối cùng là kết quả của một sửa đổi do 55 nghị sĩ đề xuất: tước quyền bầu cử của công dân nước thứ ba ngay lập tức, nhưng cho người không quốc tịch bỏ phiếu thêm kỳ bầu cử năm 2025. Một đề xuất khác của 26 nghị sĩ, tước quyền của cả hai nhóm ngay từ tháng 10/2025, không nhận đủ ủng hộ. Đề xuất ban đầu cho phép cả công dân NATO bầu cử cũng bị loại bỏ."
+                ]
+            },
+            {
+                "h": "Lộ trình hai bước: 2025 và từ 2026",
+                "p": [
+                    "Theo lộ trình đã thông qua, tại bầu cử địa phương ngày 19/10/2025, cử tri gồm công dân Estonia, công dân EU và người không quốc tịch cư trú thường xuyên. Từ kỳ bầu cử địa phương tiếp theo, chỉ công dân Estonia và EU mới được bỏ phiếu; International IDEA ghi nhận người không quốc tịch mất quyền này từ năm 2026.",
+                    "Lý do của giai đoạn chuyển tiếp, theo những người khởi xướng, là cho người không quốc tịch đủ thời gian xin quốc tịch Estonia nếu muốn, để có thể tham gia kỳ bầu cử sau với tư cách công dân. Nhóm này chủ yếu là người nói tiếng Nga không đủ điều kiện quốc tịch khi Liên Xô tan rã."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tallinn_Toompea_Upper_Old_Town_2013.jpg/960px-Tallinn_Toompea_Upper_Old_Town_2013.jpg"
+            },
+            {
+                "h": "Bối cảnh an ninh quốc gia",
+                "p": [
+                    "Sửa đổi xuất phát từ lo ngại an ninh quốc gia, và tranh luận tập trung vào công dân Nga và Belarus trong bối cảnh chiến tranh của Nga tại Ukraine. Về mặt pháp lý, thay đổi được thực hiện ở cấp hiến pháp chứ không chỉ sửa luật bầu cử thông thường, khiến việc khôi phục quyền bầu cử cho cư dân không phải công dân EU trở nên khó hơn nhiều trong tương lai.",
+                    "Cần lưu ý phạm vi: sửa đổi chỉ liên quan bầu cử hội đồng thành phố, xã. Nó không thay đổi quyền cư trú, quyền lao động hay quyền bầu cử quốc hội vốn đã chỉ dành cho công dân Estonia, và công dân các nước EU khác cư trú tại Estonia vẫn giữ quyền bầu cử địa phương như trước."
+                ]
+            },
+            {
+                "h": "Ý nghĩa đối với cư dân lâu năm",
+                "p": [
+                    "Đối với cư dân lâu năm không có quốc tịch Estonia hay EU, thay đổi này cắt đứt kênh tham gia chính trị chính thức duy nhất ở nơi họ sinh sống, dù họ vẫn đóng thuế và chịu sự quản lý của chính quyền địa phương. Con đường còn lại để lấy lại quyền bầu cử là nhập quốc tịch Estonia theo điều kiện luật định.",
+                    "Estonia vì thế trở thành ví dụ điển hình của xu hướng siết quyền bầu cử địa phương vì lý do an ninh ở châu Âu sau năm 2022, đi ngược xu hướng mở rộng quyền bầu cử cho cư dân thường trú từng phổ biến trước đó. Mốc cần nhớ là 93–7 ngày 26/3/2025 và kỳ bầu cử cuối cùng của người không quốc tịch vào tháng 10/2025. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Riigikogu — The Riigikogu passed six Acts (constitutional amendment restricting the right to vote)",
+                "link": "https://www.riigikogu.ee/en/pressiteated/the-riigikogu-passed-six-acts-2/"
+            },
+            {
+                "ten": "International IDEA — Estonia, March 2025: Parliament passes amendments restricting right to vote in local elections",
+                "link": "https://www.idea.int/democracytracker/report/estonia/march-2025"
+            }
+        ]
+    },
+    {
+        "id": "sz-luat-tro-giup-phap-ly-2025",
+        "nuoc": "sz",
+        "tieuDe": "Eswatini ban hành Luật Trợ giúp Pháp lý 2025: lập Văn phòng và Quỹ Trợ giúp Pháp lý cho người nghèo",
+        "tomTat": "Luật Trợ giúp Pháp lý số 11 năm 2025 của Eswatini thiết lập hệ thống trợ giúp pháp lý quốc gia cho người nghèo và người dễ bị tổn thương, kèm Văn phòng Trợ giúp Pháp lý và một quỹ chuyên dụng. Trước đó, hỗ trợ của nhà nước chủ yếu giới hạn ở các vụ án có thể bị tử hình hoặc tù chung thân.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mbabane%2C_Eswatini.jpg/960px-Mbabane%2C_Eswatini.jpg",
+        "muc": [
+            {
+                "h": "Từ chính sách 2022 tới đạo luật 2025",
+                "p": [
+                    "Eswatini thông qua Chính sách Trợ giúp Pháp lý Quốc gia năm 2022, tiếp đó ban hành Luật Trợ giúp Pháp lý số 11 năm 2025 cùng Luật sửa đổi về Người hành nghề pháp lý số 10 năm 2025. Theo tuyên bố của Bộ Tư pháp và Hiến pháp Eswatini tại hội nghị tiếp cận công lý tháng 11/2026, các văn bản này nhằm thiết lập và củng cố hệ thống trợ giúp pháp lý quốc gia để người nghèo, người yếu thế được hỗ trợ bất kể hoàn cảnh tài chính.",
+                    "Nền tảng hiến định là Hiến pháp năm 2005, bảo vệ quyền cơ bản và bình đẳng trước pháp luật. Điều 21 của Hiến pháp quy định đại diện pháp lý bằng chi phí nhà nước cho bị cáo khó khăn tài chính trong một số trường hợp xác định, gồm vụ án có mức án tử hình hoặc tù chung thân."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Eswatini_parliament.jpg/960px-Eswatini_parliament.jpg"
+            },
+            {
+                "h": "Khoảng trống trước đây: công lý phụ thuộc vào tiền",
+                "p": [
+                    "Quyền Chánh án Mumcy Dlamini mô tả đạo luật là bước ngoặt lịch sử nhằm chấm dứt thời kỳ việc tiếp cận đại diện pháp lý do sức mạnh tài chính quyết định. Trước đây, người giàu có thể tự chọn luật sư, còn người dễ bị tổn thương phụ thuộc vào hỗ trợ hạn chế của chính phủ, dịch vụ từ thiện và thiện chí của từng luật sư.",
+                    "Đại diện miễn phí trong các vụ án tử hình là hình thức hỗ trợ chính của nhà nước trong thời gian dài, trong khi những người tranh tụng khác chủ yếu dựa vào luật sư cá nhân, tổ chức phi chính phủ và các đợt tư vấn pháp lý lưu động. Bà Dlamini nêu ví dụ người phụ nữ có nguy cơ mất nhà, người cha bị đuổi khỏi tài sản hay đứa trẻ đòi thừa kế của cha mẹ đã mất mà không có tiền thuê luật sư."
+                ]
+            },
+            {
+                "h": "Văn phòng Trợ giúp Pháp lý và các dịch vụ được cung cấp",
+                "p": [
+                    "Luật quy định thành lập Văn phòng Trợ giúp Pháp lý với nhiệm vụ thúc đẩy tiếp cận công lý qua dịch vụ giá phải chăng, dễ tiếp cận cho người nghèo và người dễ bị tổn thương. Dịch vụ gồm thông tin pháp lý, giáo dục pháp luật, tư vấn, hỗ trợ, giải quyết tranh chấp thay thế và đại diện tại tòa án cùng các diễn đàn khác nơi đại diện được phép.",
+                    "Phạm vi này rộng hơn bào chữa hình sự truyền thống. Bộ Tư pháp Eswatini nhấn mạnh trợ giúp pháp lý phải bao phủ nhu cầu pháp lý hằng ngày như gia đình, dân sự, lao động, đất đai, tài sản, thừa kế, nhà ở và hành chính, vì người nghèo thường không thực thi được quyền của mình do rào cản tài chính và thiếu người đại diện."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Parliament_building_of_Eswatini%2C_Lobamba.jpg/960px-Parliament_building_of_Eswatini%2C_Lobamba.jpg"
+            },
+            {
+                "h": "Quỹ Trợ giúp Pháp lý và yêu cầu giám sát",
+                "p": [
+                    "Luật đồng thời lập Quỹ Trợ giúp Pháp lý, được hỗ trợ từ ngân sách do Quốc hội phân bổ và các nguồn hợp pháp do Văn phòng tạo ra. Quyền Chánh án cảnh báo quỹ phải được quản trị đúng và bảo vệ khỏi lạm dụng, với nhân sự đáng tin cậy giám sát để lợi ích chỉ tới đúng người đáp ứng điều kiện luật định.",
+                    "Bà cũng yêu cầu thẩm phán và luật sư chủ động thông báo cho người tranh tụng có vẻ cần hỗ trợ về sự tồn tại của trợ giúp pháp lý và hướng dẫn họ tới đúng văn phòng. Luật sư nhận hồ sơ trợ giúp pháp lý phải giữ cùng tiêu chuẩn nghề nghiệp, cam kết và chất lượng như với khách hàng trả phí tư nhân."
+                ]
+            },
+            {
+                "h": "Thách thức triển khai",
+                "p": [
+                    "Chính Bộ Tư pháp thừa nhận luật và chính sách thôi chưa đủ; thước đo thật là dịch vụ có tới được người cần nhất hay không, với chi phí, khoảng cách và thủ tục không gây cản trở. Tuyên bố của Eswatini dẫn ước tính các vấn đề pháp lý không được giải quyết có thể tốn tới 1,7% GDP, trong khi tiếp cận công lý cơ bản phổ quát ước tính khoảng 20 đô la Mỹ mỗi người mỗi năm.",
+                    "Vì vậy, ý nghĩa của Luật số 11 năm 2025 nằm ở việc biến quyền bình đẳng trước pháp luật thành một thiết chế có văn phòng, quỹ và tiêu chí thụ hưởng rõ ràng. Hiệu quả thực tế sẽ phụ thuộc vào ngân sách Quốc hội cấp, tiêu chí xét duyệt công bằng, minh bạch và khả năng đưa dịch vụ ra ngoài các đô thị lớn. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Bộ Tư pháp Nam Phi (justice.gov.za) — Eswatini Statement on Strengthening People-Centred Justice Systems, 11–13/11/2026",
+                "link": "https://justice.gov.za/conferences/2026-ACJ/docs/20261112-IAJC-Speech-Eswatini-Ms-Magagula.pdf"
+            },
+            {
+                "ten": "Eswatini Positive News — Acting CJ: Legal Aid Act ends era where justice was for the wealthy",
+                "link": "https://eswatinipositivenews.online/acting-cj-legal-aid-act-ends-era-where-justice-was-for-the-wealthy/"
+            }
+        ]
+    },
+    {
+        "id": "et-mo-cua-ngan-hang-nuoc-ngoai",
+        "nuoc": "et",
+        "tieuDe": "Ethiopia mở cửa ngân hàng cho nước ngoài sau hơn 50 năm: trần sở hữu nước ngoài 49% mỗi ngân hàng",
+        "tomTat": "Quốc hội Ethiopia thông qua Tuyên cáo Kinh doanh Ngân hàng số 1360 ngày 17/12/2024, cho phép ngân hàng nước ngoài lập công ty con, chi nhánh, văn phòng đại diện hoặc mua cổ phần ngân hàng trong nước. Tổng sở hữu nước ngoài bị giới hạn 49%, nhà đầu tư chiến lược tối đa 40%.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Addis_Ababa_skyline.jpg/960px-Addis_Ababa_skyline.jpg",
+        "muc": [
+            {
+                "h": "Bước ngoặt sau nhiều thập niên đóng cửa",
+                "p": [
+                    "Ngày 17/12/2024, các nhà lập pháp Ethiopia thông qua Tuyên cáo Kinh doanh Ngân hàng được chờ đợi từ lâu, mở đường cho ngân hàng nước ngoài tham gia lĩnh vực tài chính nước này. Việc phê chuẩn diễn ra sáu tháng sau khi Hội đồng Bộ trưởng thông qua dự thảo và chuyển cho Hạ viện Nhân dân phê duyệt cuối cùng.",
+                    "Đây là thay đổi lớn sau nhiều thập niên ngân hàng trong nước chiếm lĩnh thị trường. Từ tháng 6/2023, chính phủ đã tuyên bố ý định cấp tối đa năm giấy phép ngân hàng cho nhà đầu tư nước ngoài trong năm năm, trong chiến lược mở lĩnh vực dịch vụ tài chính cho cạnh tranh nước ngoài; chính sách mở cửa của Ngân hàng Quốc gia Ethiopia (NBE) đã được Hội đồng Bộ trưởng thông qua ba năm trước đó."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Taxi_Stand_in_Addis_Ababa.jpg/960px-Taxi_Stand_in_Addis_Ababa.jpg"
+            },
+            {
+                "h": "Bốn hình thức hiện diện được phép",
+                "p": [
+                    "Tuyên cáo cho phép ngân hàng nước ngoài vào thị trường Ethiopia bằng cách thành lập công ty con, mở chi nhánh hoặc văn phòng đại diện, hoặc mua cổ phần tại ngân hàng địa phương hiện hữu. Ngân hàng nước ngoài được thuê người nước ngoài làm lãnh đạo cấp cao, nhưng hội đồng quản trị phải có người Ethiopia cư trú trong nước tham gia.",
+                    "Chỉ thị cấp phép của NBE ban hành tháng 6/2025 đưa các hình thức này vào vận hành và có hiệu lực ngay. NBE cũng lần đầu cấp phép và giám sát văn phòng đại diện; các văn phòng này không được hoạt động ngân hàng, chỉ được quảng bá dịch vụ, liên lạc với tổ chức địa phương, nghiên cứu thị trường và tìm cơ hội ngân hàng đầu tư, đồng thời không được dùng từ ngân hàng trong tên trừ khi thuộc tên ngân hàng mẹ kèm cụm văn phòng đại diện."
+                ]
+            },
+            {
+                "h": "Trần sở hữu: 49% tổng, 40% nhà đầu tư chiến lược",
+                "p": [
+                    "Giới hạn sở hữu là phần cốt lõi của thiết kế mở cửa có kiểm soát. Nhà đầu tư chiến lược nước ngoài bị giới hạn tối đa 40% cổ phần tại bất kỳ ngân hàng địa phương nào; cá nhân nước ngoài tối đa 7% sở hữu trực tiếp và pháp nhân nước ngoài tối đa 10%, với tổng nắm giữ trực tiếp và gián tiếp của cá nhân, công ty ngoài nhà đầu tư chiến lược không vượt quá 20%.",
+                    "Quan trọng nhất, tổng cổ phần của người nước ngoài và tổ chức Ethiopia thuộc sở hữu nước ngoài trong một ngân hàng địa phương bị giới hạn ở 49% tổng cổ phần đã đăng ký, phần còn lại phải thuộc sở hữu Ethiopia. Trần này không áp dụng cho công ty con của ngân hàng nước ngoài, vốn có thể thuộc sở hữu toàn bộ hoặc một phần của nhà đầu tư chiến lược."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ethiopia_-_sunset_at_Church_of_Saint_George%2C_Lalibela_01.jpg/960px-Ethiopia_-_sunset_at_Church_of_Saint_George%2C_Lalibela_01.jpg"
+            },
+            {
+                "h": "Vốn tối thiểu khoảng 37 triệu đô la Mỹ",
+                "p": [
+                    "Chỉ thị cấp phép đặt yêu cầu vốn điều lệ đã góp tối thiểu tương đương khoảng 37 triệu đô la Mỹ đối với công ty con hoặc chi nhánh thuộc sở hữu nước ngoài, quy đổi từ mức công bố bằng birr Ethiopia theo tỷ giá 136,1 birr mỗi đô la ngày 26/6/2025. Vốn phải nộp đủ bằng tiền mặt và chuyển vào bằng ngoại tệ được chấp nhận; với chi nhánh, vốn phải gửi vào tài khoản phong tỏa tại NBE.",
+                    "Ngưỡng vốn này giới hạn cuộc chơi ở các tổ chức có tiềm lực tài chính mạnh. NBE kỳ vọng cải cách thu hút vốn mới, làm sâu thêm lĩnh vực tài chính và tăng cạnh tranh, hiệu quả cùng tính bao trùm, đồng thời đã mời các bên quan tâm bắt đầu nộp hồ sơ."
+                ]
+            },
+            {
+                "h": "Lo ngại cạnh tranh và triển vọng",
+                "p": [
+                    "Một số nghị sĩ cảnh báo mở cửa có thể khiến ngân hàng địa phương bị các tổ chức nước ngoài vốn mạnh lấn át và cho rằng chính phủ chưa hỗ trợ đủ để ngân hàng tư nhân cạnh tranh. Thống đốc NBE Mamo Mihretu đáp lại rằng ngân hàng Ethiopia hiện an toàn và lành mạnh, dù thừa nhận một số ngân hàng có vấn đề nằm trong tầm kiểm soát của ngân hàng trung ương.",
+                    "Tại thời điểm thông qua luật, Ethiopia có 32 ngân hàng với tổng vốn 290 tỷ birr, khoảng 2,4 tỷ đô la Mỹ, trong đó Ngân hàng Thương mại Ethiopia thuộc nhà nước là ngân hàng lớn duy nhất. Việc mở cửa vì thế là phép thử lớn: vốn và chuyên môn nước ngoài có thể nâng chất lượng dịch vụ, nhưng trần 49% cho thấy Addis Ababa vẫn muốn giữ quyền kiểm soát trong nước đối với hệ thống ngân hàng. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Addis Standard — Parliament approves banking proclamation, allowing foreign banks to enter Ethiopia's financial sector",
+                "link": "https://Addisstandard.com/parliament-approves-banking-proclamation-allowing-foreign-banks-to-enter-ethiopias-financial-sector/"
+            },
+            {
+                "ten": "Businessfront — Ethiopia opens banking sector to foreign investors, sets $37m capital threshold",
+                "link": "https://businessfront.com/finance/news/ethiopia-opens-banking-sector/"
+            }
+        ]
+    },
+    {
+        "id": "fj-luat-giao-duc-2025",
+        "nuoc": "fj",
+        "tieuDe": "Fiji thông qua Luật Giáo dục 2025 thay đạo luật từ 1966: phạt tới 5.000 đô la Fiji nếu hành hung giáo viên",
+        "tomTat": "Tháng 5/2026, Quốc hội Fiji thông qua Dự luật Giáo dục 2025 với 38 phiếu thuận, 14 phiếu chống, thay thế Đạo luật Giáo dục 1966. Luật mới lập Hội đồng Tư vấn Giáo dục và Cơ quan Chương trình, Đánh giá Quốc gia, đồng thời đặt mức phạt cho phụ huynh không cho con đi học và người xúc phạm, hành hung giáo viên.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Suva%2C_Fiji_52.jpg/960px-Suva%2C_Fiji_52.jpg",
+        "muc": [
+            {
+                "h": "Cải cách lớn nhất trong gần 60 năm",
+                "p": [
+                    "Hệ thống giáo dục Fiji bước vào đợt cải tổ lớn nhất trong gần 60 năm khi Quốc hội thông qua Dự luật Giáo dục 2025, thay thế Đạo luật Giáo dục 1966 đã lỗi thời. Dự luật được thông qua với 38 phiếu thuận và 14 phiếu chống vào tháng 5/2026; Bộ trưởng Giáo dục Aseri Radrodro gọi đây là cột mốc lịch sử nhằm hiện đại hóa hệ thống và tăng tiếp cận, chất lượng, công bằng cùng trách nhiệm giải trình.",
+                    "Khung pháp lý mới bao phủ giáo dục mầm non, tiểu học, trung học, giáo dục kỹ thuật và dạy nghề, tới giáo dục đại học. Bộ Giáo dục cho biết dự luật trải qua một trong những quá trình tham vấn rộng nhất của nước này với cộng đồng đô thị, nông thôn, vùng biển đảo, các bên liên quan, xã hội dân sự và tổ chức tôn giáo, và việc triển khai sẽ theo giai đoạn kèm tuyên truyền, xây dựng quy định và củng cố thể chế."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Queen_Victoria_School%2C_Fiji.jpg/960px-Queen_Victoria_School%2C_Fiji.jpg"
+            },
+            {
+                "h": "Hai cơ quan quốc gia mới và đăng ký giáo viên",
+                "p": [
+                    "Các cải cách chính gồm thành lập Hội đồng Tư vấn Giáo dục để tư vấn chính sách và tăng tiếng nói của các bên liên quan, cùng Cơ quan Chương trình và Đánh giá Quốc gia phụ trách chuẩn chương trình, đánh giá và nghiên cứu giáo dục nhằm bảo đảm học sinh học kỹ năng phù hợp thị trường lao động tương lai.",
+                    "Luật cũng tăng cường Cơ quan Đăng ký Giáo viên Fiji với vai trò mở rộng về chuẩn nghề nghiệp, đạo đức và phát triển chuyên môn liên tục. Giáo dục đặc biệt và hòa nhập cho học sinh khuyết tật, nhu cầu học tập đa dạng được mở rộng, cùng trọng tâm lớn hơn vào phúc lợi học sinh, dịch vụ tư vấn và bảo vệ trẻ em; trường không tự cung cấp được tư vấn viên phải bảo đảm học sinh tiếp cận được dịch vụ tư vấn đủ trình độ."
+                ]
+            },
+            {
+                "h": "Phí trường, gây quỹ và nghĩa vụ cho con đi học",
+                "p": [
+                    "Trường công và trường được nhà nước hỗ trợ có thể thu khoản đóng góp cho phát triển cơ sở hạ tầng, bảo trì, mua sách, thiết bị, chuyến đi giáo dục và hoạt động ngoại khóa, hoặc mục đích khác được Thứ trưởng thường trực phê duyệt; mức thu phải hợp lý, công bằng, không quá mức hay gây gánh nặng cho phụ huynh. Trường không được ép buộc, cưỡng ép, đe dọa hay gây áp lực buộc giáo viên, học sinh, phụ huynh tham gia hoặc đóng góp gây quỹ.",
+                    "Về giáo dục bắt buộc, phụ huynh có con không được ghi danh đi học có thể bị phạt tới 500 đô la Fiji, tù tới 2 tháng, hoặc cả hai. Thứ trưởng thường trực chịu trách nhiệm bảo đảm tuân thủ, có thể ra chỉ thị cho phụ huynh và người giám hộ hợp pháp khi trẻ không ghi danh hoặc không đi học; hiệu trưởng phải báo cáo trường hợp không tuân thủ, và Bộ trưởng có thể miễn trừ vì lý do chính đáng. Phe đối lập lo ngại quy định khoản đóng góp tạo thêm áp lực tài chính cho gia đình."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Indian_school%2C_Fiji_%289623241933%29.jpg/960px-Indian_school%2C_Fiji_%289623241933%29.jpg"
+            },
+            {
+                "h": "Bảo vệ giáo viên, học sinh: phạt tới 5.000 đô la Fiji",
+                "p": [
+                    "Luật tăng cường bảo vệ giáo viên và học sinh bằng chế tài hình sự cụ thể. Người xúc phạm hoặc quấy rối giáo viên có thể bị phạt tới 5.000 đô la Fiji, tù tới một năm, hoặc cả hai. Người hành hung giáo viên hoặc học sinh cũng phạm tội với cùng mức phạt tối đa 5.000 đô la Fiji, tù tới một năm, hoặc cả hai.",
+                    "Thứ trưởng thường trực còn có thẩm quyền chuyển học sinh sang trường khác trong một số điều kiện như vấn đề kỷ luật, sức khỏe, an toàn, tỷ lệ giáo viên trên học sinh hoặc điều kiện trường. Các quy định này cho thấy luật không chỉ tổ chức lại bộ máy quản lý mà còn đặt chuẩn hành vi và an toàn trong trường học bằng chế tài rõ ràng."
+                ]
+            },
+            {
+                "h": "Điểm chưa thống nhất: kỷ luật thân thể",
+                "p": [
+                    "Một điểm cần đọc thận trọng là kỷ luật thân thể. Fijivillage tường thuật luật cấm dùng hình phạt thân thể để kỷ luật học sinh, nhưng Fiji Sun dẫn lời Bộ trưởng Radrodro cho biết điều khoản về hình phạt thân thể đã bị rút khỏi dự thảo ban đầu sau tham vấn, với lý do các luật và quy trình khác đã xử lý kỷ luật; Điều 41(d) Hiến pháp 2013 hiện vẫn cấm hình phạt thân thể.",
+                    "Do hai nguồn tường thuật khác nhau về việc điều khoản có nằm trong văn bản cuối hay không, bài viết này chưa khẳng định Luật Giáo dục 2025 tự nó chứa lệnh cấm đó; điều chắc chắn theo các nguồn là Hiến pháp 2013 cấm hình phạt thân thể và tranh luận về việc khôi phục hay không vẫn tiếp diễn. Người đọc cần đối chiếu văn bản luật chính thức khi áp dụng vào trường hợp cụ thể. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Fiji Sun — Parliament passes sweeping education reform",
+                "link": "https://fijisun.com.fj/news/education/parliament-passes-sweeping-education-reform"
+            },
+            {
+                "ten": "Fijivillage — New Education Act introduces school levies, fines for parents",
+                "link": "https://www.fijivillage.com/r/new-education-act-introduces-school-levies-fines-for-parents-and-corporal-punishment-ban-7665fa/"
+            },
+            {
+                "ten": "Fiji Sun — Other laws cover discipline, corporal punishment dropped from Bill amendment",
+                "link": "https://fijisun.com.fj/news/education/other-laws-cover-discipline-corporal-punishment-dropped-from-bill-amendment"
+            }
+        ]
+    },
+    {
+        "id": "ga-hien-phap-2024-nhiem-ky-7-nam",
+        "nuoc": "ga",
+        "tieuDe": "Gabon thông qua Hiến pháp mới 2024: nhiệm kỳ tổng thống 7 năm, tối đa hai nhiệm kỳ, bỏ chức thủ tướng",
+        "tomTat": "Trong trưng cầu dân ý ngày 16/11/2024, cử tri Gabon phê chuẩn hiến pháp mới với 91,6% phiếu ủng hộ theo xác nhận của Tòa Hiến pháp. Hiến pháp đặt nhiệm kỳ tổng thống 7 năm chỉ được gia hạn một lần, cấm kế vị theo dòng họ và bãi bỏ chức thủ tướng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Libreville_by_night.jpg/960px-Libreville_by_night.jpg",
+        "muc": [
+            {
+                "h": "Trưng cầu dân ý sau đảo chính 2023",
+                "p": [
+                    "Gabon đạt cột mốc quan trọng trong quá trình chuyển đổi dân chủ ngày 16/11/2024 khi cử tri phê chuẩn hiến pháp mới trong trưng cầu dân ý, hơn một năm sau cuộc đảo chính chấm dứt 55 năm cầm quyền của gia đình Bongo. Tòa Hiến pháp xác nhận kết quả ngày 29/11: hiến pháp được 91,6% cử tri ủng hộ với tỷ lệ đi bầu 54,2%.",
+                    "Số liệu sơ bộ do Bộ trưởng Nội vụ Hermann Immongault công bố trên truyền hình nhà nước là hơn 91% ủng hộ và tỷ lệ đi bầu ước tính 53,5%; con số chính thức của Tòa Hiến pháp là 91,6% và 54,2%. Dự thảo cần hơn 50% số phiếu bầu để được thông qua."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Libreville%2C_Baie_des_Rois.jpg/960px-Libreville%2C_Baie_des_Rois.jpg"
+            },
+            {
+                "h": "Nhiệm kỳ 7 năm, chỉ gia hạn một lần",
+                "p": [
+                    "Thay đổi trung tâm là nhiệm kỳ tổng thống 7 năm chỉ được gia hạn một lần, thay cho hiến chương cũ cho phép nhiệm kỳ 5 năm gia hạn không giới hạn. Giới hạn hai nhiệm kỳ liên tiếp này thuộc nhóm điều khoản vĩnh cửu không thể sửa đổi, tức các sửa đổi hiến pháp trong tương lai không được bãi bỏ giới hạn đó.",
+                    "Nhóm điều khoản không thể sửa đổi còn gồm ân xá cho những người tham gia đảo chính năm 2023 và định nghĩa hôn nhân giới hạn ở hai người khác giới. Việc khóa cứng giới hạn nhiệm kỳ nhằm ngăn quay lại mô hình tổng thống cầm quyền vô hạn từng tồn tại dưới thời gia đình Bongo."
+                ]
+            },
+            {
+                "h": "Cấm kế vị dòng họ, bãi bỏ thủ tướng",
+                "p": [
+                    "Hiến pháp mới cấm kế vị theo dòng họ: thành viên gia đình không thể kế nhiệm tổng thống. Quy định này đáp lại lịch sử Omar Bongo cầm quyền 41 năm rồi con trai Ali Bongo Ondimba kế nhiệm năm 2009 và phục vụ hai nhiệm kỳ trước khi bị binh sĩ lật đổ năm 2023, bị quản thúc tại gia rồi được thả sau một tuần.",
+                    "Hiến pháp cũng bãi bỏ chức thủ tướng, tập trung quyền hành pháp vào tổng thống trong mô hình tổng thống chế. Đồng thời, văn bản không ngăn lãnh đạo quân sự Brice Oligui Nguema, người được tuyên bố là chủ tịch ủy ban chuyển tiếp sau đảo chính và là họ hàng của ông Bongo, ra tranh cử tổng thống trong cuộc bầu cử dự kiến sau đó."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Boulevard_de_l%27ind%C3%A9pendance_Libreville_.jpg/960px-Boulevard_de_l%27ind%C3%A9pendance_Libreville_.jpg"
+            },
+            {
+                "h": "Bối cảnh kinh tế, xã hội của cuộc bỏ phiếu",
+                "p": [
+                    "Cuộc trưng cầu diễn ra ở quốc gia Trung Phi giàu dầu mỏ nhưng của cải tập trung trong tay số ít: Arab News dẫn Ngân hàng Thế giới cho biết gần 40% người Gabon tuổi 15–24 thất nghiệp năm 2020, trong khi doanh thu xuất khẩu dầu đạt 6 tỷ đô la Mỹ năm 2022 theo Cơ quan Thông tin Năng lượng Mỹ.",
+                    "Binh sĩ lật đổ ông Ali Bongo với cáo buộc quản trị vô trách nhiệm và tham ô lớn gây nguy cơ hỗn loạn cho đất nước. Hiến pháp mới vì thế vừa là văn bản tổ chức quyền lực, vừa là lời hứa chính trị về chống tham nhũng và chia sẻ của cải dầu mỏ công bằng hơn, dù hiệu quả thực tế phụ thuộc vào bầu cử và quản trị sau chuyển tiếp."
+                ]
+            },
+            {
+                "h": "Ý nghĩa và giới hạn của cải cách",
+                "p": [
+                    "Về pháp lý, Gabon chuyển từ nhiệm kỳ 5 năm không giới hạn sang nhiệm kỳ 7 năm tối đa hai lần, đồng thời loại bỏ thủ tướng và cấm truyền ngôi trong gia đình. Đây là thiết kế nhằm ngăn cả độc tài cá nhân dài hạn lẫn kế vị dòng họ, hai đặc điểm gắn với giai đoạn trước năm 2023.",
+                    "Giới hạn của cải cách nằm ở chỗ người lãnh đạo chuyển tiếp vẫn có thể tranh cử và điều khoản ân xá cho đảo chính được khóa cứng không thể sửa đổi. Giá trị thực tế của hiến pháp 2024 sẽ được đo bằng việc giới hạn hai nhiệm kỳ có được tôn trọng khi người cầm quyền đầu tiên dưới hiến pháp mới hết nhiệm kỳ hay không. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "International IDEA — Gabon, November 2024: Gabon approves new constitution in referendum",
+                "link": "https://www.idea.int/democracytracker/report/gabon/november-2024"
+            },
+            {
+                "ten": "Arab News — Gabon votes yes on new constitution a year after the military seized power",
+                "link": "https://www.arabnews.com/world/gabon-votes-yes-on-new-constitution-a-year-after-the-military-seized-power-2579696"
+            }
+        ]
+    },
+    {
+        "id": "gm-bo-an-tu-hinh-luat-hinh-su-2025",
+        "nuoc": "gm",
+        "tieuDe": "Gambia: Luật Tội phạm Hình sự 2025 bỏ án tử hình với giết người và phản quốc, thay bằng tù chung thân",
+        "tomTat": "Luật Tội phạm Hình sự 2025 của Gambia bãi bỏ án tử hình đối với các tội gồm giết người và phản quốc, thay bằng tù chung thân. Tuy nhiên án tử hình vẫn còn trong Hiến pháp 1997 và một số luật chuyên ngành, nên Liên Hợp Quốc kêu gọi sửa hiến pháp để bãi bỏ hoàn toàn.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Gambia_National_Assembly_and_Marina_Parade.jpg/960px-Gambia_National_Assembly_and_Marina_Parade.jpg",
+        "muc": [
+            {
+                "h": "Luật 2025 bỏ án tử hình trong luật hình sự",
+                "p": [
+                    "Luật Tội phạm Hình sự 2025 bãi bỏ án tử hình đối với các tội, gồm giết người và phản quốc. Đặc phái viên Liên Hợp Quốc về hành quyết ngoài tư pháp Morris Tidball-Binz hoan nghênh đạo luật đã loại bỏ án tử hình khỏi luật hình sự của Gambia sau chuyến thăm chính thức tháng 10/2026.",
+                    "Bộ trưởng Tư pháp Dawda A. Jallow nói trước Quốc hội ngày 9/9/2026 rằng án tử hình không còn được quy định như hình phạt trong Luật Tội phạm Hình sự, nên không ai có thể bị tuyên án tử hình theo luật hình sự. Ông cũng cho biết Tổng thống Adama Barrow đã giảm mọi án tử hình thành tù chung thân, tiếp nối lệnh tạm hoãn thi hành án tử hình từ năm 2018."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Banjul_Gambia_%282346356098%29.jpg/960px-Banjul_Gambia_%282346356098%29.jpg"
+            },
+            {
+                "h": "Nhưng Hiến pháp 1997 vẫn còn điều khoản tử hình",
+                "p": [
+                    "Vấn đề còn lại nằm ở cấp hiến pháp. Điều 18(1) Hiến pháp 1997 bảo vệ quyền sống, nhưng Điều 18(2) cho phép án tử hình trong hoàn cảnh được xác định hẹp; luật nào quy định án tử hình ngoài hoàn cảnh đó có hiệu lực như thể tù chung thân được thay thế. Bộ trưởng Jallow thừa nhận tham chiếu duy nhất còn lại về án tử hình nằm trong Hiến pháp, dù cho rằng trong thực tế không thể dùng để tuyên án.",
+                    "Luật 2025 cũng giữ nguyên hình phạt do các văn bản khác quy định. Tuyên bố của đặc phái viên lưu ý luật về lực lượng vũ trang và chống khủng bố vẫn có quy định án tử trong giới hạn Điều 18(2), nên việc bãi bỏ chưa bao phủ mọi văn bản pháp luật."
+                ]
+            },
+            {
+                "h": "Cam kết quốc tế từ năm 2018",
+                "p": [
+                    "Gambia đã phê chuẩn Nghị định thư tùy chọn thứ hai của Công ước Quốc tế về các Quyền Dân sự và Chính trị, hướng tới bãi bỏ án tử hình, vào ngày 28/9/2018. Cùng năm, tổng thống ban hành lệnh tạm hoãn và giảm án tử hình thành tù chung thân, tạo nền tảng chính trị cho bước đi lập pháp năm 2025.",
+                    "Đặc phái viên Liên Hợp Quốc kêu gọi bãi bỏ hoàn toàn, gồm sửa Hiến pháp và giải quyết các án tử hình còn tồn đọng, như yêu cầu của Nghị định thư tùy chọn thứ hai. Ông bày tỏ lo ngại tòa án vẫn tiếp tục tuyên án tử hình cho các tội phạm trước đây, gần nhất vào tháng 6/2026."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Centrum_met_palmbomen_in_Banjul_in_Gambia.JPG/960px-Centrum_met_palmbomen_in_Banjul_in_Gambia.JPG"
+            },
+            {
+                "h": "Điểm chưa thống nhất giữa chính phủ và Liên Hợp Quốc",
+                "p": [
+                    "Có khác biệt đáng chú ý trong tường thuật chính thức. Bộ trưởng Tư pháp khẳng định tòa án không thể tuyên án tử hình nữa vì luật hình sự không còn quy định hình phạt này. Ngược lại, đặc phái viên Liên Hợp Quốc ghi nhận tòa án vẫn tuyên án tử hình cho tội phạm cũ, gần nhất tháng 6/2026, và các án tồn đọng cần được chính thức giảm án.",
+                    "Vì vậy, chưa thể khẳng định mọi khả năng tuyên án tử hình đã chấm dứt trên thực tế. Điều chắc chắn là Luật Tội phạm Hình sự 2025 không còn án tử hình cho giết người, phản quốc và các tội trong phạm vi của nó; phần còn tranh cãi liên quan vụ án cũ, luật chuyên ngành và điều khoản hiến pháp chưa sửa."
+                ]
+            },
+            {
+                "h": "Ý nghĩa trong tiến trình chuyển đổi của Gambia",
+                "p": [
+                    "Cải cách này nằm trong tiến trình công lý chuyển đổi sau giai đoạn 1994–2017, khi Ủy ban Sự thật, Hòa giải và Bồi thường ghi nhận vi phạm nhân quyền nghiêm trọng gồm hành quyết ngoài tư pháp. Chính phủ chấp nhận 263 trong 265 khuyến nghị của ủy ban, lập cơ chế truy tố đặc biệt và bắt đầu chi trả bồi thường cho nạn nhân từ tháng 1/2026.",
+                    "Bỏ án tử hình khỏi luật hình sự là bước pháp lý lớn hướng tới bảo vệ quyền sống, nhưng tính hoàn chỉnh của nó phụ thuộc vào sửa Điều 18 Hiến pháp 1997 và xử lý dứt điểm các án cũ. Cho tới khi đó, Gambia ở trạng thái trung gian: không còn án tử trong luật hình sự chính, nhưng chưa bãi bỏ hoàn toàn ở cấp hiến pháp. Bài viết được tổng hợp từ các nguồn nước ngoài liệt kê ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "OHCHR — The Gambia: UN expert welcomes achievements in confronting legacy of unlawful killings",
+                "link": "https://www.ohchr.org/en/press-releases/2026/10/gambia-un-expert-welcomes-achievements-confronting-legacy-unlawful-killings"
+            },
+            {
+                "ten": "OHCHR — End of Mission Statement of the Special Rapporteur, visit to The Gambia 5–16 October 2026",
+                "link": "https://www.ohchr.org/en/statements-and-speeches/2026/10/end-mission-statement-special-rapporteur-extrajudicial-summary-or"
+            },
+            {
+                "ten": "Foroyaa — Courts Can No Longer Impose Death Sentence in Gambia",
+                "link": "https://foroyaa.net/courts-can-no-longer-impose-death-sentence-in-gambia/"
+            }
+        ]
+    },
+    {
+        "id": "ge-luat-dang-ky-dai-dien-nuoc-ngoai-2025",
+        "nuoc": "ge",
+        "tieuDe": "Luật đăng ký đại diện nước ngoài của Georgia 2025: không đăng ký có thể bị truy cứu hình sự, tù tới 5 năm",
+        "tomTat": "Georgia thông qua luật đăng ký đại diện nước ngoài vào tháng 4/2025, mở rộng sang cá nhân và tổ chức nhận tài trợ từ nước ngoài hoặc bị coi là hoạt động chính trị cho một 'chủ thể nước ngoài'. Điểm khác luật minh bạch năm 2024 là chế tài hình sự, gồm khả năng phạt tù tới 5 năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Old_Town%2C_Tbilisi%2C_Georgia_%2848808801687%29.jpg/960px-Old_Town%2C_Tbilisi%2C_Georgia_%2848808801687%29.jpg",
+        "muc": [
+            {
+                "h": "Hai lớp luật về ảnh hưởng nước ngoài chồng lên nhau",
+                "p": [
+                    "Georgia không chỉ có một văn bản về tài trợ nước ngoài. Luật minh bạch ảnh hưởng nước ngoài năm 2024 yêu cầu tổ chức phi chính phủ và cơ quan truyền thông nhận hơn 20% doanh thu hằng năm từ một 'thế lực nước ngoài' phải đăng ký là tổ chức phục vụ lợi ích của thế lực đó; luật này có hiệu lực từ tháng 8/2024 sau khi quốc hội bác phủ quyết của tổng thống khi đó.",
+                    "Tháng 4/2025, quốc hội Georgia thông qua thêm Luật Đăng ký Đại diện Nước ngoài. Thư viện Hạ viện Anh ghi luật có hiệu lực ngày 1/6/2025, trong khi Ủy ban Bảo vệ Nhà báo (CPJ) ghi ngày 31/5/2025 — hai nguồn lệch nhau một ngày, nên bài này không khẳng định tuyệt đối mốc giờ hiệu lực mà chỉ nêu khoảng cuối tháng 5, đầu tháng 6/2025."
+                ]
+            },
+            {
+                "h": "Ai phải đăng ký và đăng ký với cơ quan nào",
+                "p": [
+                    "Phạm vi của luật 2025 rộng hơn luật 2024: không chỉ tổ chức mà cả cá nhân nhận tài trợ từ nước ngoài, hoặc bị xác định là thực hiện 'hoạt động chính trị' tại Georgia nhân danh một 'chủ thể nước ngoài', đều thuộc diện phải đăng ký là đại diện của chủ thể đó. Cách diễn đạt 'hoạt động chính trị' là điểm gây tranh cãi vì ranh giới áp dụng không chỉ nằm ở khoản tiền nhận được.",
+                    "Thông tin chi tiết phải khai với Cục Chống tham nhũng của Georgia. CPJ cho biết cơ quan chức năng có thể truy cứu hình sự cơ quan truyền thông, tổ chức phi chính phủ và cá nhân nếu không đăng ký, đồng thời cả trường hợp khai thiếu hoặc khai sai sau khi đã đăng ký cũng có thể bị phạt."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tbilisi_City_Council%2C_Tbilisi%2C_Georgia.jpg/960px-Tbilisi_City_Council%2C_Tbilisi%2C_Georgia.jpg"
+            },
+            {
+                "h": "Mức phạt: từ phạt tiền hành chính sang nguy cơ ngồi tù",
+                "p": [
+                    "Điểm khiến luật 2025 nặng hơn hẳn là chế tài hình sự. CPJ dẫn phân tích của giới chuyên gia pháp lý cho rằng việc không đăng ký, khai thiếu hoặc khai sai có thể dẫn tới mức tù lên tới 5 năm. Đây là con số tối đa được nguồn này nêu; bài viết không suy diễn thêm các khung phạt tiền cụ thể vì các nguồn đã mở không trình bày đầy đủ biểu phạt.",
+                    "Chính nguy cơ hình sự làm thay đổi tính toán của các tổ chức từng từ chối đăng ký theo luật 2024. Một số nhà báo được CPJ phỏng vấn nói họ dự định ngừng mọi hoạt động do nhà tài trợ nước ngoài chi trả trước thời điểm luật mới áp dụng, hoặc chuyển sang làm tình nguyện, vì không muốn đối mặt nguy cơ bị giam giữ."
+                ]
+            },
+            {
+                "h": "Các luật đi kèm về tài trợ truyền thông và khoản trợ cấp",
+                "p": [
+                    "Luật đăng ký không đứng một mình. Cùng ngày 1/4/2025, quốc hội Georgia cũng thông qua quy định cấm tài trợ nước ngoài cho các đài phát thanh, truyền hình. Đến ngày 16/4/2025, các sửa đổi về luật trợ cấp yêu cầu phải có phê duyệt của chính phủ đối với khoản trợ cấp từ nhà tài trợ nước ngoài.",
+                    "CPJ ghi nhận tổng thống Mikheil Kavelashvili phê chuẩn từng dự luật ngay trong ngày quốc hội thông qua. Giới báo chí độc lập lo ngại cơ chế xin phép trước sẽ bị dùng để chặn các khoản tài trợ cho truyền thông phê phán chính quyền, trong khi đảng cầm quyền Georgian Dream lập luận các biện pháp này nhằm bảo vệ chủ quyền và minh bạch nguồn tiền từ bên ngoài."
+                ]
+            },
+            {
+                "h": "Tranh cãi về tính tương đương với luật FARA của Mỹ",
+                "p": [
+                    "Đảng cầm quyền giới thiệu luật mới là bản sao của Luật Đăng ký Đại diện Nước ngoài (FARA) của Hoa Kỳ. Tuy nhiên, các chuyên gia được CPJ dẫn lại cho rằng bản Georgia thiếu những bảo đảm pháp lý tương tự ở Mỹ và có các điều khoản bao quát rộng, khiến việc áp dụng có thể mang tính trừng phạt đối với xã hội dân sự và truyền thông độc lập.",
+                    "Thư viện Hạ viện Anh đặt luật này trong chuỗi biện pháp năm 2025 hạn chế biểu đạt và hội họp, đồng thời ghi nhận Liên minh châu Âu đã đóng băng tiến trình gia nhập của Georgia. Bài viết tổng hợp từ Thư viện Hạ viện Anh và CPJ; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "House of Commons Library — Democracy in Georgia",
+                "link": "https://commonslibrary.parliament.uk/research-briefings/cbp-12409/"
+            },
+            {
+                "ten": "Committee to Protect Journalists — Georgia media face fewer 'ways to survive' amid foreign funding crackdown",
+                "link": "https://cpj.org/2025/05/georgia-media-face-fewer-ways-to-survive-amid-foreign-funding-crackdown/amp/"
+            }
+        ]
+    },
+    {
+        "id": "gh-luat-hoi-dong-vang-2025",
+        "nuoc": "gh",
+        "tieuDe": "Luật Hội đồng Vàng Ghana 2025: nhà nước độc quyền xuất khẩu vàng khai thác nhỏ, buôn vàng không phép là tội hình sự",
+        "tomTat": "Đạo luật Hội đồng Vàng Ghana năm 2025 (Act 1140) lập cơ quan GoldBod làm đầu mối duy nhất xuất khẩu vàng từ khu vực khai thác thủ công và quy mô nhỏ. Giấy phép cũ bị vô hiệu, người nước ngoài phải rút khỏi khâu mua bán trong nước và từ 1/5/2025 buôn vàng không có phép GoldBod bị coi là tội hình sự.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ghana%27s_Independence_Square_01.jpg/960px-Ghana%27s_Independence_Square_01.jpg",
+        "muc": [
+            {
+                "h": "Một đạo luật gom toàn bộ khâu mua bán vàng nhỏ lẻ về một đầu mối",
+                "p": [
+                    "Quốc hội Ghana thông qua đạo luật thành lập Hội đồng Vàng Ghana (Ghana Gold Board, gọi tắt GoldBod) vào cuối tháng 3/2025. Trang chính thức của GoldBod ghi ngày thông qua là 28/3/2025, trong khi The Herald Ghana ghi 29/3 và cho biết tổng thống phê chuẩn ngày 2/4/2025; hai nguồn lệch nhau một ngày ở mốc quốc hội thông qua, nên cần lưu ý khi trích dẫn ngày này.",
+                    "GoldBod có nhiệm vụ giám sát, theo dõi và trực tiếp thực hiện việc mua, bán, xuất khẩu vàng cùng các khoáng sản quý khác, đặt dưới Bộ Tài chính. Mục tiêu được chính quyền nêu là chính thức hóa khu vực khai thác thủ công và quy mô nhỏ, tăng kiểm soát doanh thu xuất khẩu và củng cố vị thế của Ghana, nước sản xuất vàng hàng đầu châu Phi."
+                ]
+            },
+            {
+                "h": "Độc quyền xuất khẩu và điều kiện mua bán trong nước",
+                "p": [
+                    "Điểm cốt lõi là GoldBod trở thành đơn vị duy nhất được xuất khẩu vàng từ khu vực khai thác thủ công và quy mô nhỏ. Thương nhân và nhà buôn kim loại quý có giấy phép trước đây không còn được xuất khẩu trực tiếp; trong nước, chỉ GoldBod hoặc người mua, đầu mối thu gom và nhà cung cấp dịch vụ được GoldBod cấp phép mới được mua bán vàng.",
+                    "Mọi giao dịch mua vàng trên thị trường nội địa phải thực hiện bằng đồng cedi của Ghana, với giá tính theo tỷ giá tham chiếu của Ngân hàng Ghana. Quy định tiền tệ này nhằm đưa dòng tiền vàng vào hệ thống chính thức thay vì giao dịch bằng ngoại tệ ngoài sổ sách."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Black_Star_Square_in_Ghana.jpg/960px-Black_Star_Square_in_Ghana.jpg"
+            },
+            {
+                "h": "Giấy phép cũ hết giá trị và thời gian chuyển tiếp",
+                "p": [
+                    "Toàn bộ giấy phép do Công ty Tiếp thị Khoáng sản Quý (PMMC) hoặc bộ trưởng phụ trách mỏ cấp trước đây cho cá nhân, tổ chức — trừ các công ty khai thác quy mô lớn — bị tuyên bố không còn hiệu lực theo luật mới. Đây là thay đổi lớn vì người đang hành nghề hợp pháp cũng phải xin cấp phép lại theo hệ thống GoldBod.",
+                    "GoldBod cho thời gian ân hạn tới 30/4/2025 để người giữ giấy phép cũ còn hiệu lực tiếp tục mua và xuất khẩu trong lúc chuyển đổi. Từ 22/4/2025, cá nhân Ghana và công ty thuộc sở hữu hoàn toàn của người Ghana có thể nộp hồ sơ xin phép mới trực tuyến hoặc trực tiếp tại văn phòng cấp phép ở Accra."
+                ]
+            },
+            {
+                "h": "Người nước ngoài phải rút khỏi khâu mua bán nội địa",
+                "p": [
+                    "Luật mới cấm người nước ngoài tham gia mua bán vàng trong nước: mọi cá nhân nước ngoài đang hoạt động ở khâu này phải rời thị trường chậm nhất ngày 30/4/2025. Tuy vậy, người nước ngoài vẫn có thể xin mua hoặc nhận vàng trực tiếp từ GoldBod theo điều kiện được quản lý, tức vai trò của họ bị đẩy về phía đầu ra chính thức thay vì thu gom tại chỗ.",
+                    "Từ ngày 1/5/2025, mua bán hoặc giao dịch vàng tại Ghana mà không có giấy phép GoldBod hợp lệ bị coi là tội phạm hình sự. Các nguồn đã mở không nêu khung phạt cụ thể cho hành vi này, nên bài viết không đưa ra con số tiền phạt hay thời hạn tù chưa được kiểm chứng."
+                ]
+            },
+            {
+                "h": "Ý nghĩa và điểm cần theo dõi",
+                "p": [
+                    "Chính quyền Ghana coi cải cách này là cách chống buôn lậu, tăng minh bạch và giữ lại nhiều giá trị hơn từ vàng khai thác nhỏ cho nền kinh tế. Ngược lại, việc tập trung quyền xuất khẩu vào một cơ quan duy nhất đặt ra yêu cầu cao về năng lực cấp phép, định giá và giám sát để tránh tạo nút thắt mới cho thợ mỏ và thương nhân hợp pháp.",
+                    "Người đọc cần phân biệt rõ phạm vi luật: độc quyền của GoldBod áp cho vàng khai thác thủ công và quy mô nhỏ, còn các công ty khai thác quy mô lớn được loại trừ khỏi quy định vô hiệu giấy phép nêu trên. Bài viết tổng hợp từ trang chính thức GoldBod và The Herald Ghana; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "GoldBod (cơ quan chính thức Ghana) — Ghana Gold Board Bill 2025 passed into law",
+                "link": "https://goldbod.gov.gh/news/ghana-gold-board-bill-2025-passed-into-law"
+            },
+            {
+                "ten": "The Herald Ghana — Ghana Gold Board takes over ASM Gold trade under new law",
+                "link": "https://theheraldghana.com/ghana-gold-board-takes-over-asm-gold-trade-under-new-law-pmmc-licenses-cease-to-be-valid/"
+            }
+        ]
+    },
+    {
+        "id": "gd-luat-can-sa-2026",
+        "nuoc": "gd",
+        "tieuDe": "Luật cần sa Grenada 2026: người từ 21 tuổi giữ tới 56g không còn là tội, nhưng bán vẫn bị cấm",
+        "tomTat": "Từ 20/2/2026, Grenada phi hình sự hóa việc giữ tối đa 56g cần sa hoặc 15g nhựa cần sa và trồng tối đa 4 cây mỗi hộ. Luật không mở thị trường bán lẻ: mua bán vẫn là tội, hút nơi công cộng bị phạt cố định 300 đô la Đông Caribe và gần trường học có thể bị tù tới 7 năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Grenada_-_St._George.jpg/960px-Grenada_-_St._George.jpg",
+        "muc": [
+            {
+                "h": "Cải cách theo hai giai đoạn, chưa phải hợp pháp hóa toàn diện",
+                "p": [
+                    "Grenada sửa Đạo luật Phòng chống và Kiểm soát Lạm dụng Ma túy bằng Đạo luật số 1 năm 2026. Hạ viện thông qua ngày 20/1/2026, Thượng viện thông qua ngày 3/2, Toàn quyền phê chuẩn ngày 13/2 và luật áp dụng từ 20/2/2026. Chính phủ gọi đây là giai đoạn một: phi hình sự hóa giữ lượng nhỏ cho mục đích cá nhân và tôn giáo.",
+                    "Giai đoạn hai dự kiến gồm chính sách cần sa quốc gia và luật về trồng trọt, chế biến, nghiên cứu, y tế. Tính tới tháng 10/2026, nguồn tổng hợp đã mở chưa tìm thấy kế hoạch cho phép bán lẻ vì mục đích giải trí, cũng chưa xác nhận luật cần sa y tế riêng đã được thông qua; vì vậy không nên hiểu cải cách này là mở cửa hàng bán cần sa hợp pháp."
+                ]
+            },
+            {
+                "h": "Ngưỡng 56g, 15g nhựa và mốc suy đoán buôn bán 71g",
+                "p": [
+                    "Người trưởng thành từ 21 tuổi giữ tối đa 56g cần sa hoặc 15g nhựa cần sa thì hành vi giữ không còn là tội. Dụng cụ dùng cá nhân cũng được coi là giữ cho mục đích được phép. Ngưỡng này cao hơn nhiều nước Caribe lân cận được nguồn so sánh, nhưng vẫn là ngưỡng cứng: vượt quá là quay lại diện xử lý hình sự.",
+                    "Giữ từ 57g đến 70g bị coi là tội tàng trữ, có thể bị phạt tiền hoặc tù. Từ 71g cần sa trở lên, luật suy đoán giữ để bán; với nhựa cần sa, mốc suy đoán là 30g. Nguồn dẫn quy định của đạo luật gốc năm 1992 cho thấy tội tàng trữ ma túy có thể bị phạt tới 250.000 đô la Đông Caribe hoặc 5 năm tù theo thủ tục rút gọn, và tới 500.000 đô la hoặc 20 năm tù khi truy tố chính thức."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Grand_Anse_Beach_Grenada.jpg/960px-Grand_Anse_Beach_Grenada.jpg"
+            },
+            {
+                "h": "Trồng tại nhà tối đa 4 cây và vấn đề đăng ký chưa rõ",
+                "p": [
+                    "Mỗi hộ được trồng tối đa 4 cây cần sa mà không thuộc tội trồng trọt; nếu nhiều hộ cùng ở một khuôn viên, mỗi hộ được tính riêng. Luật coi số cây này là trồng cho mục đích dược liệu, trị liệu hoặc làm vườn. Đây là nguồn cung hợp pháp duy nhất trong giai đoạn hiện nay vì bán vẫn bị cấm.",
+                    "Điểm chưa thống nhất là thủ tục đăng ký: cơ quan nông nghiệp nói người trồng phải đăng ký với Ban Thư ký Cần sa và bộ trước khi trồng, nhưng nguồn đọc văn bản luật cho biết yêu cầu đăng ký không xuất hiện rõ trong đạo luật và tới tháng 10/2026 chưa tìm thấy thông tin đăng ký đã mở. Ủy ban Cần sa cũng cảnh báo các nhóm tư nhân thu phí đăng ký trồng trọt là không có thẩm quyền. Bài viết ghi rõ điểm này là chưa khẳng định được, người dân cần chờ hướng dẫn chính thức."
+                ]
+            },
+            {
+                "h": "Người dưới 21 tuổi, hút nơi công cộng và gần trường học",
+                "p": [
+                    "Trẻ dưới 18 tuổi giữ lượng nhỏ được cảnh sát chuyển tới cơ quan bảo vệ trẻ em để tư vấn hoặc điều trị; người 18 đến 20 tuổi được chuyển tới chương trình tư vấn ma túy. Cần sa có thể bị tịch thu, nhưng luật nói rõ không bắt giữ, không truy tố và không tạo hồ sơ hình sự cho việc giữ lượng nhỏ ở nhóm tuổi này.",
+                    "Hút trong nhà riêng được phép, nhưng hút ở nơi công cộng, nơi làm việc, phương tiện công cộng và trong phạm vi 5 mét quanh lối ra vào, cửa sổ, cửa thông gió của các nơi đó là hành vi vi phạm. Cảnh sát có thể phạt cố định 300 đô la Đông Caribe; trả trong 30 ngày thì tránh xét xử và không ghi hồ sơ hình sự, không trả có thể bị phạt tới 5.000 đô la. Hút trong khuôn viên trường hoặc trong vòng 100 yard quanh trường vào giờ học nặng hơn nhiều: phạt tới 250.000 đô la hoặc tù tới 7 năm theo thủ tục rút gọn."
+                ]
+            },
+            {
+                "h": "Rastafari, y tế và xóa án tích cũ",
+                "p": [
+                    "Người theo Rastafari dùng cần sa tại nơi thờ tự đã đăng ký không bị bắt, giam hay truy tố theo đạo luật này; bộ trưởng có thể cho phép trồng cho mục đích nghi lễ trên đất chỉ định và tuyên bố miễn trừ cho sự kiện Rastafari. Tuy nhiên quy định đăng ký nơi thờ tự vẫn chờ văn bản hướng dẫn, và nguồn đã mở chưa xác nhận nơi nào đã đăng ký tính tới tháng 10/2026.",
+                    "Án cũ về giữ tối đa 56g cần sa, 15g nhựa, trồng tối đa 4 cây hoặc giữ dụng cụ sẽ được xóa khỏi hồ sơ, theo đơn hoặc do hội đồng tự thực hiện; vụ việc đang chờ xử với lượng tương tự được đình chỉ. Bài viết tổng hợp từ Cannabis Freedom Index và QVapedia, hai nguồn dẫn lại Đạo luật số 1 năm 2026 của Quốc hội Grenada; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Cannabis Freedom Index — Grenada legalises possession and home growing",
+                "link": "https://cannabisfreedom.fyi/history/grenada-decriminalisation-2026/"
+            },
+            {
+                "ten": "QVapedia — Is Cannabis Legal in Grenada? Laws and Rules 2026",
+                "link": "https://qvape.se/qvapedia/en/lander/nordamerika/grenada/"
+            }
+        ]
+    },
+    {
+        "id": "gt-luat-chong-bang-dang-2025",
+        "nuoc": "gt",
+        "tieuDe": "Luật chống băng đảng Guatemala 2025: Barrio 18 và MS-13 bị xếp là tổ chức khủng bố, tống tiền tối đa 18 năm tù",
+        "tomTat": "Quốc hội Guatemala ngày 21/10/2025 thông qua luật chống băng đảng với 145 phiếu ủng hộ, chính thức xếp Barrio 18 và Mara Salvatrucha (MS-13) là tổ chức tội phạm xuyên quốc gia và khủng bố. Luật tăng gấp đôi án cho thành viên lên 20 năm, nâng trần án tống tiền từ 12 lên 18 năm và cho xây hai nhà tù an ninh tối đa.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Catedral_de_Ciudad_de_Guatemala.JPG/960px-Catedral_de_Ciudad_de_Guatemala.JPG",
+        "muc": [
+            {
+                "h": "Luật được thúc đẩy sau vụ 20 thành viên Barrio 18 vượt ngục",
+                "p": [
+                    "Dự luật chống băng đảng đã nằm chờ nhiều năm nhưng chỉ được thông qua sau vụ vượt ngục Fraijanes II. Ngày 12/10/2025, chính quyền Guatemala thừa nhận 20 thành viên Barrio 18 đã trốn khỏi nhà tù cách thủ đô khoảng 28 km trong nhiều ngày mà cơ quan quản lý trại giam không phát hiện; ba quan chức an ninh cấp cao, gồm Bộ trưởng Nội vụ Francisco Jiménez, từ chức sau vụ việc.",
+                    "Ngày 21/10/2025, Quốc hội thông qua Luật Đấu tranh trực diện chống hoạt động tội phạm của các băng maras với 145 nghị sĩ ủng hộ. International Crisis Group ghi nhận chính quyền sau đó bắt giữ 23 quản giáo liên quan vụ vượt ngục vào ngày 25/10, cho thấy luật đi cùng đợt truy quét và xử lý nội bộ hệ thống trại giam."
+                ]
+            },
+            {
+                "h": "Xếp băng đảng vào diện khủng bố",
+                "p": [
+                    "Luật chính thức chỉ định Barrio 18 và Mara Salvatrucha (MS-13), cùng các băng phái sinh và cấu trúc khủng bố liên quan, là tổ chức tội phạm xuyên quốc gia. Cách xếp loại này đưa hoạt động của băng đảng ra khỏi khung tội phạm đường phố thông thường và đặt vào khung an ninh quốc gia, tương tự việc Hoa Kỳ đã chỉ định MS-13 là tổ chức khủng bố nước ngoài vào tháng 2/2025 và Barrio 18 vào tháng 9/2025.",
+                    "Việc chỉ định trong nước có ý nghĩa thực tiễn vì nó là căn cứ để áp dụng các khung hình phạt tăng nặng và cơ chế giam giữ riêng cho thành viên băng đảng. Tuy nhiên, các nguồn đã mở không trình bày đầy đủ thủ tục chỉ định thêm tổ chức mới trong tương lai, nên bài viết không suy diễn về cơ chế đó."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Palacio_Nacional_%28Guatemala_City%29.jpg/960px-Palacio_Nacional_%28Guatemala_City%29.jpg"
+            },
+            {
+                "h": "Khung hình phạt tăng mạnh cho thành viên và tội tống tiền",
+                "p": [
+                    "Án tù đối với người thuộc các cấu trúc bất hợp pháp tăng gấp đôi: từ 10 năm theo Luật Tội phạm có tổ chức trước đây lên 20 năm theo luật mới. Đây là mức án cho chính việc là thành viên, tách khỏi các tội cụ thể mà người đó thực hiện.",
+                    "Tống tiền — một trong những tội chính của băng đảng tại Guatemala — bị nâng mức án tối đa từ 12 lên 18 năm tù. Việc tăng trần án này nhắm vào nguồn thu cưỡng đoạt từ tiểu thương, tài xế và cư dân ở khu vực băng đảng kiểm soát."
+                ]
+            },
+            {
+                "h": "Bảo vệ trẻ vị thành niên khỏi bị lôi kéo",
+                "p": [
+                    "Luật dành điều khoản riêng cho việc tuyển mộ trẻ em vào băng đảng: người lôi kéo trẻ vị thành niên gia nhập băng đảng đối mặt án tù 14 đến 18 năm. Bên cạnh đó, hành vi tuyển mộ, tổ chức hoặc đe dọa trẻ dưới 18 tuổi tham gia hoạt động tội phạm bị phạt tiền từ 100.000 đến 300.000 quetzal, tương đương khoảng 13.000 đến 39.000 đô la Mỹ theo quy đổi của nguồn tin.",
+                    "Kết hợp án tù dài với phạt tiền lớn cho thấy nhà làm luật coi việc dùng trẻ em làm 'lá chắn' pháp lý và nhân lực cho băng đảng là hành vi cần răn đe riêng, thay vì chỉ xử lý như đồng phạm thông thường."
+                ]
+            },
+            {
+                "h": "Hai nhà tù an ninh tối đa và khả năng chuyển tù nhân ra nước ngoài",
+                "p": [
+                    "Luật cho phép chính phủ của Tổng thống Bernardo Arévalo xây hai cơ sở giam giữ an ninh tối đa với ngân sách phân bổ 26 triệu đô la Mỹ: một nơi để thi hành án và một trung tâm tạm giam trước xét xử. Trong thời gian xây dựng, cơ quan chức năng có thể ký thỏa thuận với nước khác để chuyển thành viên băng đảng ra nước ngoài giam giữ.",
+                    "Tổng thống Arévalo và Đại sứ quán Hoa Kỳ đều hoan nghênh luật sau khi thông qua. Hiệu quả thực tế còn phụ thuộc vào việc bịt lỗ hổng tham nhũng trong trại giam — nguyên nhân trực tiếp của vụ vượt ngục — chứ không chỉ ở khung án nặng hơn. Bài viết tổng hợp từ Latin America Reports và International Crisis Group; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Latin America Reports — Guatemala passes anti-gang law amid political crisis",
+                "link": "https://latinamericareports.com/guatemala-passes-anti-gang-law-amid-political-crisis/12742/"
+            },
+            {
+                "ten": "International Crisis Group — CrisisWatch Database, Guatemala October 2025",
+                "link": "https://www.crisisgroup.org/crisiswatch/database?location%5B0%5D=79&page=0"
+            }
+        ]
+    },
+    {
+        "id": "gn-hien-phap-moi-2025",
+        "nuoc": "gn",
+        "tieuDe": "Hiến pháp mới của Guinea 2025: nhiệm kỳ tổng thống 7 năm, bỏ cấm thành viên chính quyền quân sự ra tranh cử",
+        "tomTat": "Cử tri Guinea phê chuẩn hiến pháp mới trong trưng cầu dân ý ngày 21/9/2025 với 89,38% phiếu thuận theo kết quả sơ bộ chính thức. Hiến pháp kéo dài nhiệm kỳ tổng thống từ 5 lên 7 năm, được tái cử một lần, lập thêm Thượng viện và bỏ điều cấm thành viên chính quyền quân sự ứng cử.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Conakry_city%2CGuinea.jpg/960px-Conakry_city%2CGuinea.jpg",
+        "muc": [
+            {
+                "h": "Trưng cầu dân ý sau bốn năm quân đội nắm quyền",
+                "p": [
+                    "Guinea tổ chức trưng cầu dân ý hiến pháp ngày 21/9/2025, bốn năm sau khi quân đội do Tướng Mamady Doumbouya dẫn đầu lật đổ chính quyền dân sự năm 2021. Kết quả sơ bộ đầy đủ được công bố tối 23/9 cho thấy 89,38% cử tri ủng hộ hiến pháp mới, với tỷ lệ đi bầu 86,42% trong số 6,7 triệu cử tri đăng ký; tổng số người đi bầu được ghi nhận là 5.951.807.",
+                    "Cần lưu ý các con số trên là kết quả sơ bộ chính thức tại thời điểm công bố, còn chờ cơ quan tư pháp tối cao xác nhận. Phe đối lập, nhiều lãnh đạo đang ở nước ngoài, kêu gọi tẩy chay và gọi cuộc bỏ phiếu là hành vi chiếm quyền với kết quả định trước; một số chính trị gia đối lập cũng tranh cãi tỷ lệ đi bầu, cho rằng con số công bố cao bất thường so với quan sát tại điểm bỏ phiếu."
+                ]
+            },
+            {
+                "h": "Nhiệm kỳ tổng thống kéo dài từ 5 lên 7 năm",
+                "p": [
+                    "Thay đổi thể chế nổi bật nhất là nhiệm kỳ tổng thống tăng từ 5 năm lên 7 năm, được tái cử một lần. Như vậy một tổng thống có thể cầm quyền tối đa hai nhiệm kỳ, tương đương 14 năm nếu thắng cả hai kỳ bầu cử, dài hơn đáng kể so với khung 5 năm trước đây.",
+                    "Hiến pháp mới cũng lập thêm Thượng viện, tạo cơ quan lập pháp hai viện. Các nguồn đã mở không trình bày chi tiết cách phân bổ ghế Thượng viện, nên bài viết không khẳng định tỷ lệ thành viên do tổng thống bổ nhiệm hay do bầu cử."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Conakry_guinee.jpg/960px-Conakry_guinee.jpg"
+            },
+            {
+                "h": "Bỏ điều cấm thành viên chính quyền quân sự ứng cử",
+                "p": [
+                    "Hiến chương chuyển tiếp do chính quyền quân sự ban hành sau đảo chính cấm thành viên chính quyền quân sự ra tranh cử. Hiến pháp mới không còn điều cấm này, qua đó mở đường cho Tướng Doumbouya ứng cử tổng thống trong cuộc bầu cử dự kiến tháng 12/2025, dù tại thời điểm trưng cầu dân ý ông chưa tuyên bố sẽ ra tranh cử hay không.",
+                    "Đây là điểm gây tranh cãi nhất về tính chính danh: người đứng đầu chính quyền chuyển tiếp có thể chuyển thành ứng cử viên trong trật tự hiến pháp mới do chính giai đoạn chuyển tiếp đó soạn thảo. Phe ủng hộ cho rằng hiến pháp mới là bước trở lại trật tự dân sự; phe phản đối coi đó là cách hợp thức hóa quyền lực quân sự."
+                ]
+            },
+            {
+                "h": "Bối cảnh hạn chế chính trị trước bỏ phiếu",
+                "p": [
+                    "Cuộc trưng cầu diễn ra trong bối cảnh biểu tình bị cấm từ năm 2022, nhiều lãnh đạo đối lập bị bắt, truy tố hoặc buộc sống lưu vong. Ngày 23/8/2025, chính quyền đình chỉ hoạt động của hai đảng đối lập chính trong ba tháng; một số cơ quan truyền thông cũng bị đình chỉ và nhà báo bị bắt.",
+                    "Chính quyền triển khai 45.000 nhân viên an ninh, 1.000 phương tiện hạng nhẹ và bọc thép cùng trực thăng chiến đấu cho ngày bỏ phiếu. Quân đội từng hứa trao quyền cho dân sự trước cuối năm 2024 nhưng không thực hiện đúng hạn; sau trưng cầu, chính quyền hứa tổ chức bầu cử tổng thống và lập pháp trước cuối năm 2025."
+                ]
+            },
+            {
+                "h": "Ý nghĩa đối với tiến trình chuyển đổi",
+                "p": [
+                    "Hiến pháp mới thay thế hiến chương chuyển tiếp và là khung pháp lý cho các cuộc bầu cử tiếp theo. Tổng thư ký phủ tổng thống, Tướng Amara Camara, gọi văn kiện này là biểu hiện sâu sắc nguyện vọng của nhân dân Guinea; trong khi cử tri được AFP phỏng vấn chia rẽ giữa hy vọng trở lại dân sự và ủng hộ cá nhân lãnh đạo quân sự.",
+                    "Đánh giá cuối cùng phụ thuộc vào việc bầu cử có diễn ra cạnh tranh và minh bạch hay không, chứ không chỉ ở tỷ lệ phiếu thuận trong trưng cầu. Bài viết tổng hợp từ Reuters và AFP; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Reuters — Voters in Guinea approve new constitution with 89% support",
+                "link": "https://krro.com/2025/09/24/voters-in-guinea-approve-new-constitution-with-89-support/"
+            },
+            {
+                "ten": "AFP qua EWN — Guineans approve new constitution by wide margin, pave way for elections",
+                "link": "https://www.ewn.co.za/2025/09/24/guineans-approve-new-constitution-by-wide-margin-pave-way-for-elections"
+            }
+        ]
+    },
+    {
+        "id": "gw-hien-phap-moi-2026",
+        "nuoc": "gw",
+        "tieuDe": "Hiến pháp mới Guinea-Bissau 2026: tổng thống được bổ nhiệm, bãi nhiệm thủ tướng và giải tán quốc hội khi khủng hoảng",
+        "tomTat": "Trưng cầu dân ý tại Guinea-Bissau phê chuẩn hiến pháp mới với 70% phiếu thuận theo kết quả sơ bộ, mở rộng mạnh quyền tổng thống, cắt quốc hội từ 102 xuống 65 ghế và yêu cầu ứng cử viên tổng thống cư trú liên tục 5 năm trong nước. Nhiệm kỳ 5 năm và giới hạn hai nhiệm kỳ vẫn được giữ nguyên.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bissau1.jpg/960px-Bissau1.jpg",
+        "muc": [
+            {
+                "h": "Trưng cầu dân ý dưới chính quyền quân sự",
+                "p": [
+                    "Guinea-Bissau tổ chức trưng cầu dân ý vào cuối tháng 8/2026, dưới chính quyền quân sự lên nắm quyền sau cuộc đảo chính tháng 11/2025 — cuộc đảo chính diễn ra sau bầu cử tổng thống gây tranh cãi, khi cả Tổng thống Umaro Sissoco Embaló và ứng cử viên đối lập Fernando Dias đều tuyên bố thắng cử. Lãnh đạo đảo chính nói họ hành động để ngăn một âm mưu có hậu thuẫn của trùm ma túy, cáo buộc chưa được kiểm chứng độc lập trong các nguồn đã mở.",
+                    "Kết quả sơ bộ của Ủy ban Bầu cử Quốc gia cho thấy 70% cử tri ủng hộ, 30% phản đối, với khoảng 544.060 người đi bầu, gần 60% cử tri đăng ký. Đảng đối lập chính PAIGC kêu gọi tẩy chay, cho rằng tiến trình thiếu bảo đảm chính trị và thể chế; một số nhà hoạt động nói với BBC rằng tỷ lệ không tham gia thực tế cao hơn nhiều so với con số chính thức, nên tỷ lệ đi bầu là điểm còn tranh cãi."
+                ]
+            },
+            {
+                "h": "Tổng thống nắm quyền hành pháp trực tiếp hơn",
+                "p": [
+                    "Hiến pháp mới cho phép tổng thống bổ nhiệm và bãi nhiệm thủ tướng cùng nội các, thành lập hoặc bãi bỏ bộ, và giải tán quốc hội trong trường hợp khủng hoảng chính trị nghiêm trọng. Đây là thay đổi căn bản so với hiến pháp trước, nơi quốc hội chỉ định thủ tướng từ phe đa số nghị viện và thủ tướng thành lập nội các.",
+                    "Chính quyền quân sự lập luận cơ chế cũ gây bất ổn vì tranh chấp triền miên giữa tổng thống và thủ tướng. Phe phản đối cảnh báo việc tập trung quyền vào tổng thống có thể biến chức vụ này thành trung tâm quyền lực gần như không bị kiểm soát, nhất là khi tổng thống vừa lập nội các vừa có quyền giải tán cơ quan lập pháp trong khủng hoảng — khái niệm mà nguồn tin chưa nêu tiêu chí xác định cụ thể."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bissau%2C_Guinea-Bissau.jpg/960px-Bissau%2C_Guinea-Bissau.jpg"
+            },
+            {
+                "h": "Quốc hội thu hẹp từ 102 xuống 65 ghế",
+                "p": [
+                    "Hiến pháp mới cắt số ghế quốc hội từ 102 xuống 65 và giảm số khu vực bầu cử từ 29 xuống 12. Việc thu hẹp này làm thay đổi tỷ lệ đại diện và tương quan lực lượng đảng phái trong kỳ bầu cử tiếp theo, đồng thời giảm quy mô bộ máy lập pháp của một trong những nước nghèo nhất thế giới.",
+                    "Các nguồn đã mở không nêu chi tiết cách phân bổ 65 ghế theo khu vực hay theo tỷ lệ phiếu, nên bài viết không suy diễn về công thức bầu cử cụ thể. Điều chắc chắn là bản đồ bầu cử cũ không còn áp dụng nguyên trạng."
+                ]
+            },
+            {
+                "h": "Điều kiện ứng cử tổng thống siết chặt",
+                "p": [
+                    "Ứng cử viên tổng thống phải cư trú liên tục tại Guinea-Bissau trong 5 năm trước bầu cử. Quy định này loại khỏi cuộc đua những chính trị gia sống lưu vong dài hạn — nhóm không nhỏ trong bối cảnh nhiều lãnh đạo đối lập rời nước sau các biến động chính trị.",
+                    "Ngược lại, nhiệm kỳ tổng thống 5 năm và giới hạn tối đa hai nhiệm kỳ được giữ nguyên, không kéo dài như một số nước trong khu vực. Đây là điểm cho thấy cải cách tập trung vào phân bổ quyền lực trong nhiệm kỳ hơn là kéo dài thời gian cầm quyền."
+                ]
+            },
+            {
+                "h": "Bầu cử tháng 12 và câu hỏi về tính chính danh",
+                "p": [
+                    "Theo các nguồn tháng 9/2026, bầu cử tổng thống và quốc hội được dự kiến tổ chức vào tháng 12/2026 để đưa đất nước trở lại dân sự. Bài viết chưa khẳng định diễn biến hay kết quả của kỳ bầu cử đó vì nguồn đã mở dừng ở thời điểm trưng cầu dân ý; người đọc cần cập nhật thêm trước khi coi lịch trình này là đã thực hiện.",
+                    "Lãnh đạo PAIGC Domingos Simões Pereira kêu gọi khối khu vực ECOWAS can thiệp, viện dẫn quy định cấm sửa hiến pháp trong vòng 6 tháng trước bầu cử. Bài viết tổng hợp từ Reuters và BBC; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Reuters qua The Straits Times — Guinea-Bissau approves new constitution that expands presidential powers",
+                "link": "https://www.straitstimes.com/world/guinea-bissau-approves-new-constitution-that-expands-presidential-powers"
+            },
+            {
+                "ten": "BBC qua Nile Post — Guinea-Bissau referendum approves new constitution that expands president's powers",
+                "link": "https://nilepost.co.ug/news/368489/guinea-bissau-referendum-approves-new-constitution-that-expands-presidents-powers"
+            }
+        ]
+    },
+    {
+        "id": "gy-luat-tran-dau-dau-mo-2025",
+        "nuoc": "gy",
+        "tieuDe": "Luật tràn dầu Guyana 2025: bên gây tràn phải trả toàn bộ chi phí, vi phạm nghiêm trọng tù tối thiểu 3 năm",
+        "tomTat": "Guyana thông qua Đạo luật Phòng ngừa, Sẵn sàng, Ứng phó và Trách nhiệm đối với Ô nhiễm Dầu năm 2025, được tổng thống phê chuẩn ngày 28/5/2025. Luật lập Ủy ban Phòng vệ Dân sự làm cơ quan đầu mối quốc gia, buộc bên gây tràn dầu chịu mọi thiệt hại và cho người bị ảnh hưởng một năm để nộp yêu cầu bồi thường.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Georgetown%2C_Guyana_%2812091126056%29.jpg/960px-Georgetown%2C_Guyana_%2812091126056%29.jpg",
+        "muc": [
+            {
+                "h": "Khung pháp lý cho một nước mới nổi về dầu mỏ",
+                "p": [
+                    "Quốc hội Guyana thông qua dự luật vào tháng 5/2025 và tổng thống phê chuẩn ngày 28/5/2025, chính thức thành lập khung pháp lý phòng ngừa ô nhiễm dầu, điều phối ứng phó tràn dầu và thực thi trách nhiệm. Đạo luật áp dụng cho sự cố tràn dầu trên toàn lãnh thổ quốc gia, gồm cả vùng biển nơi hoạt động khai thác ngoài khơi diễn ra.",
+                    "Thủ tướng Mark Phillips nói luật cần thiết để bảo vệ hệ sinh thái và nền kinh tế khi Guyana đứng trước ngưỡng trở thành nước sản xuất dầu lớn. Bộ trưởng Tài nguyên Thiên nhiên Vickram Bharrat cho biết nước này đã mua thiết bị bịt giếng đầu tiên có thể triển khai ngay khi xảy ra tràn dầu, cho thấy luật đi kèm đầu tư năng lực ứng phó thực tế."
+                ]
+            },
+            {
+                "h": "Cơ quan đầu mối và cấu trúc chỉ huy sự cố",
+                "p": [
+                    "Đạo luật chỉ định Ủy ban Phòng vệ Dân sự (CDC) là Cơ quan Quốc gia có thẩm quyền giám sát điều phối ứng phó và giảm thiểu tác động tràn dầu. Trong CDC lập Ủy ban Tràn dầu Quốc gia để hỗ trợ vận hành và định hướng chiến lược, đồng thời CDC phải xây dựng, công bố Kế hoạch Dự phòng Tràn dầu Quốc gia.",
+                    "Tổng giám đốc CDC là Chỉ huy Sự cố Quốc gia. Phó chỉ huy phụ thuộc vị trí sự cố: tràn dầu ngoài khơi do Giám đốc Cục Hàng hải đảm nhiệm, tràn trên đất liền do giám đốc điều hành Cơ quan Năng lượng Guyana phụ trách. Với sự cố xuyên biên giới hoặc liên quan tàu nước ngoài, Bộ trưởng Ngoại giao phối hợp ứng phó quốc tế theo nghĩa vụ quốc tế của Guyana."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Courthouse-Georgetown.jpg/960px-Courthouse-Georgetown.jpg"
+            },
+            {
+                "h": "Nghĩa vụ thông báo, công khai và phục hồi môi trường",
+                "p": [
+                    "Bên chịu trách nhiệm phải thông báo kịp thời bằng văn bản cho cơ quan có thẩm quyền khi tràn dầu xảy ra hoặc được phát hiện. Cơ quan này phải công khai thông tin về sự cố trong phạm vi khả thi, tạo nghĩa vụ minh bạch hai chiều thay vì để doanh nghiệp tự xử lý kín.",
+                    "Sau khi thu gom dầu xong, Cơ quan Bảo vệ Môi trường (EPA) có quyền chỉ đạo bên gây tràn thực hiện biện pháp phục hồi môi trường bị ảnh hưởng, tuân thủ Đạo luật Bảo vệ Môi trường. Như vậy trách nhiệm không dừng ở dọn sạch vệt dầu mà kéo dài tới khôi phục hệ sinh thái."
+                ]
+            },
+            {
+                "h": "Trách nhiệm bồi thường và bảo đảm tài chính",
+                "p": [
+                    "Bên gây tràn chịu trách nhiệm về mọi thiệt hại phát sinh, gồm chi phí thu gom và phục hồi môi trường. Người bị ảnh hưởng có thể nộp yêu cầu bồi thường trong vòng một năm kể từ khi phát hiện sự cố hoặc thiệt hại; luật cũng cho phép lập Ban Điều tra Sự cố Tràn dầu gồm đại diện Bộ Tài nguyên Thiên nhiên, EPA và bên chịu trách nhiệm.",
+                    "Doanh nghiệp phải duy trì và xuất trình bằng chứng bảo đảm tài chính thỏa đáng với cơ quan quốc gia, chứng minh khả năng chi trả thu gom, phục hồi và bồi thường. Đây là cơ chế ngăn tình trạng bên gây ô nhiễm không đủ tiền khắc phục hậu quả."
+                ]
+            },
+            {
+                "h": "Chế tài: tù tối thiểu 3 năm cho vi phạm nghiêm trọng",
+                "p": [
+                    "Đạo luật quy định hình phạt cho các hành vi như không thông báo cho cơ quan có thẩm quyền, không nộp kế hoạch, báo cáo hoặc hồ sơ yêu cầu, và không cung cấp bảo đảm tài chính. Trường hợp nghiêm trọng, hình phạt gồm tù tối thiểu ba năm; chế tài hành chính gồm đình chỉ giấy phép và giấy phép thông quan tàu. Nếu bên vi phạm là pháp nhân, cả công ty và cán bộ có lỗi đều có thể bị truy cứu.",
+                    "Tổng chưởng lý Anil Nandlall cho rằng luật lấp các khoảng trống về bộ máy chuẩn bị thảm họa, tiêu chuẩn pháp lý cho nhà điều hành, bảo hiểm và cơ chế bồi thường. Bài viết tổng hợp từ Cục Thông tin Công cộng Guyana và Energy Magazine Guyana; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Department of Public Information, Guyana — Oil spill bill vital for the protection of our ecosystem",
+                "link": "https://dpi.gov.gy/oil-spill-bill-vital-for-the-protection-of-our-ecosystem-pm-phillips/"
+            },
+            {
+                "ten": "Energy Magazine Guyana — New Oil Spill Response Act for Guyana",
+                "link": "https://energyguyana.gy/index.php/2025/08/01/new-oil-spill-response-act-for-guyana/"
+            }
+        ]
+    },
+    {
+        "id": "ht-sac-lenh-cuc-tu-phap-chuyen-biet-2025",
+        "nuoc": "ht",
+        "tieuDe": "Sắc lệnh Haiti 2025 lập hai cục tư pháp chuyên biệt: một xử tội tài chính phức tạp, một xử tội ác hàng loạt và bạo lực tình dục",
+        "tomTat": "Sắc lệnh ngày 14/4/2025 của Hội đồng Tổng thống Chuyển tiếp Haiti lập hai cục tư pháp chuyên biệt tại Port-au-Prince, với thẩm quyền độc quyền trong khu vực thủ đô. Vụ việc thuộc thẩm quyền phải được chuyển giao trong 24 giờ và việc điều tra là bắt buộc.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Port_Au_Prince%2C_Haiti_%287664274188%29.jpg/960px-Port_Au_Prince%2C_Haiti_%287664274188%29.jpg",
+        "muc": [
+            {
+                "h": "Văn bản pháp lý và thời điểm ban hành",
+                "p": [
+                    "Sắc lệnh do Hội đồng Tổng thống Chuyển tiếp ký ngày 14/4/2025 và công bố trên Công báo Le Moniteur số đặc biệt 25-B ngày 16/4/2025. Văn bản lập Cục Tư pháp Chuyên biệt trấn áp tội phạm và vi phạm tài chính phức tạp, cùng Cục Tư pháp Chuyên biệt trấn áp tội ác hàng loạt và bạo lực tình dục.",
+                    "Phần mở đầu sắc lệnh viện dẫn sáu năm bạo lực, thảm sát của băng đảng, bạo lực tình dục và rửa tiền. Đây là cải cách tổ chức tư pháp chứ không phải bộ luật hình sự mới: nó gom các vụ án phức tạp nhất về một đầu mối chuyên trách thay vì phân tán cho tòa án thông thường đang quá tải và bị băng đảng đe dọa."
+                ]
+            },
+            {
+                "h": "Cục tài chính: tham nhũng, rửa tiền, gian lận thuế và mua sắm công",
+                "p": [
+                    "Cục tài chính có thẩm quyền độc quyền trong khu vực Port-au-Prince đối với vụ tham nhũng từ điều tra của Đơn vị Chống tham nhũng (ULCC) và Đơn vị Tình báo Tài chính (UCREF), cùng tội biển thủ, rửa tiền, làm giàu bất hợp pháp, vi phạm thuế, hải quan và mua sắm công.",
+                    "Việc gom các đầu mối điều tra tài chính vào một cục xét xử chuyên biệt nhằm khắc phục tình trạng hồ sơ tham nhũng cấp cao bị đình trệ. Báo cáo của Tổng thư ký Liên Hợp Quốc tháng 9/2025 ghi nhận tiến triển xử lý vụ án nổi bật còn hạn chế và tham nhũng vẫn lan rộng, cho thấy sắc lệnh mới chỉ là bước khung pháp lý, hiệu quả phụ thuộc vào bổ nhiệm nhân sự và bảo vệ thẩm phán."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_Port-au-Prince_from_Hotel_Montana.jpg/960px-View_of_Port-au-Prince_from_Hotel_Montana.jpg"
+            },
+            {
+                "h": "Cục tội ác hàng loạt: thảm sát, bắt cóc tập thể, bạo lực tình dục",
+                "p": [
+                    "Cục thứ hai xử lý thảm sát, bắt cóc tập thể, bạo lực tình dục dùng làm vũ khí khủng bố, khủng bố, tội ác chống nhân loại và buôn người do các nhóm vũ trang thực hiện. Phạm vi này phản ánh thực tế băng đảng dùng bạo lực tình dục và bắt cóc hàng loạt để kiểm soát dân cư, theo ghi nhận của Liên Hợp Quốc.",
+                    "Bối cảnh an ninh rất nghiêm trọng: báo cáo Liên Hợp Quốc ước tính băng đảng kiểm soát khoảng 85% khu vực đô thị Port-au-Prince, gồm mọi tuyến đường vào thủ đô, và đang mở rộng sang các tỉnh Artibonite và Centre. Trong điều kiện đó, khả năng triệu tập nhân chứng và bảo vệ nạn nhân là thách thức lớn nhất của cục chuyên biệt."
+                ]
+            },
+            {
+                "h": "Cơ cấu nhân sự và quy tắc chuyển vụ án trong 24 giờ",
+                "p": [
+                    "Mỗi cục gồm ba thẩm phán điều tra, hai thẩm phán xét xử, ba phó công tố viên và một hội đồng chuyên biệt bảy thẩm phán tại tòa phúc thẩm. Cấu trúc này bao phủ cả giai đoạn điều tra, truy tố, xét xử sơ thẩm và phúc thẩm trong cùng một hệ thống chuyên trách.",
+                    "Thẩm phán và công tố ngoài cục phải chuyển vụ việc thuộc thẩm quyền của cục trong vòng 24 giờ, và việc điều tra là bắt buộc đối với tội thuộc phạm vi này. Vụ án đang xử lý khi sắc lệnh có hiệu lực được chuyển tiếp cho thẩm phán của cục, tránh việc hồ sơ bị 'đóng băng' ở cơ quan cũ."
+                ]
+            },
+            {
+                "h": "Giới hạn thực thi trong hệ thống tư pháp khủng hoảng",
+                "p": [
+                    "Báo cáo Liên Hợp Quốc tháng 9/2025 đánh giá năng lực tư pháp Haiti vẫn bị hạn chế nghiêm trọng: không có phiên tòa bồi thẩm nào tại Port-au-Prince trong bảy năm, nhiều tòa án không hoạt động vì băng đảng tấn công cơ sở tư pháp, và quá trình thẩm tra thẩm phán bị đình trệ. Sắc lệnh lập cục chuyên biệt được ghi nhận là sáng kiến tăng cường khung pháp lý, nhưng chưa tự nó giải quyết được khủng hoảng nhân lực và an ninh.",
+                    "Cùng giai đoạn, Haiti ban hành sắc lệnh công bố Bộ luật Hình sự và Bộ luật Tố tụng Hình sự mới vào tháng 6/2025, cho thấy cải cách tư pháp diễn ra đồng thời trên nhiều mặt. Bài viết tổng hợp từ văn bản sắc lệnh qua HaitiDocs và báo cáo Tổng thư ký Liên Hợp Quốc; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "HaitiDocs — Decree of 14 April 2025 Establishing Specialized Judicial Poles",
+                "link": "https://www.haitidocs.org/doc/ht-decret-2025-poles-judiciaires-specialises"
+            },
+            {
+                "ten": "Liên Hợp Quốc — Report of the Secretary-General S/2025/588 on Haiti",
+                "link": "https://www.ecoi.net/en/file/local/2131521/n2523485.pdf"
+            }
+        ]
+    },
+    {
+        "id": "hn-zede-vi-hien-2024",
+        "nuoc": "hn",
+        "tieuDe": "Tòa án Tối cao Honduras tuyên khu ZEDE vi hiến năm 2024: chấm dứt mô hình 'thành phố tự trị' cho nhà đầu tư",
+        "tomTat": "Ngày 20/9/2024, Tòa án Tối cao Honduras tuyên khung pháp lý khu vực việc làm và phát triển kinh tế ZEDE vi hiến, cấm lập ZEDE mới và mở đường tuyên bố các khu hiện hữu là bất hợp pháp. Tranh cãi còn lại là hiệu lực hồi tố và số phận các nhượng quyền 50 năm đã cấp.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Tegucigalpa_view.jpg/960px-Tegucigalpa_view.jpg",
+        "muc": [
+            {
+                "h": "ZEDE là gì và vì sao gây tranh cãi chủ quyền",
+                "p": [
+                    "ZEDE (khu vực việc làm và phát triển kinh tế) là các đặc khu được miễn trừ nhiều luật và thuế trong nước, với quyền tự chủ lớn về quản trị, nhằm thu hút nhà đầu tư nước ngoài bằng thuế thấp và quy định nhẹ. Ba ZEDE đã được thành lập: Próspera trên đảo Roatán, Orquídea ở San Marcos de Colón và Ciudad Morazán ở Choloma.",
+                    "Luật ZEDE được Quốc hội thông qua ngày 12/6/2013 với 102 phiếu thuận, 26 phiếu chống, sau khi một mô hình tiền thân đã bị Tòa án Tối cao tuyên vi hiến. Tổng thống Xiomara Castro gọi các khu này là hành vi bán lãnh thổ và tư nhân hóa chủ quyền, đồng thời cam kết bãi bỏ trong chiến dịch tranh cử."
+                ]
+            },
+            {
+                "h": "Quốc hội bãi bỏ năm 2022 nhưng ZEDE vẫn hoạt động thêm hai năm",
+                "p": [
+                    "Năm 2022, Quốc hội bãi bỏ luật ZEDE và các sửa đổi hiến pháp cho phép mô hình này. Tuy nhiên sửa đổi bãi bỏ không được phê chuẩn ở kỳ họp lập pháp tiếp theo như thủ tục yêu cầu, nên các ZEDE tiếp tục hoạt động hợp pháp hơn hai năm nữa dù ý chí bãi bỏ đã rõ.",
+                    "Khoảng trống thủ tục này là lý do phán quyết của Tòa án Tối cao trở thành bước quyết định. Trước đó từng có sáu nỗ lực yêu cầu tuyên luật ZEDE vi hiến trong giai đoạn 2014-2021, chỉ một yêu cầu về điều khoản giáo dục được chấp nhận trên nguyên tắc nhưng không được xử lý dứt điểm."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Government_Civic_Center_Tegucigalpa.jpg/960px-Government_Civic_Center_Tegucigalpa.jpg"
+            },
+            {
+                "h": "Phán quyết ngày 20/9/2024 và điểm chưa thống nhất về biểu quyết",
+                "p": [
+                    "Ngày 20/9/2024, Tòa án Tối cao tuyên khung pháp lý ZEDE vi hiến vì vi phạm các điều khoản hiến pháp được coi là 'khắc trên đá', tức không thể sửa đổi. Phán quyết cấm thành lập ZEDE mới; người phát ngôn tòa án Melvin Duarte nói phán quyết cũng hàm ý các ZEDE hiện hữu sẽ bị tuyên bố bất hợp pháp, nhưng tòa cần ban hành phụ lục giải thích cách xử lý khu đang hoạt động.",
+                    "Về biểu quyết, hai nguồn có cách diễn đạt khác nhau: Reuters ghi phán quyết theo đa số, còn Contracorriente cho biết 15 thẩm phán nhất trí về tính vi hiến nhưng chỉ đa số ủng hộ hiệu lực hồi tố từ khi ZEDE ra đời. Bài viết trình bày cả hai cách ghi nhận này thay vì khẳng định một con số biểu quyết duy nhất."
+                ]
+            },
+            {
+                "h": "Hiệu lực hồi tố và hệ quả với nhà đầu tư",
+                "p": [
+                    "Theo Contracorriente, đa số thẩm phán quyết định bãi bỏ ZEDE từ khi mới thành lập, qua đó vô hiệu hóa sửa đổi các điều 294, 303, 304 và 329 của hiến pháp, luật ZEDE, bảo đảm 10 năm cho nhà đầu tư khi luật bị bãi bỏ, và cả nghị quyết năm 2021 của chính tòa án cấp quyền tài phán đặc biệt cho ZEDE.",
+                    "Nhà đầu tư phản ứng gay gắt: đại diện Ciudad Morazán gọi phán quyết là lạm quyền và bất hợp pháp, cho rằng mọi hành vi thực hiện dưới khung pháp lý cũ bị coi là vô hiệu. Próspera cảnh báo phán quyết tạo bất ổn cho nhà đầu tư, nhân viên và quan hệ với Hoa Kỳ; trước đó Próspera đã kiện Honduras tại Trung tâm Giải quyết Tranh chấp Đầu tư Quốc tế (ICSID) đòi bồi thường, trong khi Honduras đang tiến hành rút khỏi ICSID."
+                ]
+            },
+            {
+                "h": "Câu hỏi còn mở: nhượng quyền 50 năm và hiệp ước Kuwait",
+                "p": [
+                    "Một số ZEDE được cấp nhượng quyền 50 năm, và Honduras từng ký hiệp ước với Kuwait nhằm bảo vệ đầu tư trong ZEDE trong 50 năm. Các nguồn đã mở cho biết chưa rõ nhà đầu tư có thể viện dẫn hiệp ước này sau phán quyết hồi tố hay không, và số phận cuối cùng của khu đang hoạt động vẫn chưa chắc chắn tại thời điểm phán quyết.",
+                    "Chính phủ nói sẵn sàng đối thoại với nhà đầu tư thiện chí để chuyển sang hình thức kinh doanh thông thường, trong khi nhà đầu tư cho rằng họ không được đưa ra lựa chọn thay thế thực chất. Bài viết tổng hợp từ Reuters và Contracorriente; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Contracorriente — Honduran government praises repeal of the ZEDE law",
+                "link": "https://contracorriente.red/en/2024/09/28/honduran-government-praises-repeal-of-the-zede-law-as-investors-denounce-lies-and-abuse/"
+            },
+            {
+                "ten": "Reuters qua The Straits Times — Honduras top court declares self-governing ZEDE zones unconstitutional",
+                "link": "https://www.straitstimes.com/world/honduras-top-court-declares-self-governing-zede-zones-unconstitutional"
+            }
+        ]
+    },
+    {
+        "id": "hu-luat-cam-pride-2025",
+        "nuoc": "hu",
+        "tieuDe": "Luật cấm Pride của Hungary 2025: dự sự kiện bị cấm phạt tới 200.000 forint, cảnh sát được dùng nhận diện khuôn mặt",
+        "tomTat": "Tháng 3/2025, Hungary sửa luật hội họp để cấm tổ chức hoặc tham dự sự kiện vi phạm luật 'bảo vệ trẻ em', qua đó cấm các cuộc diễu hành Pride. Người tham dự bị phạt tới 200.000 forint, cơ quan chức năng được dùng nhận diện khuôn mặt, và tháng 4/2025 nội dung cấm được đưa lên hiến pháp.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hungarian_Parliament_Building_in_2014.jpg/960px-Hungarian_Parliament_Building_in_2014.jpg",
+        "muc": [
+            {
+                "h": "Luật hội họp sửa đổi thông qua trong thủ tục rút gọn",
+                "p": [
+                    "Ngày 18/3/2025, Quốc hội Hungary thông qua luật cấm sự kiện Pride với 136 phiếu thuận, 27 phiếu chống. Dự luật được trình ngày 17/3 và thông qua ngay hôm sau theo thủ tục rút gọn, được đảng Fidesz của Thủ tướng Viktor Orbán cùng đối tác liên minh Dân chủ Thiên chúa giáo ủng hộ; tổng thống ký ban hành trong cùng đợt xử lý nhanh.",
+                    "Luật sửa đổi luật về quyền hội họp: tổ chức hoặc tham dự sự kiện vi phạm luật 'bảo vệ trẻ em' — văn bản cấm 'mô tả hoặc quảng bá' đồng tính luyến ái với người dưới 18 tuổi — trở thành hành vi vi phạm. Cách thiết kế này không nêu tên Pride trực tiếp nhưng mọi bên đều hiểu mục tiêu là các cuộc diễu hành Pride, và thủ tướng đã nói rõ ý định cấm Pride."
+                ]
+            },
+            {
+                "h": "Mức phạt 200.000 forint và tiền phạt dành cho bảo vệ trẻ em",
+                "p": [
+                    "Người tham dự sự kiện bị cấm bị phạt tới 200.000 forint Hungary, tương đương khoảng 546 đô la Mỹ theo quy đổi của AP tại thời điểm ban hành, hoặc khoảng 500 euro theo Human Rights Watch. Tiền phạt thu được phải chuyển cho mục đích 'bảo vệ trẻ em' theo văn bản luật.",
+                    "Cả người tổ chức và người tham dự đều thuộc diện bị phạt. Đây là chế tài hành chính đối với hành vi hội họp ôn hòa, điểm mà các tổ chức nhân quyền coi là hạn chế trực tiếp quyền tự do hội họp và biểu đạt của người LGBT cùng người ủng hộ họ."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Budapest_Hungary.jpg/960px-Budapest_Hungary.jpg"
+            },
+            {
+                "h": "Nhận diện khuôn mặt để xác định người tham dự",
+                "p": [
+                    "Luật cho phép cơ quan chức năng dùng công nghệ nhận diện khuôn mặt để xác định danh tính người tổ chức và người tham dự sự kiện bị cấm. Đây là điểm gây lo ngại vượt ra ngoài phạm vi Pride: giới phê phán cảnh báo công cụ nhận diện có thể được dùng với bất kỳ cuộc biểu tình nào chính quyền tuyên bố bất hợp pháp.",
+                    "Ban tổ chức Budapest Pride nói luật nhằm biến cộng đồng LGBTQ+ thành vật tế thần để bịt miệng tiếng nói phê phán chính phủ, đồng thời cho biết họ nhận được nhiều ủng hộ hơn sau khi ý định cấm được công bố. Hàng nghìn người biểu tình tại Budapest ngay sau khi luật thông qua và phong tỏa cầu Margaret bắc qua sông Danube."
+                ]
+            },
+            {
+                "h": "Sửa đổi hiến pháp tháng 4/2025 nâng lệnh cấm lên tầm hiến định",
+                "p": [
+                    "Ngày 14/4/2025, Quốc hội thông qua sửa đổi hiến pháp với 140 phiếu thuận, 21 phiếu chống, đạt đa số hai phần ba yêu cầu. Sửa đổi chính thức hóa luật cấm sự kiện công cộng của cộng đồng LGBTQ+, gồm diễu hành Pride thường niên ở Budapest, ở cấp hiến pháp.",
+                    "Văn bản hiến pháp sửa đổi tuyên bố quyền của trẻ em được phát triển đạo đức, thể chất và tinh thần vượt trên mọi quyền khác, trừ quyền sống, kể cả quyền hội họp ôn hòa. Hiến pháp cũng ghi nhận chỉ có hai giới tính, nam và nữ, mở rộng sửa đổi trước đó về nhận con nuôi đồng giới với quy định mẹ là phụ nữ, cha là đàn ông. Việc đưa lên hiến pháp giúp chính phủ củng cố cơ sở pháp lý và có thể che chắn luật khỏi thách thức pháp lý trong tương lai, gồm từ thể chế Liên minh châu Âu."
+                ]
+            },
+            {
+                "h": "Bối cảnh luật 'bảo vệ trẻ em' 2021 và tranh chấp với EU",
+                "p": [
+                    "Luật năm 2025 là bước tiếp nối luật bảo vệ trẻ em năm 2021, văn bản cấm mô tả hoặc quảng bá nội dung LGBT với trẻ em, cấm nhắc tới vấn đề LGBTQ+ trong chương trình giáo dục trường học và cấm mô tả công khai giới tính khác giới tính khi sinh. Năm 2022, Ủy ban châu Âu kiện Hungary tại tòa án cao nhất của EU, cho rằng luật 2021 phân biệt đối xử dựa trên xu hướng tính dục và bản dạng giới.",
+                    "Chính phủ Hungary lập luận các chính sách này bảo vệ trẻ em khỏi 'tuyên truyền tình dục' và bảo vệ giá trị gia đình truyền thống; giới phê phán cho rằng cách lập luận đó đánh đồng đồng tính với ấu dâm. Bài viết tổng hợp từ AP, Human Rights Watch và Al Jazeera; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Associated Press — Hungary's new anti-LGBTQ+ law bans Pride events and sparks protests",
+                "link": "https://www.ap.org/news-highlights/spotlights/2025/hungarys-new-anti-lgbtq-law-bans-pride-events-and-sparks-protests/"
+            },
+            {
+                "ten": "Human Rights Watch — Hungary Bans LGBT Pride Events",
+                "link": "https://www.hrw.org/news/2025/03/20/hungary-bans-lgbt-pride-events"
+            },
+            {
+                "ten": "Al Jazeera — Hungary approves constitutional change banning LGBTQ+ events",
+                "link": "https://www.aljazeera.com/news/2025/4/14/hungary-approves-constitutional-change-banning-lgbtq-events"
+            }
+        ]
+    },
+    {
+        "id": "is-bo-quy-tac-18-thang-siet-cu-tru-sinh-vien",
+        "nuoc": "is",
+        "tieuDe": "Iceland bỏ quy tắc 18 tháng với người xin bảo vệ quốc tế và siết cư trú sinh viên từ năm 2026",
+        "tomTat": "Từ tháng 3/2026, Iceland không còn cấp giấy phép cư trú nhân đạo chỉ vì hồ sơ bảo vệ quốc tế kéo dài quá 18 tháng, đồng thời cho phép thu hồi bảo vệ nếu phạm tội nghiêm trọng. Đến tháng 7/2026, sinh viên nước ngoài cũng phải chứng minh tiến độ học tập ở mọi lần gia hạn và thời gian ở lại tìm việc sau tốt nghiệp giảm từ ba năm xuống 18 tháng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Al%C3%BEingi%2C_the_parliament_of_Iceland_in_Reykjav%C3%ADk_%2826172196479%29.jpg/960px-Al%C3%BEingi%2C_the_parliament_of_Iceland_in_Reykjav%C3%ADk_%2826172196479%29.jpg",
+        "muc": [
+            {
+                "h": "Sửa đổi tháng 3/2026: chấm dứt quy tắc 18 tháng",
+                "p": [
+                    "Theo cổng thông tin chính thức Ísland.is, các sửa đổi Luật Người nước ngoài được Quốc hội Iceland thông qua ngày 16/2/2026 và có hiệu lực ngày 6/3/2026. Thay đổi đáng chú ý nhất là bãi bỏ cái gọi là quy tắc 18 tháng: trước đây, người xin bảo vệ quốc tế có thể được cấp giấy phép cư trú vì lý do nhân đạo nếu sau 18 tháng cơ quan chức năng vẫn chưa ra quyết định, còn với trẻ em thời hạn là 16 tháng.",
+                    "Việc bãi bỏ đồng nghĩa thời gian chờ đợi kéo dài tự nó không còn tạo ra một căn cứ cư trú nhân đạo như trước. Đây là thay đổi về điều kiện pháp lý, không phải tuyên bố rằng mọi hồ sơ tồn đọng đều bị từ chối; kết quả từng trường hợp vẫn phụ thuộc vào việc xét bảo vệ quốc tế và các căn cứ cư trú khác mà người nộp đơn có thể đáp ứng."
+                ]
+            },
+            {
+                "h": "Người đang giữ giấy phép theo quy tắc cũ phải chuyển diện",
+                "p": [
+                    "Ísland.is cho biết giấy phép đã cấp theo quy tắc 18 tháng sẽ không còn được gia hạn trên cùng căn cứ. Thay vào đó, người giữ giấy phép có thể nộp đơn xin cư trú dựa trên mối liên hệ đặc biệt với Iceland mà không phải trả phí nộp đơn. Cục Quản lý Nhập cư sẽ liên hệ trực tiếp với những người bị ảnh hưởng để hướng dẫn thêm, cho thấy quá trình chuyển đổi được thiết kế theo từng hồ sơ thay vì để người dân tự đoán thủ tục.",
+                    "Điều kiện của diện mối liên hệ đặc biệt được nêu gồm khả năng tự nuôi sống bản thân, không có vụ việc hình sự đang chờ xử lý liên quan đến hành vi bị nghi ngờ phạm tội, và không đang chấp hành án tù hay chờ thi hành án. Ba điều kiện này chỉ là một phần trong danh sách, vì nguồn chính thức dùng cách diễn đạt 'trong số các điều kiện khác'; vì vậy không nên hiểu rằng chỉ cần đủ ba điểm trên là chắc chắn được cấp phép."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Reykjav%C3%ADk_Old_Harbor.jpg/960px-Reykjav%C3%ADk_Old_Harbor.jpg"
+            },
+            {
+                "h": "Thu hồi bảo vệ quốc tế và giấy phép lưu trú dung thứ",
+                "p": [
+                    "Sửa đổi cũng làm rõ quyền thu hồi bảo vệ quốc tế nếu người nước ngoài phạm tội nghiêm trọng sau khi đã được bảo vệ. Các trường hợp được nêu gồm có lý do xác đáng để coi người đó là mối đe dọa an ninh quốc gia; bị kết án chung thẩm về tội nghiêm trọng và bị coi là nguy hiểm cho xã hội; hoặc bị kết án nhiều lần về các hành vi đe dọa trật tự hay an toàn công cộng. Nếu bảo vệ bị thu hồi, giấy phép cư trú và giấy phép lao động cũng tự động mất hiệu lực.",
+                    "Ở chiều ngược lại, luật bổ sung giấy phép cư trú tạm thời theo diện lưu trú dung thứ cho trường hợp nguyên tắc không trục xuất ngăn cản việc đưa một người ra khỏi Iceland vì tính mạng hoặc tự do của họ có thể bị đe dọa. Giấy phép này có thể kèm điều kiện trình diện cảnh sát định kỳ, cư trú tại địa điểm được chỉ định hoặc không được cấp giấy phép lao động, và không thể dùng làm căn cứ xin cư trú vĩnh viễn."
+                ]
+            },
+            {
+                "h": "Sinh viên: tiến độ 75% và trần làm việc 60%",
+                "p": [
+                    "Một đợt sửa đổi khác có hiệu lực ngày 8/7/2026, sau khi được Quốc hội thông qua ngày 18/6, chuyển việc xử lý giấy phép lao động từ Cục Lao động sang Cục Quản lý Nhập cư. Với sinh viên, tiến độ học tập đạt yêu cầu nay phải được chứng minh ở mỗi lần gia hạn, thay vì chỉ lần gia hạn đầu tiên; mức đạt yêu cầu là hoàn thành ít nhất 75% khối lượng học toàn thời gian trong năm học.",
+                    "Sinh viên được làm việc không cần giấy phép lao động tối đa 60% thời gian làm việc toàn thời gian, tính gộp nếu làm cho nhiều chủ lao động. Mức trần có thể vượt trong kỳ nghỉ giữa các học kỳ, khi thực tập chính thức, hoặc khi đã tốt nghiệp và đang ở lại tìm việc theo chuyên môn. Khi gia hạn, sinh viên phải khai thông tin việc làm; Cục Quản lý Nhập cư cũng có thể yêu cầu thông tin trong thời hạn giấy phép và xem xét lại hoặc thu hồi quyền làm việc nếu không tuân thủ."
+                ]
+            },
+            {
+                "h": "Ở lại sau tốt nghiệp giảm còn 18 tháng, đoàn tụ gia đình bị thu hẹp",
+                "p": [
+                    "Người nước ngoài hoàn thành chương trình đại học tại Iceland nay chỉ được gia hạn giấy phép sinh viên tối đa 18 tháng sau tốt nghiệp để tìm việc phù hợp trình độ, thay vì tối đa ba năm như trước. Điều kiện là bằng cử nhân, thạc sĩ hoặc tiến sĩ của một trường đại học Iceland. Riêng người có bằng tiến sĩ có thể gia hạn giấy phép chuyên gia tối đa 12 tháng để tìm việc theo chuyên môn mà không cần giấy phép lao động cho giấy phép cư trú đó.",
+                    "Quyền đoàn tụ với vợ hoặc chồng và con của sinh viên cũng bị giới hạn ở người học toàn thời gian chương trình dẫn tới bằng cử nhân, thạc sĩ hoặc tiến sĩ; sinh viên chương trình văn bằng ngắn hạn không còn đủ điều kiện, và quyền đoàn tụ với cha mẹ bị bãi bỏ. Ngoài ra, quy định mới về giấy phép ngắn hạn áp dụng cho lưu trú trên 90 ngày nhưng không quá 180 ngày để thăm người thân gần hoặc đến Iceland với tư cách nghệ sĩ, nhà khoa học, vận động viên. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Ísland.is — Amendments to the Foreign Nationals Act Take Effect",
+                "link": "https://island.is/en/news/amendments-to-the-foreign-nationals-act-take-effect"
+            },
+            {
+                "ten": "Ísland.is / Directorate of Immigration — New residence and work permit rules take effect",
+                "link": "https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect"
+            }
+        ]
+    },
+    {
+        "id": "ir-luat-hijab-khac-nghiet-bi-tam-dung",
+        "nuoc": "ir",
+        "tieuDe": "Iran tạm dừng luật hijab và trinh tiết khắt khe: mức phạt nặng chưa được thi hành",
+        "tomTat": "Luật bảo vệ gia đình thông qua thúc đẩy văn hóa trinh tiết và hijab của Iran, gồm 74 điều, từng được dự kiến có hiệu lực ngày 13/12/2024 với phạt tiền, tù và cả khả năng áp dụng án tử trong một số trường hợp theo Amnesty International. Tuy nhiên, AP và Amnesty đều ghi nhận việc ban hành đã bị tạm dừng vào giữa tháng 12/2024, nên không thể khẳng định các mức phạt mới đó đang được thi hành.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Azadi_Tower%2C_Tehran%2C_Iran.jpg/960px-Azadi_Tower%2C_Tehran%2C_Iran.jpg",
+        "muc": [
+            {
+                "h": "Một đạo luật 74 điều bị chặn ngay trước ngày hiệu lực dự kiến",
+                "p": [
+                    "Amnesty International cho biết luật có tên 'Bảo vệ gia đình thông qua thúc đẩy văn hóa trinh tiết và hijab' gồm 74 điều, được ngành tư pháp soạn thảo từ tháng 5/2023 sau làn sóng phản đối việc bắt buộc đội hijab. Chủ tịch Quốc hội Mohammad Ghalibaf từng thông báo luật sẽ có hiệu lực ngày 13/12/2024, dù tổng thống khi đó chưa phê chuẩn theo cách Amnesty mô tả quá trình lập pháp.",
+                    "Nhưng ngày 14/12/2024, truyền thông nhà nước Iran đưa tin việc ban hành bị tạm dừng, và AP ngày 17/12 dẫn lời Phó Tổng thống phụ trách nghị viện Shahram Dabiri nói luật sẽ không được Quốc hội chuyển cho chính phủ 'vào lúc này'. AP đánh giá động thái này trên thực tế đã đình chỉ việc ban hành; quyết định tạm dừng được cho là do các cơ quan đứng đầu hành pháp, lập pháp và tư pháp thống nhất. Vì các nguồn đã đọc không cho biết thời hạn tạm dừng, bài viết không khẳng định luật đã bị bãi bỏ hay sẽ không bao giờ được thi hành."
+                ]
+            },
+            {
+                "h": "Định nghĩa rộng về không đội hijab và ăn mặc không đúng quy định",
+                "p": [
+                    "Theo Amnesty, luật hình sự hóa các hành vi được gọi là khỏa thân, khiếm nhã, không đội khăn che đầu và ăn mặc xấu. Điều 50 định nghĩa không đội khăn là phụ nữ và trẻ em gái không che đầu bằng hijab, chador hoặc khăn trùm đầu. Điều 48 định nghĩa ăn mặc xấu gồm để lộ bộ phận cơ thể dưới cổ, trừ bàn tay và bàn chân, hoặc mặc trang phục bị cho là góp phần hay kích động người khác phạm tội.",
+                    "Amnesty lưu ý hai khái niệm khỏa thân và khiếm nhã không được định nghĩa trong phần tóm tắt mà tổ chức này phân tích. Sự mơ hồ đó là một trong những điểm bị chỉ trích, bởi phạm vi áp dụng có thể phụ thuộc nhiều vào cách cơ quan thực thi diễn giải. Người đọc cần phân biệt: đây là nội dung của văn bản bị tạm dừng, không phải bằng chứng rằng mọi định nghĩa và mức phạt ấy hiện đang được áp dụng trên đường phố Iran."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tehran_in_a_clean_day.jpg/960px-Tehran_in_a_clean_day.jpg"
+            },
+            {
+                "h": "Phạt tiền, tù, cấm đi lại và điều khoản gây tranh cãi nhất",
+                "p": [
+                    "AP tóm tắt luật dự kiến phạt khoảng 800 đô la Mỹ cho lần vi phạm đầu, 1.500 đô la cho lần thứ hai và tù tới 15 năm cho lần thứ ba, đồng thời người nổi tiếng có thể bị tịch thu 8% tài sản ròng. Amnesty đưa ra các con số chi tiết khác theo từng điều: ăn mặc xấu bị phạt từ khoảng 160 đô la lần đầu tới khoảng 4.000 đô la ở lần thứ tư; các lần tiếp theo có thể bị phạt khoảng 8.000 đô la, tù tới năm năm, cấm đi lại hai năm và cấm dùng mạng xã hội hai năm.",
+                    "Điều 37 theo Amnesty quy định việc tuyên truyền khỏa thân, khiếm nhã, không đội khăn hoặc ăn mặc xấu cùng với tổ chức nước ngoài có thể bị tù tới 10 năm và phạt tới khoảng 12.000 đô la; nếu bị coi là 'tha hóa trên mặt đất' theo Điều 286 Bộ luật Hình sự Hồi giáo thì có thể bị án tử. Điều 49 về khỏa thân nơi công cộng hoặc trực tuyến dự kiến tù tới 10 năm hoặc phạt tới khoảng 12.000 đô la, tái phạm tới 15 năm hoặc khoảng 22.000 đô la. Các con số quy đổi đô la là của Amnesty và AP, không nên coi là mức cố định theo rial."
+                ]
+            },
+            {
+                "h": "Doanh nghiệp, người tố giác và quyền lực thực thi",
+                "p": [
+                    "Văn bản bị tạm dừng không chỉ nhắm vào phụ nữ và trẻ em gái. AP cho biết doanh nghiệp phục vụ người không đội khăn có thể bị đóng cửa và phạt tiền; chủ cơ sở kinh doanh và tài xế taxi được khuyến khích báo cáo, nếu không có thể bị phạt. Luật còn cho phép người nước ngoài, gồm hàng triệu người Afghanistan sống tại Iran, làm người cung cấp thông tin về phụ nữ không đội hijab, và mở rộng khả năng cảnh sát tiếp cận hình ảnh giám sát tư nhân cùng hình ảnh của một số cơ quan nhà nước.",
+                    "Amnesty nói luật mở rộng quyền của cảnh sát, Bộ Tình báo, tổ chức tình báo của Vệ binh Cách mạng Hồi giáo và lực lượng Basij; đồng thời dành quyền miễn trừ rộng cho người tự ý thực thi nghĩa vụ tôn giáo, trong khi người ngăn cản việc bắt giữ hoặc tấn công có thể bị tù hoặc phạt. Đây là đánh giá của một tổ chức nhân quyền về văn bản luật, và cần được đọc cùng với thực tế pháp lý quan trọng nhất: việc ban hành đã bị tạm dừng."
+                ]
+            },
+            {
+                "h": "Bối cảnh sau cái chết của Mahsa Amini và điều chưa thể kết luận",
+                "p": [
+                    "Cả AP lẫn Amnesty đều đặt luật trong bối cảnh cái chết của Mahsa Amini ngày 16/9/2022 sau khi bị cảnh sát đạo đức bắt vì bị cho là đội hijab không đúng cách. AP ghi nhận đợt trấn áp sau đó làm hơn 500 người chết và hơn 22.000 người bị giam theo số liệu bài báo nêu; những năm tiếp theo, phụ nữ Iran ngày càng phớt lờ quy định hijab hiện hành trên đường phố dù vẫn đối mặt nguy cơ bị bắt hoặc quấy rối.",
+                    "Tổng thống Masoud Pezeshkian từng gọi luật mới là có nhiều câu hỏi và điểm mơ hồ, còn quan chức Iran nói việc thi hành lúc đó là không khả thi. Điểm cần giữ chính xác là: tạm dừng luật khắt khe mới không đồng nghĩa Iran đã bãi bỏ nghĩa vụ đội hijab nói chung, và các nguồn đã đọc không xác nhận một mốc thời gian để luật 74 điều quay lại. Bất kỳ khẳng định nào về tình trạng hiện tại sau thời điểm các nguồn này công bố đều cần kiểm chứng thêm. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Associated Press — Iran pauses the process to implement a new, stricter headscarf law for women, official says",
+                "link": "https://gmg-wdiv-prod.cdn.arcpublishing.com/news/world/2024/12/17/iran-pauses-the-process-to-implement-a-new-stricter-headscarf-law-for-women-official-says/"
+            },
+            {
+                "ten": "Amnesty International — Iran: New compulsory veiling law intensifies oppression of women and girls",
+                "link": "https://www.amnesty.org/en/latest/news/2024/12/iran-new-compulsory-veiling-law-intensifies-oppression-of-women-and-girls/"
+            }
+        ]
+    },
+    {
+        "id": "iq-sua-luat-nhan-than-tuoi-ket-hon-tranh-cai",
+        "nuoc": "iq",
+        "tieuDe": "Iraq sửa Luật Nhân thân 1959: tranh cãi tuổi kết hôn và quyền của tòa án tôn giáo",
+        "tomTat": "Tháng 1/2025, Quốc hội Iraq thông qua sửa đổi Luật Nhân thân năm 1959, trao vai trò lớn hơn cho các quy tắc tôn giáo trong hôn nhân, ly hôn, quyền nuôi con và thừa kế. Các nguồn không thống nhất khi mô tả tuổi kết hôn tối thiểu trong văn bản cuối cùng, vì vậy bài viết tách rõ đề xuất ban đầu, cách báo chí đưa tin lúc thông qua và phân tích muộn hơn của cơ quan tị nạn EU.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sunset_in_Baghdad%2C_Iraq.jpg/960px-Sunset_in_Baghdad%2C_Iraq.jpg",
+        "muc": [
+            {
+                "h": "Từ luật thống nhất năm 1959 tới lựa chọn theo giáo phái",
+                "p": [
+                    "Luật Nhân thân năm 1959 của Iraq từ lâu được coi là một trong những luật gia đình tiến bộ hơn ở Trung Đông vì thống nhất các quy tắc về hôn nhân và bảo vệ phụ nữ trong một văn bản nhà nước. The National cho biết sửa đổi được Quốc hội thông qua vào tháng 1/2025 đã trao cho cơ quan tôn giáo quyền kiểm soát lớn hơn đối với các vấn đề gia đình, bất chấp phản đối của nhà hoạt động và tổ chức nhân quyền.",
+                    "Cơ quan Tị nạn Liên minh châu Âu (EUAA) mô tả cơ chế chi tiết hơn: các cặp vợ chồng Hồi giáo phải khai giáo phái khi ký hợp đồng hôn nhân và chọn chịu sự điều chỉnh của Luật Nhân thân 1959 hay một bộ quy tắc riêng theo giáo phái gọi là mudawana, và không thể thay đổi lựa chọn sau đó. Trong phiên bản cuối cùng mà EUAA phân tích, chỉ các cặp vợ chồng Shia mới có lựa chọn giữa luật 1959 và mudawana theo trường phái Jaafari; các cặp Sunni vẫn chịu Luật Nhân thân."
+                ]
+            },
+            {
+                "h": "Tuổi kết hôn: vì sao các con số 9, 14, 15 và 18 cùng xuất hiện",
+                "p": [
+                    "Đề xuất ban đầu vào tháng 8/2024 gây phẫn nộ vì bị cho là có thể cho phép trẻ em gái kết hôn từ chín tuổi theo một cách diễn giải của trường phái Jaafari. The National đưa tin sau phản ứng công chúng, các nghị sĩ Shia ủng hộ sửa đổi đã điều chỉnh tuổi kết hôn thành 15 vào tháng 1/2025, và kết hôn ở tuổi 14 có thể được phép sau khi tòa án phê chuẩn; trước đó tuổi hợp pháp là 18, chỉ cho phép 15 tuổi trong điều kiện nghiêm ngặt gồm phê chuẩn của thẩm phán và người giám hộ.",
+                    "Tuy nhiên, EUAA viết rằng văn bản cuối cùng của các bộ quy tắc nhân thân quy định tuổi kết hôn tối thiểu trong mudawana phải phù hợp Luật Nhân thân 1959, tức 18 tuổi, hoặc 15 tuổi với sự đồng ý của tòa án dựa trên mức trưởng thành và khả năng thể chất của trẻ. Hai cách mô tả này không hoàn toàn khớp nhau, nên bài viết không khẳng định một ngưỡng duy nhất cho mọi trường hợp. Điều có thể nói chắc chắn từ các nguồn là con số chín tuổi thuộc về đề xuất và tranh luận ban đầu, không nên trình bày như tuổi tối thiểu đã được xác nhận trong văn bản cuối cùng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/13-08-06-bagdad-nachts.jpg/960px-13-08-06-bagdad-nachts.jpg"
+            },
+            {
+                "h": "Hiệu lực bị đình chỉ rồi khôi phục, bộ quy tắc Jaafari thông qua năm 2025",
+                "p": [
+                    "Sửa đổi được đưa vào một gói cùng luật ân xá chung và luật hoàn trả tài sản, nhằm giành ủng hộ của các đảng Sunni và người Kurd theo The National. Cách biểu quyết ba luật cùng lúc gây hỗn loạn và bị một số nghị sĩ coi là vi phạm thủ tục. EUAA cho biết Tòa án Tối cao Liên bang Iraq từng đình chỉ việc thi hành vì bất thường trong quá trình biểu quyết, sau đó sửa đổi có hiệu lực ngày 17/2/2025.",
+                    "EUAA cũng ghi nhận Bộ quy tắc Pháp học Jaafari được Quốc hội Iraq thông qua ngày 27/8/2025. Mốc này quan trọng vì sửa đổi khung năm 2025 trao quyền xây dựng quy tắc chi tiết cho hội đồng tôn giáo; nội dung áp dụng thực tế phụ thuộc vào bộ quy tắc đó và cách tòa án đăng ký, công nhận hôn nhân. The National lúc tháng 1/2025 nói hội đồng khoa học thuộc cơ quan hiến tặng Shia phải soạn bộ quy tắc và trình Quốc hội trong sáu tháng, trong khi EUAA nói thời hạn soạn thảo dự kiến bốn tháng — một khác biệt nữa cho thấy cần thận trọng với chi tiết thủ tục."
+                ]
+            },
+            {
+                "h": "Ly hôn, nuôi con, thừa kế và nguy cơ hôn nhân không đăng ký",
+                "p": [
+                    "Các tổ chức phụ nữ lo ngại sửa đổi làm suy yếu bảo vệ trong ly hôn, quyền nuôi con, thừa kế và cấp dưỡng. EUAA dẫn các phân tích cho rằng sửa đổi vẫn gây rủi ro nghiêm trọng, đặc biệt liên quan hôn nhân tạm thời và không đăng ký, quy định đa thê và cấp dưỡng; đồng thời khi vợ chồng bất đồng về vấn đề gia đình, bộ quy tắc của người chồng được ưu tiên hơn của người vợ theo cách EUAA tóm tắt.",
+                    "EUAA cũng lưu ý sửa đổi giữ nguyên quy định hiện hành của Luật Nhân thân về đa thê, và bày tỏ lo ngại hôn nhân của trẻ em gái chưa đủ tuổi có thể tiếp tục không chính thức hoặc chỉ đăng ký khi đạt tuổi hợp pháp. Những nhận định này là đánh giá rủi ro của các tổ chức được EUAA dẫn lại, không phải số liệu thống kê đã chứng minh mọi hệ quả đều xảy ra. Dù vậy, chúng cho thấy tranh cãi không chỉ nằm ở một con số tuổi kết hôn mà ở việc chuyển quyền quyết định gia đình từ luật thống nhất sang quy tắc giáo phái."
+                ]
+            },
+            {
+                "h": "Cách đọc đúng vụ việc khi nguồn chưa thống nhất",
+                "p": [
+                    "Người ủng hộ sửa đổi lập luận việc cho phép lựa chọn theo trường phái Jaafari phù hợp nguyên tắc Hồi giáo và quyền của cộng đồng Shia, trong khi người phản đối cho rằng quyền của phụ nữ và trẻ em bị gắn với giáo phái thay vì tư cách công dân. The National ghi nhận Human Rights Watch cảnh báo điều này có thể củng cố chủ nghĩa giáo phái; EUAA cũng nhấn mạnh tác động tới bình đẳng giới trong thực thi pháp luật.",
+                    "Vì vậy, tiêu đề giật gân kiểu Iraq hợp pháp hóa kết hôn ở tuổi chín là quá đơn giản so với các nguồn đã đọc. Bức tranh chính xác hơn là Iraq đã mở đường cho bộ quy tắc Jaafari song song với Luật Nhân thân 1959, tuổi kết hôn trong văn bản cuối cùng còn được mô tả khác nhau giữa các nguồn, và rủi ro thực tế nằm ở đăng ký hôn nhân, quyền nuôi con, cấp dưỡng và ly hôn. Bài viết chưa khẳng định ngưỡng tuổi áp dụng cho từng trường hợp cụ thể nếu không có văn bản mudawana và hướng dẫn tòa án tương ứng. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "The National — Iraq revises law to allow girls to be married at 15",
+                "link": "https://www.thenationalnews.com/news/2025/01/22/iraq-marriage-law/"
+            },
+            {
+                "ten": "EUAA — Amendment on Personal Status Law",
+                "link": "https://www.euaa.europa.eu/country-origin-information-report/221-amendment-personal-status-law"
+            }
+        ]
+    },
+    {
+        "id": "ie-luat-toi-pham-thu-ghet-2024",
+        "nuoc": "ie",
+        "tieuDe": "Ireland có luật tội phạm thù ghét riêng từ cuối năm 2024: tấn công vì thù ghét bị phạt nặng hơn",
+        "tomTat": "Đạo luật Tư pháp Hình sự (Tội phạm Thù ghét) 2024 của Ireland có hiệu lực ngày 31/12/2024, tạo các dạng tội tăng nặng khi hành vi được chứng minh là do thù ghét thúc đẩy hoặc thể hiện thù ghét. Luật bảo vệ mười đặc điểm nhận dạng và tách riêng khỏi tội kích động thù ghét trong đạo luật năm 1989 vẫn còn hiệu lực.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ha%27Penny_Bridge_in_Dublin%2C_Ireland.jpg/960px-Ha%27Penny_Bridge_in_Dublin%2C_Ireland.jpg",
+        "muc": [
+            {
+                "h": "Lấp khoảng trống mà Ireland bị chỉ trích nhiều năm",
+                "p": [
+                    "Bộ Tư pháp Ireland cho biết Bộ trưởng Helen McEntee đã ký lệnh đưa Đạo luật Tư pháp Hình sự (Tội phạm Thù ghét) 2024 vào hiệu lực ngày 31/12/2024. Trước đó, Ireland là một trong số ít nước EU chưa có tội danh thù ghét cụ thể trong luật, dù cảnh sát An Garda Síochána vẫn ghi nhận một số vụ việc là tội phạm thù ghét và số vụ ghi nhận tăng 7,5% trong năm 2023 sau khi tăng 29% năm trước đó theo Bộ trưởng.",
+                    "Hội đồng châu Âu và các cơ quan nhân quyền quốc tế từng chỉ trích Ireland vì không có quy định luật định riêng cho tội tăng nặng bởi thù ghét. Đạo luật mới không tạo một tội chung chung mang tên thù ghét; thay vào đó, nó sửa các đạo luật hiện hành để tạo dạng tăng nặng của một số tội cụ thể và coi thù ghét là tình tiết tăng nặng khi tuyên án đối với một số tội khác."
+                ]
+            },
+            {
+                "h": "Mười đặc điểm được bảo vệ",
+                "p": [
+                    "Luật bảo vệ người bị nhắm tới vì chủng tộc, màu da, quốc tịch, tôn giáo, nguồn gốc quốc gia hoặc dân tộc, dòng dõi, khuyết tật, giới, đặc điểm giới tính và xu hướng tình dục. Văn bản luật được OSCE trích dẫn làm rõ tôn giáo bao gồm cả việc không có niềm tin tôn giáo; nguồn gốc quốc gia hoặc dân tộc bao gồm thành viên cộng đồng Traveller; giới bao gồm người chuyển giới và giới khác ngoài nam, nữ.",
+                    "Điểm quan trọng là đặc điểm được bảo vệ có thể là đặc điểm thật hoặc bị người phạm tội cho là có. Trong các điều khoản về phá hoại tài sản và trật tự công cộng, luật xét cả trường hợp nạn nhân bị cho là thành viên của một nhóm được xác định bởi đặc điểm bảo vệ, cũng như trường hợp hành vi bị thúc đẩy toàn bộ hoặc một phần bởi thù ghét đối với nhóm đó. Việc thù ghét còn xuất phát từ yếu tố khác không làm mất tính tăng nặng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ha%27penny_Bridge%2C_Dublin_-_2022-07-20.jpg/960px-Ha%27penny_Bridge%2C_Dublin_-_2022-07-20.jpg"
+            },
+            {
+                "h": "Hai cách chứng minh: động cơ thù ghét hoặc thể hiện thù ghét",
+                "p": [
+                    "Chính phủ Ireland tóm tắt luật áp dụng án tù cao hơn khi tội phạm được chứng minh là do thù ghét thúc đẩy hoặc khi thù ghét được thể hiện. Cách thứ hai, thường gọi là phép thử thể hiện, giúp cơ quan truy tố không chỉ dựa vào việc chứng minh suy nghĩ chủ quan trong đầu người phạm tội tại thời điểm gây án; hành vi, lời nói hoặc dấu hiệu thể hiện thù ghét ngay trước, trong hoặc ngay sau vụ việc có thể là căn cứ theo cấu trúc điều luật.",
+                    "Nếu yếu tố thù ghét không được chứng minh, người bị cáo vẫn có thể bị truy tố về tội gốc như tấn công hoặc phá hoại tài sản. Văn bản luật cho phép tòa kết tội danh gốc khi chứng cứ không đủ cho dạng tăng nặng. Thiết kế này tránh tình trạng toàn bộ vụ án sụp đổ chỉ vì không chứng minh được động cơ, đồng thời giữ nhãn tội phạm thù ghét cho trường hợp yếu tố thù ghét được chứng minh."
+                ]
+            },
+            {
+                "h": "Mức phạt cụ thể trong một số tội tăng nặng",
+                "p": [
+                    "OSCE trích văn bản luật cho thấy phá hoại tài sản tăng nặng bởi thù ghét có thể bị phạt tiền loại B hoặc tù tới 12 tháng khi xét xử rút gọn; khi truy tố theo thủ tục đầy đủ, trường hợp phóng hỏa hoặc một số dạng phá hoại nghiêm trọng có thể bị phạt tiền hoặc tù chung thân, còn trường hợp khác tù tới 12 năm. Hành vi đe dọa, lăng mạ ở nơi công cộng tăng nặng bởi thù ghét bị phạt tiền loại C hoặc tù tới sáu tháng khi xét xử rút gọn.",
+                    "Tấn công nhằm gây thương tích hoặc thực hiện tội có thể truy tố, nếu tăng nặng bởi thù ghét, bị tù tới 12 tháng khi xét xử rút gọn hoặc tới bảy năm khi truy tố đầy đủ, kèm khả năng phạt tiền. Tấn công thông thường tăng nặng bởi thù ghét theo sửa đổi Đạo luật Tội phạm Không Gây Chết Người 1997 bị tù tới chín tháng khi xét xử rút gọn trong đoạn trích đã đọc. Các mức này là trần luật định cho từng tội danh, không phải mức án mặc định cho mọi vụ việc."
+                ]
+            },
+            {
+                "h": "Không thay thế luật kích động thù ghét năm 1989",
+                "p": [
+                    "Bộ Tư pháp nhấn mạnh kích động thù ghét và phát ngôn thù ghét vẫn bị hình sự hóa riêng theo Đạo luật Cấm Kích động Thù ghét 1989, và đạo luật đó vẫn còn hiệu lực. Như vậy, luật năm 2024 chủ yếu xử lý hành vi phạm tội có yếu tố thù ghét như tấn công, phá hoại tài sản và một số hành vi trật tự công cộng, chứ không tự nó viết lại toàn bộ quy định về phát ngôn.",
+                    "Đối với nạn nhân và cơ quan thực thi, thay đổi thực tế là hồ sơ vụ án cần ghi nhận và chứng minh yếu tố thù ghét ngay từ đầu để có thể truy tố dạng tăng nặng. Đối với người bị cáo, cùng một hành vi tấn công hay phá hoại có thể mang hậu quả pháp lý nặng hơn nếu động cơ hoặc biểu hiện thù ghét được chứng minh. Hiệu quả răn đe dài hạn sẽ phụ thuộc vào số vụ được truy tố theo tội danh mới và cách tòa án áp dụng, điều các nguồn đã đọc chưa đánh giá. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Gov.ie — New hate crime legislation comes into force",
+                "link": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/new-hate-crime-legislation-comes-into-force/"
+            },
+            {
+                "ten": "OSCE Hate Crime Reporting — Hate crime legislation in Ireland",
+                "link": "https://hatecrime.osce.org/hate-crime-legislation-ireland"
+            }
+        ]
+    },
+    {
+        "id": "il-sua-doi-13-bao-ve-rieng-tu-du-lieu",
+        "nuoc": "il",
+        "tieuDe": "Israel sửa đổi Luật Bảo vệ Riêng tư lần thứ 13: dữ liệu vị trí và sinh trắc học bị kiểm soát chặt hơn",
+        "tomTat": "Sửa đổi số 13 của Luật Bảo vệ Riêng tư Israel được Knesset thông qua ngày 5/8/2024 và có hiệu lực ngày 14/8/2025. Luật mở rộng khái niệm thông tin cá nhân và thông tin đặc biệt nhạy cảm, thu hẹp đăng ký cơ sở dữ liệu, bắt buộc một số tổ chức bổ nhiệm cán bộ bảo vệ dữ liệu và trao quyền phạt tiền mạnh hơn cho cơ quan quản lý.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/960px-Knesset_front_side_-_2022.jpg",
+        "muc": [
+            {
+                "h": "Cải cách lớn nhất kể từ khi luật ra đời",
+                "p": [
+                    "Baker McKenzie mô tả Sửa đổi 13 nhằm đưa định nghĩa về dữ liệu cá nhân trên máy tính bắt kịp thay đổi công nghệ, xã hội và xu hướng quốc tế như GDPR của EU. ILS Networks, tóm tắt hướng dẫn của Cơ quan Bảo vệ Riêng tư Israel, cho biết Knesset thông qua sửa đổi ngày 5/8/2024, công bố ngày 14/8/2024 và có hiệu lực đúng một năm sau, ngày 14/8/2025.",
+                    "Phạm vi áp dụng rất rộng: bất kỳ ai thu thập, lưu trữ hoặc xử lý thông tin cá nhân vì mục đích kinh doanh trong khu vực tư nhân hay công cộng đều có thể thuộc diện điều chỉnh. Một cơ sở dữ liệu khách hàng, nhân viên hoặc nhà cung cấp vẫn là cơ sở dữ liệu dù nằm trong bảng tính hay hệ thống quản lý khách hàng. Ngoại lệ được nêu gồm cơ sở dữ liệu dùng cho mục đích cá nhân và danh sách chỉ có tên, địa chỉ, thông tin liên lạc của tối đa 100.000 người mà không tiết lộ thêm điều gì."
+                ]
+            },
+            {
+                "h": "Thông tin cá nhân và thông tin đặc biệt nhạy cảm",
+                "p": [
+                    "Thông tin cá nhân nay là mọi dữ liệu về một người đã được xác định hoặc có thể xác định bằng nỗ lực hợp lý, gồm số định danh, vị trí và định danh trực tuyến. Baker McKenzie nêu dữ liệu di truyền, sinh trắc học, tiền án và dữ liệu vị trí thuộc nhóm đặc biệt nhạy cảm; ILS nói danh sách đóng gồm 12 loại, trong đó có thông tin y tế, sinh trắc học, tiền án, vị trí, lương và hoạt động tài chính.",
+                    "Luật cũng thay đổi thuật ngữ quản trị: bên kiểm soát là người quyết định mục đích xử lý, còn bên nắm giữ là bên ngoài xử lý thông tin cho bên kiểm soát, chẳng hạn nhà cung cấp dịch vụ. Khi yêu cầu một người cung cấp dữ liệu, thông báo minh bạch phải nêu hậu quả nếu từ chối, tên và thông tin liên lạc của bên kiểm soát, cùng quyền truy cập và sửa dữ liệu của chủ thể, ngoài các nội dung đã có trước đây về nghĩa vụ cung cấp, mục đích và bên nhận dữ liệu."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jerusalem_Dome_of_the_rock_BW_14.JPG/960px-Jerusalem_Dome_of_the_rock_BW_14.JPG"
+            },
+            {
+                "h": "Đăng ký cơ sở dữ liệu thu hẹp, nhưng thông báo vẫn bắt buộc ở ngưỡng lớn",
+                "p": [
+                    "Sửa đổi gần như bãi bỏ nghĩa vụ đăng ký cơ sở dữ liệu đối với doanh nghiệp tư nhân thông thường. Đăng ký chỉ còn áp dụng cho cơ sở dữ liệu mà mục đích chính là chuyển thông tin cho người khác như một hoạt động kinh doanh hoặc có thu tiền, với hơn 10.000 người, và cho cơ sở dữ liệu của cơ quan công quyền. Baker McKenzie cũng nêu hai nhóm tương tự: cơ sở dữ liệu thu thập để cung cấp cho bên khác và cơ sở dữ liệu do cơ quan công quyền kiểm soát.",
+                    "Nếu cơ sở dữ liệu không phải đăng ký nhưng chứa thông tin đặc biệt nhạy cảm của hơn 100.000 người, tổ chức phải thông báo cho Cơ quan Bảo vệ Riêng tư trong vòng 30 ngày theo ILS. Điểm dễ hiểu lầm là không phải đăng ký không có nghĩa được miễn các nghĩa vụ khác; bảo mật dữ liệu, thông báo cho chủ thể, giới hạn mục đích và trách nhiệm của bên kiểm soát vẫn áp dụng đầy đủ."
+                ]
+            },
+            {
+                "h": "Cán bộ bảo vệ dữ liệu bắt buộc trong bốn trường hợp",
+                "p": [
+                    "Sửa đổi 13 lần đầu đưa vào nghĩa vụ bổ nhiệm cán bộ bảo vệ riêng tư, thường gọi là DPO, trong một số tổ chức. Bốn trường hợp gồm cơ quan công quyền; bên buôn bán dữ liệu có cơ sở dữ liệu chuyển thông tin cho người khác với hơn 10.000 người; tổ chức giám sát hệ thống ở quy mô đáng kể, ví dụ nhà mạng di động và nhà cung cấp tìm kiếm internet; và tổ chức xử lý thông tin nhạy cảm ở quy mô đáng kể như ngân hàng, bảo hiểm, bệnh viện, quỹ y tế.",
+                    "Luật không đặt một con số cố định cho quy mô đáng kể, nên việc đánh giá phụ thuộc từng trường hợp. DPO có thể là người bên ngoài nhưng không được xung đột lợi ích; hướng dẫn của cơ quan quản lý coi vai trò như quản lý hệ thống thông tin hoặc giám đốc công nghệ thường có xung đột. Nói cách khác, đơn vị vận hành hệ thống không nên tự kiểm tra chính mình dưới danh nghĩa DPO."
+                ]
+            },
+            {
+                "h": "Phạt tiền, bồi thường không cần chứng minh thiệt hại và giới hạn cho doanh nghiệp nhỏ",
+                "p": [
+                    "Cơ quan Bảo vệ Riêng tư được tăng quyền giám sát, điều tra và phạt tiền, kể cả vi phạm quy định bảo mật dữ liệu. ILS tóm tắt mức phạt vi phạm bảo mật từ 1.000 đến 4.000 shekel cho mỗi vi phạm ở cơ sở dữ liệu mức cơ bản, tới 80.000 shekel ở mức trung bình và tới 320.000 shekel ở mức cao; cơ sở dữ liệu mức cao có từ một triệu người trở lên bị nhân đôi. Không đăng ký hoặc không thông báo có thể bị phạt 150.000 shekel theo ví dụ được nêu.",
+                    "Một cá nhân có thể kiện đòi tới 10.000 shekel mà không cần chứng minh thiệt hại đối với một số vi phạm theo ILS, và thời hiệu đặc biệt hai năm bị bãi bỏ để áp dụng thời hiệu chung bảy năm. Doanh nghiệp siêu nhỏ và nhỏ có thể xin trần phạt dựa trên doanh thu, và tổng mức phạt không vượt 5% doanh thu hằng năm; tự dừng vi phạm và báo cáo có thể được giảm 30%, tổng mức giảm tối đa 70%. Các con số này lấy từ bản tóm tắt hướng dẫn, nên tổ chức cụ thể cần đối chiếu văn bản luật và quy định bảo mật trước khi áp dụng. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Baker McKenzie — Key Data & Cybersecurity Laws: Israel",
+                "link": "https://resourcehub.bakermckenzie.com/en/resources/global-data-and-cyber-handbook/emea/israel/topics/key-data-and-cybersecurity-laws"
+            },
+            {
+                "ten": "ILS Networks — Israel Privacy Protection Law Amendment 13",
+                "link": "https://www.ils.co.il/en/articles/privacy-amendment-13"
+            }
+        ]
+    },
+    {
+        "id": "jm-luat-sung-2022-toi-thieu-15-nam",
+        "nuoc": "jm",
+        "tieuDe": "Jamaica giữ án tối thiểu 15 năm cho sở hữu súng trái phép, chính phủ nói chưa thể nới luật",
+        "tomTat": "Đạo luật Súng (Cấm, Hạn chế và Quản lý) 2022 của Jamaica thay thế đạo luật năm 1967 và áp án tù tối thiểu bắt buộc 15 năm cho sở hữu súng đơn thuần trái phép, trong khi tích trữ từ ba vũ khí bị cấm trở lên, buôn bán hoặc chế tạo vũ khí bị cấm có thể bị tù chung thân. Năm 2026, Bộ trưởng Tư pháp vẫn bảo vệ mức phạt mạnh, chỉ để ngỏ xem xét trường hợp ngoại lệ.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kingston_-_King_Street%2C_showing_public_buildings.jpg/960px-Kingston_-_King_Street%2C_showing_public_buildings.jpg",
+        "muc": [
+            {
+                "h": "Đạo luật 2022 thay khung pháp lý từ năm 1967",
+                "p": [
+                    "Jamaica Observer đưa tin Thượng viện thông qua dự luật súng vào tháng 9/2022 sau tranh luận gay gắt về án chung thân bắt buộc và án tối thiểu cho nhiều tội liên quan đến súng. Đạo luật Súng (Cấm, Hạn chế và Quản lý) 2022 nhằm hiện đại hóa tội danh, hình phạt và tiền phạt, đồng thời răn đe mạnh hơn việc nhập khẩu và sử dụng vũ khí trái phép hoặc bị cấm, thay cho đạo luật năm 1967.",
+                    "Chính phủ đã nhượng bộ ở điểm gây tranh cãi nhất: sở hữu đơn thuần một khẩu súng trái phép không còn bị án chung thân bắt buộc như đề xuất ban đầu. Thay vào đó, người bị kết án đối mặt án tối thiểu bắt buộc 15 năm và tối đa 25 năm theo điều khoản đã sửa. Sự thay đổi này vẫn giữ Jamaica trong nhóm có hình phạt sở hữu súng rất nặng, nhưng phân biệt sở hữu đơn thuần với các hành vi nguy hiểm hơn như tích trữ, buôn bán và chế tạo."
+                ]
+            },
+            {
+                "h": "Tích trữ, buôn bán và chế tạo vũ khí bị cấm: chung thân, ân xá sau 20 năm",
+                "p": [
+                    "Án chung thân bắt buộc và án tối thiểu vẫn gắn với một số tội nghiêm trọng, gồm tích trữ từ ba vũ khí bị cấm trở lên, buôn bán vũ khí bị cấm và chế tạo loại vũ khí đó. Theo Jamaica Observer, người bị kết án các tội này đủ điều kiện xét ân xá sau 20 năm. Ngưỡng ba vũ khí là điểm phân biệt quan trọng giữa sở hữu một khẩu súng trái phép và hành vi bị coi là tích trữ kho vũ khí.",
+                    "Sở hữu súng với ý định gây thương tích bị phạt tới 20 năm sau điều chỉnh nhằm xử lý chênh lệch với sở hữu đơn thuần. Gây thương tích cho người khác có thể bị tù chung thân, đủ điều kiện ân xá sau 15 năm; gây thiệt hại nghiêm trọng cho tài sản bị tù tới 15 năm trong bản tóm tắt của Jamaica Observer. Đạo luật cũng được dự kiến rà soát sau năm năm thay vì bảy năm như đề xuất trước đó."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kingston_-_King_Street%2C_looking_south.jpg/960px-Kingston_-_King_Street%2C_looking_south.jpg"
+            },
+            {
+                "h": "Tranh luận về quyền quyết định của tòa án",
+                "p": [
+                    "Phe đối lập cảnh báo án tối thiểu bắt buộc tước quyền cân nhắc của thẩm phán và có thể khiến hầu hết vụ án phải đưa ra xét xử, vì bị cáo ít động cơ nhận tội khi mức án sàn đã rất cao. Thượng nghị sĩ Donna Scott Mottley được dẫn lời nói Jamaica từ lâu đã có luật chống súng mạnh dưới cả hai chính phủ, nhưng đàn áp và hình phạt nặng không tự nó giải quyết được tội phạm; bà nhấn mạnh cần bắt được người phạm tội và xử lý nguyên nhân xã hội.",
+                    "Phía chính phủ lập luận Quốc hội, không phải ngành tư pháp, là cơ quan xác định tội danh và hình phạt, đồng thời cho rằng khung luật cũ đã lỗi thời hàng chục năm. Tranh luận này phản ánh xung đột quen thuộc trong chính sách hình sự: án sàn cao gửi tín hiệu răn đe và bảo đảm tính nhất quán, nhưng làm giảm khả năng phân biệt giữa người tàng trữ súng cho băng nhóm và trường hợp ít nguy hiểm hơn. Các nguồn đã đọc không cung cấp đánh giá độc lập đầy đủ về tác động nhân quả của luật đối với số vụ giết người."
+                ]
+            },
+            {
+                "h": "Năm 2026: Bộ trưởng Tư pháp nói luật đang phát huy tác dụng",
+                "p": [
+                    "Tháng 9/2026, Cơ quan Thông tin Jamaica dẫn lời Bộ trưởng Tư pháp và Hiến pháp Delroy Chuck nói hình phạt mạnh phải được duy trì đối với tội súng nghiêm trọng, đặc biệt khi súng được dùng trong tội phạm bạo lực. Ông nói thẳng chính phủ lúc này không thể thay đổi luật và cho rằng luật rõ ràng đang phát huy tác dụng, đồng thời thừa nhận có ý kiến khác nhau về việc liệu giảm số vụ giết người có trực tiếp nhờ luật súng hay không.",
+                    "Bộ trưởng cho biết đã gặp đại diện Hiệp hội Luật sư Jamaica về những lo ngại quanh luật, trong đó có án tối thiểu 15 năm cho sở hữu súng trái phép. Chính phủ sẵn sàng xem xét trường hợp ngoại lệ, gồm súng giả hoặc trường hợp vũ khí không được dùng để phạm tội khi bị phát hiện. Tuy nhiên, ông nhấn mạnh lợi ích và sang chấn của nạn nhân phải là yếu tố quan trọng, và án nhẹ có thể làm giảm tinh thần của cảnh sát khi đối mặt tội phạm có súng."
+                ]
+            },
+            {
+                "h": "Điều người dân và du khách cần hiểu đúng",
+                "p": [
+                    "Thông điệp thực tế từ các nguồn là sở hữu súng không có giấy phép ở Jamaica không phải vi phạm hành chính nhẹ; ngay cả sở hữu đơn thuần cũng mang án sàn 15 năm. Các hành vi liên quan nhiều vũ khí, buôn bán, chế tạo hoặc gây thương tích bị xử lý nặng hơn nhiều, tới chung thân. Vì vậy, việc mượn, giữ hộ hoặc vận chuyển súng của người khác cũng có thể tạo rủi ro pháp lý cực lớn, dù bài viết không thay thế việc kiểm tra định nghĩa sở hữu và giấy phép trong văn bản luật.",
+                    "Điểm chưa rõ là chính phủ có sửa luật để tạo ngoại lệ cho súng giả hoặc trường hợp không dùng súng phạm tội hay không, và nếu sửa thì tiêu chí sẽ ra sao. Tính tới nguồn chính thức tháng 9/2026 đã đọc, đó mới là khả năng xem xét, không phải thay đổi đã ban hành. Người đọc không nên dựa vào kỳ vọng nới luật trong tương lai để đánh giá rủi ro hiện tại. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Jamaica Observer — Senate passes new firearms Bill",
+                "link": "https://www.jamaicaobserver.com/2022/09/24/senate-passes-new-firearms-bill/"
+            },
+            {
+                "ten": "Jamaica Information Service — Strong Penalties Must Be Maintained for Serious Firearm Offences – Minister Chuck",
+                "link": "https://jis.gov.jm/strong-penalties-must-be-maintained-for-serious-firearm-offences-minister-chuck/"
+            }
+        ]
+    },
+    {
+        "id": "jo-luat-toi-pham-mang-tin-gia-phat-nang",
+        "nuoc": "jo",
+        "tieuDe": "Jordan phạt tin giả và 'ám sát nhân cách' trên mạng: tù từ ba tháng, phạt tới 20.000 dinar",
+        "tomTat": "Luật Tội phạm Mạng sửa đổi năm 2023 của Jordan tăng mạnh hình phạt đối với phỉ báng trực tuyến và 'ám sát nhân cách', lên tù ít nhất ba tháng và/hoặc phạt 5.000 đến 20.000 dinar Jordan. Liên Hợp Quốc và Human Rights Watch cảnh báo nhiều tội danh diễn đạt mơ hồ như tin giả, kích động bất hòa và xúc phạm tôn giáo có thể bóp nghẹt biểu đạt trực tuyến.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amman_Citadel.jpg/960px-Amman_Citadel.jpg",
+        "muc": [
+            {
+                "h": "Luật mới thay thế khung năm 2015 sau quá trình thông qua rất nhanh",
+                "p": [
+                    "Văn phòng Cao ủy Nhân quyền Liên Hợp Quốc (OHCHR) cho biết dự luật tội phạm mạng được trình Quốc hội Jordan ngày 15/7/2023, thông qua ngày 2/8 và được Quốc vương phê chuẩn ngày 12/8/2023. Tốc độ này làm dấy lên lo ngại về minh bạch và sự tham gia của công chúng. Luật mới thay thế Luật Tội phạm Mạng năm 2015, văn bản trước đó từng bị dùng để bắt giữ nhiều nhà hoạt động và nhà báo vì cáo buộc phỉ báng.",
+                    "OHCHR không phủ nhận nhu cầu xử lý tội phạm mạng, nhưng cho rằng luật mới hạn chế và hình sự hóa quá mức hoạt động trực tuyến của cá nhân và tổ chức. Các điểm bị chỉ trích gồm phạt nội dung có thể xúc phạm cơ quan thực thi pháp luật, phạt việc vượt qua địa chỉ IP, và cho phép gỡ bỏ hoặc chặn nội dung mà không có giám sát tư pháp thích đáng theo đánh giá của OHCHR."
+                ]
+            },
+            {
+                "h": "Khung phạt chung và mức phạt cho phỉ báng trực tuyến",
+                "p": [
+                    "Theo OHCHR, luật quy định án tù từ một tuần tới ba năm và phạt tiền từ khoảng 423 đô la Mỹ tới 105.000 đô la, tương ứng 300 tới 75.000 dinar Jordan, tùy tội danh. Đây là khung chung cho nhiều hành vi khác nhau, không phải mọi bài đăng bị coi là sai đều chịu mức tối đa. Việc xác định mức phạt cụ thể cần đối chiếu điều khoản bị truy tố và bản án của tòa.",
+                    "Human Rights Watch nêu rõ hơn nhóm tội gây tranh cãi: sửa đổi năm 2023 tăng hình phạt phỉ báng trực tuyến hoặc 'ám sát nhân cách' lên tù ít nhất ba tháng và/hoặc phạt 5.000 đến 20.000 dinar Jordan, tương đương khoảng 7.000 đến 28.000 đô la Mỹ theo quy đổi của tổ chức này. Mức phạt tiền tối thiểu 5.000 dinar đã là gánh nặng lớn đối với cá nhân, ngay cả khi tòa không áp dụng án tù."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Amman%2C_Jordan.jpg/960px-Amman%2C_Jordan.jpg"
+            },
+            {
+                "h": "Các khái niệm mơ hồ: tin giả, vô đạo đức, kích động bất hòa",
+                "p": [
+                    "OHCHR liệt kê các tội danh diễn đạt rộng và mơ hồ gồm thúc đẩy, xúi giục, hỗ trợ hoặc kích động vô đạo đức; ám sát nhân cách; kích động nổi loạn hoặc phá hoại đoàn kết dân tộc; và khinh thường tôn giáo. Theo OHCHR, những công thức này nhắm vào nội dung biểu đạt trực tuyến, có thể diễn giải rộng và không đáp ứng yêu cầu về tính hợp pháp, mục đích chính đáng, cần thiết và tương xứng trong luật nhân quyền quốc tế.",
+                    "Human Rights Watch cũng ghi nhận luật Jordan hình sự hóa phát ngôn bị coi là chỉ trích Quốc vương, nước ngoài, quan chức và cơ quan nhà nước, Hồi giáo, Kitô giáo, cùng phát ngôn phỉ báng. Trong môi trường đó, ranh giới giữa chỉ trích chính sách, đưa tin sai do nhầm lẫn và tội tin giả có thể trở nên khó dự đoán đối với nhà báo, nhà hoạt động và người dùng mạng xã hội thông thường."
+                ]
+            },
+            {
+                "h": "Thực thi năm 2024 và cam kết rà soát",
+                "p": [
+                    "Human Rights Watch cho biết sau chỉ trích công chúng và khuyến nghị của Hội đồng Nhân quyền Liên Hợp Quốc, Jordan đồng ý vào năm 2024 sẽ rà soát các sửa đổi. Tuy nhiên, báo cáo thế giới năm 2025 của tổ chức này vẫn ghi nhận nhà chức trách bắt giữ và quấy rối người bất đồng chính kiến, nhà báo trong năm 2024, đồng thời dùng các luật mơ hồ để hạn chế tự do ngôn luận và hoạt động ôn hòa.",
+                    "Một số vụ việc được nêu gồm nhà báo Hiba Abu Taha bị tuyên một năm tù vào tháng 6/2024 vì bài viết chỉ trích cáo buộc vận chuyển hàng hóa tới Israel qua Jordan, và nhà báo Ahmed Hassan al-Zoubi bị giam vào tháng 7/2024 để chấp hành án một năm vì bài đăng Facebook tháng 12/2022 chỉ trích cách nhà chức trách xử lý đình công tài xế xe tải. Human Rights Watch cũng ghi nhận cáo buộc theo luật tội phạm mạng mới đối với bốn nhà hoạt động trong các vụ biểu tình ủng hộ Palestine cuối năm 2023 và đầu năm 2024. Các vụ việc này cho thấy rủi ro không chỉ nằm trên văn bản."
+                ]
+            },
+            {
+                "h": "Bài học cho người đăng nội dung tại Jordan",
+                "p": [
+                    "Đối với người sống, làm việc hoặc đưa tin tại Jordan, điểm cần nhớ là bài đăng mạng xã hội có thể bị truy tố không chỉ vì xâm nhập hệ thống hay lừa đảo, mà vì nội dung bị coi là phỉ báng, tin giả, kích động bất hòa hoặc xúc phạm tôn giáo. Mức phạt cho phỉ báng trực tuyến và ám sát nhân cách có thể bắt đầu từ ba tháng tù và/hoặc 5.000 dinar, trong khi khung chung của luật còn cao hơn nhiều đối với tội danh khác.",
+                    "Các nguồn đã đọc không cho thấy cam kết rà soát năm 2024 đã dẫn tới bãi bỏ hay sửa đổi cụ thể các điều khoản gây tranh cãi. Vì vậy, không nên khẳng định luật đã được nới lỏng. Người cần đánh giá rủi ro cho một bài đăng, bài báo hoặc chiến dịch cụ thể phải xem xét nguyên văn điều khoản bị áp dụng và thực tiễn truy tố tại Jordan, thay vì chỉ dựa vào tóm tắt nhân quyền. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "OHCHR — Jordan: Concerns over cybercrime legislation and shrinking of civic space",
+                "link": "https://www.ohchr.org/en/press-briefing-notes/2023/08/jordan-concerns-over-cybercrime-legislation-and-shrinking-civic-space?sub-site=HRC"
+            },
+            {
+                "ten": "Human Rights Watch — World Report 2025: Jordan",
+                "link": "https://www.hrw.org/world-report/2025/country-chapters/jordan"
+            }
+        ]
+    },
+    {
+        "id": "kz-hinh-su-hoa-bao-luc-gia-dinh-2024",
+        "nuoc": "kz",
+        "tieuDe": "Kazakhstan hình sự hóa lại đánh đập và gây hại sức khỏe nhẹ trong bạo lực gia đình từ năm 2024",
+        "tomTat": "Ngày 15/4/2024, Tổng thống Kazakhstan Kassym-Jomart Tokayev ký các luật tăng bảo vệ phụ nữ và trẻ em, khôi phục trách nhiệm hình sự đối với gây hại sức khỏe nhẹ và đánh đập từng bị bãi bỏ năm 2017. Luật cũng tăng án cho bạo lực với trẻ em, hình sự hóa quấy rối tình dục người dưới 16 tuổi và lập trung tâm hỗ trợ gia đình.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Trip_to_Astana_%282015-10-24%29_01.jpg/960px-Trip_to_Astana_%282015-10-24%29_01.jpg",
+        "muc": [
+            {
+                "h": "Hai đạo luật được ký ngày 15/4/2024",
+                "p": [
+                    "Trang chính thức của chính phủ Kazakhstan cho biết Tổng thống Kassym-Jomart Tokayev ngày 15/4/2024 ban hành luật sửa đổi các văn bản pháp luật về bảo vệ quyền phụ nữ và an toàn trẻ em, cùng luật sửa Bộ luật Vi phạm Hành chính về cùng chủ đề. Thượng viện thông qua ngày 11/4 sau khi hạ viện Mazhilis phê chuẩn ngày 21/2. Chính phủ mô tả đây là luật đầu tiên trong khu vực Cộng đồng các Quốc gia Độc lập đưa ra các biện pháp mới ở quy mô như vậy.",
+                    "Luật được xây dựng cùng Ủy viên Quyền Trẻ em, nghị sĩ và cơ quan nhà nước theo chỉ đạo của tổng thống. Mục tiêu không chỉ tăng hình phạt mà còn xây dựng hạ tầng hỗ trợ người dễ bị tổn thương và phòng ngừa bạo lực. Times of Central Asia đặt cải cách trong bối cảnh biểu tình trong và ngoài nước sau phiên tòa xét xử vụ Saltanat Nukenova bị chồng sát hại vào tháng 11/2023, vụ việc làm dấy lên phong trào đòi chấm dứt bạo lực gia đình."
+                ]
+            },
+            {
+                "h": "Đánh đập và gây hại nhẹ trở lại là tội hình sự",
+                "p": [
+                    "Thay đổi cốt lõi là khôi phục trách nhiệm hình sự đối với cố ý gây hại sức khỏe nhẹ và đánh đập, vốn bị bãi bỏ năm 2017. Theo Times of Central Asia, gây hại sức khỏe nhẹ có thể bị phạt tiền hoặc tù tới hai năm; đánh đập được phân loại lại là tội hình sự và có thể bị giam tới 50 ngày. Cố ý gây thương tích trung bình hoặc nghiêm trọng bị tù tới tám năm, và hình phạt nhẹ hơn như hạn chế tự do bị loại bỏ đối với nhóm hành vi này theo bản tóm tắt đã đọc.",
+                    "Luật cũng thay đổi cách hiểu hành vi tra tấn và hiếp dâm trong bối cảnh bạo lực lặp lại. Trước đây, để truy cứu tra tấn cần chứng minh đánh đập và hành vi bạo lực có hệ thống; nay hành vi bạo lực với sự tàn ác cực độ và lạm dụng nhằm gây đau đớn cho nạn nhân có thể thuộc diện này, với án tới bảy năm. Yêu cầu nạn nhân hiếp dâm phải chịu bạo lực có hệ thống cũng bị loại bỏ. Người phạm tội có thể bị cách ly 30 ngày và cấm liên lạc với nạn nhân."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Astana_Day_Celebration.jpg/960px-Astana_Day_Celebration.jpg"
+            },
+            {
+                "h": "Trẻ em: chung thân cho giết, hiếp dâm và tấn công tình dục trẻ vị thành niên",
+                "p": [
+                    "Chính phủ Kazakhstan cho biết trách nhiệm hình sự nay áp dụng với người xúi giục, hỗ trợ hoặc tuyên truyền tự tử; quấy rối tình dục người dưới 16 tuổi lần đầu bị hình sự hóa; hình phạt bắt cóc và giam giữ trái phép trẻ vị thành niên tăng mạnh. Bắt nạt, gồm bắt nạt trên mạng, đối với trẻ vị thành niên lần đầu chịu trách nhiệm hành chính. Trường học phải báo ngay cho cơ quan thực thi pháp luật hành vi trái pháp luật do hoặc chống lại trẻ vị thành niên.",
+                    "Times of Central Asia nêu mức cụ thể: giết người, hiếp dâm hoặc tấn công tình dục trẻ vị thành niên đối mặt hình phạt nặng nhất là tù chung thân; bắt cóc trẻ em tăng từ 7 đến 12 năm lên 10 đến 15 năm; tước tự do trái phép trẻ vị thành niên bị 5 đến 10 năm thay vì tối đa năm năm trước đây. Người phạm tội chống trẻ vị thành niên, từ gây hại sức khỏe tới bắt cóc và giết người, không thể thoát trách nhiệm hình sự bằng hòa giải với nạn nhân. Bắt nạt có thể bị cảnh cáo và phạt tiền, áp dụng với cha mẹ nếu người gây ra từ 12 đến 16 tuổi."
+                ]
+            },
+            {
+                "h": "Trung tâm hỗ trợ gia đình và biện pháp phòng ngừa",
+                "p": [
+                    "Luật đặt nền tảng pháp lý cho trung tâm liên lạc về vấn đề gia đình và bảo vệ quyền phụ nữ, trẻ em; cơ quan nhà nước phải phối hợp và thông báo cho trung tâm về việc xử lý kiến nghị của công dân. Các trung tâm hỗ trợ gia đình thuộc cơ quan hành pháp địa phương cung cấp dịch vụ chuyên biệt cho nạn nhân bạo lực gia đình, gồm hỗ trợ tâm lý, pháp lý và xã hội theo Times of Central Asia.",
+                    "Một đơn vị chuyên trách chống bạo lực gia đình trong Bộ Nội vụ cũng được nêu trong kế hoạch thực thi. Luật còn cấm cưỡng ép trẻ dưới 16 tuổi xuống phương tiện giao thông công cộng vì không trả tiền vé, và quy định hỗ trợ tâm lý bắt buộc đối với người phạm tội theo quyết định tòa án. Những biện pháp này cho thấy cải cách không chỉ dựa vào án tù mà còn cố gắng tạo đầu mối tiếp nhận và hỗ trợ nạn nhân."
+                ]
+            },
+            {
+                "h": "Giới hạn còn lại và điều chưa thể đánh giá từ nguồn đã đọc",
+                "p": [
+                    "Các nguồn đã đọc ca ngợi việc hình sự hóa lại đánh đập và gây hại nhẹ, nhưng hiệu quả thực tế phụ thuộc vào việc cảnh sát tiếp nhận tố cáo, bảo vệ nạn nhân khỏi trả thù, và trung tâm hỗ trợ có đủ nhân lực, ngân sách hay không. Chính phủ Kazakhstan trình bày luật như bước tiến về công bằng xã hội và không khoan nhượng với bạo lực; đó là tuyên bố chính sách, chưa phải đánh giá độc lập về số vụ bạo lực giảm bao nhiêu sau cải cách.",
+                    "Bài viết cũng không khẳng định mọi hành vi bạo lực tâm lý hay kiểm soát cưỡng ép đều đã được hình sự hóa thành tội danh riêng, vì các nguồn tóm tắt tập trung vào gây hại sức khỏe, đánh đập, tra tấn, tội tình dục và tội chống trẻ em. Người cần áp dụng luật vào vụ việc cụ thể phải đối chiếu điều khoản Bộ luật Hình sự và Bộ luật Vi phạm Hành chính sau sửa đổi, thay vì chỉ dựa vào thông cáo và bài phân tích. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Gov.kz — President Tokayev Signs Laws Aimed at Protecting the Rights of Women and Safety of Children",
+                "link": "https://www.gov.kz/org/mfa-unesco/press/news/details/752849?lang=en"
+            },
+            {
+                "ten": "The Times of Central Asia — Kazakhstan President Signs Landmark Legislation on Domestic Violence",
+                "link": "https://timesca.com/kazakhstan-president-drives-landmark-legislation-protecting-women-from-violence/"
+            }
+        ]
+    },
+    {
+        "id": "ki-luat-xay-dung-2024-tiep-can-nguoi-khuyet-tat",
+        "nuoc": "ki",
+        "tieuDe": "Kiribati có Luật Xây dựng 2024 bắt buộc tiêu chuẩn tiếp cận, nhưng đa số tòa nhà công vẫn khó vào",
+        "tomTat": "Đoàn Kiribati báo cáo trước Liên Hợp Quốc rằng Luật Xây dựng 2024 quy định tiêu chuẩn tiếp cận trong mọi tòa nhà công mới và Bộ Quy chuẩn Xây dựng 2024 yêu cầu đường dốc, tay vịn cùng tiện ích tiếp cận được. Tuy nhiên, Ủy ban Quyền của Người Khuyết tật lo ngại đa số tòa nhà công hiện hữu vẫn không tiếp cận được, chưa có kế hoạch, ngân sách và thời hạn cải tạo rõ ràng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/960px-South_Tarawa_from_the_air.jpg",
+        "muc": [
+            {
+                "h": "Luật Xây dựng 2024 và cam kết trước Liên Hợp Quốc",
+                "p": [
+                    "Tại phiên xem xét báo cáo đầu tiên của Kiribati về Công ước Quyền của Người Khuyết tật vào tháng 8/2025, trưởng đoàn Kaaro Neeti, Thứ trưởng Bộ Tư pháp, nói Luật Xây dựng Kiribati 2024 quy định tiêu chuẩn tiếp cận trong mọi tòa nhà công mới. Nhà nước cũng đã cải thiện tiếp cận không gian công cộng, giao thông và dịch vụ bằng đường dốc, nhà vệ sinh tiếp cận được, phiên dịch ngôn ngữ ký hiệu và biển chữ nổi Braille.",
+                    "Kiribati phê chuẩn Công ước năm 2013 và chính sách khuyết tật quốc gia 2018–2025 đặt trọng tâm vào tiếp cận, giáo dục hòa nhập, chăm sóc sức khỏe, việc làm và trao quyền. Luật xây dựng vì vậy không đứng riêng lẻ; nó là công cụ pháp lý để biến cam kết tiếp cận thành yêu cầu đối với công trình mới, trong bối cảnh quốc đảo thấp này còn đối mặt tác động nặng nề của biến đổi khí hậu và cô lập địa lý."
+                ]
+            },
+            {
+                "h": "Bộ Quy chuẩn Xây dựng 2024: đường dốc, tay vịn, tiện ích tiếp cận",
+                "p": [
+                    "Đoàn Kiribati cho biết Bộ Hạ tầng và Năng lượng Bền vững đang triển khai Bộ Quy chuẩn Xây dựng 2024, trong đó yêu cầu đường dốc, tay vịn và tiện ích tiếp cận được. Chính phủ đồng thời đánh giá kết cấu và đưa khuyến nghị cho các tòa nhà chưa có tiện ích tiếp cận, đồng thời nâng cao năng lực của người đánh giá khả năng tiếp cận của hạ tầng.",
+                    "Ủy ban Liên Hợp Quốc vẫn đặt câu hỏi về cơ chế thực thi Bộ Quy chuẩn và tiêu chuẩn tiếp cận, vì khả năng tiếp cận ở nhiều lĩnh vực còn có vấn đề, gồm giao thông, cơ sở sân bay và văn phòng chính phủ. Câu hỏi đó cho thấy có quy chuẩn trên giấy chưa đủ; cần kiểm tra, nghiệm thu và chế tài hoặc biện pháp khắc phục khi công trình mới không đáp ứng. Các nguồn đã đọc không nêu mức phạt cụ thể của Luật Xây dựng 2024, nên bài viết không suy đoán khung xử phạt."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tarawa_Kiribati2.jpg/960px-Tarawa_Kiribati2.jpg"
+            },
+            {
+                "h": "Khoảng trống lớn nhất: tòa nhà hiện hữu chưa được cải tạo",
+                "p": [
+                    "Tháng 9/2025, Ủy ban Quyền của Người Khuyết tật bày tỏ lo ngại rằng bất chấp Luật Xây dựng 2024 và cuộc kiểm toán tiếp cận quốc gia, đa số tòa nhà công gồm tòa án, cơ sở y tế, trường học và nhà ở vẫn không tiếp cận được. Ủy ban nhấn mạnh chưa có kế hoạch, ngân sách hoặc thời hạn rõ ràng cho việc cải tạo, đồng thời thiếu tiêu chuẩn tiếp cận cho giao thông và công nghệ thông tin, truyền thông, cùng thực thi yếu.",
+                    "Ủy ban thúc giục Kiribati thúc đẩy thiết kế phổ quát trong chính sách và kế hoạch hành động khuyết tật quốc gia sửa đổi, ưu tiên cải tạo các tòa nhà công đã kiểm toán, và xây dựng luật cùng tiêu chuẩn tiếp cận trong giao thông, truyền thông, gồm dịch vụ khẩn cấp. Đây là điểm phân biệt quan trọng: luật tác động mạnh nhất tới tòa nhà công mới, trong khi đời sống hằng ngày của người khuyết tật vẫn phụ thuộc vào kho công trình cũ chưa được nâng cấp."
+                ]
+            },
+            {
+                "h": "Tiếp cận trong thiên tai và biến đổi khí hậu",
+                "p": [
+                    "Ủy ban cũng lo ngại khung biến đổi khí hậu và thiên tai của Kiribati, gồm Chính sách Biến đổi Khí hậu, Kế hoạch Triển khai Chung Kiribati và luật thiên tai, chưa chú ý đủ tới người khuyết tật. Các khoảng trống gồm hệ thống cảnh báo sớm tiếp cận được, dịch vụ sơ tán, nơi trú ẩn và tiếp cận bình đẳng với viện trợ nhân đạo.",
+                    "Khuyến nghị của Ủy ban là bảo đảm hòa nhập khuyết tật trong mọi chính sách khí hậu và thiên tai, với tham vấn chặt chẽ người khuyết tật và tổ chức đại diện của họ; bảo đảm tiếp cận bình đẳng viện trợ; và làm cho thông tin, truyền thông, quá trình ra quyết định hoàn toàn tiếp cận được. Đối với một quốc gia đảo san hô thấp, tiêu chuẩn xây dựng không chỉ là đường dốc ở cửa tòa nhà mà còn liên quan nơi trú ẩn, đường sơ tán và cảnh báo mà mọi người đều nhận được."
+                ]
+            },
+            {
+                "h": "Điều chưa rõ: ngày hiệu lực, phạm vi và chế tài",
+                "p": [
+                    "Các nguồn Liên Hợp Quốc đã đọc xác nhận sự tồn tại của Luật Xây dựng 2024, yêu cầu tiêu chuẩn tiếp cận cho tòa nhà công mới và việc triển khai Bộ Quy chuẩn Xây dựng 2024. Tuy nhiên, chúng không cho biết ngày luật chính thức có hiệu lực, phạm vi áp dụng chi tiết theo từng đảo hay loại công trình tư nhân, thủ tục cấp phép, hay mức phạt khi vi phạm. Bài viết vì vậy không khẳng định các chi tiết đó.",
+                    "Đánh giá công bằng nhất từ nguồn hiện có là Kiribati đã có bước tiến pháp lý rõ ràng về tiếp cận trong xây dựng mới, nhưng kết quả thực tế còn bị giới hạn bởi công trình hiện hữu, giao thông, truyền thông và chuẩn bị thiên tai. Việc theo dõi tiếp theo cần xem chính phủ có công bố kế hoạch cải tạo kèm ngân sách, thời hạn và báo cáo thực thi hay không, thay vì chỉ dựa vào cam kết tại phiên xem xét quốc tế. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "UN Geneva — Experts of the Committee on the Rights of Persons with Disabilities Commend Kiribati’s Disability Policy Framework",
+                "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2025/08/examen-de-kiribati-au-crpd-le-pays-dispose-dun-cadre-pour-faire?ref=en.thrinv.com"
+            },
+            {
+                "ten": "OHCHR — UN disability rights committee publishes findings on DPRK, Finland, Kiribati, Maldives, and State of Palestine",
+                "link": "https://www.ohchr.org/en/press-releases/2025/09/un-disability-rights-committee-publishes-findings-dprk-finland-kiribati"
+            }
+        ]
+    },
+    {
+        "id": "kw-luat-giao-thong-2025-phat-nang",
+        "nuoc": "kw",
+        "tieuDe": "Kuwait siết luật giao thông từ 22/4/2025: dùng điện thoại phạt 75 dinar, vượt đèn đỏ 150 dinar",
+        "tomTat": "Sắc lệnh Luật số 5 năm 2025 của Kuwait tăng mạnh phạt giao thông từ ngày 22/4/2025, thay khung cũ đã tồn tại gần nửa thế kỷ. Dùng điện thoại khi lái xe tăng từ 5 lên 75 dinar Kuwait, không thắt dây an toàn từ 10 lên 30 dinar, vượt đèn đỏ và lái xe liều lĩnh ở mức hòa giải 150 dinar, còn lái xe dưới ảnh hưởng rượu hoặc ma túy có thể bị tù tới năm năm nếu gây thương tích hoặc chết người.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kuwait_City_from_Sulaibikhat.jpg/960px-Kuwait_City_from_Sulaibikhat.jpg",
+        "muc": [
+            {
+                "h": "Hiệu lực sau 90 ngày công bố trên công báo",
+                "p": [
+                    "Kuwait Times đưa tin Bộ Nội vụ Kuwait thông báo luật giao thông mới được công bố trên công báo Kuwait Al-Youm và áp dụng sau 90 ngày, từ ngày 22/4/2025. Trong ba tháng chờ đợi, mức phạt cũ vẫn áp dụng. Bài báo tháng 4/2025 xác định văn bản là Sắc lệnh Luật số 5 năm 2025, sửa đổi luật giao thông với mục tiêu tăng an toàn đường bộ và ngăn lái xe liều lĩnh.",
+                    "Mức phạt thấp nhất được nêu là 15 dinar Kuwait cho đỗ xe nơi cấm, tăng từ 5 dinar; mức cao nhất có thể tới 5.000 dinar khi lái xe dưới ảnh hưởng rượu hoặc ma túy gây thương tích nghiêm trọng hoặc chết người. Bộ Nội vụ phân biệt tiền hòa giải nếu vụ việc không đưa ra tòa và hình phạt tòa án áp dụng nếu truy tố, vì vậy cùng một hành vi có thể có hai con số khác nhau tùy cách xử lý."
+                ]
+            },
+            {
+                "h": "Điện thoại, dây an toàn, tốc độ và đỗ xe dành cho người khuyết tật",
+                "p": [
+                    "Phạt dùng điện thoại di động khi lái xe tăng từ 5 lên 75 dinar; Kuwait Times tháng 4/2025 mở rộng nhóm mất tập trung gồm trang điểm hoặc ăn khi lái xe cũng bị phạt 75 dinar. Không thắt dây an toàn tăng gấp ba, từ 10 lên 30 dinar. Vượt tốc độ bị phạt 70 đến 150 dinar tùy mức vượt, tăng từ khung 20 đến 50 dinar trước đây.",
+                    "Xe gây tiếng ồn lớn, khí thải có hại hoặc rò rỉ chất có hại tăng từ 10 lên 75 dinar. Đỗ xe tại chỗ dành cho người khuyết tật tăng gấp 15 lần, lên 150 dinar. Lái xe không có giấy phép hoặc sau khi giấy phép bị thu giữ bị phạt 75 dinar; để trẻ dưới 10 tuổi ngồi ghế trước, không thắt dây hoặc không có người trông ở ghế sau bị phạt 50 dinar; không tuân thủ vạch đường, biển báo cũng 50 dinar; lái xe dưới tốc độ tối thiểu bị phạt 30 dinar."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kuwait_City_Sunset_View.jpg/960px-Kuwait_City_Sunset_View.jpg"
+            },
+            {
+                "h": "Vượt đèn đỏ, đua xe và chở khách không phép",
+                "p": [
+                    "Lái xe liều lĩnh, vượt đèn đỏ và đua xe trên đường đều có mức hòa giải 150 dinar, tăng gấp ba so với trước theo Kuwait Times. Nếu đưa ra tòa, vượt đèn đỏ và lái xe liều lĩnh có thể dẫn tới tù tới ba năm và phạt bổ sung; đua xe trái phép, lái xe vào khu vực cấm và chở khách không có giấy phép có thể bị tù một đến ba năm hoặc phạt 600 đến 1.000 dinar, hoặc cả hai.",
+                    "Cần lưu ý tiêu đề một bài Kuwait Times ghi phạt 450 dinar cho lái xe liều lĩnh và vượt đèn đỏ, nhưng nội dung bài và bài trước đó đều nêu mức hòa giải 150 dinar cùng khả năng tòa án phạt nặng hơn. Bài viết này dùng con số 150 dinar cho mức hòa giải vì được hai bài thống nhất trong phần nội dung, và không khẳng định 450 dinar là mức áp dụng chung. Không nhường đường cho xe khẩn cấp bị phạt 75 dinar và trong một số trường hợp tù tới ba tháng."
+                ]
+            },
+            {
+                "h": "Rượu, ma túy: tù và phạt theo hậu quả",
+                "p": [
+                    "Lái xe dưới ảnh hưởng rượu hoặc ma túy bị phạt 1.000 đến 3.000 dinar và tù một đến hai năm. Nếu gây thiệt hại tài sản công hoặc tư, mức phạt là 2.000 đến 3.000 dinar kèm tù một đến ba năm. Nếu gây chết người hoặc thương tích, phạt từ 2.000 đến 5.000 dinar kèm tù hai đến năm năm. Đây là nhóm hình phạt nặng nhất trong các nguồn đã đọc và cho thấy luật phân tầng rõ theo hậu quả.",
+                    "Ngoài tiền phạt, cảnh sát được trao quyền rộng hơn, gồm bắt giữ tại chỗ đối với vi phạm giao thông nghiêm trọng. Kuwait Times cho biết cán bộ giao thông có quyền tư pháp ngay cả khi ngoài giờ hoặc mặc thường phục, và có thể gọi tuần tra chính thức hoặc điều tra viên giao thông khi cần giữ xe hoặc người lái. Người đi xe đạp và xe điện scooter cũng thuộc diện điều chỉnh; vi phạm của người đi xe đạp có mức hòa giải tại chỗ 20 dinar và phạt tòa án 45 đến 75 dinar."
+                ]
+            },
+            {
+                "h": "Người nước ngoài chỉ sở hữu một xe và camera thông minh",
+                "p": [
+                    "Luật mới giới hạn người nước ngoài chỉ sở hữu một phương tiện đăng ký dưới tên mình. Người lần đầu nhận giấy phép lái xe có thể bị thu hồi giấy phép nếu phạm hai vi phạm trong năm đầu tiên. Luật cũng quy định điều kiện tạm giữ xe, phí và việc bán xe không có người nhận theo quyết định của Bộ trưởng Nội vụ, dù các nguồn đã đọc không nêu chi tiết biểu phí.",
+                    "Để thực thi, Bộ Nội vụ triển khai camera thông minh thế hệ thứ sáu dùng trí tuệ nhân tạo, có thể phát hiện dùng điện thoại, không thắt dây an toàn, rẽ trái phép, đi ngược chiều và dừng trong ô vàng. Camera điểm-tới-điểm tính tốc độ trung bình giữa hai điểm cố định; camera toàn cảnh phát hiện đỗ xe trái phép, lái trên vỉa hè và ùn tắc; camera di động trên xe tuần tra đường cao tốc và khu vực xa. Kuwait Times dẫn thông tin hệ thống Rased góp phần giảm 55% vi phạm vượt đèn đỏ, nhưng đây là số liệu do bài báo nêu, chưa phải đánh giá độc lập trong nguồn đã đọc. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Kuwait Times — New traffic law goes into effect from April 22",
+                "link": "https://kuwaittimes.com/article/23836/kuwait/other-news/new-traffic-law-goes-into-effect-from-april-22/"
+            },
+            {
+                "ten": "Kuwait Times — Kuwait enforces tougher traffic laws Tuesday",
+                "link": "https://kuwaittimes.com/article/26783/kuwait/kuwait-enforces-tougher-traffic-laws-tuesday/amp/"
+            }
+        ]
+    },
+    {
+        "id": "kg-bao-luc-gia-dinh-giam-sat-dien-tu-2025",
+        "nuoc": "kg",
+        "tieuDe": "Kyrgyzstan tăng phạt bạo lực gia đình năm 2025: giam hành chính tới 14 ngày, giám sát điện tử tới 3 tháng",
+        "tomTat": "Luật sửa đổi được Quốc hội Kyrgyzstan thông qua ngày 11/9/2025 và được Tổng thống ký trong tháng 10/2025, tăng thời hạn giam hành chính đối với bạo lực gia đình từ 7 lên 14 ngày. Luật cũng bổ sung hành vi rình rập, cho phép tòa áp dụng hạn chế kèm giám sát điện tử tới ba tháng và yêu cầu đánh giá rủi ro với mỗi tin báo.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/City_Hall%2C_Bishkek.jpg/960px-City_Hall%2C_Bishkek.jpg",
+        "muc": [
+            {
+                "h": "Luật sửa đổi hai văn bản cùng lúc",
+                "p": [
+                    "Theo hãng tin quốc gia Kabar, Tổng thống Sadyr Zhaparov đã ký Luật sửa đổi một số văn bản lập pháp, gồm Bộ luật về các hành vi vi phạm và Luật về an toàn, bảo vệ khỏi bạo lực gia đình. Quốc hội Zhogorku Kenesh thông qua văn bản ngày 11/9/2025; Asia-Plus ghi ngày ký là 16/10/2025, còn Kabar đăng tin ngày 17/10/2025.",
+                    "Mục tiêu được nêu là thực hiện tốt hơn các cam kết quốc tế về chống bạo lực đối với phụ nữ, trong đó có Tuyên bố của Liên Hợp Quốc về xóa bỏ bạo lực đối với phụ nữ năm 1993 và Công ước CEDAW năm 1979. Luật cũng gắn với kế hoạch hành động quốc gia về bình đẳng giới giai đoạn 2022-2024 của Kyrgyzstan."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bishkek_P9170507_014_%2840103613941%29.jpg/960px-Bishkek_P9170507_014_%2840103613941%29.jpg"
+            },
+            {
+                "h": "Giam hành chính tăng từ 7 lên 14 ngày",
+                "p": [
+                    "Điểm thay đổi dễ thấy nhất là thời hạn giam giữ hành chính đối với bạo lực gia đình được tăng từ 7 ngày lên 14 ngày, tức gấp đôi mức trước đây theo cách diễn đạt của Asia-Plus. Đây là chế tài hành chính, không đồng nghĩa mọi vụ bạo lực gia đình đều chỉ xử lý hành chính, vì hành vi gây hậu quả nghiêm trọng hơn vẫn có thể thuộc phạm vi hình sự theo quy định khác.",
+                    "Việc tăng thời hạn cho thấy nhà lập pháp muốn tạo khoảng cách bảo vệ dài hơn cho nạn nhân ngay sau vụ việc, đồng thời tăng tính răn đe. Tuy vậy, các nguồn đã đọc không nêu chi tiết toàn bộ khung chế tài theo từng mức độ hành vi, nên không nên suy diễn rằng mọi trường hợp đều bị giam đúng 14 ngày."
+                ]
+            },
+            {
+                "h": "Giám sát điện tử và hành vi rình rập",
+                "p": [
+                    "Luật đưa vào cơ chế cấm hoặc hạn chế do tòa án áp dụng kèm giám sát điện tử, với thời hạn tối đa ba tháng. Đây là biện pháp nhằm kiểm soát việc tuân thủ các hạn chế sau vụ bạo lực, thay vì chỉ dựa vào cam kết của người vi phạm hoặc việc nạn nhân tự trình báo khi bị tiếp cận trái phép.",
+                    "Điều 70 về bạo lực gia đình trong Bộ luật về các hành vi vi phạm cũng được bổ sung thuật ngữ rình rập (stalking). Việc gọi tên hành vi này trong luật giúp cơ quan thực thi có căn cứ rõ hơn khi xử lý việc theo dõi, quấy rối kéo dài, vốn có thể là dấu hiệu leo thang trước bạo lực thể chất."
+                ]
+            },
+            {
+                "h": "Không hoàn thành chương trình cải tạo cũng bị giam",
+                "p": [
+                    "Người không hoàn thành chương trình cải tạo theo yêu cầu hoặc không tuân thủ các hạn chế kèm giám sát điện tử do tòa áp dụng có thể bị giam từ 7 đến 14 ngày. Quy định này biến chương trình cải tạo và điều kiện giám sát thành nghĩa vụ có chế tài, thay vì biện pháp mang tính khuyến nghị.",
+                    "Song song đó, cơ quan nội vụ được trao thẩm quyền đánh giá rủi ro đối với mỗi thông báo về bạo lực gia đình. Đánh giá rủi ro ngay từ đầu giúp phân loại vụ việc nguy hiểm, quyết định biện pháp bảo vệ phù hợp và tránh xử lý mọi tin báo theo cùng một mức độ."
+                ]
+            },
+            {
+                "h": "Ý nghĩa và giới hạn của thông tin hiện có",
+                "p": [
+                    "Các nguồn đều thống nhất về những điểm chính: tăng giam hành chính, giám sát điện tử tới ba tháng, bổ sung rình rập, chế tài 7-14 ngày khi vi phạm chương trình cải tạo hoặc điều kiện giám sát, và đánh giá rủi ro từng vụ. Đây là bước siết chặt cả về xử phạt lẫn phòng ngừa.",
+                    "Điều chưa rõ từ các nguồn đã đọc là ngày hiệu lực cụ thể và toàn văn điều khoản chuyển tiếp, vì tin Kabar và Asia-Plus tập trung vào nội dung sửa đổi. Người đọc vì vậy chỉ nên khẳng định luật đã được thông qua và ký trong năm 2025, không tự suy ra mốc áp dụng chi tiết nếu chưa tra văn bản chính thức. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Kabar — Kyrgyzstan toughens penalties for domestic violence",
+                "link": "https://en.kabar.kg/news/kyrgyzstan-toughens-penalties-for-domestic-violence/"
+            },
+            {
+                "ten": "Asia-Plus — Kyrgyzstan increases penalties for domestic violence under new law",
+                "link": "https://asiaplus.news/en/2025/10/20/kyrgyzstan-increases-penalties-for-domestic-violence-under-new-law/"
+            }
+        ]
+    },
+    {
+        "id": "lv-vi-pham-len-trung-phat-nguong-10000-euro-2025",
+        "nuoc": "lv",
+        "tieuDe": "Latvia phân định vi phạm lệnh trừng phạt từ 10/6/2025: dưới 10.000 euro xử phạt hành chính, từ mức này có thể bị truy cứu hình sự",
+        "tomTat": "Từ ngày 10/6/2025, Latvia áp dụng khung trách nhiệm mới đối với vi phạm lệnh trừng phạt quốc tế và trong nước. Hàng hóa, dịch vụ bị trừng phạt có giá trị dưới 10.000 euro thuộc diện xử phạt hành chính với mức phạt tối đa 10.000 euro cho cá nhân và 30.000 euro cho pháp nhân, trong khi vụ việc quy mô đáng kể từ 10.000 euro có thể bị xử lý hình sự.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Riga_%2833844464828%29.jpg/960px-Riga_%2833844464828%29.jpg",
+        "muc": [
+            {
+                "h": "Sửa đổi đồng thời ba đạo luật",
+                "p": [
+                    "Cơ quan Tình báo Tài chính Latvia (FIU) cho biết các sửa đổi có hiệu lực ngày 10/6/2025 nhằm tăng hình phạt hình sự, tạo cơ chế trách nhiệm hành chính mới và đơn giản hóa việc báo cáo vi phạm lệnh trừng phạt. Ba văn bản được sửa là Luật về lệnh trừng phạt quốc tế và lệnh trừng phạt quốc gia, Luật Hình sự và luật về thủ tục thi hành, áp dụng Luật Hình sự.",
+                    "Các sửa đổi này chuyển hóa Chỉ thị (EU) 2024/1226 về định nghĩa tội phạm và hình phạt đối với vi phạm biện pháp hạn chế của Liên minh châu Âu. Với tư cách thành viên EU, Latvia phải bảo đảm vi phạm lệnh trừng phạt bị xử lý bằng chế tài hiệu quả, tương xứng và có tính răn đe."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Fluss-lv-D%C3%BCna.png/960px-Fluss-lv-D%C3%BCna.png"
+            },
+            {
+                "h": "Ngưỡng 10.000 euro phân định hai loại trách nhiệm",
+                "p": [
+                    "Theo FIU, trách nhiệm hình sự áp dụng với hành vi liên quan hàng hóa và dịch vụ bị trừng phạt khi vi phạm ở quy mô đáng kể, cụ thể giá trị hàng hóa hoặc dịch vụ không dưới 10.000 euro. Hành vi bao gồm mua, bán, đưa hàng qua biên giới Latvia, cung cấp dịch vụ môi giới, hỗ trợ kỹ thuật hoặc dịch vụ liên quan, hay thực hiện hành vi bị cấm khác với hàng hóa đó.",
+                    "Ngược lại, nếu giá trị dưới 10.000 euro, vụ việc được xử lý theo trách nhiệm hành chính. Cách phân định theo giá trị giúp cơ quan chức năng xử lý nhanh các vi phạm nhỏ, đồng thời dành thủ tục hình sự cho vụ việc lớn hơn, nhưng vẫn bảo đảm hàng hóa bị trừng phạt có thể bị tịch thu theo cơ chế liên quan."
+                ]
+            },
+            {
+                "h": "Mức phạt hành chính tối đa 10.000 và 30.000 euro",
+                "p": [
+                    "FIU nêu rõ mức phạt hành chính tối đa là 10.000 euro đối với cá nhân và 30.000 euro đối với pháp nhân. Cơ quan Thuế quốc gia Latvia (VID) diễn đạt cùng khung này bằng đơn vị phạt: cá nhân bị phạt tới 2.000 đơn vị, pháp nhân từ 2.000 đến 6.000 đơn vị, mỗi đơn vị tương đương 5 euro.",
+                    "VID cũng được trao quyền tiến hành thủ tục hành chính đối với các vi phạm thuộc diện này từ ngày 10/6/2025. Điều này có ý nghĩa thực tế với nhà nhập khẩu, xuất khẩu, đơn vị làm thủ tục hải quan và nhà cung cấp dịch vụ liên quan hàng hóa, vì họ là nhóm dễ tiếp xúc với giao dịch bị kiểm soát."
+                ]
+            },
+            {
+                "h": "Hàng chiến lược và vũ khí không chỉ nhìn vào giá trị",
+                "p": [
+                    "Ngưỡng tiền không phải tiêu chí duy nhất. FIU nhấn mạnh ngưỡng trách nhiệm hình sự hiện hành vẫn được giữ đối với hàng hóa có tầm quan trọng chiến lược, súng và bộ phận thiết yếu của súng, đạn dược, hàng hóa hoặc công nghệ phục vụ mục đích quân sự, cùng các đối tượng của lệnh trừng phạt tài chính theo ngành hoặc có mục tiêu cụ thể.",
+                    "VID cũng mô tả khoản riêng trong Điều 84 Luật Hình sự cho nhóm hàng chiến lược, vũ khí, đạn dược và công nghệ quân sự. Vì vậy, một giao dịch giá trị nhỏ nhưng liên quan mặt hàng nhạy cảm không thể tự cho rằng chỉ bị phạt hành chính."
+                ]
+            },
+            {
+                "h": "Báo cáo vi phạm về một đầu mối và lưu ý về nguồn",
+                "p": [
+                    "Sửa đổi đơn giản hóa thủ tục báo cáo vi phạm hoặc hành vi lách lệnh trừng phạt bằng cách chỉ định FIU là cơ quan duy nhất tiếp nhận báo cáo. Việc tập trung đầu mối nhằm giảm tình trạng doanh nghiệp và cá nhân không biết gửi thông tin cho cơ quan nào, đồng thời giúp cơ quan nhà nước tổng hợp dấu hiệu vi phạm tốt hơn.",
+                    "Cần lưu ý trang VID có vài dòng diễn đạt chưa nhất quán về ngày và ngưỡng so với thông báo của FIU, nên bài này dựa vào FIU cho ngưỡng từ 10.000 euro và mốc 10/6/2025, đồng thời dùng VID để đối chiếu mức đơn vị phạt và thẩm quyền thủ tục. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Financial Intelligence Unit of Latvia — New types of penalties and simplified procedures: the new penalty framework in Latvia",
+                "link": "http://sankcijas.fid.gov.lv/en/aktualitates/6"
+            },
+            {
+                "ten": "State Revenue Service of Latvia — Amendments on administrative penalties for infringements of sanctions enter into force on 10 June 2025",
+                "link": "https://www.vid.gov.lv/en/article/10-june-2025-amendments-legislation-administrative-penalties-infringements-sanctions-enter-force"
+            }
+        ]
+    },
+    {
+        "id": "lb-bi-mat-ngan-hang-mo-ho-so-10-nam-2025",
+        "nuoc": "lb",
+        "tieuDe": "Lebanon thu hẹp bí mật ngân hàng năm 2025: cơ quan giám sát được xem hồ sơ truy hồi 10 năm",
+        "tomTat": "Ngày 24/4/2025, Quốc hội Lebanon thông qua sửa đổi bí mật ngân hàng với 87 phiếu trong tổng số 128 ghế, cho phép các cơ quan được ủy quyền, gồm kiểm toán độc lập, tiếp cận hồ sơ ngân hàng của 10 năm trước. Đây là nỗ lực thứ ba sửa quy định này và là điều kiện Quỹ Tiền tệ Quốc tế yêu cầu trong chương trình cải cách.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/960px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+        "muc": [
+            {
+                "h": "Thông qua ngày 24/4/2025 với 87 phiếu",
+                "p": [
+                    "Reuters, qua bản tin đăng trên AGBI, cho biết Quốc hội Lebanon thông qua luật bí mật ngân hàng mới vào ngày thứ Năm 24/4/2025. Hãng thông tấn quốc gia Lebanon ghi nhận luật được thông qua với 87 phiếu tại Quốc hội 128 ghế, trong lúc phái đoàn Lebanon dự hội nghị mùa xuân IMF - Ngân hàng Thế giới tại Washington.",
+                    "Rassi Law xác định văn bản là Luật số 1 ngày 24/4/2025, sửa Điều 7 của Luật Bí mật ngân hàng năm 1956 và Điều 150 của Bộ luật Tiền tệ và Tín dụng. Việc nêu rõ điều khoản bị sửa cho thấy đây không phải bãi bỏ toàn bộ chế độ bí mật ngân hàng, mà là mở rộng quyền tiếp cận cho chủ thể và trường hợp được luật định."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Beirut_Souks.jpg/960px-Beirut_Souks.jpg"
+            },
+            {
+                "h": "Hồ sơ được xem ngược lại 10 năm",
+                "p": [
+                    "Điểm cốt lõi là các cơ quan được ủy quyền có thể tiếp cận hồ sơ ngân hàng trong 10 năm trước. Reuters nêu kiểm toán độc lập thuộc nhóm được tiếp cận; Rassi Law bổ sung ngân hàng trung ương, Ủy ban Kiểm soát Ngân hàng và các cơ quan giám sát khác cũng có thể nhận thông tin ngân hàng với phạm vi truy hồi 10 năm.",
+                    "Khoảng truy hồi dài có ý nghĩa đặc biệt vì khủng hoảng tài chính Lebanon bùng phát từ năm 2019 và nhiều giao dịch trong giai đoạn khủng hoảng cần được kiểm tra. Doanh nghiệp và giám đốc từng chuyển tiền, nhận chuyển khoản hoặc dùng trung gian trong những năm đó được khuyến nghị rà soát hồ sơ để giải trình nguồn và mục đích giao dịch."
+                ]
+            },
+            {
+                "h": "Vì sao IMF coi các bản sửa trước là chưa đủ",
+                "p": [
+                    "Đây là lần thứ ba Quốc hội Lebanon tìm cách sửa quy định bí mật ngân hàng. Theo Reuters, các bản trước bị IMF đánh giá chưa đủ, một phần vì chưa trao quyền tiếp cận dữ liệu ngân hàng cho đủ số cơ quan nhà nước. Bản năm 2025 vì thế mở rộng cả chủ thể được xem lẫn chiều sâu thời gian của hồ sơ.",
+                    "Sửa đổi năm 2022 đã mở một cánh cửa, còn luật tháng 4/2025 mở rộng thêm theo yêu cầu của IMF. Mục tiêu được kỳ vọng là hỗ trợ chống tham nhũng, rửa tiền, trốn thuế và gỡ vướng cho quá trình tái cấu trúc hệ thống ngân hàng, vốn gắn với việc người gửi tiền mất khả năng tiếp cận tiền gửi trong khủng hoảng."
+                ]
+            },
+            {
+                "h": "Không phải mọi bí mật ngân hàng đều biến mất",
+                "p": [
+                    "Rassi Law lưu ý Quốc hội đã loại bỏ cách diễn đạt rộng về mọi tội phạm tài chính khỏi dự thảo ban đầu, nên phạm vi tiếp cận không phải không giới hạn. Quyền xem hồ sơ thuộc về cơ quan giám sát được ủy quyền và trong các trường hợp luật quy định, không đồng nghĩa công chúng hay bất kỳ cơ quan nào cũng được xem tài khoản của người dân.",
+                    "Sự phân biệt này quan trọng để tránh hiểu sai rằng Lebanon đã xóa bỏ hoàn toàn bí mật ngân hàng. Thay đổi thực chất là thu hẹp lá chắn bí mật trước cơ quan giám sát và kiểm toán, trong khi bí mật vẫn áp dụng ở các tình huống khác ngoài phạm vi luật cho phép."
+                ]
+            },
+            {
+                "h": "Một bước cải cách, chưa phải toàn bộ gói giải quyết khủng hoảng",
+                "p": [
+                    "Reuters nhấn mạnh Lebanon vẫn còn phải thông qua luật tái cấu trúc ngân hàng và luật về khoảng trống tài chính. Vì vậy, sửa đổi bí mật ngân hàng là điều kiện mở đường cho kiểm toán, điều tra và đàm phán với IMF, nhưng tự nó không quyết định người gửi tiền được hoàn trả bao nhiêu hay thua lỗ được phân bổ thế nào.",
+                    "Hiệu quả thực tế sẽ phụ thuộc vào việc cơ quan giám sát, kiểm toán và cơ quan điều tra sử dụng quyền tiếp cận mới ra sao, cũng như các luật tiếp theo có được thông qua hay không. Đây là điểm cần theo dõi thay vì kết luận rằng chỉ một sửa đổi đã giải quyết xong khủng hoảng ngân hàng Lebanon. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Reuters via AGBI — Lebanon passes banking secrecy law",
+                "link": "https://www.agbi.com/banking-finance/2025/04/lebanon-passes-banking-secrecy-law/"
+            },
+            {
+                "ten": "Rassi Law — Banking Secrecy Is No Longer a Shield: What Lebanon's 2025 Reform Means for Companies and Directors",
+                "link": "https://rassilaw.com/2026/11/18/lebanon-banking-secrecy-law-2025-companies-directors/"
+            }
+        ]
+    },
+    {
+        "id": "ls-sua-doi-hien-phap-lan-thu-muoi-2025",
+        "nuoc": "ls",
+        "tieuDe": "Lesotho sửa Hiến pháp lần thứ mười năm 2025: 5 ngôn ngữ chính thức, tuổi thành niên 18, Quốc hội tự chủ hơn",
+        "tomTat": "Đạo luật sửa đổi Hiến pháp lần thứ mười năm 2025 của Lesotho được công bố trên Công báo ngày 13/8/2025 và có hiệu lực từ ngày công bố. Văn bản công nhận Sesotho, tiếng Anh, isiXhosa, isiPhuthi và ngôn ngữ ký hiệu là ngôn ngữ chính thức, ấn định tuổi thành niên 18, mở rộng quyền khởi kiện vì lợi ích công và tăng tự chủ cho Quốc hội.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Maseru_City_CBD.jpg/960px-Maseru_City_CBD.jpg",
+        "muc": [
+            {
+                "h": "Công báo ngày 13/8/2025, hiệu lực từ ngày công bố",
+                "p": [
+                    "Văn bản chính thức là Đạo luật số 2 năm 2025, sửa Hiến pháp Lesotho năm 1993. Điều 1 của đạo luật quy định văn bản có tên gọi Sửa đổi Hiến pháp lần thứ mười và bắt đầu có hiệu lực vào ngày công bố trên Công báo; số Công báo đặc biệt ghi ngày 13/8/2025.",
+                    "Đây là một gói sửa đổi rộng, không chỉ chạm một điều khoản. Danh mục điều khoản cho thấy sửa đổi bao phủ ngôn ngữ chính thức, tuổi thành niên, hành động khẳng định cho nhóm bị thiệt thòi, khởi kiện vì lợi ích công, tổ chức Quốc hội, tài chính, nhân quyền, chống tham nhũng, an ninh quốc gia và truyền thông."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Maletsunyanefalls.JPG/960px-Maletsunyanefalls.JPG"
+            },
+            {
+                "h": "Năm ngôn ngữ chính thức và tuổi thành niên 18",
+                "p": [
+                    "Điều 3 sửa đổi quy định ngôn ngữ chính thức của Lesotho gồm Sesotho, tiếng Anh, isiXhosa, isiPhuthi và ngôn ngữ ký hiệu. Bất kỳ ngôn ngữ chính thức nào cũng có thể dùng trong quy trình lập pháp, hành chính, tư pháp, giao dịch, văn bản chính thức hoặc làm ngôn ngữ giảng dạy, và văn bản không bị tuyên vô hiệu chỉ vì dùng một trong các ngôn ngữ đó.",
+                    "Điều 3A mới ấn định tuổi thành niên là 18 tuổi; người chưa đủ 18 là người chưa thành niên và trẻ em trong Hiến pháp là người dưới 18 tuổi. Chính phủ cũng phải dịch tài liệu của mình sang ít nhất hai ngôn ngữ chính thức và bảo đảm truyền thông chính thức được dịch sang ngôn ngữ ký hiệu và chữ Braille, tùy các yếu tố cân nhắc được luật nêu."
+                ]
+            },
+            {
+                "h": "Hành động khẳng định và khởi kiện vì lợi ích công",
+                "p": [
+                    "Điều 20A mới yêu cầu Nhà nước thực hiện hành động khẳng định vì các nhóm bị thiệt thòi do giới tính, tuổi tác, khuyết tật hoặc lý do khác hình thành từ lịch sử hay pháp luật, nhằm khắc phục bất bình đẳng. Quốc hội có nhiệm vụ ban hành luật để thực thi điều khoản này, nên hiệu quả cụ thể còn phụ thuộc luật triển khai.",
+                    "Điều 22A mở rộng quyền tiếp cận tòa án khi quyền hiến định bị xâm phạm hoặc bị đe dọa. Người khởi kiện có thể là người tự bảo vệ lợi ích của mình, người hành động thay người không thể tự hành động, thành viên của một nhóm, người vì lợi ích công, hoặc hiệp hội vì lợi ích của thành viên; tòa có thể cấp biện pháp khắc phục thích hợp, gồm tuyên bố về quyền."
+                ]
+            },
+            {
+                "h": "Quốc hội tự chủ, giám sát chi tiêu và điều ước",
+                "p": [
+                    "Điều 54 mới tuyên bố Quốc hội tự chủ và độc lập, gồm Nhà vua, Thượng viện và Quốc hội lập pháp cấp dưới (National Assembly). Ngân sách cho Quốc hội được phân bổ theo tỷ lệ phần trăm hoặc mô hình do đạo luật của Quốc hội quy định, thay vì hoàn toàn phụ thuộc quyết định hành pháp.",
+                    "Điều 70 trao cho Quốc hội quyền làm luật, phân bổ ngân sách, giám sát chi tiêu công và hiệu quả hoạt động của chính quyền địa phương, cơ quan hành pháp và cơ quan nhà nước khác. Quốc hội cũng phê chuẩn công ước và điều ước quốc tế trước khi phê chuẩn hoặc gia nhập, trừ các biên bản ghi nhớ không ràng buộc và văn kiện tương tự; đồng thời phải lập Văn phòng Ngân sách Quốc hội."
+                ]
+            },
+            {
+                "h": "Ủy ban nhân quyền, chống tham nhũng và tranh luận triển khai",
+                "p": [
+                    "Gói sửa đổi còn lập Dịch vụ Quốc hội và Ủy ban Dịch vụ Quốc hội tự chủ, sửa chương về Ủy ban Nhân quyền và thêm chương về Ủy ban Độc lập Chống tham nhũng và Đạo đức Lesotho. Phân tích trên NewsDay cho rằng các cơ quan này được tăng độc lập khỏi hành pháp để giám sát công chức và tiếp nhận khiếu nại của người dân.",
+                    "NewsDay cũng lưu ý bản cuối cùng đã thu hẹp một số đề xuất ban đầu, chẳng hạn việc nghị sĩ chuyển đảng bị giới hạn chặt hơn và chỉ áp dụng với nghị sĩ khu vực bầu cử trong điều kiện nhất định. Vì nhiều điều khoản cần luật triển khai, người đọc nên phân biệt nguyên tắc hiến định đã có hiệu lực với cơ chế vận hành chi tiết còn chờ văn bản dưới luật. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Government Gazette of Lesotho — Tenth Amendment to the Constitution Act, 2025 (Act No. 2 of 2025)",
+                "link": "https://ewm.eusee.global/assets/gravity_forms/1-0d0cb925a448c9c23b984f4a631719ee/2025/08/Act-No.-2-of-2025-1.pdf"
+            },
+            {
+                "ten": "NewsDay Lesotho — Part 2: Lesotho's journey to reform: What we expected vs. what we got with Act No. 2 of 2025",
+                "link": "https://newsdayonline.co.ls/part-2-lesothos-journey-to-reform-what-we-expected-vs-what-we-got-with-act-no-2-of-2025/"
+            }
+        ]
+    },
+    {
+        "id": "lr-quan-ly-chi-tieu-thue-uu-dai-2025",
+        "nuoc": "lr",
+        "tieuDe": "Liberia triển khai Luật Quản lý chi tiêu thuế 2025: lập sổ đăng ký ưu đãi, báo cáo hằng năm, giữ hồ sơ 7 năm",
+        "tomTat": "Liberia chính thức ra mắt Luật Quản lý chi tiêu thuế năm 2025 vào ngày 7/7/2026 tại Monrovia, tạo khung pháp lý đầu tiên cho việc phê duyệt, đăng ký, giám sát, đánh giá và báo cáo các ưu đãi thuế. Luật lập Sổ đăng ký chi tiêu thuế quốc gia, yêu cầu đánh giá tác động tài khóa trước khi cấp ưu đãi mới và buộc bên hưởng ưu đãi giữ hồ sơ bảy năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Liberia%2C_Africa_-_panoramio_%28256%29.jpg/960px-Liberia%2C_Africa_-_panoramio_%28256%29.jpg",
+        "muc": [
+            {
+                "h": "Ra mắt tại Monrovia ngày 7/7/2026",
+                "p": [
+                    "Bộ Tài chính và Kế hoạch Phát triển Liberia cùng Cơ quan Thuế Liberia ra mắt Luật Quản lý chi tiêu thuế năm 2025 tại Tòa thị chính Monrovia ngày 7/7/2026. Thứ trưởng Tài chính Anthony G. Myers gọi đây là bước quan trọng để tăng minh bạch và trách nhiệm giải trình trong quản lý ưu đãi, miễn giảm thuế.",
+                    "Theo Liberian Observer, luật tạo hệ thống toàn diện để xác định, đo lường, báo cáo và giám sát chi tiêu thuế, gồm các khoản khấu trừ và ưu đãi cấp cho doanh nghiệp, cá nhân. Đây được giới thiệu là khung pháp lý toàn diện đầu tiên bao phủ xin cấp, phê duyệt, đăng ký, quản lý, giám sát, đánh giá và báo cáo trên mọi lĩnh vực kinh tế."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mesurado_River_%286831730706%29.jpg/960px-Mesurado_River_%286831730706%29.jpg"
+            },
+            {
+                "h": "Ưu đãi thuế được coi như khoản chi công",
+                "p": [
+                    "Logic của luật là ưu đãi thuế tuy có thể thu hút đầu tư, tạo việc làm, thúc đẩy công nghiệp hóa và tăng trưởng, nhưng đồng thời là nguồn thu Nhà nước từ bỏ. Vì vậy, ưu đãi phải được quản lý với mức giám sát, minh bạch và trách nhiệm tương tự chi tiêu công, thay vì cấp rời rạc và khó theo dõi.",
+                    "Phạm vi áp dụng rất rộng: kỳ nghỉ thuế, miễn thuế hải quan, thuế suất giảm, miễn thuế, thỏa thuận nhượng quyền, sắc lệnh hành pháp và các hình thức đối xử thuế ưu đãi khác. Cách liệt kê này nhằm tránh việc một ưu đãi thoát khỏi hệ thống chỉ vì được cấp dưới tên gọi hoặc văn bản khác."
+                ]
+            },
+            {
+                "h": "Sổ đăng ký quốc gia và báo cáo hằng năm",
+                "p": [
+                    "Điểm mới nổi bật là Sổ đăng ký chi tiêu thuế quốc gia đầu tiên của Liberia, một cơ sở dữ liệu tập trung ghi mọi ưu đãi và miễn giảm theo luật. Sổ đăng ký xác định bên hưởng, căn cứ pháp lý, ước tính nguồn thu bị từ bỏ, đồng thời theo dõi hiệu quả và thời hạn của từng ưu đãi.",
+                    "Luật cũng bắt buộc công bố Báo cáo chi tiêu thuế hằng năm cho Quốc hội, đối tác phát triển, nhà đầu tư, nhà nghiên cứu và công chúng. Báo cáo cho thấy chi phí tài khóa và hiệu quả của ưu đãi, giúp đặt câu hỏi ưu đãi có tạo lợi ích kinh tế đo được tương xứng với nguồn thu đã bỏ qua hay không."
+                ]
+            },
+            {
+                "h": "Đánh giá tác động trước khi cấp ưu đãi mới",
+                "p": [
+                    "Trước khi ưu đãi mới được phê duyệt, luật yêu cầu đánh giá tác động tài khóa bắt buộc. Người xin ưu đãi phải chứng minh lợi ích kinh tế dự kiến và giải thích ưu đãi đóng góp thế nào cho mục tiêu phát triển quốc gia, thay vì chỉ nêu nhu cầu được giảm thuế.",
+                    "Bên hưởng ưu đãi phải đăng ký, giữ hồ sơ liên quan trong bảy năm, nộp báo cáo định kỳ và tuân thủ yêu cầu giám sát, kiểm toán. Không tuân thủ có thể dẫn tới đình chỉ hoặc thu hồi chứng nhận ưu đãi, truy thu thuế chưa nộp, phạt tiền, thậm chí truy tố trong trường hợp lạm dụng hoặc không tuân thủ."
+                ]
+            },
+            {
+                "h": "Mốc đăng ký và điểm chưa rõ về năm áp dụng đầy đủ",
+                "p": [
+                    "FrontPageAfrica cho biết mọi bên đang hưởng ưu đãi phải đăng ký vào hệ thống mới trước cuối tháng 12, và việc triển khai đầy đủ dự kiến bắt đầu ngày 1/1. Tuy nhiên, bài báo đã đọc không ghi rõ năm của mốc 1/1 này trong đoạn trích, nên bài viết không tự khẳng định đó là 1/1/2027 dù bối cảnh ra mắt tháng 7/2026 gợi ý như vậy.",
+                    "Giới chức Liberia kỳ vọng luật tăng niềm tin nhà đầu tư, huy động nguồn thu trong nước và bảo đảm ưu đãi hỗ trợ tăng trưởng bao trùm, bền vững. Thách thức nằm ở việc đăng ký đầy đủ các ưu đãi cũ, đo nguồn thu từ bỏ chính xác và xử lý trường hợp doanh nghiệp tiếp tục hưởng miễn giảm sau khi đã chuyển sang sản xuất thương mại. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "FrontPageAfrica — Liberia: Government Launches New Law to Improve Transparency and Accountability in Tax Incentives",
+                "link": "https://frontpageafricaonline.com/liberia-government-launches-new-law-to-improve-transparency-and-accountability-in-tax-incentives/"
+            },
+            {
+                "ten": "Liberian Observer — MFDP, LRA Launch Tax Expenditure Management Act of 2025",
+                "link": "https://www.liberianobserver.com/news/mfdp-lra-launch-tax-expenditure-management-act-of-2025/article_cb18411d-11df-496f-8187-28abfbce870f.html"
+            }
+        ]
+    },
+    {
+        "id": "ly-hoa-giai-cong-ly-chuyen-tiep-2025",
+        "nuoc": "ly",
+        "tieuDe": "Libya thông qua luật hòa giải và công lý chuyển tiếp tháng 1/2025 nhưng chưa có đồng thuận toàn quốc",
+        "tomTat": "Ngày 7/1/2025, Hạ viện Libya họp tại Benghazi đã thông qua Luật Hòa giải quốc gia và công lý chuyển tiếp bằng đa số người tham dự phiên họp. Tuy nhiên, Hội đồng Tổng thống phản đối văn bản này, và một hiến chương hòa giải riêng được ký tại Addis Ababa tháng 2/2025 cũng không có chữ ký của mọi bên, nên hiệu lực thực tế trên toàn Libya chưa thể khẳng định.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tripoli_at_night.jpg/960px-Tripoli_at_night.jpg",
+        "muc": [
+            {
+                "h": "Thông qua tại Benghazi ngày 7/1/2025",
+                "p": [
+                    "Arab News, dẫn Reuters, cho biết quốc hội đặt tại miền đông Libya đã phê chuẩn luật hòa giải quốc gia và công lý chuyển tiếp, theo lời ba nghị sĩ. Người phát ngôn Hạ viện Abdullah Belaihaq nói văn bản được thông qua hôm thứ Ba bằng đa số người dự phiên họp tại Benghazi, thành phố lớn thứ hai của Libya.",
+                    "Al Wasat xác định rõ ngày thông qua là 7/1/2025 và lưu ý việc này diễn ra bất chấp sự phản đối của Hội đồng Tổng thống. Một nghị sĩ nói với Reuters rằng ông hy vọng luật có hiệu lực trên cả nước và không gặp khó khăn, nhưng chính cách diễn đạt hy vọng cho thấy phạm vi áp dụng thực tế vẫn là câu hỏi mở."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Leptis_Magna_%2829%29_%288288918733%29.jpg/960px-Leptis_Magna_%2829%29_%288288918733%29.jpg"
+            },
+            {
+                "h": "Mục tiêu hàn gắn sau hơn một thập kỷ xung đột",
+                "p": [
+                    "Luật được giới thiệu là biện pháp nhằm tái thống nhất quốc gia sản xuất dầu sau hơn một thập kỷ xung đột phe phái. Libya bị chia rẽ từ nội chiến năm 2014, hình thành hai chính quyền đối địch ở miền đông và miền tây sau cuộc nổi dậy được NATO hậu thuẫn lật đổ Muammar Qaddafi năm 2011.",
+                    "Phái bộ Liên Hợp Quốc tại Libya nhiều lần kêu gọi tiến trình công lý chuyển tiếp và hòa giải bao trùm, dựa trên quyền con người. Vì vậy, vấn đề không chỉ là có một văn bản mang tên hòa giải, mà là tiến trình đó có được các bên liên quan, nạn nhân và thể chế đối địch chấp nhận hay không."
+                ]
+            },
+            {
+                "h": "Hai cơ quan lập pháp và hai chính quyền đối địch",
+                "p": [
+                    "Bối cảnh thể chế khiến việc thi hành luật trở nên khó khăn. Hạ viện được bầu năm 2014 với nhiệm kỳ bốn năm để giám sát chuyển đổi chính trị, trong khi Hội đồng Nhà nước cấp cao tại Tripoli hình thành từ thỏa thuận chính trị năm 2015 và xuất phát từ quốc hội được bầu năm 2012.",
+                    "Tại Tripoli, Chính phủ Thống nhất Quốc gia do Thủ tướng Abdulhamid Al-Dbeibah đứng đầu được lập qua tiến trình do Liên Hợp Quốc hậu thuẫn năm 2021, nhưng Hạ viện không còn công nhận tính hợp pháp của chính phủ này. Hội đồng Tổng thống tại Tripoli lại theo đuổi dự án hòa giải riêng với hỗ trợ của Liên Hợp Quốc và Liên minh châu Phi."
+                ]
+            },
+            {
+                "h": "Hiến chương Addis Ababa tháng 2/2025 cũng thiếu đồng thuận",
+                "p": [
+                    "Một tháng sau khi Hạ viện thông qua luật, Hiến chương Hòa bình và Hòa giải Libya được ký tại Addis Ababa vào tháng 2/2025 bên lề Hội nghị thượng đỉnh Liên minh châu Phi lần thứ 38. Al Wasat cho biết hiến chương không được mọi bên ký; Hội đồng Tổng thống, đại diện Bộ Tổng tư lệnh và Chính phủ Thống nhất Quốc gia vắng mặt tại lễ ký.",
+                    "Hội đồng Nhà nước cấp cao cũng bày tỏ dè dặt, cho rằng văn bản trộn lẫn hòa giải quốc gia với dàn xếp chính trị. Quan chức Liên Hợp Quốc Rosemary DiCarlo nói trước Hội đồng Bảo an rằng hiến chương chưa đạt đồng thuận giữa mọi bên Libya, cho thấy tồn tại hai tuyến hòa giải cạnh tranh nhau."
+                ]
+            },
+            {
+                "h": "Điều có thể và chưa thể khẳng định",
+                "p": [
+                    "Điều có thể khẳng định từ nguồn đã đọc là Hạ viện đã thông qua luật ngày 7/1/2025 tại Benghazi bằng đa số người dự họp, và Hội đồng Tổng thống phản đối. Các nguồn không cung cấp toàn văn điều khoản về bồi thường, truy cứu trách nhiệm, ân xá hay cơ quan thực thi, nên bài viết không suy diễn nội dung chi tiết của luật.",
+                    "Cũng chưa thể khẳng định luật đang được áp dụng thống nhất trên toàn Libya. Trong bối cảnh hai chính quyền và hai tuyến hòa giải, giá trị thực tế của văn bản phụ thuộc vào việc các bên có chấp nhận một khung chung, bảo đảm quyền nạn nhân và tạo cơ chế thực thi độc lập hay không. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Arab News (Reuters) — Libya's eastern parliament approves transitional justice law",
+                "link": "https://www.arabnews.com/node/2585712"
+            },
+            {
+                "ten": "Al Wasat — African mediator receives reconciliation charter between Libyans",
+                "link": "https://en.alwasat.ly/news/489054"
+            }
+        ]
+    },
+    {
+        "id": "li-thue-toi-thieu-toan-cau-gir-2026",
+        "nuoc": "li",
+        "tieuDe": "Liechtenstein sửa luật thuế tối thiểu toàn cầu từ 1/1/2026: đăng ký nộp GIR trong 15 tháng, năm chuyển tiếp 18 tháng",
+        "tomTat": "Quốc hội Liechtenstein ngày 7/11/2025 thông qua sửa đổi Pillar Two, bổ sung yêu cầu đăng ký cho đơn vị cấu thành tại Liechtenstein sẽ nộp Tờ khai thông tin GloBE (GIR). Hạn đăng ký là 15 tháng sau khi kết thúc năm tài chính, hoặc 18 tháng trong năm chuyển tiếp; sửa đổi áp dụng từ ngày 1/1/2026 và gắn với trao đổi thông tin tự động theo thỏa thuận GIR MCAA.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/View_of_Vaduz.jpg/960px-View_of_Vaduz.jpg",
+        "muc": [
+            {
+                "h": "Thông qua ngày 7/11/2025, áp dụng từ 1/1/2026",
+                "p": [
+                    "KPMG cho biết Quốc hội Liechtenstein ngày 7/11/2025 phê chuẩn sửa đổi Pillar Two để bổ sung yêu cầu đăng ký cho các đơn vị cấu thành đặt tại Liechtenstein sẽ nộp Tờ khai thông tin GloBE, gọi tắt GIR. Sửa đổi có hiệu lực từ ngày 1/1/2026.",
+                    "OECD Pillars bổ sung rằng Công báo Liechtenstein ngày 23/12/2025 đăng Luật ngày 7/11/2025 sửa Đạo luật GloBE và Quy định ngày 2/12/2025 sửa Quy định GloBE. Mục đích là triển khai trong nước các quy định của OECD về trao đổi thông tin trong GIR theo Thỏa thuận đa phương giữa cơ quan có thẩm quyền, gọi tắt GIR MCAA."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Liechtenstein_asv2022-10_img22_Vaduz_Schloss.jpg/960px-Liechtenstein_asv2022-10_img22_Vaduz_Schloss.jpg"
+            },
+            {
+                "h": "Hạn đăng ký 15 tháng, năm chuyển tiếp 18 tháng",
+                "p": [
+                    "Đơn vị cấu thành tại Liechtenstein nộp GIR phải đăng ký với cơ quan thuế trong 15 tháng sau khi kết thúc năm tài chính liên quan đến GIR; hạn này tăng lên 18 tháng trong năm chuyển tiếp. Công ty mẹ tối cao và đơn vị nộp tờ khai được chỉ định tại Liechtenstein phải hoàn thành đăng ký để được truy cập cổng nộp hồ sơ trực tuyến.",
+                    "Yêu cầu mới bổ sung cho yêu cầu đã có, không thay thế nó. Mọi đơn vị cấu thành trong nước và đơn vị được loại trừ trong nước vẫn phải đăng ký trong 12 tháng kể từ khi kết thúc năm tài chính mà tập đoàn thuộc phạm vi quy tắc mẫu GloBE. Doanh nghiệp vì vậy có thể phải theo dõi hai mốc đăng ký khác nhau."
+                ]
+            },
+            {
+                "h": "Trao đổi GIR với quốc gia đối tác",
+                "p": [
+                    "Sửa đổi cũng đặt quy tắc nộp GIR và trao đổi với các quốc gia đã ký GIR MCAA; Liechtenstein ký thỏa thuận này ngày 29/9/2025. Việc trao đổi đầu tiên theo GIR MCAA dự kiến diễn ra trong năm 2026, theo OECD Pillars.",
+                    "Thông tin được phân phối theo cách tiếp cận phân phối trong GIR MCAA: phần chung gửi tới quốc gia nơi công ty mẹ tối cao hoặc đơn vị cấu thành đặt trụ sở, còn phần theo từng quốc gia gửi tới nơi có quyền đánh thuế theo quy tắc GloBE hoặc thuế bổ sung tối thiểu trong nước đủ điều kiện. Quy định sửa đổi liệt kê 35 quốc gia và bản chất trao đổi thông tin."
+                ]
+            },
+            {
+                "h": "Thời hạn chuyển thông tin 18 hoặc 24 tháng",
+                "p": [
+                    "Thời hạn chung để chuyển thông tin GIR là ba tháng sau khi hết hạn nộp tờ khai của năm tài chính tại quốc gia chuyển. Vì GIR phải nộp trong 15 tháng sau khi kết thúc năm tài chính, hạn chuyển thông tin cho quốc gia khác là 18 tháng sau khi kết thúc năm tài chính liên quan.",
+                    "Trong năm chuyển tiếp đầu tiên, hạn chuyển được kéo dài thành sáu tháng sau hạn nộp GIR, trong khi hạn nộp GIR là 18 tháng. Cộng hai mốc này, hạn chuyển thông tin là 24 tháng sau khi kết thúc năm tài chính liên quan, một lịch trình dài nhưng cần thiết cho lần trao đổi đầu tiên."
+                ]
+            },
+            {
+                "h": "Ngưỡng 750 triệu euro và bảo mật thông tin",
+                "p": [
+                    "Đạo luật sửa đổi bãi bỏ một điều khoản về thuế bổ sung tối thiểu trong nước khi quốc gia của công ty mẹ tối cao dùng ngưỡng thấp hơn 750 triệu euro, vì chưa quốc gia nào triển khai đủ điều kiện dưới ngưỡng này. Chi tiết đó cho thấy khung GloBE vẫn xoay quanh ngưỡng doanh thu lớn của Pillar Two.",
+                    "Luật cũng bổ sung nghĩa vụ đăng ký, cung cấp thông tin, kiểm soát đơn vị báo cáo, sắp xếp trao đổi với quốc gia đối tác, bảo mật và sử dụng thông tin GloBE, cùng thủ tục liên quan. Với tập đoàn đa quốc gia, rủi ro chính không chỉ là số thuế bổ sung mà còn là đăng ký đúng hạn và dữ liệu GIR nhất quán giữa các quốc gia. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "KPMG — Liechtenstein: Additional Pillar Two registration requirement adopted",
+                "link": "https://kpmg.com/us/en/taxnewsflash/news/2025/11/tnf-liechtenstein-additional-pillar-two-registration-requirement-adopted.html"
+            },
+            {
+                "ten": "OECD Pillars — Liechtenstein Gazettes amendments to the Pillar 2 Law and Regulation",
+                "link": "http://oecdpillars.com/liechtenstein-government-approves-a-draft-law-for-the-exchange-of-gir-information-under-the-mcaa/"
+            }
+        ]
+    },
+    {
+        "id": "lt-luat-thieu-so-quoc-gia-2025",
+        "nuoc": "lt",
+        "tieuDe": "Lithuania có Luật Thiểu số quốc gia từ 1/1/2025 sau 15 năm trống luật: bảo đảm ngôn ngữ, giáo dục và truyền thông",
+        "tomTat": "Luật Thiểu số quốc gia mới của Lithuania có hiệu lực ngày 1/1/2025, 15 năm sau khi luật cũ hết hiệu lực năm 2010. Quốc hội thông qua luật vào tháng 11/2024 với 67 phiếu thuận và 4 phiếu trắng; luật bảo đảm người thuộc thiểu số dùng ngôn ngữ không hạn chế trong đời sống riêng và công cộng, học tập, truyền thông bằng ngôn ngữ của mình và lập tổ chức chính trị.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Vilnius_old_town_by_Augustas_Didzgalvis.jpg/960px-Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
+        "muc": [
+            {
+                "h": "Hiệu lực 1/1/2025 sau khoảng trống từ năm 2010",
+                "p": [
+                    "International IDEA cho biết Luật Thiểu số quốc gia mới có hiệu lực ngày 1/1/2025, 15 năm sau khi luật trước hết hiệu lực năm 2010. Quốc hội phê chuẩn luật vào tháng 11/2024 với 67 phiếu thuận và bốn phiếu trắng; EFHR xác định ngày Seimas thông qua là 7/11/2024.",
+                    "Theo điều tra dân số năm 2021 được IDEA dẫn lại, Lithuania có khoảng 432.000 người thuộc các thiểu số quốc gia, gồm người Ba Lan, Nga, Belarus, Ukraine, Do Thái, Tatar và Roma cùng các nhóm khác. Quy mô này cho thấy luật không phải văn bản tượng trưng cho một nhóm nhỏ, mà chạm tới đời sống văn hóa, giáo dục và chính trị của nhiều cộng đồng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Traku_pilis_by_Augustas_Didzgalvis.jpg/960px-Traku_pilis_by_Augustas_Didzgalvis.jpg"
+            },
+            {
+                "h": "Định nghĩa thiểu số gắn với quốc tịch và gắn bó lâu dài",
+                "p": [
+                    "Luật đưa ra định nghĩa pháp lý về thiểu số quốc gia: nhóm cá nhân gồm công dân Lithuania có mối liên hệ lâu dài, mạnh và bền vững với Cộng hòa Lithuania, đồng thời dân số của nhóm nhỏ hơn dân số người Lithuania sinh sống tại nước này. Định nghĩa phân biệt thiểu số quốc gia với cư dân nhập cư chưa có quốc tịch.",
+                    "EFHR phân tích rằng người Ba Lan tại Lithuania thuộc diện này vì là công dân và có gắn bó với quốc gia; quy định cũng có thể áp dụng cho công dân mang quốc tịch Nga, nhóm thiểu số lớn thứ hai sau người Ba Lan. Cách định nghĩa này tách chính sách thiểu số quốc gia khỏi chính sách di cư."
+                ]
+            },
+            {
+                "h": "Bốn nguyên tắc bảo vệ quyền",
+                "p": [
+                    "Luật nêu bốn nguyên tắc: không thể chia cắt quyền, thúc đẩy đa dạng văn hóa, tranh luận và hợp tác, và cơ hội bình đẳng. Theo đó, quyền văn hóa, dân sự, chính trị, xã hội và kinh tế của người thuộc thiểu số phải được tôn trọng ngang nhau và liên quan chặt chẽ với nhau.",
+                    "Nguyên tắc hợp tác yêu cầu khi ban hành hoặc sửa luật, quyết định liên quan quyền thiểu số, cơ quan nhà nước phải tham vấn tổ chức đại diện thiểu số, tổ chức phi chính phủ hoặc chủ thể thực thi quyền, đồng thời đánh giá sự phù hợp với điều ước quốc tế. Nguyên tắc cơ hội bình đẳng cấm phân biệt đối xử theo giới, chủng tộc, quốc tịch, ngôn ngữ, nguồn gốc hay địa vị."
+                ]
+            },
+            {
+                "h": "Tự chọn bản sắc, không bị ép chứng minh hay từ bỏ",
+                "p": [
+                    "Mỗi người thuộc thiểu số có quyền tự do chọn có muốn được coi là thành viên của thiểu số đó hay không và không bị phân biệt đối xử vì lựa chọn ấy hoặc vì thực hiện quyền liên quan. Không ai bị ép chứng minh thuộc về một thiểu số, công khai bản sắc dân tộc hay từ bỏ thuộc về thiểu số của mình.",
+                    "Luật bảo đảm dùng ngôn ngữ không hạn chế trong đời sống riêng và công cộng, nhận giáo dục và truyền bá thông tin qua truyền thông bằng ngôn ngữ thiểu số. Người thuộc thiểu số có quyền tạo lập, sử dụng phương tiện truyền thông bằng ngôn ngữ của mình; Nhà nước hỗ trợ dự án văn hóa, giáo dục và nhà sản xuất, phân phối thông tin công cộng bằng ngôn ngữ thiểu số."
+                ]
+            },
+            {
+                "h": "Hội đồng Thiểu số quốc gia và tranh luận còn lại",
+                "p": [
+                    "Luật lập Hội đồng Thiểu số quốc gia để đại diện lợi ích thiểu số trong vấn đề văn hóa, xã hội và kinh tế. Hội đồng là cơ quan tư vấn tập thể đặt dưới cơ quan Chính phủ phụ trách thiểu số, hiện là Cục Thiểu số quốc gia; thành phần được phê duyệt bảo đảm đại diện cân bằng và tỷ lệ theo quy mô từng thiểu số.",
+                    "EFHR ghi nhận luật gây tranh luận: một số ý kiến cho rằng luật không cần thiết, một số bộ trưởng phê bình luật hời hợt, trong khi người ủng hộ nhấn mạnh khoảng trống 15 năm khiến luật cần thiết dù mang tính thỏa hiệp. Vì vậy, tác động thực tế sẽ phụ thuộc ngân sách, chương trình giáo dục, truyền thông và việc Hội đồng được tham vấn thực chất đến đâu. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "International IDEA — Lithuania, January 2025: New law guaranteeing rights of national minorities enters into force",
+                "link": "https://www.idea.int/democracytracker/report/lithuania/january-2025"
+            },
+            {
+                "ten": "EFHR — Who Are the Poles in the New Law of National Minorities?",
+                "link": "https://media.efhr.eu/2024/11/07/who-are-the-poles-in-the-new-law-of-national-minorities-the-principles-of-the-law-adopted-by-the-lithuanian-seimas/"
+            }
+        ]
+    },
+    {
+        "id": "lu-chuyen-doi-sap-nhap-chia-tach-xuyen-bien-gioi-2025",
+        "nuoc": "lu",
+        "tieuDe": "Luxembourg thông qua luật di chuyển doanh nghiệp xuyên biên giới EU năm 2025: cổ đông thiểu số được rút vốn, công chứng viên kiểm tra chống gian lận",
+        "tomTat": "Ngày 23/1/2025, Quốc hội Luxembourg thông qua luật triển khai Chỉ thị Di chuyển của EU về chuyển đổi, sáp nhập và chia tách xuyên biên giới. Luật tạo chế độ riêng cho giao dịch nội khối EU, trao quyền rút vốn kèm bồi thường cho cổ đông bỏ phiếu chống, tăng bảo vệ chủ nợ và yêu cầu chứng nhận của công chứng viên Luxembourg.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Luxembourg_City_Night_Wikimedia_Commons.jpg/960px-Luxembourg_City_Night_Wikimedia_Commons.jpg",
+        "muc": [
+            {
+                "h": "Thông qua ngày 23/1/2025 để triển khai chỉ thị EU",
+                "p": [
+                    "DLA Piper và Legal 500 đều ghi Quốc hội Luxembourg thông qua luật ngày 23/1/2025, triển khai Chỉ thị (EU) 2019/2121 sửa Chỉ thị (EU) 2017/1132 về chuyển đổi, sáp nhập và chia tách xuyên biên giới. Mục tiêu của chỉ thị là hài hòa quy tắc di chuyển doanh nghiệp trong Liên minh châu Âu.",
+                    "Quy định mới về sáp nhập và chia tách xuyên biên giới EU nằm tại Chương II và III, Mục X của Luật Công ty thương mại Luxembourg ngày 10/8/1915; quy định về chuyển đổi xuyên biên giới EU nằm trong Chương VI mới của cùng Mục X. Việc đưa vào luật công ty hiện hành giúp doanh nghiệp tra cứu trong một khung quen thuộc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Burg_Vianden%2C_Luxemburg.jpg/960px-Burg_Vianden%2C_Luxemburg.jpg"
+            },
+            {
+                "h": "Hai chế độ: chung và riêng cho giao dịch nội khối EU",
+                "p": [
+                    "Luật tạo hai chế độ. Chế độ chung, dựa phần lớn trên quy định hiện hành, áp dụng cho chuyển đổi, sáp nhập, chia tách trong nước và xuyên biên giới ngoài EU. Chế độ riêng chỉ áp dụng cho giao dịch xuyên biên giới trong EU của công ty cổ phần, công ty trách nhiệm hữu hạn và công ty hợp danh cổ phần của Luxembourg, khi có ít nhất một công ty EU khác thuộc phạm vi chỉ thị.",
+                    "Chế độ riêng không áp dụng cho hợp tác xã Luxembourg, tổ chức đầu tư tập thể, công ty đang thanh lý khi việc thanh lý tài sản đã bắt đầu, công ty thuộc cơ chế xử lý khủng hoảng nhất định, công ty châu Âu và giao dịch liên quan quốc gia thứ ba. Chia tách xuyên biên giới bằng hấp thụ cũng bị loại khỏi chế độ riêng theo Legal 500."
+                ]
+            },
+            {
+                "h": "Cổ đông bỏ phiếu chống được rút vốn và nhận bồi thường",
+                "p": [
+                    "Cổ đông của công ty tham gia giao dịch xuyên biên giới EU mà bỏ phiếu chống dự thảo điều khoản chung được hưởng quyền rút vốn và bồi thường. Quyền rút vốn phải thực hiện trước công chứng viên Luxembourg tại đại hội cổ đông phê duyệt dự thảo điều khoản, và về nguyên tắc liên quan toàn bộ cổ phần của cổ đông rút lui.",
+                    "Quyền này không áp dụng cho cổ phần đã bán giữa ngày công bố dự thảo và ngày đại hội, cũng không áp dụng cho cổ phần không có quyền biểu quyết và cổ phần hưởng lợi dù có quyền biểu quyết. Cổ đông cho rằng bồi thường tiền mặt chưa đúng có thể, trong một tháng sau đại hội, yêu cầu thẩm phán tòa quận Luxembourg xem xét bồi thường bổ sung; yêu cầu không đình chỉ giao dịch."
+                ]
+            },
+            {
+                "h": "Chủ nợ được yêu cầu bảo đảm, công chứng viên cấp chứng nhận",
+                "p": [
+                    "Chủ nợ có khoản phải thu phát sinh trước khi công bố dự thảo điều khoản và chưa đến hạn có thể yêu cầu bảo đảm thỏa đáng nếu không hài lòng với bảo đảm trong dự thảo và chứng minh giao dịch xuyên biên giới đe dọa khả năng thu hồi khoản nợ. Yêu cầu này cũng không đình chỉ hiệu lực giao dịch.",
+                    "Mọi giao dịch xuyên biên giới EU phải có chứng nhận của công chứng viên Luxembourg. Nếu công ty kết quả không tiếp tục, thành lập hoặc tồn tại tại Luxembourg, công chứng viên xác nhận điều kiện Luxembourg đã đáp ứng và giao dịch không nhằm mục đích gian lận hoặc lạm dụng, trong ba tháng kể từ khi nhận hồ sơ, có thể gia hạn ba tháng; công chứng viên có thể từ chối nếu nghi ngờ gian lận, lạm dụng và công ty có quyền kháng cáo."
+                ]
+            },
+            {
+                "h": "Ngày hiệu lực còn mâu thuẫn giữa hai nguồn",
+                "p": [
+                    "Hai nguồn đã đọc không thống nhất về ngày hiệu lực: DLA Piper nói luật có hiệu lực vào ngày thứ tư sau khi công bố trên Công báo Luxembourg, còn Legal 500 nói ngày đầu tiên sau tháng công bố. Bài viết vì vậy không khẳng định một mốc hiệu lực cụ thể nếu chưa đối chiếu Công báo chính thức.",
+                    "Cả hai nguồn thống nhất giao dịch có dự thảo điều khoản công bố trước ngày luật hiệu lực vẫn theo chế độ cũ. Luật tăng chắc chắn pháp lý và bảo vệ cổ đông, chủ nợ, người lao động, nhưng thủ tục và vai trò công chứng viên cũng khiến doanh nghiệp phải tính kỹ thời gian tái cấu trúc xuyên biên giới. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "DLA Piper — Transposition of the Mobility Directive into Luxembourg Law: What will change?",
+                "link": "https://www.dlapiper.com/en/insights/publications/2025/02/the-new-luxembourg-mobility-directive-what-will-change"
+            },
+            {
+                "ten": "Legal 500 — Luxembourg Enhances Cross-Border Corporate Mobility With New Legal Framework",
+                "link": "https://www.legal500.com/intelligence/luxembourg/corporate-commercial-law/luxembourg-enhances-cross-border-corporate-mobility-with-new-legal-framework"
+            }
+        ]
+    },
+    {
+        "id": "mg-thien-hoa-hoc-phau-thuat-hiep-dam-tre-em-2024",
+        "nuoc": "mg",
+        "tieuDe": "Madagascar áp dụng thiến hóa học, phẫu thuật với tội hiếp dâm trẻ em: nạn nhân dưới 10 tuổi bị thiến phẫu thuật, kèm tù tới chung thân",
+        "tomTat": "Quốc hội Madagascar thông qua luật ngày 2/2/2024 cho phép thiến hóa học và, trong một số trường hợp, thiến phẫu thuật người bị kết tội hiếp dâm trẻ vị thành niên, kèm án tù nghiêm khắc hơn tới chung thân. Tháng 7/2025, một tòa án lần đầu tuyên thiến phẫu thuật và tù chung thân lao động khổ sai đối với người hiếp dâm, sát hại bé gái sáu tuổi.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Reconstructed_Rova_Antananarivo_Madagascar.jpg/960px-Reconstructed_Rova_Antananarivo_Madagascar.jpg",
+        "muc": [
+            {
+                "h": "Thông qua tháng 2/2024 sau số vụ tăng cao",
+                "p": [
+                    "Africa Briefing, với nguồn AP, cho biết Quốc hội Madagascar thông qua luật ngày 2/2/2024 và Thượng viện phê chuẩn tuần sau đó; khi ấy văn bản còn cần Tòa Hiến pháp tối cao phê chuẩn và Tổng thống Andry Rajoelina ký. Chính phủ của ông đề xuất thay đổi này sau khi ông nêu vấn đề vào tháng 12 trước đó.",
+                    "Bộ trưởng Tư pháp Landy Mbolatiana Randriamanantenasoa nói biện pháp cần thiết vì số vụ hiếp dâm trẻ em tăng: 600 vụ hiếp dâm trẻ vị thành niên được ghi nhận năm 2023 và 133 vụ chỉ trong tháng 1/2024. Bà cho rằng bộ luật hình sự hiện hành chưa đủ ngăn chặn người phạm tội và trẻ càng nhỏ thì hình phạt càng nặng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Adansonia_grandidieri_Pat_Hooper.jpg/960px-Adansonia_grandidieri_Pat_Hooper.jpg"
+            },
+            {
+                "h": "Phân mức theo tuổi nạn nhân",
+                "p": [
+                    "Theo cách diễn đạt của luật được AP dẫn lại, thiến phẫu thuật luôn được tuyên đối với người hiếp dâm trẻ dưới 10 tuổi. Trường hợp nạn nhân từ 10 đến 13 tuổi bị thiến phẫu thuật hoặc thiến hóa học; hiếp dâm trẻ từ 14 đến 17 tuổi bị thiến hóa học.",
+                    "Ngoài biện pháp thiến, người phạm tội còn đối mặt án tù nghiêm khắc hơn, tới chung thân. Cấu trúc phân mức cho thấy nhà lập pháp gắn mức độ can thiệp cơ thể với tuổi nạn nhân, nhưng đây cũng là điểm gây tranh cãi nhất vì thiến phẫu thuật là thủ thuật vĩnh viễn, trong khi thiến hóa học dùng thuốc chặn hormone và thường có thể đảo ngược khi ngừng thuốc."
+                ]
+            },
+            {
+                "h": "Vụ án đầu tiên được tuyên tháng 7/2025",
+                "p": [
+                    "Modern Ghana, dẫn RFI, đưa tin tháng 7/2025 một tòa án Madagascar lần đầu ra phán quyết thiến phẫu thuật đối với người phạm tội tình dục đã hiếp dâm và sát hại bé gái sáu tuổi. Người đàn ông 24 tuổi bị tuyên thiến phẫu thuật và tù chung thân lao động khổ sai, lần đầu luật được áp dụng kể từ khi Quốc hội thông qua hơn một năm trước.",
+                    "Tổng chưởng lý Tòa phúc thẩm Didier Razafindralambo gọi quyết định là phản ứng mạnh mẽ, có ý nghĩa của hệ thống tư pháp và là lời cảnh báo cho người có ý định tương tự. Vụ việc cho thấy luật không còn chỉ nằm trên giấy, dù các nguồn đã đọc không nêu thời điểm thủ thuật thực tế được thực hiện hay quá trình kháng cáo."
+                ]
+            },
+            {
+                "h": "Phản đối từ Amnesty và Giáo hội Công giáo",
+                "p": [
+                    "Amnesty International phê phán luật là đối xử vô nhân đạo và hạ nhục, không phù hợp quy định hiến pháp Madagascar chống tra tấn và đối xử tệ hại khác, cũng như chuẩn mực nhân quyền khu vực, quốc tế. Tổ chức này cho rằng luật chưa xử lý việc tố cáo và xét xử không ẩn danh, thiếu niềm tin vào tư pháp, tham nhũng và trả thù nạn nhân.",
+                    "Hội đồng giám mục Công giáo Madagascar lên án luật, gọi thiến là tra tấn và trái đạo đức, nhân quyền, nguyên tắc Giáo hội. Amnesty cũng cảnh báo nếu người bị thiến phẫu thuật sau đó được minh oan khi kháng cáo thì hậu quả không thể đảo ngược, đồng thời đặt câu hỏi về năng lực cơ quan y tế thực hiện thủ thuật."
+                ]
+            },
+            {
+                "h": "Ủng hộ vì răn đe và câu hỏi hiệu quả",
+                "p": [
+                    "Ở chiều ngược lại, một số nhà hoạt động tại Madagascar ủng hộ thay đổi vì cho rằng các biện pháp trước đây không hiệu quả. Jessica Lolonirina Nivoseheno của nhóm Women Break the Silence nói tồn tại văn hóa hiếp dâm và hình phạt mới có thể răn đe, với điều kiện công dân biết rõ hình phạt tồn tại và tầm quan trọng của nó.",
+                    "Các tổ chức phi chính phủ lưu ý số vụ thực tế có thể cao hơn số liệu chính thức vì nhiều vụ không được báo cáo do cấm kỵ, xấu hổ và phần lớn là loạn luân. Vì vậy, hiệu quả của luật không chỉ đo bằng mức phạt, mà còn bằng khả năng nạn nhân tố cáo an toàn, điều tra đáng tin cậy và xét xử công bằng. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Africa Briefing (AP) — Madagascar passes law allowing chemical and surgical castration for child rapists",
+                "link": "https://africabriefing.com/madagascar-passes-law-allowing-chemical-and-surgical-castration-for-child-rapists/"
+            },
+            {
+                "ten": "Modern Ghana (RFI) — Madagascar man guilty of rape and murder of child sentenced to surgical castration",
+                "link": "https://www.modernghana.com/news/1418164/madagascar-man-guilty-of-rape-and-murder-of-child.html"
+            }
+        ]
+    },
+    {
+        "id": "mw-toa-huyen-dieu-200-phi-bang-malawi",
+        "nuoc": "mw",
+        "tieuDe": "Malawi: Tòa Hiến pháp tuyên Điều 200 hình sự hóa phỉ báng là trái Hiến pháp, chấm dứt truy tố hình sự vì phỉ báng",
+        "tomTat": "Ngày 16/7/2025, Tòa Thượng thẩm Malawi ngồi với tư cách Tòa Hiến pháp tuyên Điều 200 Bộ luật Hình sự vô hiệu vì hạn chế không tương xứng quyền tự do biểu đạt. Từ đó không được mở thêm truy tố hình sự về phỉ báng theo điều này, trong khi biện pháp dân sự để bảo vệ danh dự vẫn còn.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/K.a.r-.clocktower-in-lilongwe.jpg/960px-K.a.r-.clocktower-in-lilongwe.jpg",
+        "muc": [
+            {
+                "h": "Phán quyết ngày 16 tháng 7 năm 2025",
+                "p": [
+                    "Vụ việc bắt nguồn từ khiếu kiện của doanh nhân, người có ảnh hưởng trên mạng xã hội Joshua Chisa Mbele chống Giám đốc Công tố và Tổng Chưởng lý, trong lúc ông đang đối mặt thủ tục hình sự vì phát ngôn bị cho là phỉ báng một quan chức công, cụ thể theo Ủy ban Bảo vệ Nhà báo (CPJ) là nhận xét về một quan chức quân đội từ năm 2022. Hội đồng ba thẩm phán Chifundo Kachale, Fiona Mwale và Mzondi Mvula nhất trí tuyên Điều 200 trái Hiến pháp và ra lệnh không truy tố thêm theo điều khoản này.",
+                    "Điều 200 quy định người cố ý công bố bằng in ấn, chữ viết, tranh, hình nộm hoặc phương tiện khác ngoài cử chỉ, lời nói hay âm thanh đơn thuần nội dung phỉ báng người khác thì phạm tội nhẹ gọi là 'libel'. Phán quyết có hiệu lực ngay theo các tổ chức theo dõi, nên ranh giới quan trọng là hành vi phỉ báng không còn bị xử lý bằng con đường hình sự dựa trên điều khoản đã bị tuyên vô hiệu."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Blantyre_City.jpg/960px-Blantyre_City.jpg"
+            },
+            {
+                "h": "Lý do tòa án đưa ra",
+                "p": [
+                    "Tòa khẳng định tự do biểu đạt theo Điều 35 Hiến pháp Malawi là giá trị nền tảng của nền dân chủ hiến định, chỉ có thể bị giới hạn bằng biện pháp hợp pháp, hợp lý, được chuẩn mực nhân quyền quốc tế thừa nhận và cần thiết trong xã hội mở, dân chủ. Hình sự hóa phỉ báng bị coi là hạn chế không tương xứng, không phải biện pháp ít hạn chế nhất để bảo vệ danh dự.",
+                    "Tòa cũng nhấn mạnh phạm vi rộng của Điều 200, nguy cơ áp dụng tùy tiện và hiệu ứng răn đe đối với thảo luận công chính đáng. Nói cách khác, vấn đề không chỉ là một vụ kiện cá nhân mà là nguy cơ người dân, nhà báo và nhà hoạt động tự kiểm duyệt vì sợ bị bắt, truy tố hoặc tù giam khi phê phán người có chức vụ."
+                ]
+            },
+            {
+                "h": "Danh dự vẫn được bảo vệ bằng dân sự",
+                "p": [
+                    "Điểm cân bằng của phán quyết là tòa cho rằng biện pháp dân sự về phỉ báng đủ để khắc phục thiệt hại danh dự và ít hạn chế tự do biểu đạt hơn hình sự. Người bị xúc phạm vẫn có thể kiện đòi bồi thường hoặc yêu cầu tòa dân sự xử lý, nhưng nhà nước không dùng bộ máy công tố và đe dọa tù giam cho cùng loại tranh chấp theo Điều 200 nữa.",
+                    "Điều này không có nghĩa mọi phát ngôn đều được miễn trách nhiệm. Nội dung sai sự thật gây thiệt hại vẫn có thể phát sinh trách nhiệm dân sự, và các tội danh khác ngoài Điều 200 không tự động bị xóa chỉ vì phán quyết này. Người viết, đăng bài vẫn cần kiểm chứng thông tin, phân biệt ý kiến với khẳng định sự thật và lưu giữ căn cứ khi phê phán vấn đề công."
+                ]
+            },
+            {
+                "h": "Những quy định hạn chế biểu đạt còn lại",
+                "p": [
+                    "CPJ lưu ý Malawi vẫn còn Điều 60 Bộ luật Hình sự về công bố tin giả, với phạt tiền hoặc tù tới hai năm, và Luật Giao dịch điện tử và An ninh mạng 2016 có quy định truyền dữ liệu hoặc thông tin trái phép có thể bị phạt 2.000.000 kwacha và tù năm năm theo tóm tắt của tổ chức này. Vì vậy phán quyết năm 2025 là bước lớn nhưng chưa xóa mọi rủi ro hình sự quanh phát ngôn.",
+                    "Năm 2022 Malawi cũng sửa Luật Cờ, Biểu tượng và Tên được bảo vệ 1967 để phi hình sự hóa xúc phạm tổng thống, nhưng vẫn giữ tù giam với xúc phạm cờ hoặc biểu tượng được bảo vệ theo CPJ. Bức tranh chung cho thấy cải cách diễn ra từng phần: tòa án gỡ một điều khoản trung tâm, còn các quy định khác vẫn cần được rà soát nếu muốn bảo vệ báo chí một cách nhất quán."
+                ]
+            },
+            {
+                "h": "Ý nghĩa thực tế và điểm chưa khẳng định",
+                "p": [
+                    "Với nhà báo và người dùng mạng xã hội, thay đổi rõ nhất là không còn bị truy tố hình sự phỉ báng theo Điều 200; các tổ chức MISA Malawi và CPJ kêu gọi chính phủ tuân thủ phán quyết, không kháng cáo và sửa tiếp các luật hạn chế biểu đạt. Tuy nhiên bài viết này không khẳng định chính phủ đã từ bỏ mọi khả năng kháng cáo hay đã sửa toàn bộ luật liên quan, vì nguồn đã đọc chỉ ghi nhận lời kêu gọi và việc Tổng Chưởng lý khi đó chưa phản hồi CPJ.",
+                    "Bài viết tổng hợp từ thông cáo của MISA Malawi qua IFEX và bản tin của Ủy ban Bảo vệ Nhà báo về phán quyết ngày 16/7/2025; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "IFEX/MISA Malawi — Section 200 of Malawi's Penal Code declared unconstitutional",
+                "link": "https://ifex.org/section-200-of-malawis-penal-code-declared-unconstitutional/"
+            },
+            {
+                "ten": "Committee to Protect Journalists — CPJ welcomes defamation decriminalization in Malawi",
+                "link": "https://cpj.org/2025/07/cpj-welcomes-defamation-decriminalization-in-malawi/"
+            }
+        ]
+    },
+    {
+        "id": "mv-cam-thuoc-the-he-maldives",
+        "nuoc": "mv",
+        "tieuDe": "Maldives: cấm thuốc lá theo thế hệ từ 1/11/2025, người sinh từ 1/1/2007 không được mua hay dùng, vape bị cấm mọi lứa tuổi",
+        "tomTat": "Maldives áp dụng lệnh cấm thuốc lá theo thế hệ từ 1/11/2025: người sinh vào hoặc sau 1/1/2007, kể cả du khách, không được mua, dùng hay được bán thuốc lá. Trước đó nước này đã cấm nhập vape từ 15/11/2024 và cấm bán, phân phối miễn phí, sử dụng vape từ 15/12/2024.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mal%C3%A9.jpg/960px-Mal%C3%A9.jpg",
+        "muc": [
+            {
+                "h": "Cấm theo năm sinh, không chỉ theo tuổi",
+                "p": [
+                    "Khác với ngưỡng tuổi tối thiểu thông thường, mốc 1/1/2007 là cố định. Người sinh vào hoặc sau ngày này không được mua, sử dụng hoặc được bán sản phẩm thuốc lá tại Maldives kể từ 1/11/2025, nên nhóm bị cấm lớn dần theo từng năm thay vì tự hết khi họ đủ tuổi trưởng thành. Bộ Y tế Maldives mô tả đây là nước đầu tiên thực thi lệnh cấm thuốc lá theo thế hệ trên phạm vi toàn quốc.",
+                    "Sửa đổi lần thứ hai của Luật Kiểm soát thuốc lá được Quốc hội thông qua tháng 5/2025 và Tổng thống Mohamed Muizzu phê chuẩn ngày 21/5/2025, có hiệu lực 1/11/2025. Cửa hàng phải kiểm tra tuổi và từ chối bán cho người dưới 21 tuổi hoặc sinh từ mốc 2007; lệnh cấm áp dụng cả cư dân lẫn khách nước ngoài, không có ngoại lệ cho du khách."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/4/4f/AriAtoll.jpg"
+            },
+            {
+                "h": "Vape bị cấm trước đó một năm",
+                "p": [
+                    "Sửa đổi lần thứ nhất, phê chuẩn 13/11/2024, nâng tuổi tối thiểu dùng thuốc lá từ 18 lên 21 và cấm nhập thiết bị vape, phụ kiện, bộ phận, hộp chứa và dung dịch từ 15/11/2024. Việc bán, phân phối miễn phí và sử dụng vape bị cấm từ 15/12/2024; Bộ Y tế khẳng định ngày 1/11/2025 rằng cấm nhập, bán, phân phối, sở hữu và sử dụng áp dụng cho mọi cá nhân bất kể tuổi.",
+                    "Định nghĩa sản phẩm bị cấm khá rộng, gồm thiết bị nạp lại hoặc dùng một lần đưa nicotine hay chất khác dưới dạng hơi, cùng cartridge, bình chứa và dung dịch đi kèm. Hải quan có thể thu giữ thiết bị của hành khách đến hoặc trong hành lý, và quy định dưới luật nói vật bị tịch thu không được trả lại, nên mang vape theo người là rủi ro thực tế khi nhập cảnh."
+                ]
+            },
+            {
+                "h": "Thuốc lá thường vẫn còn nhưng bị siết chặt",
+                "p": [
+                    "Người sinh trước 1/1/2007 vẫn có thể hút thuốc lá hợp pháp ngoài các nơi cấm hút, nhưng tuổi bán tối thiểu là 21. Khách du lịch được mang cho nhu cầu cá nhân 200 điếu thuốc, hoặc 25 điếu xì gà, hoặc 250 gram thuốc lá khác; phần vượt mức bị hải quan giữ tối đa 30 ngày để nhận lại ở khu vực khởi hành sân bay quốc tế Velana theo hướng dẫn được tổng hợp.",
+                    "Quy định chung về kiểm soát thuốc lá công bố 12/2/2025 cấm hút ở phương tiện công cộng và nhà ga, bến cảng; khu vực trong nhà và lối vào quán cà phê, nhà hàng, cửa hàng, chợ, trung tâm thương mại; tòa nhà chính phủ, văn phòng; nhà thờ Hồi giáo, trường học, bệnh viện, phòng khám và quanh lối vào; công viên, sân thể thao, rạp chiếu phim và trạm xăng. Một số nơi có thể lập phòng hoặc khu hút thuốc nếu được Bộ Y tế cấp phép."
+                ]
+            },
+            {
+                "h": "Mức phạt cần lưu ý",
+                "p": [
+                    "Theo bảng tổng hợp từ bản dịch tiếng Anh của luật và quy định, dùng hoặc sở hữu vape bị phạt 5.000 rufiyaa Maldives (MVR); nhập vape phạt 50.000 MVR cộng 10.000 MVR mỗi thiết bị; bán vape phạt 20.000 MVR cộng 10.000 MVR mỗi thiết bị. Hút thuốc nơi bị cấm phạt 1.000 MVR lần đầu, 2.000 MVR lần thứ hai và 3.000 MVR các lần sau.",
+                    "Cần thận trọng: văn bản tiếng Dhivehi đăng Công báo mới là bản ràng buộc, nên các con số trên là mức được nguồn tổng hợp từ bản dịch, không nên coi là trích dẫn nguyên văn điều luật. Du khách cũng không nên dựa vào hạn mức thuốc lá để mang vape, vì vape thuộc diện cấm riêng và không có ngoại lệ tuổi tác hay khu nghỉ dưỡng trong các nguồn đã đọc."
+                ]
+            },
+            {
+                "h": "Lý do y tế công cộng",
+                "p": [
+                    "Chính phủ nêu mục tiêu bảo vệ sức khỏe công cộng và thế hệ tương lai. Khảo sát STEPS 2020-2021 được Tổ chức Y tế Thế giới báo cáo cho thấy 25,7% người 15-69 tuổi dùng thuốc lá, gồm 37,7% nam và 10,8% nữ; khảo sát học sinh 13-15 tuổi năm 2019 ghi 17,1% từng thử thuốc lá điện tử, cho thấy áp lực chính sách không chỉ nằm ở thuốc lá điếu truyền thống.",
+                    "Bài viết tổng hợp từ Maldives Observer dựa trên Phủ Tổng thống, Bộ Y tế, Hải quan Maldives, WHO và văn bản Luật Kiểm soát thuốc lá, cùng trang tổng quan về đạo luật và hai lần sửa đổi 2024-2025; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Maldives Observer — Maldives vape ban: rules for tourists and tobacco limits",
+                "link": "https://maldivesobserver.com/story/2026/11/maldives-vape-ban-tobacco-rules-tourists"
+            },
+            {
+                "ten": "Tobacco Control Act of the Maldives 2010 — hai lần sửa đổi 2024 và 2025",
+                "link": "https://en.wikipedia.org/wiki/Tobacco_Control_Act_of_the_Maldives_2010"
+            }
+        ]
+    },
+    {
+        "id": "ml-bo-luat-hinh-su-2024-mali",
+        "nuoc": "ml",
+        "tieuDe": "Mali: Bộ luật Hình sự 2024 hình sự hóa quan hệ đồng giới, mức phạt tới 7 năm tù và 500.000 franc",
+        "tomTat": "Bộ luật Hình sự mới của Mali được Hội đồng Chuyển tiếp Quốc gia thông qua 31/10/2024 và công bố thành Luật số 2024-027 ngày 13/12/2024. Điều 325-1 và 325-2 lần đầu ghi rõ hành vi tình dục đồng giới, kể cả nơi riêng tư, và nội dung cổ vũ có thể bị phạt tới 7 năm tù.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Place_de_la_libert%C3%A9_-_Bamako.jpg/960px-Place_de_la_libert%C3%A9_-_Bamako.jpg",
+        "muc": [
+            {
+                "h": "Từ khoảng trống pháp lý tới điều khoản rõ ràng",
+                "p": [
+                    "Khi độc lập khỏi Pháp năm 1960, Mali không hình sự hóa rõ ràng quan hệ đồng giới đồng thuận. Trước cải cách, người LGBT vẫn có thể bị bắt theo các quy định mơ hồ về xâm phạm thuần phong mỹ tục, nhưng Human Dignity Trust ghi nhận không có truy tố được ghi nhận trong một số giai đoạn, dù phân biệt đối xử và bạo lực xã hội vẫn nghiêm trọng.",
+                    "Chính quyền quân sự cầm quyền từ 2021 thúc đẩy thay đổi. Ngày 31/10/2024 Hội đồng Chuyển tiếp Quốc gia thông qua Bộ luật Hình sự mới với đa số gần như tuyệt đối; văn bản được đăng Công báo ngày 13/12/2024 thành Luật số 2024-027. Bộ trưởng Tư pháp Mahamadou Kassogué được dẫn lời rằng người thực hành, cổ vũ hoặc dung túng đồng tính sẽ bị truy tố."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dan_Flore_Bamako-Mali-Boat-on-the-Niger-River-and-King-Fahd-Bridge.jpg/960px-Dan_Flore_Bamako-Mali-Boat-on-the-Niger-River-and-King-Fahd-Bridge.jpg"
+            },
+            {
+                "h": "Điều 325-1: hành vi công khai",
+                "p": [
+                    "Điều 325-1 coi hành vi công khai xúc phạm sự đoan trang và cảm xúc đạo đức của người chứng kiến không tự nguyện, có thể gây rối trật tự công cộng và tổn hại xã hội rõ rệt, là xâm phạm thuần phong nơi công cộng. Điều khoản bổ sung rằng hành vi tình dục 'trái tự nhiên' thực hiện công khai với người cùng giới cũng thuộc loại này.",
+                    "Mức phạt ghi trong điều khoản là hai năm tù và phạt 200.000 franc cho hành vi phô bày không đứng đắn công khai, cố ý. Cách diễn đạt 'trái tự nhiên' không được định nghĩa hẹp trong các nguồn đã đọc, tạo rủi ro áp dụng rộng dựa trên nhận định của cơ quan thực thi và hoàn cảnh cụ thể."
+                ]
+            },
+            {
+                "h": "Điều 325-2: cả nơi riêng tư và cổ vũ",
+                "p": [
+                    "Điều 325-2 định nghĩa xâm phạm thuần phong bao gồm hành vi tình dục trái tự nhiên với người cùng giới, không giới hạn ở nơi công cộng theo cách diễn giải của Human Dignity Trust và Outright International. Điều này áp dụng cho cả quan hệ nam-nam và nữ-nữ đồng thuận, đánh dấu bước chuyển từ xử lý gián tiếp sang cấm trực tiếp.",
+                    "Phát biểu, hình ảnh, bài viết hoặc hành vi công khai hay riêng tư tán thành, khuyến khích, cổ vũ hoặc tạo điều kiện cho hành vi bị cấm bị phạt bảy năm tù và 500.000 franc theo văn bản được trích. Cần lưu ý nguồn có điểm chưa thống nhất về việc mức bảy năm áp dụng trực tiếp cho hành vi đồng giới hay chủ yếu cho hành vi cổ vũ; vì vậy không nên khẳng định mọi trường hợp đều chịu cùng một khung mà không xem bản án và văn bản tiếng Pháp chính thức."
+                ]
+            },
+            {
+                "h": "Tác động tới tổ chức và đời sống",
+                "p": [
+                    "Luật về hội năm 2004 đã cấm đăng ký hội có mục đích trái luật và đạo đức, khiến tổ chức LGBTIQ khó hoạt động chính thức. Bộ luật mới cộng thêm nguy cơ hình sự cho cả biểu đạt ủng hộ, nên không gian vận động, tư vấn sức khỏe và hỗ trợ pháp lý có thể bị thu hẹp hơn, đặc biệt khi điều khoản cổ vũ bao gồm cả trao đổi riêng tư.",
+                    "Human Dignity Trust dẫn báo cáo về gia tăng bắt giữ tùy tiện, lạm dụng thể chất dựa trên ngoại hình và biểu hiện giới ngay sau khi luật được thông qua cuối tháng 10/2024, và tới 2026 tổ chức địa phương báo cáo thêm bắt giữ không chính thức, tống tiền của cảnh sát và bạo lực xã hội. Đây là thông tin từ tổ chức nhân quyền, chưa phải số liệu thực thi chính thức đầy đủ của nhà nước Mali."
+                ]
+            },
+            {
+                "h": "Điểm cần thận trọng khi đọc luật",
+                "p": [
+                    "Bài viết không suy diễn rằng mọi quan hệ đồng giới đều tự động bị kết án bảy năm, vì cách cấu trúc Điều 325-2 và thực tiễn xét xử cần được kiểm chứng thêm. Điều chắc chắn từ nguồn là Mali đã chuyển sang hình sự hóa rõ ràng từ cuối 2024, với khung phạt được trích là hai năm/200.000 franc cho hành vi công khai và bảy năm/500.000 franc cho nhóm hành vi cổ vũ hoặc xâm phạm thuần phong theo điều khoản liên quan.",
+                    "Bài viết tổng hợp từ hồ sơ Mali của Human Dignity Trust và trang của Outright International, đối chiếu các trích dẫn Điều 325-1, 325-2 của Luật số 2024-027; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Human Dignity Trust — Mali country profile",
+                "link": "https://www.humandignitytrust.org/country-profile/mali/"
+            },
+            {
+                "ten": "Outright International — LGBTIQ Rights in Mali",
+                "link": "https://outrightinternational.org/our-work/sub-saharan-africa/mali"
+            }
+        ]
+    },
+    {
+        "id": "mt-sua-luat-can-sa-2025-malta",
+        "nuoc": "mt",
+        "tieuDe": "Malta: sửa luật cần sa 2025 cấm cannabinoid tổng hợp như HHC, giữ giới hạn 7 gram mang theo và 4 cây tại nhà",
+        "tomTat": "Đạo luật XII năm 2025, hiệu lực 16/5/2025, siết khung cần sa hợp pháp hạn chế của Malta: HHC và các cannabinoid bán tổng hợp bị cấm, sản phẩm CBD không quá 0,2% cannabinoid gây tác động tâm thần nằm ngoài định nghĩa cần sa, mùi gây phiền và trồng cây lộ liễu có thể bị phạt.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/St_Sebastian_Curtain_%28cropped%29.jpg/960px-St_Sebastian_Curtain_%28cropped%29.jpg",
+        "muc": [
+            {
+                "h": "Nền tảng từ cải cách năm 2021",
+                "p": [
+                    "Malta trở thành nước EU đầu tiên hợp pháp hóa sử dụng cần sa hạn chế cho người trưởng thành vào tháng 12/2021 bằng Đạo luật LXVI năm 2021, lập Cơ quan Sử dụng Cần sa Có trách nhiệm (ARUC). Người từ 18 tuổi mang tối đa 7 gram không phạm tội, giữ tối đa 50 gram cần sa khô tại nhà và trồng tối đa bốn cây mỗi hộ tại địa chỉ cư trú ghi trên giấy tờ tùy thân.",
+                    "Mang 7-28 gram có thể bị phạt 50-100 euro, trên 28 gram chuyển thành vấn đề hình sự; dùng nơi công cộng phạt 235 euro, dùng nơi có trẻ em phạt 300-500 euro. Không có cửa hàng bán lẻ cần sa THC được cấp phép: nguồn cung hợp pháp ngoài tự trồng là hiệp hội phi lợi nhuận được ARUC cấp phép, tối đa 500 thành viên, mỗi thành viên tối đa 7 gram/ngày và 50 gram/tháng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Malta_Valletta_BW_2011-10-07_10-41-05.JPG/960px-Malta_Valletta_BW_2011-10-07_10-41-05.JPG"
+            },
+            {
+                "h": "Đạo luật XII năm 2025 thay đổi gì",
+                "p": [
+                    "Từ 16/5/2025, cây trồng không được lộ ra công cộng, trẻ em không được tiếp cận và mùi không được làm phiền hàng xóm. Trồng lộ liễu hoặc gây phiền bị phạt 300-500 euro; trồng tại địa chỉ không phải nơi cư trú của mình bị phạt 700-1.000 euro. Mức phạt 235 euro cho dùng nơi công cộng cũng áp dụng khi khói hoặc mùi làm phiền người khác, kể cả phát sinh từ nhà riêng theo nguồn tổng hợp.",
+                    "Đối với hiệp hội, cho người dưới 18 tuổi vào cơ sở có thể bị phạt 3.000-10.000 euro từ năm 2025. Hiệp hội vẫn không được quảng cáo, chỉ nhận người cư trú tại Malta từ 18 tuổi theo hướng dẫn ARUC, mỗi người chỉ thuộc một hiệp hội và cơ sở phải cách trường học, cơ sở thể thao, trung tâm thanh niên ít nhất 250 mét."
+                ]
+            },
+            {
+                "h": "HHC và cannabinoid bán tổng hợp bị cấm",
+                "p": [
+                    "Thay đổi đáng chú ý nhất là liệt kê rõ cannabinoid tổng hợp và bán tổng hợp như HHC, HHC-O, HHC-P, H4-CBD và THC-P là chất bị cấm. HHC đã bị cấm trước bằng Thông báo pháp lý 238 năm 2024; Đạo luật XII năm 2025 đưa nhóm này vào khung Pháp lệnh Thuốc nguy hiểm Cap. 101, áp dụng cả dạng ăn được, chất lỏng và sản phẩm vape theo các nguồn đã đọc.",
+                    "Điều này đóng kẽ hở sản phẩm 'CBD' bị phun chất bán tổng hợp để tạo hiệu ứng mạnh. Người mua không thể chỉ nhìn nhãn CBD: nếu sản phẩm chứa HHC hoặc chất tương tự bị liệt kê, nó bị đối xử như ma túy bị cấm bất kể hàm lượng THC ghi trên bao bì."
+                ]
+            },
+            {
+                "h": "CBD dưới ngưỡng 0,2%",
+                "p": [
+                    "Luật mới định nghĩa lại 'cần sa' để loại trừ hoa, lá, chiết xuất và sản phẩm từ phytocannabinoid không gây tác động tâm thần chứa tối đa 0,2% cannabinoid gây tác động tâm thần. Danh mục thứ năm nêu CBD, CBG, CBC và CBDV là không gây tác động tâm thần, còn THC là chất gây tác động tâm thần.",
+                    "Nhờ đó dầu, viên nang, kẹo dẻo CBD được bán như thực phẩm bổ sung và kem CBD như mỹ phẩm, không cần đơn, nhưng vẫn chịu luật thực phẩm, mỹ phẩm, ghi nhãn và cấm tuyên bố chữa bệnh theo quy định EU. Cần sa y tế theo đơn là hệ thống riêng do cơ quan dược giám sát, không đồng nghĩa mua CBD tự do."
+                ]
+            },
+            {
+                "h": "Giới hạn của mô hình Malta",
+                "p": [
+                    "Mô hình Malta không phải thị trường tự do: bán ngoài hiệp hội vẫn là tội ma túy, nhập khẩu cần sa vẫn bị cấm theo các hướng dẫn đã đọc, và du khách không có kênh mua hợp pháp vì hiệp hội dành cho người cư trú. Người dưới 18 tuổi bị phát hiện có cần sa được đưa tới ủy viên phụ trách để xem xét chăm sóc hoặc điều trị thay vì trừng phạt theo khung hiện hành.",
+                    "Bài viết tổng hợp từ QVapedia đối chiếu Đạo luật LXVI năm 2021, Đạo luật XII năm 2025 và hướng dẫn ARUC, cùng phân tích của Dr. Hemp Me về Cap. 101 và ngưỡng 0,2%; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "QVapedia — Is Cannabis Legal in Malta? Laws and Rules",
+                "link": "https://qvape.se/qvapedia/en/lander/europa/malta/"
+            },
+            {
+                "ten": "Dr. Hemp Me — Is CBD Legal in Malta? The Law in 2026",
+                "link": "https://drhempme.mt/cannabis-in-malta/"
+            }
+        ]
+    },
+    {
+        "id": "mh-luong-toi-thieu-marshall",
+        "nuoc": "mh",
+        "tieuDe": "Quần đảo Marshall: lương tối thiểu tăng theo lộ trình luật định, từ 4 USD/giờ năm 2024 lên 5 USD/giờ từ 1/10/2026",
+        "tomTat": "Đạo luật sửa đổi lương tối thiểu 2024 (P.L. 2024-13) ghi sẵn lộ trình tăng cho nhân viên chính phủ và tư nhân: 4,00 USD/giờ từ 1/10/2024, 4,50 USD từ 1/10/2025, 5,00 USD từ 1/10/2026 và 5,25 USD từ 1/10/2027, trừ khi Quốc hội dừng bước tăng sau đánh giá bất lợi.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Majuro.jpg/960px-Majuro.jpg",
+        "muc": [
+            {
+                "h": "Lộ trình bốn bước trong luật",
+                "p": [
+                    "Điều 403(1) Luật Lương tối thiểu 1986, sửa bởi Luật công 2024-13, quy định lương tối thiểu cho mọi nhân viên của Chính phủ Quần đảo Marshall hoặc chủ sử dụng lao động tư nhân là 4,00 USD cho mỗi giờ làm việc từ 1/10/2024. Các bước tiếp theo có hiệu lực 1/10/2025 lên 4,50 USD, 1/10/2026 lên 5,00 USD và 1/10/2027 lên 5,25 USD.",
+                    "Tại thời điểm bài viết tháng 12/2026, mức đang áp dụng là 5,00 USD/giờ. Với tuần làm 40 giờ, mức này tương đương 200 USD/tuần và 10.400 USD/năm nếu tính 2.080 giờ, chưa trừ thuế và các khoản khấu trừ; đây là phép quy đổi minh họa, không phải cam kết mọi hợp đồng đều có đủ giờ làm như nhau."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Marshall_Islands_-_Majuro_-_Surroundings.jpg/960px-The_Marshall_Islands_-_Majuro_-_Surroundings.jpg"
+            },
+            {
+                "h": "Áp dụng cho cả khu vực công và tư",
+                "p": [
+                    "WageIndicator xác nhận mức tăng 1/10/2025 từ 4,00 lên 4,50 USD áp dụng cho nhân viên chính phủ và khu vực tư nhân, và nguồn của mức lương là Đạo luật sửa đổi lương tối thiểu 2024 (P.L. 2024-13). Quần đảo Marshall có một mức lương tối thiểu luật định thống nhất cho lực lượng lao động phụ thuộc, tính theo giờ.",
+                    "Tính thống nhất giúp người lao động dễ kiểm tra bảng lương: nếu giờ làm thường được trả dưới mức sàn của kỳ tương ứng, đó là dấu hiệu cần hỏi chủ sử dụng lao động hoặc cơ quan lao động. Tuy nhiên các khoản phụ cấp, làm thêm giờ, khấu trừ bảo hiểm xã hội và thuế có thể làm thu nhập thực nhận khác con số gộp theo giờ."
+                ]
+            },
+            {
+                "h": "Bước tăng tương lai có thể bị dừng",
+                "p": [
+                    "Điều 403(2) cho phép Nitijela, tức Quốc hội Quần đảo Marshall, dừng bước tăng tiếp theo bằng nghị quyết sau đánh giá bất lợi của Nội các. Vì vậy mức 5,25 USD từ 1/10/2027 là lộ trình đã ghi trong luật nhưng không phải không thể thay đổi; người lao động và doanh nghiệp cần theo dõi nghị quyết hoặc sửa luật trước mốc đó.",
+                    "Nguồn tổng hợp cũng ghi một số dự án định hướng xuất khẩu đủ điều kiện có thể được miễn trừ theo Điều 403(3). Bài viết không khẳng định phạm vi miễn trừ cụ thể cho từng doanh nghiệp, vì điều kiện chi tiết cần xem văn bản luật và quyết định áp dụng; không nên tự suy ra mọi doanh nghiệp xuất khẩu đều được trả dưới sàn."
+                ]
+            },
+            {
+                "h": "Vì sao lộ trình dài hạn quan trọng",
+                "p": [
+                    "Ghi sẵn bốn mốc tăng trong luật giúp hộ gia đình và doanh nghiệp nhỏ dự toán chi phí lao động, giá dịch vụ và ngân sách nhân sự thay vì chờ quyết định rời rạc từng năm. Ở quốc đảo dùng USD, mức sàn theo giờ cũng là mốc tham chiếu cho lao động bán thời gian, lao động thời vụ và hợp đồng tính lương tháng quy đổi theo giờ.",
+                    "Đồng thời tăng lương tối thiểu không tự giải quyết chi phí sinh hoạt, nhà ở hay giá hàng nhập khẩu. Đánh giá hiệu quả cần số liệu việc làm, giờ làm thực tế và tuân thủ của doanh nghiệp; các nguồn đã đọc chủ yếu xác nhận khung luật và mức lương, không cung cấp kết luận đầy đủ về tác động kinh tế sau từng bước tăng."
+                ]
+            },
+            {
+                "h": "Cách kiểm tra quyền lợi của mình",
+                "p": [
+                    "Người lao động nên đối chiếu kỳ lương với mốc 1/10 của từng năm, giữ bảng chấm công và phiếu lương, và hỏi rõ cách tính giờ làm thêm, ngày nghỉ, khấu trừ. Nếu hợp đồng ghi lương tháng, cần yêu cầu cách quy đổi ra giờ để biết có đạt sàn hay không, thay vì chỉ nhìn tổng tiền tháng.",
+                    "Bài viết tổng hợp từ WageIndicator về mức tăng 1/10/2025 và WageTable trích Điều 403 Luật Lương tối thiểu 1986 sửa bởi P.L. 2024-13 của Quốc hội Quần đảo Marshall; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "WageIndicator — Minimum Wage Revised in Marshall Islands from 01 October 2025",
+                "link": "https://wageindicator.org/work/minimum-wage/updates/2025/minimum-wage-revised-in-marshall-islands-from-01-october-2025-december-31-2025/"
+            },
+            {
+                "ten": "WageTable — Marshall Islands Minimum Wage 2026, trích P.L. 2024-13",
+                "link": "https://wagetable.com/minimum-wage/marshall-islands/"
+            }
+        ]
+    },
+    {
+        "id": "mr-toa-dac-biet-nole-mauritania",
+        "nuoc": "mr",
+        "tieuDe": "Mauritania: lập Tòa đặc biệt chống nô lệ, buôn người và đưa người di cư trái phép từ tháng 2/2025, thay ba tòa cũ",
+        "tomTat": "Tháng 9/2024 Quốc hội Mauritania thông qua luật lập cấu trúc tòa chuyên trách duy nhất cho buôn người, đưa người di cư trái phép và tội liên quan nô lệ; tháng 2/2025 Tòa đặc biệt đi vào hoạt động thay ba tòa chống nô lệ cũ. Luật chống nô lệ 2015 phạt 5-20 năm tù, luật chống buôn người 2020 phạt 10-20 năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Nouakchott.jpg/960px-Nouakchott.jpg",
+        "muc": [
+            {
+                "h": "Cải cách tòa án năm 2024-2025",
+                "p": [
+                    "Freedom House ghi nhận tháng 9/2024 Quốc hội Mauritania thông qua luật lập một cấu trúc tòa chuyên trách duy nhất xử lý buôn người và đưa người di cư trái phép bên cạnh tội liên quan nô lệ, hợp nhất và cải cách các tòa chuyên trách hiện có. Đây là thay đổi tổ chức tư pháp nhằm gom thẩm quyền thay vì để vụ việc phân tán.",
+                    "Tháng 2/2025 chính phủ thành lập Tòa đặc biệt Chống Nô lệ, Buôn người và Đưa người di cư trái phép, thay ba tòa chống nô lệ trước đây có thẩm quyền với mọi vụ bị buộc tội nô lệ cha truyền con nối. Tòa mới có công tố viên chuyên trách, thẩm phán điều tra và hai cố vấn, với mục tiêu xử lý hiệu quả hơn theo báo cáo của Bộ Ngoại giao Hoa Kỳ."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Chinguetti-Vue_Goblale_Vieille_ville.jpg/960px-Chinguetti-Vue_Goblale_Vieille_ville.jpg"
+            },
+            {
+                "h": "Khung phạt của luật 2015 và 2020",
+                "p": [
+                    "Luật chống nô lệ 2015 hình sự hóa nô lệ cha truyền con nối với khung 5-20 năm tù và phạt 250.000-500.000 ouguiya Mauritania (MRU). Luật Phòng ngừa và Trừng phạt Buôn người 2020 hình sự hóa buôn người vì mục đích tình dục và lao động với khung 10-20 năm tù, phạt 250.000-500.000 MRU, đồng thời ghi rõ nô lệ cha truyền con nối là một hình thức buôn người.",
+                    "Hai khung luật chồng lấp có chủ ý: hành vi bóc lột thừa hưởng theo dòng dõi có thể được nhìn qua lăng kính nô lệ và buôn người. Việc chọn tội danh, chuyển hồ sơ đúng tòa đặc biệt và ra lệnh bồi hoàn cho nạn nhân là khâu thực thi được báo cáo quốc tế nhấn mạnh cần đào tạo thống nhất cho cảnh sát, công tố và thẩm phán."
+                ]
+            },
+            {
+                "h": "Vì sao ba tòa cũ bị thay thế",
+                "p": [
+                    "Chuyên gia từng lo ngại ba tòa cũ thiếu nhân sự, nguồn lực và cấu trúc phù hợp, khiến vụ việc kéo dài nhiều năm. Báo cáo của Bộ Ngoại giao Hoa Kỳ còn nêu các tòa cũ chủ yếu truy tố vụ phỉ báng hơn là vụ nô lệ cha truyền con nối, và tòa phúc thẩm thiếu đào tạo về luật chống nô lệ, chống buôn người.",
+                    "Trong giai đoạn chuyển đổi, tòa án ngừng hoạt động sáu tháng để lập tòa chuyên trách mới. Điều này cho thấy cải cách tổ chức có chi phí ngắn hạn: hồ sơ bị chậm, nạn nhân chờ lâu hơn và cơ quan thực thi phải học quy trình chuyển vụ việc bắt buộc sang tòa đặc biệt."
+                ]
+            },
+            {
+                "h": "Số liệu thực thi còn yếu",
+                "p": [
+                    "Trong kỳ báo cáo 2025, chính phủ khởi xướng 26 cuộc điều tra buôn người, truy tố 15 người bị cáo buộc và kết án tám người, nhưng không báo cáo truy tố hay kết án ai về tội nô lệ cha truyền con nối, so với kỳ trước truy tố chín và kết án năm người ở nhóm tội này. Tòa tuyên án buôn người từ hai đến mười năm tù trong các vụ được ghi nhận.",
+                    "Điểm sáng là cơ quan chống buôn người xác định ít nhất 112 nạn nhân, gồm 30 nạn nhân nô lệ cha truyền con nối, lần đầu xác định nhóm này sau nhiều năm; quỹ hỗ trợ nạn nhân được cấp 18,1 triệu MRU, tăng so với 8,1 triệu MRU kỳ trước. Tuy nhiên báo cáo vẫn phê phán sàng lọc chưa đủ ở cộng đồng từ lâu bị bóc lột và việc một số vụ bị hòa giải ngoài hệ thống tư pháp chính thức."
+                ]
+            },
+            {
+                "h": "Đánh giá thận trọng",
+                "p": [
+                    "Mauritania vẫn ở Tier 2 trong báo cáo buôn người 2025 của Hoa Kỳ: chưa đáp ứng đầy đủ tiêu chuẩn tối thiểu nhưng có nỗ lực đáng kể. Tòa đặc biệt là bước thể chế quan trọng, song hiệu quả chỉ chứng minh được bằng truy tố, kết án, bồi hoàn và bảo vệ nạn nhân trong các năm tiếp theo, không chỉ bằng việc thành lập tòa.",
+                    "Bài viết tổng hợp từ báo cáo Buôn người 2025 của Bộ Ngoại giao Hoa Kỳ về Mauritania và báo cáo Freedom in the World 2025 của Freedom House; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "U.S. Department of State — 2025 Trafficking in Persons Report: Mauritania",
+                "link": "https://www.state.gov/reports/2025-trafficking-in-persons-report/mauritania"
+            },
+            {
+                "ten": "Freedom House — Mauritania: Freedom in the World 2025",
+                "link": "https://freedomhouse.org/country/mauritania/freedom-world/2025"
+            }
+        ]
+    },
+    {
+        "id": "mu-uy-ban-toi-pham-tai-chinh-mauritius",
+        "nuoc": "mu",
+        "tieuDe": "Mauritius: Luật Ủy ban Tội phạm Tài chính hiệu lực 29/3/2024, doanh nghiệp phải có thủ tục phòng ngừa hoặc đối mặt phạt tới 20 triệu rupee",
+        "tomTat": "Luật Ủy ban Tội phạm Tài chính 2023 có hiệu lực 29/3/2024, bãi bỏ nhiều luật chống tham nhũng, thu hồi tài sản trước đây và lập cơ quan đầu mối phát hiện, điều tra, truy tố tội phạm tài chính. Điều 52-53 buộc pháp nhân duy trì thủ tục đầy đủ để phòng ngừa tội phạm do người liên quan thực hiện vì lợi ích của tổ chức.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Port_Louis%2C_Mauritius.jpg/960px-Port_Louis%2C_Mauritius.jpg",
+        "muc": [
+            {
+                "h": "Một đạo luật gom nhiều khung cũ",
+                "p": [
+                    "Luật Ủy ban Tội phạm Tài chính 2023 (FCCA) có hiệu lực 29/3/2024. OECD ghi nhận đạo luật bãi bỏ Luật Phòng chống Tham nhũng, Luật Báo cáo Quản trị tốt và Liêm chính, Luật Thu hồi Tài sản, đồng thời gom các nhóm quy định khác nhau vào một luật chung chống tội phạm tài chính, trong đó có tham nhũng.",
+                    "Ủy ban Tội phạm Tài chính (FCC) trở thành cơ quan trung ương mới, tiếp nhận chức năng của Ủy ban Độc lập Chống Tham nhũng (ICAC) và phụ trách phòng ngừa, phát hiện, điều tra, truy tố tội phạm tài chính gồm tham nhũng, gian lận, rửa tiền và tài trợ buôn bán ma túy. Với trung tâm tài chính như Mauritius, việc gom đầu mối nhằm giảm chồng chéo giữa các cơ quan."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Le_Morne_Peninsula_in_Mauritius_%2853697779236%29.jpg/960px-Le_Morne_Peninsula_in_Mauritius_%2853697779236%29.jpg"
+            },
+            {
+                "h": "Nghĩa vụ 'thủ tục đầy đủ' của pháp nhân",
+                "p": [
+                    "Điều 52(1) yêu cầu mọi pháp nhân, gồm công ty, hợp danh hữu hạn, quỹ và thực thể tư nhân khác không phải cá nhân, triển khai thủ tục đầy đủ, cần thiết một cách hợp lý để ngăn tội phạm thuộc Phần III của luật. Không làm vậy tự nó là một tội, với mức phạt tối đa 20 triệu rupee Mauritius (MUR) theo phân tích của DLA Piper Africa.",
+                    "Pháp nhân có thể chịu trách nhiệm khi người liên quan như giám đốc, quản lý cấp cao, cán bộ, đại lý hoặc đại diện có thẩm quyền phạm tội Phần III vì lợi ích của pháp nhân, và tổ chức không chứng minh được theo chuẩn cân bằng xác suất rằng mình có thủ tục đầy đủ. Ban lãnh đạo cấp cao không biết việc phạm tội không tự động là lá chắn."
+                ]
+            },
+            {
+                "h": "Năm nguyên tắc tuân thủ",
+                "p": [
+                    "FCC có quyền ban hành hướng dẫn về thủ tục đầy đủ. Hướng dẫn nêu năm nguyên tắc chứng cứ: cam kết từ lãnh đạo cấp cao nhất, đánh giá rủi ro, biện pháp kiểm soát, giám sát và rà soát, truyền thông và đào tạo. Đây là khung gần với hướng dẫn của Anh dưới Luật Chống hối lộ 2010 và yêu cầu doanh nghiệp chứng minh hệ thống vận hành thật, không chỉ có văn bản.",
+                    "Doanh nghiệp cần lưu hồ sơ đánh giá rủi ro theo đối tác, quốc gia, kênh thanh toán và loại giao dịch; kiểm soát phê duyệt chi phí, quà tặng, hoa hồng; kênh tố giác; đào tạo theo vai trò; và rà soát định kỳ sau sự cố. Tòa án ở các vụ nước ngoài được DLA Piper dẫn chiếu thường bác bỏ biện pháp phòng ngừa chỉ mang tính hình thức."
+                ]
+            },
+            {
+                "h": "Tác động theo ngành",
+                "p": [
+                    "Trong du lịch, khách sạn và công ty lữ hành dùng nhà cung cấp xây dựng, giải trí, mua sắm phải thẩm định đối tác và kiểm soát chống hối lộ; nếu người liên quan đưa lợi ích không chính đáng để giành việc, pháp nhân có thể chịu trách nhiệm dù lãnh đạo không trực tiếp biết. Kênh tố giác, kiểm toán và đào tạo nhân viên tiếp xúc nhà cung cấp trở thành yêu cầu thực tế.",
+                    "Trong ngân hàng và dịch vụ toàn cầu, Điều 52-53 đi xa hơn nghĩa vụ chống rửa tiền hiện hữu bằng cách gắn trách nhiệm tổ chức với tội phạm thực hiện vì lợi ích của tổ chức. Thẩm định khách hàng, giám sát giao dịch và quản trị nội bộ phải nối được với hồ sơ chứng minh thủ tục đầy đủ khi cơ quan điều tra yêu cầu."
+                ]
+            },
+            {
+                "h": "Giới hạn và triển vọng",
+                "p": [
+                    "DLA Piper lưu ý Mauritius chưa có bản án kết tội theo Điều 52 tại thời điểm phân tích, nên cách tòa áp dụng chuẩn 'đầy đủ' vẫn cần án lệ làm rõ. Luật cũng có thể được thay đổi khi Mauritius hướng tới mô hình cơ quan tội phạm quốc gia mạnh hơn; bài viết không khẳng định dự luật tương lai đã thành luật.",
+                    "Bài viết tổng hợp từ chương đánh giá của OECD về Mauritius 2024 và phân tích của DLA Piper Africa/Juristconsult Chambers về Điều 52-53 Luật Ủy ban Tội phạm Tài chính; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "OECD — Investment Policy Reviews: Mauritius 2024, phần chống tham nhũng và FCCA",
+                "link": "https://www.oecd.org/en/publications/oecd-investment-policy-reviews-mauritius-2024_442d4c99-en/full-report/component-11.html"
+            },
+            {
+                "ten": "DLA Piper Africa — Failure to Prevent: The New Corporate Crime Regime under the FCC Act",
+                "link": "https://www.dlapiperafrica.com/en/mauritius/insights/2026/The-New-Corporate-Crime-Regime-under-the-FCC-Act"
+            }
+        ]
+    },
+    {
+        "id": "fm-quoc-tich-kep-micronesia",
+        "nuoc": "fm",
+        "tieuDe": "Micronesia: luật quốc tịch kép 2024 bỏ yêu cầu đăng ký ý định giữ quốc tịch trước tuổi 21 và bỏ điều kiện từ bỏ quốc tịch cũ khi nhập tịch",
+        "tomTat": "Sau sửa đổi hiến pháp về quốc tịch kép được phê chuẩn năm 2023, Quốc hội Liên bang Micronesia thông qua Đạo luật Quốc hội 23-137 tháng 11/2024 để sửa Tiêu đề 7 Bộ luật FSM. Người mất quốc tịch vì không đăng ký ý định trước tuổi 21 nay tự động là công dân, người từng chủ động từ bỏ có thể xin lại qua nhập tịch.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Palikir_2025-Presidential2.jpg/960px-Palikir_2025-Presidential2.jpg",
+        "muc": [
+            {
+                "h": "Sửa đổi hiến pháp làm nền",
+                "p": [
+                    "Điều III Hiến pháp Liên bang Micronesia (FSM) sau sửa đổi quy định là công dân nước khác không ảnh hưởng quốc tịch FSM của một người. Người chủ động từ bỏ quốc tịch FSM vẫn là công dân quốc gia FSM (national) và có thể lấy lại quốc tịch theo yêu cầu cư trú cùng điều kiện khác do luật quy định.",
+                    "Sắc lệnh hành pháp 23-07 ngày 20/10/2023 triển khai sửa đổi sau khi các sửa đổi hiến pháp được phê chuẩn ngày 4/7/2023. Người đủ điều kiện có thể xin hộ chiếu FSM qua Bộ phận Nhập cư và Hộ chiếu thuộc Bộ Tư pháp hoặc lãnh sự quán, đại sứ quán FSM, với giấy khai sinh thể hiện cha mẹ là công dân FSM, hộ chiếu FSM cũ hoặc lệnh tòa tuyên bố quốc tịch."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg"
+            },
+            {
+                "h": "Đạo luật Quốc hội 23-137 năm 2024",
+                "p": [
+                    "Ngày 18/11/2024, Quốc hội FSM thông báo kỳ họp đặc biệt thứ tư của Quốc hội khóa 23 đã ban hành sửa đổi Bộ luật FSM về tổ chức phi lợi nhuận và triển khai quốc tịch kép. Đạo luật Quốc hội 23-137 sửa nhiều điều của Tiêu đề 7 về quốc tịch để đồng bộ luật thường với sửa đổi hiến pháp.",
+                    "Điều 202 được sửa cho khớp hiến pháp; Điều 203 bỏ yêu cầu công dân FSM có quyền quốc tịch nước ngoài phải đăng ký ý định giữ quốc tịch FSM trong ba năm sau sinh nhật 18 tuổi. Thay vào đó, điều mới xác định người chủ động từ bỏ quốc tịch FSM là national và đủ điều kiện xin lại quốc tịch theo quy trình nhập tịch ở Điều 204."
+                ]
+            },
+            {
+                "h": "Bỏ điều kiện từ bỏ quốc tịch cũ",
+                "p": [
+                    "Điều 204 được sửa để bỏ yêu cầu national hoặc con của công dân FSM phải từ bỏ mọi quốc tịch và lòng trung thành trước đây với nước ngoài khi nhập tịch. Đây là thay đổi cốt lõi của quốc tịch kép: việc lấy lại quốc tịch FSM không còn buộc cắt đứt quốc tịch còn lại theo điều khoản cũ.",
+                    "Điều 206 cũng bỏ quy định công dân FSM có thể mất quốc tịch nếu nhập tịch nước ngoài, tuyên thệ trung thành với nước ngoài hoặc bỏ phiếu trong bầu cử nước ngoài. Nhờ đó các hành vi gắn với quốc tịch thứ hai không tự động làm mất quốc tịch FSM theo các căn cứ đã bị loại bỏ này."
+                ]
+            },
+            {
+                "h": "Hai nhóm được hưởng lợi trực tiếp",
+                "p": [
+                    "Nhóm thứ nhất là người từng mất quốc tịch chỉ vì không đăng ký ý định giữ quốc tịch FSM trước tuổi 21; Quốc hội nêu họ nay tự động là công dân FSM. Nhóm thứ hai là người từng chủ động từ bỏ quốc tịch: họ không tự động khôi phục ngay mà là national và có thể xin lại qua nhập tịch theo điều kiện luật định.",
+                    "Sự phân biệt này quan trọng khi làm hộ chiếu hoặc giấy tờ tùy thân. Người thuộc nhóm tự động khôi phục vẫn cần chứng minh quan hệ cha mẹ hoặc hồ sơ quốc tịch cũ; tuyên thệ đơn phương của người xin không đủ làm bằng chứng theo Sắc lệnh 23-07, dù bằng chứng bổ sung đáng tin cậy có thể được xem xét trong một số trường hợp."
+                ]
+            },
+            {
+                "h": "Lưu ý khi áp dụng",
+                "p": [
+                    "Quốc tịch kép ở FSM không tự quyết định nghĩa vụ thuế, nghĩa vụ quân sự, quyền bầu cử hay điều kiện giữ chức vụ ở nước còn lại; mỗi nước áp dụng luật riêng. Người có hai quốc tịch cần kiểm tra quy định nhập cảnh bằng hộ chiếu nào, khai báo quốc tịch và giới hạn chức vụ công ở cả hai hệ thống trước khi hành động.",
+                    "Bài viết tổng hợp từ thông cáo Quốc hội FSM ngày 18/11/2024 về Đạo luật Quốc hội 23-137 và Sắc lệnh hành pháp 23-07 của Chính phủ FSM về triển khai quốc tịch kép; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "FSM Congress — Congress Pass Statutes on Non-Profit Corporation and Dual Citizenship",
+                "link": "https://www.cfsm.gov.fm/congress-pass-statutes-on-non-profit-corporation-and-dual-citizenship/"
+            },
+            {
+                "ten": "Government of FSM — Executive Order 23-07: Implementing Constitutional Amendment for Dual Citizens",
+                "link": "https://gov.fm/president-simina-issues-executive-order-23-07-implementing-constitutional-amendment-for-dual-citizens-in-the-federated-states-of-micronesia/"
+            }
+        ]
+    },
+    {
+        "id": "md-luat-chong-tham-nhung-bau-cu-moldova",
+        "nuoc": "md",
+        "tieuDe": "Moldova: Luật 100/2025 chống tham nhũng bầu cử, chỉ hứa tiền mua phiếu cũng là tội, khung tối đa 15 năm tù",
+        "tomTat": "Luật số 100 ngày 13/6/2025 sửa nhiều đạo luật để chống tham nhũng bầu cử ở Moldova. Hứa tiền, hàng hóa, dịch vụ hoặc lợi ích để tác động lựa chọn của cử tri bị phạt 2-6 năm tù; nếu vì nhóm tội phạm có tổ chức hoặc nước ngoài, khung tăng lên 7-15 năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Consiliul_Municipal_Chi%C8%99in%C4%83u_%28cropped%29.jpg/960px-Consiliul_Municipal_Chi%C8%99in%C4%83u_%28cropped%29.jpg",
+        "muc": [
+            {
+                "h": "Bối cảnh sau các kỳ bầu cử bị can thiệp",
+                "p": [
+                    "Phân tích được UNDP Moldova hỗ trợ mô tả Luật 100/2025 là cải cách lập pháp rộng nhất những năm gần đây nhằm tăng liêm chính bầu cử, xuất phát từ mua phiếu, mạng lưới tội phạm và tác nhân nước ngoài, biểu tình trả tiền và tổ chức không đăng ký tham gia vận động. Luật không chỉ sửa Bộ luật Bầu cử mà tái cấu trúc khung về bầu cử, đảng chính trị và bảo vệ hệ thống dân chủ.",
+                    "Quốc hội thông qua sửa đổi tám đạo luật gồm Luật Đảng chính trị, Luật Chống hoạt động cực đoan, Bộ luật Bầu cử và Bộ luật Hình sự với 54 phiếu nghị sĩ theo Logos Press. Trọng tâm là ngăn hành vi trước khi tiền thật sự được trao, vì mạng lưới mua phiếu thường vận hành bằng lời hứa và chuyển khoản sau bầu cử."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Arcul_de_Triumf_din_Chi%C8%99in%C4%83u_04_-_February_-_2020_16.23.29_43.jpg/960px-Arcul_de_Triumf_din_Chi%C8%99in%C4%83u_04_-_February_-_2020_16.23.29_43.jpg"
+            },
+            {
+                "h": "Hứa lợi ích cũng cấu thành tội",
+                "p": [
+                    "Điều 181¹ mới mở rộng tội hối lộ bầu cử: trước đây Bộ luật Hình sự chủ yếu nhắm việc đưa tiền hoặc hàng hóa cho cử tri, nay hứa các lợi ích đó, dù không bao giờ giao, cũng là tội. Ý định thể hiện ra ngoài về thưởng cho lá phiếu bằng hàng hóa, dịch vụ, lợi thế hoặc đặc quyền đều có thể bị truy cứu.",
+                    "Hành vi đề nghị tiền, hàng hóa, dịch vụ hoặc lợi ích khác để tác động lựa chọn cử tri bị phạt 2-6 năm tù, phạt tiền 37.500-57.500 lei và tước quyền giữ chức vụ hoặc hoạt động nhất định tối đa năm năm. Pháp nhân có thể bị phạt tới 400.000 lei, bị tước quyền hoạt động hoặc giải thể."
+                ]
+            },
+            {
+                "h": "Tình tiết tăng nặng: tội phạm có tổ chức và nước ngoài",
+                "p": [
+                    "Nếu hành vi thực hiện vì lợi ích nhóm tội phạm có tổ chức hoặc tổ chức tội phạm, và người phạm tội biết tiền, hàng hóa, dịch vụ hay lợi ích hứa hẹn đến từ nhóm đó, nước ngoài, tổ chức nước ngoài, thực thể phi hiến hoặc đại diện của họ, khung phạt là 7-15 năm tù, phạt tới 117.500 lei và tước quyền 5-10 năm. Pháp nhân bị phạt tới 1 triệu lei hoặc giải thể.",
+                    "Tài trợ bất hợp pháp cho đảng, nhóm sáng kiến, đối thủ bầu cử hoặc người tham gia trưng cầu dân ý trong cùng bối cảnh tăng nặng bị phạt 7-15 năm tù và 92.500-117.500 lei. Làm giả kết quả bỏ phiếu bị phạt 3-7 năm tù, phạt tới 117.500 lei và tước quyền 2-7 năm."
+                ]
+            },
+            {
+                "h": "Nhận hứa, vận động trái phép và giới hạn quyên góp",
+                "p": [
+                    "Luật cũng coi việc chấp nhận lời hứa hàng hóa hoặc dịch vụ cho mục đích bầu cử là hối lộ bầu cử thụ động. Vận động ngoài thời gian chính thức và vận động bởi tổ chức phi lợi nhuận, công đoàn, hiệp hội chủ sử dụng lao động, nhóm tôn giáo không đăng ký tham gia bầu cử bị cấm và có chế tài trong Bộ luật Vi phạm hành chính.",
+                    "Để chống người quyên góp hộ, công dân sống chỉ bằng trợ cấp xã hội như lương hưu, học bổng, trợ cấp chỉ được quyên góp tối đa tương đương một tháng lương trung bình và không quá 30% thu nhập năm từ nguồn đó. Pháp nhân bị giới hạn 12 tháng lương trung bình hoặc 30% thu nhập năm đã khai, nhằm bảo đảm tài trợ tương xứng năng lực tài chính thật."
+                ]
+            },
+            {
+                "h": "Xét xử nhanh và điểm tranh luận",
+                "p": [
+                    "Vụ tham nhũng bầu cử được ưu tiên tố tụng: điều tra hình sự phải xong trong sáu tháng, phán quyết sơ thẩm trong bốn tháng và phúc thẩm trong hai tháng theo phân tích UNDP/ADEPT. Luật cũng cấm đảng mới kế thừa hệ tư tưởng, lãnh đạo hoặc hạ tầng của đảng bị tuyên phi hiến, yêu cầu đảng duy trì sổ đăng ký thành viên cập nhật; không tuân thủ có thể bị đình chỉ hoạt động tối đa 12 tháng.",
+                    "Bài viết tổng hợp từ phân tích Luật 100/2025 của ADEPT với hỗ trợ UNDP Moldova và bản tin Logos Press về các khung phạt được Quốc hội thông qua; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "UNDP/ADEPT — Law No. 100/2025: New rules for electoral integrity",
+                "link": "https://www.undp.org/sites/g/files/zskgke326/files/2025-09/adept-what_new_brings_the_law_100_2025_on_curbing_electoral_corruption_.pdf"
+            },
+            {
+                "ten": "Logos Press — Huge fines and up to 15 years in prison for election corruption",
+                "link": "https://logos-pres.md/en/news/huge-fines-and-up-to-15-years-in-prison-for-election-corruption/"
+            }
+        ]
+    },
+    {
+        "id": "mc-du-luat-pha-thai-monaco",
+        "nuoc": "mc",
+        "tieuDe": "Monaco: dự luật phá thai tới 12 tuần được Hội đồng Quốc gia thông qua 19-2 nhưng bị chặn cuối 2025, luật cũ vẫn giữ nguyên",
+        "tomTat": "Hội đồng Quốc gia Monaco thông qua dự luật số 267 ngày 15/5/2025 cho phép chấm dứt thai kỳ tự nguyện trước cuối tuần thứ 12, nhưng ngày 26/11/2025 chính phủ tuyên bố kết thúc quá trình lập pháp. Monaco giữ khung cũ: phá thai chỉ được phép trong ba trường hợp ngoại lệ của luật 2009.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_von_Monaco-La_Turbie.jpg/960px-Panorama_von_Monaco-La_Turbie.jpg",
+        "muc": [
+            {
+                "h": "Dự luật số 267 đi tới đâu",
+                "p": [
+                    "Dự luật nguồn gốc nghị viện số 267 về chấm dứt thai kỳ tự nguyện được tiếp nhận ngày 4/3/2025 và Hội đồng Quốc gia thông qua ngày 15/5/2025 với tỷ lệ 19-2 theo các nguồn đã đọc. Theo thủ tục Monaco, dự luật do nghị viện thông qua được chuyển cho chính phủ, cơ quan này có sáu tháng để quyết định chuyển thành dự luật của chính phủ hoặc kết thúc quá trình lập pháp.",
+                    "Ngày 26/11/2025, trong phiên họp công khai, chính phủ tuyên bố kết thúc quá trình lập pháp đối với dự luật 267, tức không chuyển thành dự luật chính phủ. Trước đó Thân vương Albert II nói trong phỏng vấn với Monaco-Matin ngày 18/11 rằng ông sẽ không ký ban hành văn bản nới lỏng điều kiện phá thai."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%D0%9C%D0%9E%D0%9D%D0%90%D0%9A%D0%9E_-_panoramio_%284%29.jpg/960px-%D0%9C%D0%9E%D0%9D%D0%90%D0%9A%D0%9E_-_panoramio_%284%29.jpg"
+            },
+            {
+                "h": "Nội dung dự luật đã bị chặn",
+                "p": [
+                    "Dự luật sửa Điều 248 Bộ luật Hình sự để cho phép chấm dứt thai kỳ tự nguyện trước cuối tuần thứ 12 theo yêu cầu của thai phụ, không phải nêu lý do, kèm thời gian suy nghĩ ba ngày sau đồng ý bằng văn bản. Thời hạn trong trường hợp tội phạm như hiếp dâm sẽ tăng từ 12 lên 16 tuần.",
+                    "Yêu cầu đồng ý của cha mẹ với trẻ vị thành niên sẽ hạ từ dưới 18 tuổi xuống 15 tuổi, tương ứng tuổi trưởng thành tình dục ở Monaco theo thuyết minh. Bác sĩ từ chối thực hiện sẽ phải kết nối người yêu cầu với bác sĩ khác được phép hành nghề tại Monaco có thể thực hiện thủ thuật, thay vì chuyển tới Trung tâm Điều phối Tiền sản và Hỗ trợ Gia đình."
+                ]
+            },
+            {
+                "h": "Luật hiện hành vẫn là ngoại lệ hẹp",
+                "p": [
+                    "Sau quyết định cuối 2025, Monaco duy trì luật phá thai hiện tại. Phá thai được phi hình sự hóa đối với phụ nữ từ 2019 nhưng vẫn chính thức bất hợp pháp và chỉ được phép trong ba hoàn cảnh ngoại lệ do luật 2009 đặt ra: hiếp dâm, nguy cơ đe dọa tính mạng người mẹ và dị tật thai nhi nghiêm trọng.",
+                    "Phân biệt này rất quan trọng: phụ nữ không còn đối mặt tù giam như trước trong một số tình huống, nhưng bác sĩ thực hiện phá thai ngoài ngoại lệ vẫn có thể bị truy cứu. Vì vậy dự luật 267 nhắm tháo gỡ rào cản hình sự cho nhân viên y tế và tổ chức dịch vụ trong nước, thay vì chỉ thay đổi vị thế của thai phụ."
+                ]
+            },
+            {
+                "h": "Lập luận hiến pháp và tôn giáo",
+                "p": [
+                    "Ủy ban Gia đình và Quyền Bình đẳng của Hội đồng Quốc gia cho rằng thỏa thuận với Tòa Thánh và Điều 9 Hiến pháp công nhận Công giáo là quốc giáo không hạn chế nhà lập pháp thích ứng luật với thay đổi xã hội. Mục tiêu dự luật được nêu là bảo đảm quyền tự chủ và phẩm giá của phụ nữ Monaco và cư dân, phù hợp Hiến pháp và cam kết quốc tế.",
+                    "Thân vương Albert II lập luận khung hiện tại tôn trọng bản sắc Monaco và vị trí của Công giáo, đồng thời bảo đảm hỗ trợ an toàn, nhân văn hơn. Hiến pháp Monaco quy định quyền hành pháp do Thân vương và nghị viện cùng thực thi, nên chữ ký của Thân vương là điều kiện để luật có hiệu lực; đây không phải phủ quyết mang tính biểu tượng."
+                ]
+            },
+            {
+                "h": "Hệ quả thực tế",
+                "p": [
+                    "Người cư trú Monaco muốn chấm dứt thai kỳ ngoài ba ngoại lệ vẫn phải tìm dịch vụ ở nước ngoài, chủ yếu là Pháp theo các phân tích đã đọc, với chi phí đi lại và tổ chức thủ tục. Bài viết không khẳng định một dự luật mới sẽ được trình lại khi nào, vì nguồn chỉ xác nhận quá trình của dự luật 267 đã kết thúc tháng 11/2025.",
+                    "Bài viết tổng hợp từ phân tích pháp lý của 99 Avocats về việc dự luật 267 không được chuyển thành dự luật chính phủ và bản tin EWTN/CNA về quyết định của Thân vương Albert II; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "99 Avocats — Voluntary termination of pregnancy: end of legislative process, draft law no. 267",
+                "link": "https://www.99avocats.com/en/publications/voluntary-termination-of-pregnancy-ivg-end-of-the-legislative-process-draft-law-no-267-not-transformed-monaco"
+            },
+            {
+                "ten": "EWTN/CNA — Prince Albert II blocks bill expanding abortion law in Monaco",
+                "link": "https://ewtn.co.uk/article-prince-albert-ii-blocks-bill-expanding-abortion-law-in-defense-of-monacos-catholic-identity/"
+            }
+        ]
+    },
+    {
+        "id": "mn-thuoc-la-dien-tu-vao-luat-kiem-soat-thuoc-la-2027",
+        "nuoc": "mn",
+        "tieuDe": "Mông Cổ: thuốc lá điện tử bị đưa vào Luật Kiểm soát thuốc lá từ 1/1/2027, cấm hương vị trái cây và bạc hà",
+        "tomTat": "Ngày 16/10/2026, Quốc hội Mông Cổ thông qua sửa đổi Luật Kiểm soát thuốc lá sau 13 năm không cập nhật, có hiệu lực từ 1/1/2027. Thuốc lá điện tử, thuốc lá nung nóng và các sản phẩm nicotine mới sẽ bị quản lý, đánh thuế như thuốc lá thường, đồng thời hương vị trái cây, bạc hà và mùi thơm bị cấm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Suhbataar_square_n_mausoleum.jpg/960px-Suhbataar_square_n_mausoleum.jpg",
+        "muc": [
+            {
+                "h": "Sửa đổi sau 13 năm, hiệu lực từ đầu năm 2027",
+                "p": [
+                    "Theo hãng thông tấn nhà nước MONTSAME, dự luật sửa đổi Luật Kiểm soát thuốc lá được thông qua ngày 16/10/2026 và sẽ có hiệu lực từ ngày 1/1/2027. Đại biểu Nominchimeg Odsuren, người khởi xướng luật, gọi đây là bước tiến sau 13 năm đạo luật không được cập nhật, với mục tiêu giảm hút thuốc 13% vào giai đoạn 2030–2031.",
+                    "Điểm cốt lõi là mở rộng phạm vi quản lý sang thuốc lá điện tử (vape), thuốc lá nung nóng và các sản phẩm chứa nicotine mới. Trước sửa đổi, theo tổng hợp dẫn lại Tổ chức Y tế Thế giới (WHO) tháng 5/2025, Mông Cổ chưa có quy định toàn diện về thuốc lá điện tử, trong khi nhập khẩu mặt hàng này năm 2024 tăng vọt tới gần một phần tư tổng nhập khẩu thuốc lá."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chinggis_Square_2015.JPG/960px-Chinggis_Square_2015.JPG"
+            },
+            {
+                "h": "Vape bị đánh thuế và quản lý như thuốc lá thường",
+                "p": [
+                    "Đại biểu Ariunzaya Ayush giải thích thuốc lá điếu và thuốc lá điện tử đều có hại như nhau nên sẽ bị đánh thuế như nhau và chịu cùng quy định. Cách tiếp cận này xóa bỏ khoảng trống pháp lý khiến vape trước đây gần như nằm ngoài khung kiểm soát thuốc lá truyền thống.",
+                    "Các biện pháp đi kèm gồm tăng thuế tiêu thụ đặc biệt theo từng giai đoạn đối với mọi loại thuốc lá, tăng cường giám sát và trách nhiệm giải trình, đồng thời mở rộng khả năng tiếp cận dịch vụ y tế giúp cai thuốc và các hoạt động phòng ngừa. Mức thuế cụ thể từng giai đoạn không được nêu trong các bản tin đã đọc nên bài viết không khẳng định con số."
+                ]
+            },
+            {
+                "h": "Cấm hương vị trái cây, bạc hà và mùi thơm",
+                "p": [
+                    "Từ ngày 1/1/2027, mọi sản phẩm thuốc lá có hương vị, mùi thơm, hình thức bắt mắt hoặc vị trái cây đều bị cấm sử dụng tại Mông Cổ; hương vị trái cây và bạc hà bị nêu đích danh. Mục tiêu là cắt sức hút đối với giới trẻ, nhóm mà WHO ghi nhận tỷ lệ dùng vape rất cao.",
+                    "Một ngoại lệ được nhấn mạnh là thuốc lá hít truyền thống (snuff) không bị ảnh hưởng, không có hạn chế hay rào cản nào đối với loại này. Sự phân biệt cho thấy nhà làm luật nhắm vào sản phẩm công nghiệp có hương vị chứ không đụng tới tập quán truyền thống."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monument_to_Genghis_Khan.jpg/960px-Monument_to_Genghis_Khan.jpg"
+            },
+            {
+                "h": "Bối cảnh: gần 60% thanh thiếu niên được khảo sát từng thử vape",
+                "p": [
+                    "Số liệu WHO được dẫn lại cho thấy gần 60% thanh thiếu niên được khảo sát ở Ulaanbaatar từng thử thuốc lá điện tử hoặc sản phẩm vaping. Đây là động lực chính khiến Bộ Y tế chuẩn bị sửa đổi luật và Quốc hội lập nhóm công tác đánh giá việc thực thi Luật Kiểm soát thuốc lá từ tháng 9/2024.",
+                    "Luật hiện hành trước sửa đổi đã hạn chế hút thuốc trên mọi phương tiện giao thông công cộng, tại nhà ga, sảnh khách sạn, quán ăn, cửa hàng, quán bar trong nhà, máy bay, tàu khách, trường học, nhà trẻ và bệnh viện. Mức phạt cá nhân hút thuốc nơi bị cấm theo văn bản sửa đổi tới năm 2015 là 50.000 tugrik; bản tin đã đọc lưu ý mức này có thể đã thay đổi ở sửa đổi sau."
+                ]
+            },
+            {
+                "h": "Điều chưa rõ đối với du khách và người mang vape nhập cảnh",
+                "p": [
+                    "Các bản tóm tắt đã công bố không nêu định mức mang theo cho du khách, cũng không nói rõ việc sở hữu hay mang vape nhập cảnh cho nhu cầu cá nhân có bị cấm hay không, và mức phạt áp cho vaping chưa được công bố trong nguồn đã đọc. Luật cũ giao cơ quan hải quan xác định lượng thuốc lá được mang nhập cảnh cho nhu cầu cá nhân mà không ấn định con số.",
+                    "Vì vậy, người đến Mông Cổ sau ngày 1/1/2027 cần kiểm tra văn bản luật cuối cùng trước khi mang theo vape hoặc thuốc lá nung nóng. Chưa thể khẳng định các quy định cấm hút nơi công cộng hiện nay áp dụng y hệt cho vaping cho tới khi văn bản hợp nhất được công bố. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "MONTSAME — Amendments Made to the Law on Tobacco Control After 13 Years",
+                "link": "https://montsame.mn/en/article/amendments-made-to-the-law-on-tobacco-control-after-13-years"
+            },
+            {
+                "ten": "SmokingAirports — Vaping in Mongolia: rules and new 2027 law",
+                "link": "https://smokingairports.com/countries/mongolia/vaping"
+            }
+        ]
+    },
+    {
+        "id": "me-luat-cham-soc-suc-khoe-va-y-te-so-2025-2026",
+        "nuoc": "me",
+        "tieuDe": "Montenegro: luật y tế mới cấm nhận quà và tiền, rồi thêm luật dữ liệu y tế số lập cơ quan chuyên trách",
+        "tomTat": "Cuối tháng 7/2025, Quốc hội Montenegro thông qua Luật Chăm sóc sức khỏe mới, được Bộ Y tế gọi là một trong những luật cải cách quan trọng nhất thập kỷ, với quy định về khám chữa bệnh từ xa, cấm nhận quà và tiền, và trung tâm bệnh hiếm. Tới đầu tháng 3/2026, nước này thông qua tiếp Luật Quản lý dữ liệu trong lĩnh vực y tế và y tế số, lập Cơ quan Y tế số.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Podgorica%2C_Montenegro_-_panoramio_%285%29.jpg/960px-Podgorica%2C_Montenegro_-_panoramio_%285%29.jpg",
+        "muc": [
+            {
+                "h": "Luật Chăm sóc sức khỏe mới thông qua cuối tháng 7/2025",
+                "p": [
+                    "Theo Vijesti ngày 31/7/2025, Quốc hội Montenegro đã thông qua Luật Chăm sóc sức khỏe mới vào tối hôm trước. Bộ trưởng Y tế Vojislav Šimun nói luật đặt nền móng quy phạm cho cải cách toàn diện, hướng tới hệ thống hiệu quả, dễ tiếp cận và bền vững dựa trên phòng bệnh, chuyên môn và minh bạch, đồng thời đáp ứng nghĩa vụ trong tiến trình hội nhập châu Âu.",
+                    "Luật được giới thiệu là đặt công dân ở trung tâm, tăng vai trò nhân viên y tế và quy định rõ trách nhiệm của mọi bên liên quan. Bộ Y tế khẳng định luật hài hòa đầy đủ với pháp luật Liên minh châu Âu (EU), kể cả chỉ thị công nhận trình độ chuyên môn, điều quan trọng cho việc đóng các chương đàm phán gia nhập."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Station_Podgorica.jpg/960px-Station_Podgorica.jpg"
+            },
+            {
+                "h": "Tăng y tế cơ sở, bệnh hiếm và can thiệp sớm cho trẻ",
+                "p": [
+                    "Một đổi mới chính là tăng cường chăm sóc sức khỏe ban đầu: mở rộng hoạt động, định nghĩa chính xác bác sĩ được chọn, lập phòng khám nội trú ở vùng xa và giúp bác sĩ trẻ dễ tiếp cận đào tạo chuyên khoa hơn. Can thiệp sớm và phát triển trẻ em lần đầu được ghi nhận có hệ thống qua các trung tâm hỗ trợ tại trung tâm y tế và Trung tâm Phát triển sớm tại Trung tâm Lâm sàng.",
+                    "Trung tâm Bệnh hiếm được lập như một bộ phận tổ chức mới nhằm chẩn đoán sớm và sàng lọc, kể cả bệnh teo cơ tủy (SMA) và các bệnh bẩm sinh khác. Luật cũng quy định nhi khoa dự phòng và nha học đường, tổ chức lại bệnh viện ban ngày, phòng khám đa khoa và chức năng của trung tâm bệnh viện lâm sàng."
+                ]
+            },
+            {
+                "h": "Cấm nhận quà, tiền và quy định xung đột lợi ích",
+                "p": [
+                    "Lần đầu tiên, nghĩa vụ pháp lý tài trợ cho y tế số được quy định, khám chữa bệnh từ xa (telemedicine) được điều chỉnh và hạ tầng công nghệ thông tin được thiết lập. Đây là bước đưa y tế số từ dự án rời rạc thành một phần chính thức của hệ thống.",
+                    "Luật cũng định nghĩa rõ xung đột lợi ích, cấm nhận quà và tiền, đồng thời xác định thẩm quyền của các ủy ban đạo đức. Về chất lượng, cơ chế giám sát rõ ràng, khả năng xử phạt và hệ thống kiểm định cơ sở theo tiêu chuẩn quốc tế được đưa vào; Viện Y tế công cộng được mở rộng trách nhiệm tới mọi cấp, gồm cấp cứu, sàng lọc và bảo vệ môi trường."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/AerodromPodgorica.jpg/960px-AerodromPodgorica.jpg"
+            },
+            {
+                "h": "Luật dữ liệu y tế số đầu năm 2026 và Cơ quan Y tế số",
+                "p": [
+                    "Ngày 2/3/2026, Vijesti đưa tin Quốc hội Montenegro đã thông qua Luật Quản lý dữ liệu trong lĩnh vực y tế và y tế số cùng luật sửa đổi Luật Chăm sóc sức khỏe vào phiên họp cuối tuần trước đó. Luật mới chuẩn hóa quy trình, công nghệ và hạ tầng cho trao đổi dữ liệu y tế số, dịch vụ điện tử, telemedicine và hỗ trợ số cho nhân viên y tế lẫn bệnh nhân.",
+                    "Đổi mới được Bộ trưởng Šimun gọi là quan trọng nhất là thành lập Cơ quan Y tế số như pháp nhân độc lập do Chính phủ sáng lập, có hội đồng và giám đốc, quy định điều kiện bổ nhiệm, tài chính và minh bạch. Cơ quan vận hành, phát triển hệ thống thông tin y tế tích hợp (IZIS), bảo đảm khả năng tương tác và đề xuất công cụ số mới."
+                ]
+            },
+            {
+                "h": "Hồ sơ bệnh án điện tử và những điểm còn chờ văn bản dưới luật",
+                "p": [
+                    "Luật năm 2026 đưa vào hồ sơ bệnh án và hồ sơ sức khỏe điện tử, được giới thiệu là tăng quyền truy cập và kiểm soát dữ liệu của bệnh nhân, bảo đảm liên tục điều trị và giảm xét nghiệm, thủ tục lặp lại không cần thiết. Thuật ngữ tài liệu và hồ sơ y tế được chuẩn hóa để xóa mơ hồ pháp lý và xác định trách nhiệm lưu trữ, bảo vệ.",
+                    "Luật sửa đổi còn đưa vào nhà thuốc di động bằng xe chuyên dụng, điều kiện bắt đầu hoạt động của cơ sở y tế, điều kiện để nhân viên y tế trên 66 tuổi tiếp tục làm việc, cùng quy định về chuyên khoa và giấy phép. Các nguồn đã đọc không nêu ngày hiệu lực cụ thể hay mức phạt, và chính Bộ trưởng thừa nhận khâu tiếp theo là văn bản dưới luật và thay đổi tổ chức, nên hiệu quả thực tế chưa thể khẳng định. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Vijesti — Šimun: New standards in Montenegrin healthcare",
+                "link": "https://en.vijesti.me/amp/768930/simun-novi-standardi-u-crnogorskom-zdravstvu"
+            },
+            {
+                "ten": "Vijesti — Law on Data Management in the Field of Health and Digital Health Adopted",
+                "link": "https://en.vijesti.me/news-b/society/798227/Ministry-of-Labor-adopted-the-law-on-data-management-in-the-field-of-healthcare-and-digital-health"
+            }
+        ]
+    },
+    {
+        "id": "ma-cai-cach-moudawana-139-de-xuat-chua-thanh-luat",
+        "nuoc": "ma",
+        "tieuDe": "Maroc: 139 đề xuất cải cách Luật Gia đình Moudawana — tuổi kết hôn 18, đa thê bị siết, nhưng chưa thành luật",
+        "tomTat": "Tháng 12/2024, Maroc công bố 139 đề xuất sửa đổi Luật Gia đình Moudawana: tuổi kết hôn 18 với ngoại lệ duy nhất ở tuổi 17, vợ có quyền ghi điều khoản cấm đa thê vào hợp đồng hôn nhân, cha mẹ cùng có quyền giám hộ hợp pháp. Tuy nhiên các thay đổi vẫn cần Chính phủ và Quốc hội phê chuẩn nên chưa có hiệu lực.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Hassan_Tower.jpg/960px-Hassan_Tower.jpg",
+        "muc": [
+            {
+                "h": "139 đề xuất sau quá trình tham vấn từ năm 2023",
+                "p": [
+                    "Ngày 24/12/2024, Bộ trưởng Tư pháp Abdelatif Ouahbi công bố các đề xuất sửa đổi chính của Luật Gia đình tại họp báo, một ngày sau phiên làm việc do Quốc vương Mohammed VI chủ trì tại Casablanca. Ủy ban rà soát đã đệ trình 139 đề xuất sửa đổi trải khắp bảy phần của bộ luật, dựa trên khuyến nghị của ủy ban và ý kiến pháp lý của Hội đồng Ulema cấp cao.",
+                    "Quá trình sửa đổi bắt đầu từ tháng 9/2023 nhằm đáp ứng nhu cầu xã hội đang thay đổi trong khuôn khổ tôn giáo và hiến pháp của Maroc. Hội đồng Ulema đồng thuận với đa số trong 17 vấn đề được chuyển tới, nhưng Morocco World News nhấn mạnh các thay đổi vẫn cần được Chính phủ và Quốc hội xem xét, phê chuẩn."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rabat_Tour_Hassan.jpg/960px-Rabat_Tour_Hassan.jpg"
+            },
+            {
+                "h": "Tuổi kết hôn 18, ngoại lệ duy nhất ở tuổi 17",
+                "p": [
+                    "Đề xuất ấn định tuổi kết hôn hợp pháp là 18 cho cả nam và nữ, chỉ cho phép ngoại lệ với người 17 tuổi trong điều kiện nghiêm ngặt và giám sát tư pháp tăng cường để ngoại lệ thực sự hiếm. Đây là điểm siết chặt so với cơ chế cho phép thẩm phán cấp phép kết hôn dưới tuổi hiện nay.",
+                    "Đề xuất cũng cho phép ghi nhận chính thức việc đính hôn và coi hợp đồng hôn nhân là bằng chứng duy nhất của hôn nhân, trừ trường hợp ngoại lệ hiếm hoi. Người Maroc ở nước ngoài có thể kết hôn mà không cần hai nhân chứng Hồi giáo nếu không thể đáp ứng, và bảo đảm cho hôn nhân của người khuyết tật được tăng cường."
+                ]
+            },
+            {
+                "h": "Đa thê: vợ được ghi điều khoản cấm vào hợp đồng",
+                "p": [
+                    "Về đa thê, đề xuất yêu cầu hỏi ý kiến người vợ ngay khi ký hợp đồng hôn nhân và ghi quyết định vào hợp đồng: nếu vợ phản đối, chồng không được cưới thêm; nếu không có điều khoản cấm, đa thê chỉ được phép trong trường hợp ngoại lệ như vô sinh, bệnh nặng hoặc lý do chính đáng khác do tòa quyết định, kèm phê chuẩn của thẩm phán.",
+                    "Cách thiết kế này biến quyền phủ quyết thành lựa chọn ghi sẵn từ đầu thay vì tranh chấp về sau. Dù vậy, đa thê không bị bãi bỏ hoàn toàn, điều khiến đề xuất vẫn gây tranh luận trong xã hội Maroc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tour_Hassan-Rabat.jpg/960px-Tour_Hassan-Rabat.jpg"
+            },
+            {
+                "h": "Giám hộ chung, mẹ ly hôn giữ quyền nuôi con, công việc nhà được công nhận",
+                "p": [
+                    "Cả hai vợ chồng sẽ cùng có quyền giám hộ hợp pháp đối với con trong và sau hôn nhân, tranh chấp do thẩm phán gia đình giải quyết; quyền nuôi con là quyền chung và có thể kéo dài sau ly hôn nếu hai bên đồng ý. Mẹ ly hôn giữ quyền nuôi con ngay cả khi tái hôn, và quyền nhà ở cho con được tăng cường.",
+                    "Đề xuất còn công nhận đóng góp của công việc nội trợ của người vợ vào tài sản tích lũy trong hôn nhân, loại nhà ở hôn nhân khỏi di sản khi một người qua đời, và cho phép cha mẹ tặng tài sản cho con gái khi còn sống với việc chiếm hữu hợp pháp được coi là đủ. Ly hôn thuận tình có thể thỏa thuận trực tiếp, vụ ly hôn phải giải quyết tối đa sáu tháng, và cơ quan hòa giải ngoài tòa sẽ được lập."
+                ]
+            },
+            {
+                "h": "Ba đề xuất bị bác và tình trạng pháp lý hiện tại",
+                "p": [
+                    "Hội đồng Ulema cho rằng ba đề xuất không thể cải cách vì liên quan trực tiếp tới văn bản tôn giáo cố định không cho phép diễn giải: dùng xét nghiệm ADN xác lập quan hệ cha con, bãi bỏ quy tắc taasib ưu tiên họ hàng nam khi không có con trai, và thừa kế giữa người Hồi giáo với người không theo Hồi giáo. Thay vào đó, vợ chồng khác tôn giáo được phép để lại di chúc hoặc chuyển tài sản cho nhau.",
+                    "Cần nhấn mạnh toàn bộ nội dung trên mới là đề xuất được công bố tháng 12/2024, chưa phải luật có hiệu lực; các nguồn đã đọc không cho biết thời điểm Quốc hội thông qua. Cho tới khi có luật được ban hành, người dân không nên coi các đề xuất này là quyền đã được bảo đảm. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Hespress — Polygamy, custody, and child marriage: Key changes in Morocco’s family code reform",
+                "link": "https://en.hespress.com/99123-polygamy-custody-and-child-marriage-key-changes-in-moroccos-family-code-reform.html?print"
+            },
+            {
+                "ten": "Morocco World News — Approved Reforms in Morocco’s Family Code: What’s Changing?",
+                "link": "https://www.moroccoworldnews.com/2024/12/166811/approved-reforms-in-moroccos-family-code-whats-changing/"
+            }
+        ]
+    },
+    {
+        "id": "mz-luat-doi-thoai-toan-dien-mo-duong-sua-hien-phap",
+        "nuoc": "mz",
+        "tieuDe": "Mozambique: luật đối thoại toàn diện mở đường sửa Hiến pháp, giảm quyền tổng thống và cải cách bầu cử",
+        "tomTat": "Đầu tháng 4/2025, Quốc hội Mozambique nhất trí thông qua luật nâng Cam kết chính trị về Đối thoại quốc gia toàn diện thành luật, sau thỏa thuận ngày 5/3/2025 giữa Tổng thống Daniel Chapo và chín đảng chính trị. Luật đặt nguyên tắc cho cải cách nhà nước, tư pháp và hệ thống bầu cử, với ủy ban kỹ thuật 21 thành viên.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Maputo05012005.jpg/960px-Maputo05012005.jpg",
+        "muc": [
+            {
+                "h": "Từ cam kết chính trị thành luật vào tháng 4/2025",
+                "p": [
+                    "Theo Mozambique Times, Quốc hội Mozambique ngày 2/4/2025 nhất trí thông qua dự luật do Tổng thống Daniel Chapo đệ trình, trao hiệu lực luật cho Cam kết chính trị về Đối thoại quốc gia toàn diện ký ngày 5/3/2025 giữa ông Chapo và chín đảng có đại diện trong Quốc hội cùng các hội đồng tỉnh, thành phố.",
+                    "New Times of Rwanda cho biết dự luật được cả bốn nhóm nghị sĩ Frelimo, Podemos, Renamo và MDM ủng hộ và thông qua nhất trí bằng hình thức hoan nghênh. Bộ trưởng Eduardo Mulembwe nói sáng kiến nhằm vượt qua thách thức chính trị, kinh tế hiện nay, thúc đẩy hòa giải, đoàn kết dân tộc, ổn định chính trị và củng cố thể chế nhà nước."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/MAPUTO_01.jpg/960px-MAPUTO_01.jpg"
+            },
+            {
+                "h": "Cải cách nhà nước: quyền tổng thống và phi đảng phái hóa",
+                "p": [
+                    "Nội dung cải cách gồm tái cấu trúc nhà nước: hệ thống chính trị, quyền của Tổng thống, phi đảng phái hóa các thể chế nhà nước, và phân quyền, phân cấp về chính trị, kinh tế, tài chính. Đây là những nguyên tắc và định hướng cho đối thoại, chưa phải bản sửa Hiến pháp đã hoàn chỉnh.",
+                    "Bối cảnh là Tổng thống Mozambique hiện đồng thời là nguyên thủ quốc gia, người đứng đầu chính phủ và tổng tư lệnh lực lượng quốc phòng, an ninh, đồng thời có đặc quyền bổ nhiệm chánh án các cơ quan tư pháp then chốt như Tòa án Tối cao, Hội đồng Hiến pháp và Tòa Hành chính. Việc xem lại tập trung quyền lực này là trọng tâm tranh luận."
+                ]
+            },
+            {
+                "h": "Cải cách tư pháp: cách bổ nhiệm và độc lập tài chính",
+                "p": [
+                    "Hệ thống tư pháp Mozambique bị nhìn nhận là quá phụ thuộc vào hành pháp, cả do mô hình bổ nhiệm lẫn xu hướng Hội đồng Hiến pháp phán quyết có lợi cho đảng cầm quyền trong tranh chấp bầu cử, theo Mozambique Times. Đề xuất vì vậy nhắm vào cơ chế bổ nhiệm người đứng đầu cơ quan tư pháp cùng độc lập tài chính và hành chính của các cơ quan này.",
+                    "Nếu được thực thi, thay đổi cách bổ nhiệm có thể giảm ảnh hưởng trực tiếp của tổng thống lên tòa án. Tuy nhiên luật đối thoại chỉ mở khung thảo luận; chi tiết cơ chế mới vẫn phải chờ đề xuất cụ thể và quá trình sửa Hiến pháp."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/DF-SD-05-07955.jpg/960px-DF-SD-05-07955.jpg"
+            },
+            {
+                "h": "Cải cách bầu cử và quản trị, tài nguyên thiên nhiên",
+                "p": [
+                    "Thủ tục bầu cử cũng sẽ được rà soát: định hình mô hình mới, thành phần cơ quan quản lý bầu cử, luật bầu cử và cơ quan tư pháp bầu cử, cùng các khía cạnh khác góp phần bảo đảm tính toàn vẹn của toàn bộ quá trình bầu cử. Đây là mảng nhạy cảm sau bạo lực hậu bầu cử tháng 10/2024 được các nguồn nhắc tới.",
+                    "Ngoài ra còn có điều chỉnh chính sách tài khóa, hiện đại hóa hành chính công và rà soát quy tắc khai thác tài nguyên thiên nhiên. Phạm vi rộng cho thấy đối thoại không chỉ xử lý khủng hoảng chính trị trước mắt mà còn đặt lại quan hệ giữa nhà nước, đảng phái và nguồn thu quốc gia."
+                ]
+            },
+            {
+                "h": "Ủy ban kỹ thuật 21 thành viên và điều chưa khẳng định",
+                "p": [
+                    "Việc thực thi cam kết do Tổng thống Chapo điều phối, tham vấn lãnh đạo các đảng ký kết. Một ủy ban kỹ thuật 21 thành viên sẽ được lập, gồm 18 người do các đảng ký kết bổ nhiệm và ba người của xã hội dân sự được chọn theo đồng thuận từ đề cử của các tổ chức xã hội dân sự được công nhận cấp quốc gia.",
+                    "Ủy ban có nhiệm vụ đề xuất nhóm công tác, thiết lập đối tác, giám sát hoạt động và trình khuyến nghị lên Quốc hội. Các nguồn đã đọc không nêu thời hạn hoàn thành sửa Hiến pháp hay nội dung cuối cùng của từng cải cách, nên chưa thể khẳng định quyền tổng thống sẽ giảm tới mức nào trong thực tế. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "The Mozambique Times — Mozambique Parliament Approves Landmark Law Paving Way for Constitutional Reforms",
+                "link": "https://moztimes.com/en/parliament-approves-law-for-constitutional-review-and-reduction-of-presidential-powers/"
+            },
+            {
+                "ten": "The New Times — Mozambican parliament approves law for inclusive national dialogue, state reform",
+                "link": "http://beta.newtimes.co.rw/article/25364/news/law/mozambican-parliament-approves-law-for-inclusive-national-dialogue-state-reform/amp"
+            }
+        ]
+    },
+    {
+        "id": "na-luat-hon-nhan-2024-khong-cong-nhan-hon-nhan-dong-gioi",
+        "nuoc": "na",
+        "tieuDe": "Namibia: Luật Hôn nhân 2024 định nghĩa hôn nhân là giữa hai người khác giới, cán bộ làm lễ đồng giới có thể bị tù tới 4 năm",
+        "tomTat": "Tổng thống Nangolo Mbumba ký Luật Hôn nhân 2024 ngày 2/10/2024, công bố trên Công báo ngày 30/12/2024, định nghĩa hôn nhân là kết hợp giữa hai người khác giới và không công nhận hôn nhân đồng giới kể cả kết hôn ở nước ngoài. Luật đi ngược phán quyết tháng 5/2023 của Tòa án Tối cao về công nhận hôn nhân đồng giới ở nước ngoài cho mục đích cư trú.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Windhoek_christuskirche.jpg/960px-Windhoek_christuskirche.jpg",
+        "muc": [
+            {
+                "h": "Ký tháng 10/2024, công bố cuối năm 2024",
+                "p": [
+                    "Theo Civicus Monitor, Tổng thống Nangolo Mbumba ký Luật Hôn nhân 2024 thành luật ngày 2/10/2024 và luật được công bố chính thức trên Công báo Chính phủ ngày 30/12/2024. Luật định nghĩa hôn nhân nghiêm ngặt là kết hợp giữa một người đàn ông và một người phụ nữ.",
+                    "Trước đó, tháng 6/2024, Liên minh các Giáo hội Kitô giáo Namibia dẫn đầu biểu tình toàn quốc và thu thập hơn 30.000 chữ ký yêu cầu hành động lập pháp chống lại phán quyết của Tòa án Tối cao. Bối cảnh xã hội này cho thấy luật ra đời giữa tranh luận gay gắt về giá trị gia đình và quyền của người LGBTQI+."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tintenpalast%2C_Windhoek.jpg/960px-Tintenpalast%2C_Windhoek.jpg"
+            },
+            {
+                "h": "Đi ngược phán quyết Tòa án Tối cao tháng 5/2023",
+                "p": [
+                    "Tháng 5/2023, Tòa án Tối cao Namibia phán quyết Nhà nước phải công nhận hôn nhân đồng giới được thực hiện hợp pháp ở nước khác. Luật mới loại trừ các cặp đồng giới và, theo Civicus, vô hiệu hóa việc công nhận hôn nhân đồng giới thực hiện ở nước ngoài.",
+                    "Windhoek Observer dẫn ý kiến nhà hoạt động Phil ya Nangoloh cho rằng cách hiểu cần chính xác hơn: luật không hủy bỏ hôn nhân đồng giới đã thực hiện hoặc được công nhận trước khi luật có hiệu lực, mà chấm dứt việc công nhận trong tương lai, giữ nguyên hiệu lực các kết hợp đã ký trước thời điểm đó. Hai nguồn khác nhau ở sắc thái này và bài viết ghi nhận cả hai."
+                ]
+            },
+            {
+                "h": "Hình phạt tới 4 năm tù cho cán bộ đăng ký hôn nhân",
+                "p": [
+                    "Luật hình sự hóa cán bộ hôn nhân làm lễ cho kết hợp đồng giới với mức tù tới bốn năm. Luật cũng loại trừ người chuyển giới khỏi quyền kết hôn bằng cách định nghĩa giới tính nghiêm ngặt theo giới tính khi sinh.",
+                    "Các nhà hoạt động và tổ chức nhân quyền, gồm Equal Namibia và Pan Africa ILGA, lên án luật là vi hiến và phân biệt đối xử. Tranh luận pháp lý vì vậy chưa kết thúc ở khâu ban hành; khả năng khiếu kiện hiến pháp vẫn là điều các nguồn nhắc tới nhưng chưa có kết quả được ghi nhận trong tài liệu đã đọc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Namibia_-_Windhoek_train_station_20.jpg/960px-Namibia_-_Windhoek_train_station_20.jpg"
+            },
+            {
+                "h": "Quy định thủ tục mới: dưới 21 tuổi cần đồng ý bằng văn bản",
+                "p": [
+                    "Ngoài định nghĩa hôn nhân, luật đưa vào nhiều quy định thủ tục: người dưới 21 tuổi phải có đồng ý bằng văn bản của cha mẹ hoặc người giám hộ trước khi kết hôn. Các cặp đôi phải thông báo cho tổng đăng ký ít nhất 90 ngày trước ngày cưới, kèm giấy tờ như bằng chứng ly hôn, tuyên bố độc thân hoặc giấy chứng tử của vợ/chồng trước.",
+                    "Thông báo phải gồm ngày, địa điểm cưới và cán bộ hôn nhân chủ trì; nếu một bên là người nước ngoài, họ còn phải chứng minh không có lệnh bắt hay thông báo nào đối với mình trên hệ thống Interpol. Mọi hôn nhân dự định đều phải thông báo công khai trên bảng thông báo trực tuyến của Bộ, và phản đối chỉ được chấp nhận khi có lý do hợp lệ."
+                ]
+            },
+            {
+                "h": "Thời điểm hiệu lực chưa rõ trong nguồn đã đọc",
+                "p": [
+                    "Windhoek Observer tại thời điểm đưa tin cho biết luật chưa có hiệu lực, dù đã ký và công bố. Các nguồn đã đọc không thống nhất và không cho ngày hiệu lực chính thức cuối cùng, nên bài viết không khẳng định luật đã áp dụng từ ngày nào.",
+                    "Một chi tiết nữa cần lưu ý: Windhoek Observer ghi phán quyết Tòa án Tối cao vào tháng 5/2024, trong khi Civicus ghi tháng 5/2023; mốc 2023 phù hợp với diễn biến biểu tình tháng 6/2024 yêu cầu lập pháp đáp lại phán quyết. Người liên quan nên kiểm tra Công báo và hướng dẫn của Bộ Nội vụ trước khi làm thủ tục. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Civicus Monitor — New Marriage Act Excludes same-sex couples",
+                "link": "https://monitor.civicus.org/explore/new-marriage-act-excludes-same-sex-couples/"
+            },
+            {
+                "ten": "Windhoek Observer — Same-sex marriages only recognised until enactment of new Marriage Act",
+                "link": "https://observer24.com.na/same-sex-marriages-only-recognised-until-enactment-of-new-marriage-act/"
+            }
+        ]
+    },
+    {
+        "id": "nr-quoc-tich-khi-hau-tu-105000-usd",
+        "nuoc": "nr",
+        "tieuDe": "Nauru: luật quốc tịch khí hậu 2024 mở đường nhập tịch bằng đóng góp, mức khởi điểm được công bố 105.000 USD",
+        "tomTat": "Đạo luật Quốc tịch Kinh tế và Chống chịu khí hậu Nauru 2024 (Luật số 15 năm 2024) được chứng thực và có hiệu lực ngày 20/8/2024, cho phép người nước ngoài đóng góp vào Quỹ Ngân khố để xin quốc tịch. Chương trình được giới thiệu tại COP29 ở Baku, mức tối thiểu được công bố là 105.000 USD, nhằm gây quỹ đưa dân lên vùng đất cao hơn.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Parliament_%2815403802091%29.jpg/960px-Parliament_%2815403802091%29.jpg",
+        "muc": [
+            {
+                "h": "Đạo luật số 15 năm 2024, hiệu lực từ 20/8/2024",
+                "p": [
+                    "Văn bản luật đăng trên trang pháp luật của Cộng hòa Nauru ghi Đạo luật Quốc tịch Kinh tế và Chống chịu khí hậu Nauru 2024 số 15 được chứng thực và bắt đầu có hiệu lực ngày 20/8/2024. Điều 4 quy định một người có thể có quốc tịch loại này nếu đã hoặc dự định đóng góp đáng kể vào phát triển xã hội, kinh tế, công nghiệp, thương mại, bảo vệ khí hậu hoặc lợi ích khác trong hay ngoài Nauru.",
+                    "Điều 9 lập Chương trình Quốc tịch Kinh tế và Chống chịu khí hậu, với mục tiêu phát triển kinh tế và chống chịu khí hậu, cho phép người nước ngoài trả khoản đóng góp theo mức Nội các quy định. Khoản đóng góp, sau khi trừ phí đại lý, được Văn phòng Chương trình nộp vào Quỹ Ngân khố trước khi cấp giấy chứng nhận quốc tịch."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nauru_Parliament_chamber.jpg/960px-Nauru_Parliament_chamber.jpg"
+            },
+            {
+                "h": "Điều kiện người nộp đơn chính và người phụ thuộc",
+                "p": [
+                    "Người nộp đơn phải ít nhất 18 tuổi, đã hoặc đề xuất đóng góp, và đáp ứng yêu cầu của chương trình; Bộ trưởng, tham vấn Nội các, là người cấp quốc tịch. Hồ sơ bắt buộc nộp qua đại lý được cấp phép kèm phí nộp đơn và phí thẩm định; Văn phòng Chương trình không xét hồ sơ không qua đại lý.",
+                    "Định nghĩa người phụ thuộc trong luật gồm vợ/chồng trong hôn nhân một vợ một chồng hoặc quan hệ thực tế, con dưới 18 tuổi, con 18–30 tuổi chưa kết hôn và được nuôi dưỡng hoàn toàn, con trưởng thành khuyết tật sống cùng và được nuôi dưỡng, cha mẹ hoặc ông bà trên 55 tuổi được nuôi dưỡng, và anh chị em chưa từng kết hôn. Người phụ thuộc có thể nộp cùng lúc hoặc sau khi người chính được cấp."
+                ]
+            },
+            {
+                "h": "Giới thiệu tại COP29 và mức 105.000 USD",
+                "p": [
+                    "Theo tổng hợp về luật quốc tịch Nauru, chương trình được công bố tại Hội nghị Khí hậu Liên Hợp Quốc COP29 ở Baku năm 2024. Đây là sáng kiến quốc tịch theo đầu tư nhằm gây quỹ cho hành động khí hậu, hộ chiếu có chi phí tối thiểu 105.000 USD và bị cấm đối với người có một số tiền án nhất định.",
+                    "Chính phủ Nauru nói việc bán quốc tịch giúp gây quỹ cho kế hoạch chuyển 90% dân số khoảng 12.500 người của đảo lên vùng đất cao hơn và xây dựng một cộng đồng hoàn toàn mới. Con số 105.000 USD là mức được công bố khi giới thiệu; mức đóng góp chính thức do Nội các quy định theo luật nên có thể thay đổi, bài viết không khẳng định mức hiện hành tại thời điểm đọc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/View_of_Nauru_airport.jpg/960px-View_of_Nauru_airport.jpg"
+            },
+            {
+                "h": "Khác với nhập tịch thông thường vốn rất hẹp",
+                "p": [
+                    "Trước chương trình này, nhập tịch ở Nauru chỉ dành cho người có quan hệ với công dân Nauru: vợ/chồng hợp pháp phải kết hôn ít nhất bảy năm và cư trú bảy năm, trẻ vị thành niên được nhận nuôi hợp pháp, hoặc người chứng minh quyền đất đai qua huyết thống. Sống lâu ở Nauru tự nó không đủ điều kiện nhập tịch.",
+                    "Quốc tịch khi sinh áp dụng cho người sinh ở bất cứ đâu nếu cha hoặc mẹ là người Nauru, và người sinh tại Nauru mà nếu không sẽ vô quốc tịch. Đa quốc tịch được phép cho mọi người Nauru từ năm 2005, yếu tố khiến chương trình đóng góp khả thi về mặt pháp lý đối với người muốn giữ quốc tịch gốc, dù luật nước gốc của họ vẫn có thể cấm."
+                ]
+            },
+            {
+                "h": "Mất quốc tịch, hủy bỏ và lưu ý rủi ro",
+                "p": [
+                    "Luật dành hẳn một phần cho từ bỏ hoặc mất quốc tịch, hủy bỏ quốc tịch và thu giữ giấy tờ đi lại; người được cấp phải tuyên thệ hoặc khẳng định trung thành và được ghi vào sổ đăng ký riêng. Văn phòng Chương trình phải báo cáo danh sách người được cấp cho cơ quan đăng ký mỗi khi cấp và danh sách cộng dồn hằng năm trước ngày 31/7.",
+                    "Tổng hợp luật quốc tịch cũng ghi việc tước quốc tịch có thể xảy ra nếu gian lận, tài trợ hoặc bị kết án khủng bố, phạm tội tình dục với trẻ em, hoặc người nhập tịch cư trú liên tục ngoài Nauru ba năm. Người cân nhắc chương trình cần kiểm tra mức đóng góp, phí thẩm định và điều kiện hiện hành từ Văn phòng Chương trình, vì luật để các mức này cho Nội các và quy định dưới luật quyết định. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Republic of Nauru Laws — Nauru Economic and Climate Resilience Citizenship Act 2024",
+                "link": "https://ronlaw.gov.nr/assets/docs%2Facts%2F2024%2FNauru%20Economic%20and%20Climate%20Resilience%20Citizenship%20Act%202024_serv4%20%283%29.pdf"
+            },
+            {
+                "ten": "Wikipedia — Nauruan nationality law",
+                "link": "https://en.wikipedia.org/wiki/Nauruan_nationality_law"
+            }
+        ]
+    },
+    {
+        "id": "ni-sua-hien-phap-dong-tong-thong-nhiem-ky-6-nam",
+        "nuoc": "ni",
+        "tieuDe": "Nicaragua: sửa Hiến pháp lập chế độ đồng tổng thống, kéo nhiệm kỳ lên 6 năm và đặt các nhánh quyền lực dưới điều phối của tổng thống",
+        "tomTat": "Cuối tháng 1/2025, Quốc hội Nicaragua phê chuẩn gói sửa đổi Hiến pháp biến phó tổng thống Rosario Murillo thành đồng tổng thống cùng Daniel Ortega, kéo nhiệm kỳ tổng thống từ năm lên sáu năm. Gói sửa đổi còn cho phép mỗi đồng tổng thống bổ nhiệm số phó tổng thống không giới hạn và ghi vào Hiến pháp việc tước quốc tịch như hình phạt.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Antigua_Catedral_de_Managua.jpg/960px-Antigua_Catedral_de_Managua.jpg",
+        "muc": [
+            {
+                "h": "Phê chuẩn cuối tháng 1/2025 sau vòng một tháng 11/2024",
+                "p": [
+                    "Theo International IDEA, ngày 28/1/2025 Quốc hội Nicaragua phê chuẩn gói sửa đổi Hiến pháp, sau khi thông qua vòng một vào tháng 11/2024. Al Jazeera đưa tin cuộc bỏ phiếu nhất trí, không có ý kiến bất đồng, trong hai ngày thảo luận về quyền hành pháp.",
+                    "Thay đổi nổi bật nhất là lập chức đồng tổng thống: một nam và một nữ, mà Quốc hội nói nhằm bảo đảm đầy đủ sự tham gia chính trị của phụ nữ bình đẳng với nam giới. Daniel Ortega và vợ ông, Phó Tổng thống Rosario Murillo, trở thành hai đồng tổng thống đầu tiên."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Managua_Cathedral_2017.jpg/960px-Managua_Cathedral_2017.jpg"
+            },
+            {
+                "h": "Nhiệm kỳ sáu năm và phó tổng thống không giới hạn",
+                "p": [
+                    "Sửa đổi kéo nhiệm kỳ tổng thống từ năm lên sáu năm. Mỗi đồng tổng thống có thể bổ nhiệm số lượng phó tổng thống không giới hạn, điều Al Jazeera ghi nhận đã dấy lên đồn đoán một hoặc nhiều người con của Ortega và Murillo có thể được chọn, khi một số người con đã giữ chức vụ chính phủ cấp cao hoặc giúp điều hành truyền thông nhà nước.",
+                    "Nếu Ortega qua đời, Murillo tự động nắm quyền tổng thống mà không cần bầu cử mới. Trước đó, một sửa đổi Hiến pháp cũ đã cho phép tái cử tổng thống không giới hạn, nên gói mới cộng thêm thời gian nhiệm kỳ và cơ chế kế vị trong gia đình cầm quyền."
+                ]
+            },
+            {
+                "h": "Tổng thống điều phối lập pháp, tư pháp, bầu cử và quân đội",
+                "p": [
+                    "Văn bản sửa đổi ghi nhận hai đồng tổng thống sẽ điều phối các cơ quan lập pháp, tư pháp và bầu cử, cùng các cơ quan khác, theo International IDEA. Gói sửa đổi cũng tăng vai trò quân đội và mở rộng ảnh hưởng của chính phủ lên truyền thông, theo Al Jazeera.",
+                    "Giới phê bình gọi đây là bước tập trung quyền lực vào tay Ortega và Murillo, trong khi đồng minh chính phủ bảo vệ là đào sâu cuộc cách mạng gần 50 năm. Chủ tịch Quốc hội Gustavo Porras nói Nicaragua là chính phủ cách mạng và phải làm rõ điều đó dù có làm ai đó phật ý."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Catedral_de_managua.jpg/960px-Catedral_de_managua.jpg"
+            },
+            {
+                "h": "Tước quốc tịch và điều kiện cư trú sáu năm cho ứng viên",
+                "p": [
+                    "Gói sửa đổi ghi vào Hiến pháp việc tước quốc tịch như hình phạt cho các tội như phản quốc. Human Rights Watch, được Al Jazeera dẫn lại, cảnh báo sửa đổi tạo vỏ bọc pháp lý cho vi phạm nhân quyền có hệ thống, như thu hồi quốc tịch của người bị coi là kẻ phản bội.",
+                    "Ứng viên đồng tổng thống phải cư trú tại Nicaragua ít nhất sáu năm trước bầu cử, điều International IDEA đánh giá là thực tế loại trừ thành viên đối lập và người lưu vong khỏi tranh cử. Đây là rào cản pháp lý cộng thêm vào bối cảnh đối lập đã bị đàn áp từ sau biểu tình năm 2018."
+                ]
+            },
+            {
+                "h": "Bối cảnh đàn áp và điều cần theo dõi",
+                "p": [
+                    "Al Jazeera nhắc Ortega từng là thành viên phong trào vũ trang Sandinista, làm tổng thống 1985–1990 rồi trở lại từ năm 2007. Bước ngoặt năm 2018, khi biểu tình chống thắt lưng buộc bụng bị đàn áp khiến ít nhất 355 người chết, mở đầu việc đóng cửa tổ chức phi chính phủ, nhóm tôn giáo và trường đại học.",
+                    "Cải cách có hiệu lực khi công bố trên công báo chính phủ theo thông lệ được các nguồn mô tả, nhưng tài liệu đã đọc không nêu ngày công bố cụ thể. Tác động thực tế lên bầu cử kỳ tới, đặc biệt điều kiện cư trú sáu năm và cơ chế bổ nhiệm phó tổng thống, là điểm cần theo dõi thay vì suy đoán. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Al Jazeera — Nicaragua approves constitutional reforms giving president expansive powers",
+                "link": "https://www.aljazeera.com/news/2025/1/30/nicaragua-approves-constitutional-reforms-giving-president-expansive-powers"
+            },
+            {
+                "ten": "International IDEA — Nicaragua, January 2025: co-presidency amendments ratified",
+                "link": "https://www.idea.int/democracytracker/report/nicaragua/january-2025"
+            }
+        ]
+    },
+    {
+        "id": "ne-sac-lenh-tong-dong-vien-chung-2025",
+        "nuoc": "ne",
+        "tieuDe": "Niger: sắc lệnh tổng động viên chung cuối năm 2025 cho phép triệu tập dân, tịch thu tài sản và hạn chế liên lạc",
+        "tomTat": "Ngày 26/12/2025, chính quyền quân sự Niger ban hành sắc lệnh tổng động viên chung với quyền lực rộng: triệu tập công dân, tịch thu hàng hóa, buộc báo cáo hoạt động thù địch và hạn chế liên lạc bị coi là gây hại cho nỗ lực động viên. Human Rights Watch cảnh báo sắc lệnh có thể thành công cụ đàn áp trong bối cảnh không gian dân sự thu hẹp từ sau đảo chính tháng 7/2023.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Zoom_sur_le_centre_ville_de_la_capitale_Niamey_depuis_le_fleuve_Niger_16.jpg/960px-Zoom_sur_le_centre_ville_de_la_capitale_Niamey_depuis_le_fleuve_Niger_16.jpg",
+        "muc": [
+            {
+                "h": "Sắc lệnh ngày 26/12/2025 và lý do an ninh",
+                "p": [
+                    "Human Rights Watch ngày 9/1/2026 cho biết chính quyền quân sự Niger đã ban hành sắc lệnh tổng động viên chung ngày 26/12/2025. Nhà chức trách nói biện pháp nhằm bảo vệ toàn vẹn lãnh thổ và chủ quyền nhà nước, bảo vệ người dân và thể chế trước đe dọa trong và ngoài nước.",
+                    "Bối cảnh an ninh là thật: Niger đối mặt bất ổn gia tăng, đặc biệt vùng Tillabéry phía tây, nơi các nhóm vũ trang Hồi giáo liên kết với Nhà nước Hồi giáo và al-Qaeda liên tục tấn công dân thường và lực lượng an ninh. Tranh luận pháp lý nằm ở độ rộng của quyền lực được trao so với mối đe dọa."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Niger%2C_Niamey%2C_Avenue_de_Maourey_%28Rue_ST-3%29%281%29.jpg/960px-Niger%2C_Niamey%2C_Avenue_de_Maourey_%28Rue_ST-3%29%281%29.jpg"
+            },
+            {
+                "h": "Quyền triệu tập, tịch thu và buộc báo cáo",
+                "p": [
+                    "Sắc lệnh lập khung pháp lý rộng cho phép chính phủ triệu tập công dân, tịch thu hàng hóa, buộc báo cáo các hoạt động thù địch bị cáo buộc, và hạn chế liên lạc bị coi là gây hại cho nỗ lực động viên quốc gia. Một điều khoản buộc công dân báo cáo sự hiện diện của bất kỳ công dân nước ngoài nào từ nước thù địch.",
+                    "Human Rights Watch cảnh báo thuật ngữ mơ hồ như vậy mời gọi lạm dụng và có thể bị vũ khí hóa để nhắm vào người chỉ trích chính quyền quân sự. Vì quy định rộng, sắc lệnh có thể dùng để trấn áp bất đồng ôn hòa và hạn chế quyền tự do đi lại, biểu đạt."
+                ]
+            },
+            {
+                "h": "Không gian dân sự thu hẹp từ đảo chính tháng 7/2023",
+                "p": [
+                    "Sắc lệnh ra đời khi không gian dân sự thu hẹp đều đặn từ sau đảo chính quân sự tháng 7/2023, với đàn áp đối lập chính trị, truyền thông độc lập, xã hội dân sự và công đoàn. Cựu Tổng thống Mohamed Bazoum và vợ vẫn bị giam giữ tùy tiện từ sau đảo chính, cùng nhà bảo vệ nhân quyền Moussa Tiangari và những người khác, theo Human Rights Watch.",
+                    "Civicus Monitor ghi nhận thêm các mốc: kế hoạch chuyển đổi năm năm công bố ngày 26/3/2025 chỉ định Tướng Abdourahamane Tiani làm nguyên thủ chuyển đổi trên thực tế và cho phép thành viên chính quyền quân sự tranh cử tương lai; Hội đồng Tư vấn Chuyển đổi 194 thành viên được chỉ định lập ngày 28/6/2025 thay Quốc hội đã giải tán."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Niger%2C_Niamey%2C_Rue_Li-26_%284%29.jpg/960px-Niger%2C_Niamey%2C_Rue_Li-26_%284%29.jpg"
+            },
+            {
+                "h": "Luật tội phạm mạng 2024: phỉ báng trực tuyến bị tù 1–3 năm",
+                "p": [
+                    "Trước sắc lệnh tổng động viên, ngày 7/6/2024 lãnh đạo quân sự ký luật sửa đổi luật trấn áp tội phạm mạng, khôi phục hình phạt hình sự cho phỉ báng và lăng mạ qua phương tiện điện tử: tù một tới ba năm và phạt tới năm triệu franc CFA, khoảng 8.645 USD theo Civicus. Phát tán thông tin có thể gây rối trật tự công cộng hoặc xâm phạm phẩm giá con người bị tù hai tới năm năm và mức phạt tương tự, bất kể thông tin đáng tin hay không.",
+                    "Đây là bước đảo ngược sửa đổi tháng 4/2022 từng phi hình sự hóa phỉ báng, lăng mạ trực tuyến. Các tổ chức tự do báo chí bày tỏ lo ngại luật sẽ dẫn tới bỏ tù và kiểm duyệt nhà báo, và kêu gọi thu hồi."
+                ]
+            },
+            {
+                "h": "Giới hạn theo luật nhân quyền quốc tế và điều chưa rõ",
+                "p": [
+                    "Theo Công ước quốc tế về các quyền dân sự và chính trị mà Niger là thành viên, chính phủ có thể hạn chế một số quyền trong tình trạng khẩn cấp nhưng phải phù hợp với yêu cầu của tình hình; Ủy ban Nhân quyền Liên Hợp Quốc nhấn mạnh hạn chế biểu đạt phải được định nghĩa hẹp và không làm suy yếu chính quyền đó. Hiến chương châu Phi về quyền con người và các dân tộc không cho phép hạn chế quyền trong tình trạng khẩn cấp.",
+                    "Human Rights Watch kêu gọi bảo đảm pháp lý và cơ chế giám sát độc lập khẩn cấp để ngăn lạm dụng sắc lệnh. Các nguồn đã đọc không công bố toàn văn sắc lệnh, thời hạn áp dụng hay mức phạt cụ thể cho từng hành vi, nên bài viết không khẳng định các chi tiết đó. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Human Rights Watch — Niger’s New Emergency Law Threatens Rights",
+                "link": "https://www.hrw.org/news/2026/01/09/nigers-new-emergency-law-threatens-rights"
+            },
+            {
+                "ten": "Civicus Monitor — Civic space continues to deteriorate under the military regime (Niger)",
+                "link": "https://monitor.civicus.org/explore/civic-space-continues-to-deteriorate-under-the-military-regime/"
+            }
+        ]
+    },
+    {
+        "id": "kp-luat-bai-tru-tu-tuong-van-hoa-phan-dong",
+        "nuoc": "kp",
+        "tieuDe": "Triều Tiên: xem phim Hàn Quốc có thể bị cải tạo lao động 5–10 năm theo Luật Bài trừ tư tưởng và văn hóa phản động",
+        "tomTat": "Luật Bài trừ tư tưởng và văn hóa phản động của Triều Tiên, thông qua ngày 4/12/2020 và sửa đổi tháng 8/2022, gồm bốn chương 41 điều. Xem, nghe hoặc giữ phim, sách, nhạc Hàn Quốc bị cải tạo lao động 5–10 năm, trường hợp nghiêm trọng trên 10 năm; nhập và phát tán số lượng lớn nội dung nước thù địch có thể bị tù chung thân cải tạo lao động hoặc tử hình.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/North_Korea-Pyongyang-01.jpg/960px-North_Korea-Pyongyang-01.jpg",
+        "muc": [
+            {
+                "h": "Thông qua năm 2020, sửa đổi năm 2022, bốn chương 41 điều",
+                "p": [
+                    "Luật được Đoàn Chủ tịch Hội đồng Nhân dân Tối cao thông qua ngày 4/12/2020 dưới sự chủ trì của Choe Ryong-hae và sửa đổi ngày 19/8/2022. Hãng thông tấn KCNA nói luật nhằm củng cố lập trường tư tưởng, cách mạng và giai cấp bằng cách ngăn chặn triệt để sự xâm nhập, lan truyền của tư tưởng và văn hóa chống xã hội chủ nghĩa.",
+                    "Cấu trúc luật gồm bốn chương 41 điều: điều 1–7 định nghĩa và mục đích, điều 8–14 trách nhiệm cán bộ địa phương thực thi, điều 15–26 nhắm vào việc tiếp cận và sử dụng phương tiện truyền thông vi phạm, điều 27–40 quy định hình phạt. Điều 2 định nghĩa tư tưởng, văn hóa phản động là tư tưởng, văn hóa mục nát của thế lực thù địch, gồm ấn phẩm của Hàn Quốc, cùng mọi tư tưởng, văn hóa không lành mạnh, ngoại lai không theo phong cách Triều Tiên."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/North_Korea_-_Pyongyang_at_night_-_IMG_5932_%283103885985%29.jpg/960px-North_Korea_-_Pyongyang_at_night_-_IMG_5932_%283103885985%29.jpg"
+            },
+            {
+                "h": "Nội dung Hàn Quốc: 5–10 năm, nghiêm trọng trên 10 năm",
+                "p": [
+                    "Điều 27 quy định cải tạo lao động từ năm tới mười năm cho người đã xem, nghe hoặc giữ phim, bản ghi, tuyển tập, sách, bài hát, tranh vẽ hay ảnh của Hàn Quốc, hoặc nhập, phát tán bài hát, tranh, ảnh hay thiết kế Hàn Quốc; trường hợp nghiêm trọng, hình phạt trên mười năm.",
+                    "38 North dẫn lời người đào thoát Gumhyok Kim tại một sự kiện của Viện Stimson: chỉ xem phim truyền hình Hàn Quốc có thể bị bắt trên năm năm, nhưng phát tán cho đồng nghiệp hoặc bán kiếm lợi thì nặng hơn nhiều, có trường hợp tử hình công khai theo lời kể của ông. Lời kể này là trải nghiệm cá nhân, không phải văn bản luật, và bài viết phân biệt rõ hai lớp thông tin."
+                ]
+            },
+            {
+                "h": "Nội dung nước thù địch và nội dung khiêu dâm, mê tín",
+                "p": [
+                    "Điều 28 quy định cải tạo lao động tới năm năm cho xem, nghe, giữ phim, sách, nhạc, tranh, ảnh của nước thù địch, tăng lên năm tới mười năm khi nghiêm trọng; nhập hoặc phát tán phim, sách nước thù địch bị trên mười năm. Nhập, phát tán số lượng lớn, phát cho nhiều người, hoặc tổ chức, khuyến khích xem, đọc tập thể có thể bị cải tạo lao động chung thân hoặc tử hình.",
+                    "Điều 29 áp khung năm tới mười năm cho xem hoặc giữ nội dung khiêu dâm, cổ súy đồi trụy hoặc mê tín, trên mười năm khi nghiêm trọng; tạo, nhập hoặc phát tán bị chung thân cải tạo lao động, và sản xuất, nhập, phát tán số lượng lớn hoặc tổ chức xem tập thể có thể bị tử hình."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Apartment_Blocks%2C_Pyongyang%2C_North_Korea.jpg/960px-Apartment_Blocks%2C_Pyongyang%2C_North_Korea.jpg"
+            },
+            {
+                "h": "Nội dung nước ngoài khác và cách nói kiểu Hàn Quốc",
+                "p": [
+                    "Điều 30 quy định lao động cưỡng bức tới năm năm cho xem, nghe, giữ phim, sách, nhạc, tranh, ảnh nước ngoài trái tư tưởng, văn hóa xã hội chủ nghĩa và lối sống Triều Tiên, hoặc nhập, phát tán trái phép nhạc, tranh, ảnh, thiết kế, quần áo nước ngoài; nhập, phát tán trái phép phim, sách nước ngoài bị năm tới mười năm.",
+                    "Điều 31 phạt lao động cưỡng bức người xem, nghe, giữ bản ghi, ảnh hoặc ấn phẩm chứa văn hóa không trong sáng, và cải tạo lao động tới ba năm cho người tạo và phát tán. Điều 32 phạt lao động ngắn hạn người nói, viết, hát theo kiểu Hàn Quốc hoặc tạo ấn phẩm theo phong cách đó, trường hợp nghiêm trọng tới hai năm."
+                ]
+            },
+            {
+                "h": "Thực thi không đồng đều và giới hạn thông tin",
+                "p": [
+                    "38 North nhấn mạnh luật chỉ là một phần: hình phạt thực tế phụ thuộc nội dung, địa vị người bị bắt, thời điểm trong năm và cách vụ việc được báo cáo lên trung ương. Người đào thoát Hyunseung Lee nói cách chuyển vụ việc lên cơ quan trung ương là then chốt; trẻ em gia đình tinh hoa bị báo cáo lên Trung ương Đảng vẫn có thể thoát hình phạt nặng.",
+                    "Theo lời kể được dẫn, thẩm quyền tử hình thuộc về lãnh đạo tối cao, và các dịp như sinh nhật lãnh đạo hay sự kiện chính trị lớn khiến không khí siết chặt, hình phạt nặng hơn. Thông tin đáng tin cậy từ Triều Tiên rất khó kiểm chứng độc lập, nên mức phạt trên giấy và thực thi thực tế có thể chênh lệch đáng kể. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "38 North — Why do punishments differ when North Koreans are caught with foreign content?",
+                "link": "https://www.38north.org/articles/affiliates/nk-techlab/34296/"
+            },
+            {
+                "ten": "Wikipedia — Law on Rejecting Reactionary Ideology and Culture",
+                "link": "https://en.wikipedia.org/wiki/Law_on_Rejecting_Reactionary_Ideology_and_Culture"
+            }
+        ]
+    },
+    {
+        "id": "mk-luat-nang-luong-2025-thi-truong-dien-va-cong-to-thong-minh",
+        "nuoc": "mk",
+        "tieuDe": "Bắc Macedonia: Luật Năng lượng 2025 mở thị trường điện, đưa công tơ thông minh và cộng đồng năng lượng của dân",
+        "tomTat": "Tháng 5/2025, Quốc hội Bắc Macedonia thông qua Luật Năng lượng với 62 trên 120 phiếu, hài hòa khung pháp lý với Liên minh châu Âu. Luật hướng tới thị trường điện tự do, minh bạch, cạnh tranh, công tơ thông minh, tăng năng lượng tái tạo và bảo vệ nhóm dễ tổn thương, nhưng văn bản dưới luật còn thời gian chuyển tiếp chín tới mười tám tháng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Skopje_004_%2828763406280%29.jpg/960px-Skopje_004_%2828763406280%29.jpg",
+        "muc": [
+            {
+                "h": "Thông qua với 62 trên 120 phiếu vào tháng 5/2025",
+                "p": [
+                    "Theo bản tin ngày 16/5/2025, Quốc hội Bắc Macedonia thông qua Luật Năng lượng với đa số 62 trên 120 phiếu. Đại diện chính phủ gọi đây là luật hệ thống, toàn diện, mang tính cải cách, đặt nền móng chính sách năng lượng mới và hài hòa khung pháp lý với Liên minh châu Âu (EU).",
+                    "Bộ trưởng Năng lượng, Khai mỏ và Tài nguyên khoáng sản Sanja Božinovska nói trước cuộc bỏ phiếu luật là nền tảng chuyển đổi quốc gia hướng tới tương lai năng lượng sạch, bền vững và công bằng, mở đường cho Bắc Macedonia tự chủ năng lượng, xanh và châu Âu. Quá trình soạn thảo có sự tham gia của thể chế, chuyên gia, cộng đồng doanh nghiệp, nhà vận hành và cơ quan điều tiết; tổng cộng 61 sửa đổi được chấp nhận."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Makedonija.jpg/960px-Makedonija.jpg"
+            },
+            {
+                "h": "Thị trường điện cạnh tranh và công tơ thông minh",
+                "p": [
+                    "Chính phủ kỳ vọng luật mang lại thị trường điện tự do, minh bạch, cạnh tranh bảo đảm giá công bằng hơn và nhiều lựa chọn hơn cho người tiêu dùng, cùng việc đưa vào công tơ thông minh để đo chính xác hơn và cho người dùng xem mức tiêu thụ hằng ngày.",
+                    "Ba trụ cột được nêu là tăng đáng kể tỷ trọng năng lượng tái tạo trong tiêu thụ cuối, tăng hiệu quả năng lượng và giảm tổn thất, và thị trường năng lượng mở nơi công dân thành người tham gia chủ động: nhà sản xuất, người bán và thành viên cộng đồng năng lượng. Khái niệm cộng đồng năng lượng của dân và mô hình quản lý phía cầu là điểm mới được nhấn mạnh."
+                ]
+            },
+            {
+                "h": "Đầu tư lưu trữ, số hóa và kết nối lưới châu Âu",
+                "p": [
+                    "Luật xử lý ổn định hạ tầng qua đầu tư hệ thống lưu trữ và số hóa, đồng thời tạo khung ổn định, minh bạch, dễ dự đoán cho nhà đầu tư trong và ngoài nước. Năng lực cơ quan điều tiết và nhà vận hành được tăng cường, điều kiện hội nhập mạng năng lượng khu vực và châu Âu được cải thiện.",
+                    "Chủ tịch Ủy ban Điều tiết Năng lượng, Dịch vụ nước và Quản lý chất thải đô thị Marko Bislimoski nói mọi chỉ thị năng lượng của EU đã được thực thi. Luật cũng có quy định bảo vệ nhóm dễ tổn thương, chống nghèo năng lượng và bảo đảm tiếp cận năng lượng công bằng cho mọi người."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Skopje_OldBazaar.jpg/960px-Skopje_OldBazaar.jpg"
+            },
+            {
+                "h": "Phản biện của đối lập và vấn đề giá điện hộ gia đình",
+                "p": [
+                    "Đảng đối lập Levica cho rằng Luật Năng lượng không bảo vệ người tiêu dùng hay lợi ích quốc gia; trong 11 sửa đổi đảng này đệ trình, chỉ bốn được chấp nhận, gồm quy định bảo vệ người tiêu dùng khỏi hóa đơn điện cao bất hợp lý.",
+                    "Tới tháng 11/2025, Thủ tướng Hristijan Mickoski nói Chính phủ sẽ không tự do hóa thị trường điện hộ gia đình ngay vì hộ gia đình và người dùng thị trường điều tiết sẽ đối mặt tăng hóa đơn ít nhất 30–35%. Đây là lựa chọn chính sách được tuyên bố công khai, cho thấy mở thị trường trên luật và áp dụng cho hộ dân là hai bước khác nhau."
+                ]
+            },
+            {
+                "h": "Văn bản dưới luật còn thời gian chuyển tiếp 9–18 tháng",
+                "p": [
+                    "Thủ tướng Mickoski cho biết Luật Năng lượng đã thông qua, hài hòa với Văn phòng EU và trình Quốc hội, nhưng chưa được tính là hoàn thành vì văn bản dưới luật chưa ban hành. Theo Cộng đồng Năng lượng, văn bản dưới luật có thời gian ân hạn chín tháng cho một nhóm và mười tám tháng cho nhóm khác, kéo tới cuối năm 2026.",
+                    "Vì vậy, người dân chưa nên kỳ vọng mọi cơ chế như cộng đồng năng lượng, công tơ thông minh hay lựa chọn nhà cung cấp vận hành đầy đủ ngay sau khi luật thông qua. Các nguồn đã đọc không nêu ngày hiệu lực cụ thể của từng điều khoản hay mức phạt, nên bài viết không khẳng định các chi tiết đó. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "AEA — North Macedonia adopts Law on Energy",
+                "link": "https://aea-al.org/north-macedonia-adopts-law-on-energy/"
+            },
+            {
+                "ten": "MIA — Mickoski on Reform Agenda laws: clear plan and focus",
+                "link": "https://mia.mk/story/mickoski-on-reform-agenda-laws-clear-plan-and-focus-strategy-to-be-the-best"
+            }
+        ]
+    },
+    {
+        "id": "om-bao-ve-du-lieu-ca-nhan-phat-500-nghin-rial",
+        "nuoc": "om",
+        "tieuDe": "Oman siết luật bảo vệ dữ liệu cá nhân: chuyển dữ liệu trái phép ra nước ngoài bị phạt tới 500.000 rial",
+        "tomTat": "Luật Bảo vệ dữ liệu cá nhân của Oman hết thời gian chuyển tiếp ngày 5/2/2026 và được sửa đổi mở rộng phạm vi áp dụng từ tháng 9/2026. Nguyên tắc cốt lõi là sự đồng ý rõ ràng của chủ thể dữ liệu, dữ liệu nhạy cảm phải có giấy phép, còn chuyển dữ liệu trái phép ra nước ngoài chịu khung phạt cao nhất 100.000–500.000 rial Oman.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Aerial_view_of_the_coastline_of_Muttrah.jpg/960px-Aerial_view_of_the_coastline_of_Muttrah.jpg",
+        "muc": [
+            {
+                "h": "Luật riêng đầu tiên về dữ liệu cá nhân và mốc hết chuyển tiếp",
+                "p": [
+                    "Oman ban hành Luật Bảo vệ dữ liệu cá nhân bằng Sắc lệnh Hoàng gia số 6/2022 ngày 9/2/2022, có hiệu lực vào tháng 2/2023, thay thế chương về bảo vệ dữ liệu trong luật giao dịch điện tử trước đó. Quy định hướng dẫn thi hành được ban hành bằng Quyết định Bộ trưởng số 34/2024 vào tháng 2/2024, chi tiết về giấy phép, quyền của chủ thể dữ liệu, nghĩa vụ của bên kiểm soát dữ liệu và chuyển dữ liệu qua biên giới.",
+                    "Thời gian chuyển tiếp ban đầu được gia hạn thêm một năm bằng Quyết định Bộ trưởng số 6/2025 và kết thúc ngày 5/2/2026. Từ mốc này, mọi tổ chức xử lý dữ liệu cá nhân của người ở Oman đều phải tuân thủ đầy đủ, không có ngưỡng quy mô doanh nghiệp; cơ quan quản lý là Bộ Giao thông, Truyền thông và Công nghệ thông tin (MTCIT)."
+                ]
+            },
+            {
+                "h": "Sửa đổi năm 2026 mở rộng phạm vi ra ngoài lãnh thổ",
+                "p": [
+                    "Sắc lệnh Hoàng gia số 68/2026, được các nguồn chuyên ngành ghi nhận có hiệu lực từ ngày 7/9/2026, sửa đổi Điều 2 để luật áp dụng với việc xử lý dữ liệu cá nhân của người ở Oman dù việc xử lý diễn ra trong hay ngoài nước. Như vậy, một công ty nước ngoài xử lý dữ liệu của khách hàng, nhân viên hoặc người dùng tại Oman vẫn thuộc phạm vi điều chỉnh.",
+                    "Sửa đổi cũng bổ sung các căn cứ xử lý không cần đồng ý rõ ràng trong những trường hợp giới hạn, như thực hiện nghĩa vụ pháp lý hoặc quyết định của tòa án, thực hiện hợp đồng với chủ thể dữ liệu, dữ liệu đã công khai, bảo vệ lợi ích sống còn của người không liên lạc được, dữ liệu nhân viên dùng nội bộ và camera an ninh theo yêu cầu của cơ quan chức năng. Luật vẫn không có căn cứ chung chung kiểu 'lợi ích hợp pháp' như một số hệ thống khác."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Old_Muscat.jpg/960px-Old_Muscat.jpg"
+            },
+            {
+                "h": "Đồng ý rõ ràng là nguyên tắc, dữ liệu nhạy cảm phải xin phép",
+                "p": [
+                    "Theo Điều 10, dữ liệu cá nhân không được xử lý và mục đích xử lý không được thay đổi nếu không có sự đồng ý rõ ràng của chủ thể dữ liệu, và bên kiểm soát phải chứng minh được sự đồng ý đó. Ô tích sẵn hay sự im lặng không được coi là đồng ý; sự đồng ý phải có thể rút lại bất cứ lúc nào. Quảng cáo thương mại và việc công bố dữ liệu cá nhân cũng cần đồng ý rõ ràng trước.",
+                    "Điều 5 cấm xử lý dữ liệu di truyền, sinh trắc học, sức khỏe, nguồn gốc dân tộc, đời sống tình dục, quan điểm chính trị hoặc tôn giáo và tiền án nếu không có giấy phép của Bộ. Giấy phép dữ liệu nhạy cảm có thời hạn tối đa 5 năm; dữ liệu trẻ em cần sự đồng ý của người giám hộ, trừ khi việc xử lý vì lợi ích tốt nhất của trẻ."
+                ]
+            },
+            {
+                "h": "Quyền của người dân và nghĩa vụ báo cáo sự cố 72 giờ",
+                "p": [
+                    "Chủ thể dữ liệu có quyền rút lại đồng ý, truy cập và nhận bản sao dữ liệu, yêu cầu sửa, xóa, chuyển dữ liệu sang bên kiểm soát khác, phản đối quyết định tự động để được con người xem xét lại, và được thông báo khi xảy ra sự cố. Bên kiểm soát phải trả lời yêu cầu trong 45 ngày, miễn phí; nếu bị từ chối hoặc không được trả lời, người dân có thể khiếu nại lên MTCIT và Bộ có 60 ngày để quyết định theo hướng dẫn được tổng hợp.",
+                    "Mọi bên kiểm soát phải chỉ định cán bộ bảo vệ dữ liệu, lưu hồ sơ xử lý, có chính sách bảo vệ dữ liệu và biện pháp bảo mật phù hợp. Khi phát hiện sự cố xâm phạm dữ liệu đe dọa quyền của chủ thể dữ liệu, bên kiểm soát phải thông báo cho Bộ trong 72 giờ kể từ khi biết, đồng thời thông báo cho người bị ảnh hưởng trong trường hợp có khả năng gây hại nghiêm trọng."
+                ]
+            },
+            {
+                "h": "Khung phạt theo từng nhóm vi phạm",
+                "p": [
+                    "Mức phạt nặng nhất dành cho chuyển dữ liệu cá nhân ra ngoài Oman trái quy định tại Điều 23: từ 100.000 đến 500.000 rial Oman. Vi phạm về giấy phép dữ liệu nhạy cảm, dữ liệu trẻ em, thông báo sự cố hoặc bảo mật bị phạt 15.000–20.000 rial; vi phạm kiểm soát xử lý hoặc xử lý tự động bị phạt 5.000–10.000 rial; vi phạm về cán bộ bảo vệ dữ liệu, hồ sơ xử lý hoặc đồng ý quảng cáo bị phạt 1.000–5.000 rial; riêng vi phạm điều kiện đồng ý tại Điều 10 bị phạt 500–2.000 rial.",
+                    "Pháp nhân phạm tội nhân danh mình còn có thể bị phạt 5.000–100.000 rial, trong khi Bộ có thể áp dụng biện pháp hành chính như cảnh báo, đình chỉ hoặc hủy giấy phép và phạt hành chính tối đa 2.000 rial cho mỗi vi phạm. Điểm đáng chú ý là luật Oman đặt đồng ý lên hàng đầu nhưng đồng thời tạo ngoại lệ hẹp, nên doanh nghiệp không thể chỉ dựa vào một mẫu đồng ý chung cho mọi mục đích. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "PDPO Club — Oman PDPL Explained: A Practical Overview",
+                "link": "https://pdpoclub.com/whitepapers/oman-pdpl-explained/"
+            },
+            {
+                "ten": "LawTechnos — Oman Legal-Tech and Data Compliance Guide for Law Firms",
+                "link": "https://lawtechnos.com/en/magazine/oman-legal-tech-compliance-pdpl-e-transactions-courts"
+            }
+        ]
+    },
+    {
+        "id": "pw-cam-kem-chong-nang-hai-ran-ho",
+        "nuoc": "pw",
+        "tieuDe": "Palau cấm kem chống nắng gây hại rạn san hô: mang vào bị tịch thu, bán trái phép phạt tới 5.000 USD mỗi vụ",
+        "tomTat": "Palau là một trong những nước đi đầu thế giới khi cấm nhập khẩu, sản xuất và bán kem chống nắng chứa thành phần gây hại cho rạn san hô. Quy định năm 2020 cấm theo cả họ hóa chất, hải quan tịch thu sản phẩm tại cửa khẩu, còn người bán, phân phối, sản xuất hoặc nhập khẩu trái phép bị phạt theo từng đơn vị sản phẩm.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ngerulmud_01.jpg/960px-Ngerulmud_01.jpg",
+        "muc": [
+            {
+                "h": "Từ luật du lịch có trách nhiệm năm 2018 đến quy định năm 2020",
+                "p": [
+                    "Căn cứ pháp lý là Đạo luật Giáo dục du lịch có trách nhiệm năm 2018, thuộc Bộ luật Quốc gia Palau, cấm mang vào, nhập khẩu, bán và sản xuất kem chống nắng gây hại rạn san hô. Lệnh cấm bán có hiệu lực từ ngày 1/1/2020; đến tháng 3/2020, quy định hướng dẫn của Bộ Tài nguyên, Môi trường và Du lịch mở rộng danh sách cấm vượt xa 10 hóa chất ban đầu của đạo luật.",
+                    "Cách tiếp cận của Palau mang tính phòng ngừa: cấm mọi thành phần hoạt tính và chất bảo quản đã biết hoặc bị nghi ngờ gây hại cho rạn san hô, đồng thời cho phép Bộ trưởng sửa danh sách khi có dữ liệu khoa học mới. Lý do được nêu trong quy định là các nghiên cứu cho thấy một số thành phần kem chống nắng độc hại với hệ sinh thái san hô, trong khi rạn san hô là ngư trường và điểm lặn thiết yếu đối với kinh tế Palau."
+                ]
+            },
+            {
+                "h": "Cấm theo họ hóa chất, không chỉ vài cái tên quen thuộc",
+                "p": [
+                    "Phụ lục quy định liệt kê các họ chất bị cấm như benzophenone (trong đó có oxybenzone), cinnamate (trong đó có octinoxate), salicylate, dẫn xuất PABA, benzylidene, dibenzoyl và nhiều nhóm khác; với hầu hết các họ, quy định ghi rõ mọi thành phần còn lại của họ đó cũng bị cấm. Các chất bảo quản như paraben, triclosan và phenoxyethanol cũng nằm trong diện cấm theo tổng hợp của nguồn hướng dẫn du khách.",
+                    "Thực tế, chỉ kem chống nắng mà thành phần hoạt tính là kẽm oxit và/hoặc titan dioxit mới được coi là đạt yêu cầu. Người đi Palau cần đọc bảng thành phần hoạt tính chứ không dựa vào dòng chữ quảng cáo trên mặt trước bao bì, vì quy định xác định sản phẩm bị cấm theo thành phần chứa trong đó, bất kể nhãn ghi gì."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ngerulmud_02.jpg/960px-Ngerulmud_02.jpg"
+            },
+            {
+                "h": "Mang vào nước bị tịch thu ngay tại cửa khẩu",
+                "p": [
+                    "Quy định nêu rõ việc bất kỳ người nào mang kem chống nắng gây hại rạn san hô vào Palau vì bất kỳ lý do gì đều là trái pháp luật. Hành khách đến phải khai báo kem chống nắng trong tờ khai hải quan; mọi sản phẩm bị cấm phát hiện trong quá trình kiểm tra nhập cảnh tại cửa khẩu đều bị tịch thu, và tại sân bay quốc tế có thùng xử lý đặt trước khu vực kiểm tra hải quan để hành khách tự nộp.",
+                    "Hải quan có thể xây dựng thủ tục trả lại sản phẩm bị tịch thu khi khách rời Palau, nhưng quy định không bắt buộc phải làm vậy, nên du khách không nên trông chờ lấy lại chai kem. Nếu sản phẩm không còn bao bì gốc, nhãn mất hoặc không đọc được, hoặc nhãn bằng tiếng nước ngoài khiến cán bộ không xác định được thành phần, sản phẩm cũng bị tịch thu."
+                ]
+            },
+            {
+                "h": "Phạt tiền tính theo từng tuýp, từng chai",
+                "p": [
+                    "Với hành vi nhập khẩu, sản xuất, bán, chào bán hoặc phân phối để bán, mỗi đơn vị tiêu dùng — tuýp, chai, thỏi, hộp hay bình xịt — được tính là một vi phạm riêng, phạt tối đa 100 USD cho mỗi đơn vị. Trần phạt cho mỗi đợt xử lý là 5.000 USD đối với bán hoặc phân phối để bán, và 10.000 USD đối với sản xuất hoặc nhập khẩu.",
+                    "Một người có thể bị phạt riêng cho từng hành vi: ví dụ nhập khẩu rồi bán cùng một sản phẩm sẽ bị phạt cả phần nhập khẩu lẫn phần bán, tính theo từng đơn vị. Quy định cũng yêu cầu biện pháp thận trọng để sản phẩm bị tịch thu hoặc tự nộp không lọt vào môi trường biển của Palau khi xử lý tiêu hủy."
+                ]
+            },
+            {
+                "h": "Bức tranh rộng hơn: phí môi trường 100 USD và khu bảo tồn biển",
+                "p": [
+                    "Lệnh cấm kem chống nắng nằm trong hệ thống bảo vệ môi trường biển rộng hơn của Palau. Từ ngày 1/1/2018, vé máy bay quốc tế đã bao gồm phí môi trường 'Pristine Paradise' 100 USD cho mỗi hành khách từ 13 tuổi trở lên, thu không quá một lần trong 30 ngày, với các trường hợp miễn như công dân Palau và vợ/chồng của họ, phi hành đoàn, nhà ngoại giao và khách quá cảnh; khoản phí được chia theo luật cho quỹ khu bảo tồn, vận hành sân bay, ngân khố, chính quyền bang và quỹ bảo vệ nghề cá.",
+                    "Cùng thời điểm lệnh cấm kem chống nắng có hiệu lực, Khu bảo tồn biển quốc gia Palau đóng cửa 80% vùng đặc quyền kinh tế đối với đánh bắt và khai thác từ ngày 1/1/2020. Lời cam kết Palau Pledge mà du khách ký khi nhập cảnh là lời hứa bảo vệ môi trường, nhưng nguồn hướng dẫn đã đọc không tìm thấy điều luật gắn mức phạt vào nội dung lời cam kết; phần có chế tài rõ ràng là quy định về kem chống nắng và phí môi trường. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Chính phủ Palau (palaugov.pw) — Regulations Prohibiting Reef-Toxic Sunscreens",
+                "link": "https://www.palaugov.pw/wp-content/uploads/2020/03/Sunscreen-Regulations-2020.pdf"
+            },
+            {
+                "ten": "VoyageWindow — Palau Pledge and the USD 100 Environmental Fee Explained",
+                "link": "https://voyagewindow.com/destinations/palau/ngerulmud/guides/palau-pledge-and-environmental-fee/"
+            }
+        ]
+    },
+    {
+        "id": "ps-tuoi-ket-hon-toi-thieu-18",
+        "nuoc": "ps",
+        "tieuDe": "Palestine nâng tuổi kết hôn tối thiểu lên 18 cho cả nam và nữ, nhưng ngoại lệ vẫn gây tranh cãi",
+        "tomTat": "Năm 2019, Palestine ban hành sắc lệnh nâng tuổi kết hôn tối thiểu lên 18 tuổi cho cả hai giới ở Bờ Tây và Dải Gaza. Tuy nhiên, ngoại lệ do chánh án tòa Sharia quyết định và sự khác biệt giữa các bộ luật nhân thân kế thừa khiến việc thực thi vẫn là vấn đề được các tổ chức quốc tế theo dõi.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ramallah_city.jpg/960px-Ramallah_city.jpg",
+        "muc": [
+            {
+                "h": "Hệ thống luật nhân thân chồng chéo nhiều lớp lịch sử",
+                "p": [
+                    "Hệ thống pháp luật Palestine là sự kết hợp của luật Anh, Jordan, Ai Cập, Ottoman và luật Palestine, cùng các sắc lệnh quân sự của Israel; một số văn bản vẫn chưa được sửa đổi từ trước năm 1948. Riêng luật nhân thân cho người Hồi giáo khác nhau theo khu vực: Luật Nhân thân Jordan số 61 năm 1976 áp dụng ở Bờ Tây, còn Luật Quyền gia đình Ai Cập năm 1954 áp dụng ở Dải Gaza.",
+                    "Các cộng đồng tôn giáo khác cũng có luật gia đình riêng, như Công giáo, Anh giáo, Chính thống giáo và Coptic. Báo cáo của EuroMed Rights năm 2023 nhận định các luật nhân thân khác nhau này thể chế hóa bất bình đẳng đối với phụ nữ về ly hôn, quyền nuôi con, cấp dưỡng, thừa kế và tài sản, đồng thời mâu thuẫn với cam kết của Palestine theo Công ước CEDAW mà nước này phê chuẩn không bảo lưu vào năm 2014."
+                ]
+            },
+            {
+                "h": "Sắc lệnh năm 2019: 18 tuổi cho cả nam và nữ",
+                "p": [
+                    "Bước ngoặt là sắc lệnh tổng thống năm 2019 ấn định tuổi kết hôn tối thiểu là 18 tuổi cho cả phụ nữ và nam giới. Báo chí quốc tế thời điểm đó ghi nhận chính phủ của Thủ tướng Mohammad Shtayyeh thông qua quy định này nhằm giảm kết hôn sớm, với tuyên bố của chính phủ rằng luật mới nhằm bảo vệ gia đình Palestine và thúc đẩy quyền của phụ nữ.",
+                    "Trước sắc lệnh, tuổi kết hôn ở hai khu vực thấp hơn và không thống nhất. Tại Gaza, Điều 5 Luật Quyền gia đình quy định chú rể từ 18 tuổi và cô dâu ít nhất 17 tuổi, nhưng các điều khoản ngoại lệ còn cho phép thẩm phán cho phép kết hôn ở tuổi thấp hơn nhiều; một thông tư tư pháp năm 1995 sau đó cấm thẩm phán ký kết hôn nếu cô dâu dưới 15 tuổi theo lịch Hijri (khoảng 14,55 tuổi dương lịch) và chú rể dưới 16 tuổi Hijri (khoảng 15,52 tuổi dương lịch) theo tổng hợp của EuroMed Rights."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Ramallah_2024.jpg/960px-Ramallah_2024.jpg"
+            },
+            {
+                "h": "Ngoại lệ không được quy định cụ thể trong luật",
+                "p": [
+                    "Điểm yếu lớn nhất của sắc lệnh, theo EuroMed Rights, là ngoại lệ được giao cho Chánh án các tòa Sharia quyết định nhưng không được nêu cụ thể trong văn bản. Chánh án đã yêu cầu thẩm phán tòa Sharia kiểm chứng các căn cứ pháp lý, Sharia và xã hội, thiết lập kiểm soát theo thực tế từng trường hợp rồi trình lên để xem xét các yêu cầu pháp lý và Sharia.",
+                    "Vì tiêu chí ngoại lệ không rõ ràng, các tổ chức xã hội dân sự lo ngại ngoại lệ có thể trở thành đường vòng làm rỗng quy định 18 tuổi, đặc biệt với trẻ em gái trong bối cảnh nghèo đói và áp lực gia đình. Bài viết này chưa khẳng định được số liệu thống kê chính thức mới nhất về số trường hợp ngoại lệ được chấp thuận, vì các nguồn đã đọc không đưa ra con số cập nhật thống nhất."
+                ]
+            },
+            {
+                "h": "Luật bảo vệ gia đình vẫn đình trệ nhiều năm",
+                "p": [
+                    "Tuổi kết hôn chỉ là một mảnh của cải cách luật gia đình. Dự luật Bảo vệ gia đình khỏi bạo lực, nhằm phòng ngừa và chống bạo lực, bảo vệ và bồi thường cho người sống sót đồng thời buộc thủ phạm chịu trách nhiệm, đã không được thông qua trong hơn 15 năm tính đến báo cáo năm 2023, bị đình trệ vì thiếu ý chí chính trị theo đánh giá của EuroMed Rights.",
+                    "Ủy ban CEDAW cũng đã yêu cầu chính phủ Palestine báo cáo về việc thông qua Luật Bảo vệ gia đình, Luật Nhân thân và Bộ luật Hình sự. Trong khi đó, các vấn đề như người vợ có nghĩa vụ vâng lời chồng theo luật nhân thân Hồi giáo, chồng có thể ly hôn bằng tuyên bố miệng (talaq), phụ nữ cần sự đồng ý của người giám hộ nam (wali) để kết hôn và con gái nhận một nửa phần thừa kế của con trai vẫn tồn tại theo tổng hợp của báo cáo."
+                ]
+            },
+            {
+                "h": "Ý nghĩa thực tế đối với người dân",
+                "p": [
+                    "Đối với một cặp đôi tại Palestine, mốc pháp lý cần nhớ là 18 tuổi cho cả hai người, và việc kết hôn dưới tuổi này chỉ có thể diễn ra qua ngoại lệ được cấp có thẩm quyền chấp thuận chứ không phải quyền đương nhiên của gia đình. Tuy nhiên, thủ tục cụ thể vẫn phụ thuộc khu vực và cộng đồng tôn giáo, vì luật nhân thân áp dụng không thống nhất trên toàn lãnh thổ.",
+                    "Các tổ chức nhân quyền khuyến nghị Palestine thông qua luật toàn diện cấm mọi hình thức phân biệt đối xử và bạo lực đối với phụ nữ, đồng thời sửa các khoảng trống giới trong luật hiện hành. Cho đến khi một bộ luật nhân thân thống nhất được ban hành, sắc lệnh 18 tuổi là tiến bộ rõ rệt nhưng chưa khép lại tranh cãi về ngoại lệ và thực thi. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "EuroMed Rights — Situation report on discriminations against women in Palestine (3/2023)",
+                "link": "https://euromedrights.org/wp-content/uploads/2023/05/facsheet-PALESTINE_EN.pdf"
+            },
+            {
+                "ten": "The Jerusalem Post — Palestinian Authority outlaws child marriage",
+                "link": "https://www.jpost.com/middle-east/palestinian-authority-outlaws-child-marriage-607963"
+            }
+        ]
+    },
+    {
+        "id": "pa-luat-toi-pham-mang-478-2025",
+        "nuoc": "pa",
+        "tieuDe": "Panama ban hành Luật 478 năm 2025 về tội phạm mạng: mạo danh số bị phạt 5–10 năm tù",
+        "tomTat": "Luật số 478 ngày 4/8/2025 sửa đổi Bộ luật Hình sự và Bộ luật Tố tụng hình sự của Panama, bổ sung các tội mạo danh số, phát tán nội dung thân mật không đồng ý và phá hoại dữ liệu, đồng thời trao cho viện công tố quyền ra lệnh bảo toàn dữ liệu điện tử tối đa 90 ngày.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Panama_City_panorama.jpg/960px-Panama_City_panorama.jpg",
+        "muc": [
+            {
+                "h": "Cải cách lớn nhất về tội phạm mạng trong nhiều năm",
+                "p": [
+                    "Panama ban hành Luật số 478 ngày 4/8/2025, sửa đổi đáng kể Bộ luật Hình sự và Bộ luật Tố tụng hình sự về tội phạm mạng, chứng cứ điện tử, hợp tác pháp lý quốc tế và quyền điều tra liên quan đến công nghệ thông tin. Trước đó, ngày 10/10/2024, Quốc hội Panama đã thông qua các quy định về tội phạm mạng và chứng cứ điện tử, sửa cả Luật số 11 năm 2015 về tương trợ tư pháp quốc tế, với sự hỗ trợ của Văn phòng chương trình tội phạm mạng thuộc Hội đồng châu Âu.",
+                    "Hội đồng châu Âu đánh giá luật mới đưa pháp luật Panama phù hợp hoàn toàn với Công ước Budapest về tội phạm mạng, đồng thời tiếp thu một số yếu tố của Nghị định thư bổ sung thứ hai. Luật 478 cũng đưa vào thuật ngữ pháp lý hiện đại như dụ dỗ trẻ em qua mạng (grooming), tống tiền tình dục (sextortion), dữ liệu thuê bao, hạ tầng trọng yếu, lừa đảo mạng và phát tán nội dung thân mật không có sự đồng ý."
+                ]
+            },
+            {
+                "h": "Mạo danh số và deepfake: 5–10 năm tù",
+                "p": [
+                    "Tội danh đáng chú ý nhất là trộm cắp danh tính và mạo danh số: sử dụng dữ liệu máy tính, cơ sở dữ liệu, hệ thống điện tử hoặc phương tiện công nghệ khác để mạo danh người khác trái pháp luật bị phạt tù từ 5 đến 10 năm. Khung phạt này cho thấy nhà lập pháp Panama coi mạo danh số là hành vi nghiêm trọng, đặc biệt trong bối cảnh trí tuệ nhân tạo tạo ra deepfake, giọng nói nhân bản và hình ảnh tổng hợp ngày càng giống thật.",
+                    "Việc định danh rõ hành vi giúp công tố viên và tòa án có cơ sở pháp lý chắc chắn hơn thay vì phải diễn giải mở rộng các tội danh cũ. Tuy nhiên, hiệu quả thực tế còn phụ thuộc năng lực điều tra số và giám định kỹ thuật, bởi bằng chứng trong các vụ mạo danh thường nằm trên nền tảng xuyên biên giới và dễ bị xóa."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Panama_City.jpg/960px-Panama_City.jpg"
+            },
+            {
+                "h": "Phát tán nội dung thân mật không đồng ý: 3–6 năm tù",
+                "p": [
+                    "Luật 478 hình sự hóa việc thương mại hóa hoặc phát tán nội dung thân mật, khỏa thân mà không có sự đồng ý của người trong nội dung. Hành vi bao gồm phân phối trái phép ảnh, hình ảnh, ghi âm hoặc video thân mật, với khung phạt tù từ 3 đến 6 năm và nhiều tình tiết tăng nặng.",
+                    "Mức phạt có thể tăng khi hành vi nhằm mục đích lợi nhuận, sử dụng tài khoản giả mạo, nội dung thu thập trái pháp luật hoặc có thêm tình tiết làm trầm trọng thiệt hại cho nạn nhân. Đây là tội truy tố công nhưng phụ thuộc đơn tố cáo của nạn nhân, cùng nhóm với quấy rối tình dục và hành vi khiếm nhã với nạn nhân trưởng thành: viện công tố chỉ điều tra, truy tố sau khi nạn nhân nộp đơn chính thức, nhằm cân bằng giữa lợi ích công và quyền tự quyết của người bị hại trong vụ việc nhạy cảm về riêng tư."
+                ]
+            },
+            {
+                "h": "Phá hoại dữ liệu và bảo vệ hạ tầng trọng yếu",
+                "p": [
+                    "Trước đây, quy định tội phạm mạng của Panama tập trung vào truy cập trái phép, chiếm đoạt, sử dụng, sao chép hoặc sửa đổi dữ liệu. Luật 478 mở rộng trách nhiệm hình sự sang việc xóa, phá hủy hoặc thay đổi dữ liệu máy tính ngay cả khi không có chiếm đoạt trực tiếp, với khung phạt tù 2–4 năm, có thể tăng đáng kể nếu gây thiệt hại nghiêm trọng cho chủ sở hữu hoặc bên kiểm soát thông tin. Điều này nhắm trực tiếp vào tấn công mã độc tống tiền, nơi thiệt hại nằm ở việc dữ liệu bị khóa hoặc phá hủy.",
+                    "Phạm vi bảo vệ tăng cường cũng được mở rộng từ ngân hàng, công ty bảo hiểm và cơ quan nhà nước sang hệ thống hồ sơ y tế, bệnh viện, hạ tầng trọng yếu, mạng thông tin chiến lược và các tổ chức công, tư phụ thuộc vào hệ thống số. Như vậy, tấn công vào bệnh viện hoặc hạ tầng thiết yếu bị xử lý nghiêm khắc hơn tấn công thông thường."
+                ]
+            },
+            {
+                "h": "Lệnh bảo toàn và cung cấp dữ liệu điện tử",
+                "p": [
+                    "Về tố tụng, Luật 478 cho phép Viện Công tố ra lệnh cho bất kỳ cá nhân hoặc pháp nhân nào bảo toàn dữ liệu điện tử cụ thể, kể cả dữ liệu lưu lượng, đang do họ nắm giữ hoặc kiểm soát, nhằm ngăn việc xóa hoặc thay đổi chứng cứ. Lệnh bảo toàn có hiệu lực tối đa 90 ngày và có thể gia hạn thêm một thời gian tương đương; người nhận lệnh phải giữ bí mật về biện pháp này.",
+                    "Luật cũng trao quyền ra lệnh cung cấp dữ liệu: công tố viên có thể yêu cầu cá nhân, tổ chức cung cấp dữ liệu máy tính lưu trong hệ thống, thiết bị lưu trữ, kho thông tin hoặc cơ sở dữ liệu thuê bao, và nhà cung cấp dịch vụ trong lãnh thổ Panama phải cung cấp thông tin thuê bao thuộc quyền kiểm soát của mình. Các chuyên gia lưu ý phạm vi quyền này rộng và có thể gây tranh luận về tính tương xứng, giám sát tư pháp và thời hạn bảo toàn, nên cách áp dụng trong thực tế sẽ là phép thử quan trọng của cải cách. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Chambers and Partners — Panama: Digital Threats, Digital Evidence, and White-Collar Enforcement",
+                "link": "https://chambers.com/practice-guides/guides/white-collar-crime-2026/panama/trends-and-developments"
+            },
+            {
+                "ten": "Hội đồng châu Âu — Panama updates its cybercrime legislation to align with the Convention on Cybercrime",
+                "link": "https://www.coe.int/en/web/cybercrime/-/panama-updates-its-cybercrime-legislation-to-align-with-the-convention-on-cybercrime"
+            }
+        ]
+    },
+    {
+        "id": "pg-luat-chong-khung-bo-2024",
+        "nuoc": "pg",
+        "tieuDe": "Papua New Guinea thông qua Luật Chống khủng bố 2024 với biểu quyết 84–0: tội khủng bố tối thiểu 50 năm tù",
+        "tomTat": "Quốc hội Papua New Guinea thông qua Luật Chống khủng bố 2024 với 84 phiếu thuận, 0 phiếu chống, trao quyền giám sát và điều tra rộng cho cảnh sát. Tội khủng bố và nhiều hành vi liên quan chịu khung từ 50 năm đến tù chung thân, nhưng giới luật sư cảnh báo định nghĩa quá rộng có thể đe dọa tự do ngôn luận và hội họp.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Port_moresby_%285986707759%29.jpg/960px-Port_moresby_%285986707759%29.jpg",
+        "muc": [
+            {
+                "h": "Bối cảnh bạo lực bộ tộc và yêu cầu trao quyền cho cảnh sát",
+                "p": [
+                    "Luật ra đời trong bối cảnh bạo lực bộ tộc, súng đạn tràn lan ở vùng cao nguyên và các vụ thảm sát khiến chính phủ tuyên bố cần cơ chế mạnh hơn để ngăn chặn thay vì chỉ phản ứng sau khi vụ việc xảy ra. Tháng 10/2024, Thủ tướng James Marape cho biết nội các đã phê duyệt dự luật khủng bố trong nước để trình Quốc hội, trao quyền rộng cho cảnh sát và lực lượng được gọi hỗ trợ trong tìm kiếm, phản ứng nhanh, đồng thời hợp pháp hóa việc dùng máy bay không người lái chống tình trạng vô luật pháp.",
+                    "Khi dự luật được thông qua, Thủ tướng ca ngợi đây là đạo luật cột mốc, nhắm vào nhiều mặt của khủng bố gồm tội phạm hiện đại như rửa tiền và tội phạm công nghệ thông tin, cũng như xung đột bộ tộc truyền thống và phiên bản dùng súng hiện nay ở vùng cao nguyên. Ông nhấn mạnh luật không nhằm giữ người vô tội làm con tin và không trao quyền không giới hạn cho ủy viên cảnh sát, mà phải đọc cùng các luật khác, Bộ luật Hình sự và Hiến pháp."
+                ]
+            },
+            {
+                "h": "Biểu quyết 84–0 và lực lượng đặc nhiệm chống khủng bố",
+                "p": [
+                    "Dự luật được thông qua với tỉ số 84–0, vượt xa ngưỡng 60 phiếu đa số tuyệt đối cần thiết. Khoảng 200 cảnh sát được huy động cho các khu vực có tỉ lệ súng, xung đột bộ tộc, rối loạn dân sự và bạo lực đối với phụ nữ, trẻ em gái liên quan đến cáo buộc phù thủy cao; lực lượng đặc nhiệm phản ứng nhanh chống khủng bố được kỳ vọng có thêm bảo vệ pháp lý khi vào điểm nóng có hỏa lực mạnh.",
+                    "Luật thiết lập khung pháp lý cho việc sử dụng thiết bị giám sát, biện pháp chống khủng bố và quản lý tổ chức bị cấm. Tổng chưởng lý và Ủy viên Cảnh sát có thể cấp phép dùng thiết bị giám sát để điều tra tội phạm bị nghi ngờ, bao gồm lắp đặt, sử dụng, bảo trì và thu hồi thiết bị, kể cả đột nhập cưỡng bức khi cần thiết, theo bản tóm tắt của một luật sư cấp cao được báo The National đăng tải."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/PortMoresbyKoki.jpg/960px-PortMoresbyKoki.jpg"
+            },
+            {
+                "h": "Khung phạt: từ 50 năm đến tù chung thân",
+                "p": [
+                    "Các tội liên quan đến khủng bố chịu mức phạt đặc biệt nặng: hành vi khủng bố tối thiểu 50 năm đến tù chung thân; huấn luyện vũ khí cho khủng bố, cả người huấn luyện lẫn người được huấn luyện, từ 50 năm đến chung thân; chỉ đạo, xúi giục hoặc tài trợ khủng bố tối thiểu 50 năm đến chung thân; sở hữu vật phẩm phục vụ khủng bố và tấn công lực lượng an ninh cũng từ 50 năm đến chung thân. Công bố hoặc truyền đạt thông tin an ninh nhạy cảm chịu tối thiểu 20 năm đến chung thân.",
+                    "Các vi phạm phụ trợ cũng nặng: tiết lộ trái phép giấy phép giám sát hoặc thông tin điều tra bị phạt tối đa 20 năm tù hoặc phạt 50.000 kina. Ủy viên Cảnh sát có thể buộc nhà cung cấp viễn thông, tổ chức tài chính và cơ quan nhà nước hỗ trợ điều tra; tổ chức không tuân thủ có thể bị phạt tới 5.000.000 kina, cá nhân tối đa 5 năm tù. Ủy viên Cảnh sát phải báo cáo hằng năm cho Hội đồng Hành pháp Quốc gia về việc sử dụng các quyền theo luật."
+                ]
+            },
+            {
+                "h": "Tổ chức bị cấm và quyền kháng nghị 28 ngày",
+                "p": [
+                    "Nguyên thủ quốc gia, theo tư vấn của Hội đồng Hành pháp Quốc gia, có thể tuyên bố một tổ chức là tổ chức bị cấm nếu tổ chức đó tham gia hoặc ủng hộ khủng bố. Tuyên bố phải được công bố công khai và trình Quốc hội; bên bị ảnh hưởng có 28 ngày để kháng nghị quyết định.",
+                    "Cơ chế này cho phép nhà nước xử lý mạng lưới tổ chức chứ không chỉ cá nhân thực hiện hành vi, nhưng đồng thời đặt ra câu hỏi về tiêu chí xác định 'ủng hộ khủng bố' và bảo vệ các nhóm cộng đồng hợp pháp. Đây chính là điểm giới luật sư tập trung chỉ trích sau khi luật được thông qua."
+                ]
+            },
+            {
+                "h": "Tranh cãi về tự do ngôn luận và hội họp",
+                "p": [
+                    "Hội Luật sư Papua New Guinea cảnh báo một số điều khoản có thể hình sự hóa tự do ngôn luận và tự do hội họp, coi luật là mối đe dọa đối với dân chủ. Chủ tịch hội, ông Hubert Namani, kêu gọi giới luật tiếp tục bảo vệ pháp quyền và lên tiếng khi quyền tự do dân sự của người dân bị xâm phạm.",
+                    "Bản tóm tắt pháp lý đăng trên The National cũng lưu ý điều khoản về tội khủng bố rất rộng và không có định nghĩa cụ thể về khủng bố trong chính đạo luật, khiến một nhóm nhà thờ tổ chức biểu tình phản đối chính phủ về cáo buộc sai phạm có thể bị xếp vào diện khủng bố theo cách diễn giải cực đoan. Vì vậy, thách thức của Papua New Guinea không chỉ là trấn áp bạo lực thật, mà còn là bảo đảm luật được áp dụng đúng đối tượng, có giám sát và không biến bất đồng ôn hòa thành tội khủng bố. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "The National (Papua New Guinea) — PM commends passing of counter-terrorism bill",
+                "link": "https://www.thenational.com.pg/pm-commends-passing-of-counter-terrorism-bill/"
+            },
+            {
+                "ten": "The National (Papua New Guinea) — Lawyers take issue with terrorism act",
+                "link": "https://www.thenational.com.pg/lawyers-take-issue-with-terrorism-act/"
+            },
+            {
+                "ten": "NBC PNG — Use of drones to fight crime will be tabled in parliament",
+                "link": "https://www.nbc.com.pg/post/15564/use-of-drones-to-fight-crime-will-be-tabled-in-parliament"
+            }
+        ]
+    },
+    {
+        "id": "py-luat-5777-bao-ve-phu-nu-giet-phu-nu",
+        "nuoc": "py",
+        "tieuDe": "Paraguay: giết phụ nữ vì giới bị phạt 10–30 năm tù theo Luật 5777 bảo vệ toàn diện phụ nữ",
+        "tomTat": "Luật số 5777/16 của Paraguay bảo vệ toàn diện phụ nữ trước mọi hình thức bạo lực, hình sự hóa tội giết phụ nữ vì lý do giới với khung 10–30 năm tù, đồng thời yêu cầu nhà tạm lánh ở mỗi tỉnh, trợ giúp pháp lý miễn phí và xử lý kỷ luật cán bộ thờ ơ với khiếu nại.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Asunci%C3%B3n_del_Paraguay_%286272184643%29.jpg/960px-Asunci%C3%B3n_del_Paraguay_%286272184643%29.jpg",
+        "muc": [
+            {
+                "h": "Đạo luật ra đời cuối năm 2016, có hiệu lực cuối năm sau",
+                "p": [
+                    "Paraguay ban hành Luật số 5777/16 về bảo vệ toàn diện phụ nữ trước mọi hình thức bạo lực vào cuối năm 2016 và đưa vào hiệu lực vào cuối năm 2017. Luật nhằm lấp khoảng trống pháp lý lớn trong bối cảnh số vụ giết phụ nữ được báo cáo tăng gần gấp đôi so với năm trước đó và khoảng 13.500 vụ bạo lực gia đình được ghi nhận trong một năm, theo số liệu được trích dẫn khi luật mới có hiệu lực.",
+                    "Bộ trưởng Phụ nữ khi đó nhấn mạnh ý nghĩa của luật không chỉ nằm ở trừng phạt thủ phạm mà ở bảo vệ nạn nhân và người phụ thuộc của họ. Cách tiếp cận này thể hiện trong cấu trúc luật: phòng ngừa, chăm sóc, bảo vệ, trừng phạt và bồi thường toàn diện ở cả lĩnh vực công và tư."
+                ]
+            },
+            {
+                "h": "Tội giết phụ nữ vì giới: 10–30 năm tù",
+                "p": [
+                    "Điểm hình sự nổi bật nhất là tội femicide — giết phụ nữ hoặc trẻ em gái vì lý do giới — bị phạt tù từ 10 đến 30 năm. Khung phạt này đặt hành vi giết phụ nữ vì giới vào nhóm tội đặc biệt nghiêm trọng, tách khỏi tội giết người thông thường để phản ánh động cơ kiểm soát, phân biệt đối xử và bạo lực giới đứng sau vụ việc.",
+                    "Luật bao phủ nhiều hình thức bạo lực hơn bạo lực thể chất: bạo lực đối với phụ nữ mang thai hoặc trong khi sinh, lạm dụng trực tuyến đối với phụ nữ và trẻ em gái, cùng các dạng bạo lực tâm lý, kinh tế, chính trị, lao động và truyền thông theo tổng hợp của các cơ quan Liên Hợp Quốc. Việc gọi tên các hình thức này giúp nạn nhân và cán bộ tiếp nhận nhận diện bạo lực từ giai đoạn sớm, khi hành vi còn ở dạng kiểm soát trang phục, điện thoại hay giao tiếp xã hội."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/WTC_Asunci%C3%B3n.jpg/960px-WTC_Asunci%C3%B3n.jpg"
+            },
+            {
+                "h": "Nhà tạm lánh mỗi tỉnh và trợ giúp pháp lý miễn phí",
+                "p": [
+                    "Luật quy định phải có một nhà tạm lánh cho phụ nữ ở mỗi tỉnh trong số 17 tỉnh của Paraguay, trong khi thời điểm luật ra đời cả nước chỉ có hai nhà tạm lánh. Bên cạnh nơi trú ẩn, nạn nhân được tiếp cận trợ giúp pháp lý miễn phí và tư vấn, và luật yêu cầu hệ thống thu thập dữ liệu bạo lực giới được chuẩn hóa.",
+                    "Luật cũng đặt trách nhiệm lớn hơn lên cán bộ nhà nước trong việc lắng nghe, hỗ trợ phụ nữ là nạn nhân bạo lực, đồng thời thiết lập chế tài hành chính đối với cán bộ không xử lý khiếu nại đúng cách. Đây là điểm quan trọng vì trong nhiều vụ bạo lực giới, thất bại không nằm ở thiếu điều luật mà ở việc khiếu nại bị xem nhẹ ở khâu đầu tiên."
+                ]
+            },
+            {
+                "h": "Khoảng cách giữa luật trên giấy và đời sống thật",
+                "p": [
+                    "Gần một thập kỷ sau, khi Ủy ban CEDAW xem xét báo cáo định kỳ lần thứ tám của Paraguay vào tháng 10/2026, chính phái đoàn Paraguay thừa nhận còn khoảng cách giữa khung pháp lý và thực tế phụ nữ trải qua. Chính phủ cho biết đã có kế hoạch hành động liên ngành về phòng ngừa, chăm sóc, nghiên cứu và củng cố pháp lý, đang xây dựng hệ thống thống nhất tiếp nhận và theo dõi khiếu nại, mở rộng nhà tạm lánh, dịch vụ bảo vệ và đường dây SOS.",
+                    "Các chuyên gia CEDAW vẫn đặt câu hỏi về thiếu điều tra, truy tố tội giết phụ nữ, đặc biệt với phụ nữ chuyển giới; về dự luật tòa chuyên trách bạo lực giới bị bác bỏ; và về giao thức xử lý bạo lực thể chế theo Luật 5777/16 để báo cáo, xử lý hình sự hoặc hành chính thẩm phán, công tố viên tái gây tổn thương cho nạn nhân. Những câu hỏi này cho thấy khung phạt 10–30 năm chỉ phát huy tác dụng khi điều tra và bảo vệ nạn nhân đi kèm."
+                ]
+            },
+            {
+                "h": "Bài học từ mô hình Paraguay",
+                "p": [
+                    "Mô hình Paraguay đáng chú ý ở ba điểm: định danh riêng tội giết phụ nữ vì giới với khung phạt nặng, gắn trừng phạt với nghĩa vụ bảo vệ cụ thể như nhà tạm lánh theo tỉnh và trợ giúp pháp lý miễn phí, và xử lý cả cán bộ thờ ơ với khiếu nại. Đây là cách tiếp cận coi bạo lực giới là vấn đề hệ thống chứ không chỉ là vụ án hình sự đơn lẻ.",
+                    "Tuy nhiên, kinh nghiệm thực thi cũng cho thấy luật tốt chưa đủ: dữ liệu thống nhất, nhà tạm lánh đủ số lượng, cán bộ được đào tạo và truy tố hiệu quả mới quyết định nạn nhân có được bảo vệ thật hay không. Paraguay vẫn đang trong quá trình thu hẹp khoảng cách đó, và các khuyến nghị quốc tế năm 2026 là thước đo cho chặng đường còn lại. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Liên đoàn Lutheran Thế giới — Church in Paraguay pledges to support new anti-violence law",
+                "link": "https://lutheranworld.org/news/church-paraguay-pledges-support-new-anti-violence-law"
+            },
+            {
+                "ten": "OHCHR — Experts of the Committee on the Elimination of Discrimination against Women Commend Paraguay",
+                "link": "https://www.ohchr.org/en/meeting-summaries/2026/10/experts-committee-elimination-discrimination-against-women-commend-0"
+            }
+        ]
+    },
+    {
+        "id": "ro-luat-phong-chong-giet-phu-nu-53-2026",
+        "nuoc": "ro",
+        "tieuDe": "Romania ban hành Luật 53/2026 phòng chống giết phụ nữ vì giới: phạt 15–25 năm hoặc tù chung thân",
+        "tomTat": "Tháng 4/2026, Romania lần đầu định nghĩa femicide trong luật, mở rộng tội giết người tăng nặng với khung 15–25 năm tù hoặc chung thân, đồng thời bắt buộc khởi tố bạo lực gia đình không cần đơn của nạn nhân và thu thập, công bố dữ liệu hằng năm.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bucharest_view_from_Dealul_Mitropoliei_%282023%29.jpg/960px-Bucharest_view_from_Dealul_Mitropoliei_%282023%29.jpg",
+        "muc": [
+            {
+                "h": "Con đường từ phán quyết Strasbourg đến đạo luật quốc gia",
+                "p": [
+                    "Luật phòng chống femicide và bạo lực đi trước nó được Tổng thống Nicușor Dan ban hành ngày 23/4/2026, chín năm sau khi Tòa án Nhân quyền châu Âu kết luận Romania vi phạm quyền của bà Angelica Camelia Bălșan — người chịu tám vụ tấn công được ghi nhận từ chồng, nhiều lần nhập viện và khiếu nại nhưng cơ quan chức năng cho rằng bà 'khiêu khích' bạo lực. Tòa xác định bạo lực đối với bà là phân biệt đối xử vì giới và chỉ trích sự thờ ơ của hệ thống tư pháp.",
+                    "Dự luật do tám nữ thượng nghị sĩ giới thiệu tháng 10/2025, thu thập hơn 270 chữ ký ủng hộ từ mọi đảng, được Thượng viện thông qua tháng 2/2026 với 97 phiếu thuận, 1 phiếu chống, và Hạ viện thông qua tháng 3/2026 với 284 phiếu thuận, 1 phiếu chống. Đây được mô tả là sáng kiến lập pháp có nhiều người đồng ký nhất trong lịch sử hậu cộng sản của Romania."
+                ]
+            },
+            {
+                "h": "Định nghĩa femicide lần đầu trong pháp luật Romania",
+                "p": [
+                    "Luật số 53 ngày 23/4/2026 định nghĩa femicide là hành vi cố ý giết phụ nữ, hoặc cái chết không cố ý của phụ nữ do bạo lực hay các thực hành gây hại cho phụ nữ. Luật phân biệt femicide thân mật do thành viên gia đình thực hiện và femicide không thân mật do người khác thực hiện, kèm danh sách không khép kín các động cơ liên quan đến giới để phân biệt với các vụ giết phụ nữ khác.",
+                    "Đáng chú ý, luật không tạo một tội danh độc lập tên là femicide trong Bộ luật Hình sự. Thay vào đó, luật mở rộng phạm vi tội giết người có tình tiết tăng nặng — vốn chịu khung phạt nặng hơn — sang các vụ giết người vì động cơ kiểm soát hoặc thống trị nạn nhân, phân biệt đối xử vì giới, hoặc vì nạn nhân từ chối kết hôn, từ chối ở lại trong hôn nhân hay quan hệ tương tự. Cách kỹ thuật lập pháp này vừa gọi tên hiện tượng, vừa gắn chế tài vào tội danh sẵn có."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg/960px-Palace_of_the_Parliament_in_Bucharest_%2851878975552%29.jpg"
+            },
+            {
+                "h": "Khung phạt 15–25 năm, có thể tù chung thân",
+                "p": [
+                    "Giết phụ nữ vì giới theo cơ chế mới bị phạt ngang tội giết người tăng nặng: từ 15 đến 25 năm tù, và có thể tới tù chung thân. Khung phạt này đặt femicide vào nhóm tội nghiêm trọng nhất của hệ thống hình sự Romania, thay vì xử lý như tranh chấp gia đình leo thang ngoài ý muốn.",
+                    "Luật đồng thời tăng nặng hình phạt khi bạo lực diễn ra trước mặt trẻ vị thành niên. Trẻ em mồ côi do mẹ bị giết vì giới được công nhận là nạn nhân trực tiếp theo quyền của chính các em, được hưởng biện pháp bảo vệ ngay lập tức — một thay đổi quan trọng vì trước đây trẻ em thường chỉ được xem là nhân chứng hoặc người bị ảnh hưởng gián tiếp."
+                ]
+            },
+            {
+                "h": "Khởi tố không cần đơn của nạn nhân",
+                "p": [
+                    "Thay đổi tố tụng then chốt là thủ tục hình sự trong vụ bạo lực gia đình phải được khởi xướng đương nhiên bởi cơ quan nhà nước, không cần đơn khiếu nại trước của nạn nhân. Thủ tục vẫn tiếp tục ngay cả khi nạn nhân sau đó thay đổi nhận thức về rủi ro hoặc rút lại lời khai, đơn khiếu nại vì sợ hãi, cô lập hay phụ thuộc tài chính.",
+                    "Đây là yêu cầu lâu năm của xã hội dân sự Romania, phù hợp với nghĩa vụ theo Công ước Istanbul và án lệ của Tòa án Nhân quyền châu Âu. Trước đây, việc nạn nhân rút đơn thường khiến vụ việc khép lại bằng phạt hành chính nhẹ, tạo vòng lặp không bị trừng phạt mà tòa Strasbourg đã chỉ trích."
+                ]
+            },
+            {
+                "h": "Dữ liệu, giáo dục và thách thức thực thi",
+                "p": [
+                    "Luật bắt buộc thu thập và công bố dữ liệu quốc gia về femicide một cách hệ thống hằng năm, đồng thời yêu cầu trường học đưa bình đẳng giới và quan hệ không bạo lực vào chương trình. Việc định nghĩa femicide ở cấp quy phạm giúp vận hành hóa việc đếm số liệu, khép lại khoảng trống dữ liệu mà trước đây các tổ chức phi chính phủ phải tự lấp.",
+                    "Bối cảnh khiến luật trở nên cấp thiết là con số được trích dẫn năm 2026: trung bình cứ 2,5 ngày lại có một vụ femicide hoặc mưu sát femicide ở Romania, và 66 phụ nữ bị giết vì giới trong năm 2025. Các biện pháp đi kèm như vòng giám sát điện tử đối với thủ phạm, nhà tạm lánh ở mọi hạt và đào tạo cán bộ vẫn còn triển khai không đều, nên hiệu quả của Luật 53/2026 sẽ phụ thuộc vào việc áp dụng đồng bộ chứ không chỉ ở khung phạt. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Nghị viện châu Âu (EPRS) — Recognition of femicide in the EU",
+                "link": "https://research.europarl.europa.eu/sites/eprsweb/contents/publications/EPRS/2026/05/EPRS_BRI(2026)789304.html"
+            },
+            {
+                "ten": "European Implementation Network — From Strasbourg to Bucharest: How civil society turned a legal victory into Romania's femicide law",
+                "link": "https://www.einnetwork.org/blog-five/from-strasbourg-to-bucharest-how-civil-society-turned-a-legal-victory-into-romanias-femicide-law"
+            }
+        ]
+    },
+    {
+        "id": "rw-cam-nhua-dung-mot-lan-phat-10-trieu-franc",
+        "nuoc": "rw",
+        "tieuDe": "Rwanda cấm nhựa dùng một lần: sản xuất trái phép bị đóng cửa và phạt 10 triệu franc",
+        "tomTat": "Luật số 17/2019 của Rwanda cấm sản xuất, nhập khẩu, sử dụng và bán túi nhựa cùng đồ nhựa dùng một lần, với mức phạt hành chính từ 50.000 franc cho xả rác trái phép đến 10 triệu franc cho sản xuất, tái phạm bị phạt gấp đôi.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Kigali_skyline.jpg/960px-Kigali_skyline.jpg",
+        "muc": [
+            {
+                "h": "Từ cấm túi polythene đến cấm toàn diện nhựa dùng một lần",
+                "p": [
+                    "Rwanda nổi tiếng từ sớm với lệnh cấm túi nhựa, và Luật số 17/2019 ngày 10/8/2019 nâng cấp thành lệnh cấm toàn diện: cấm sản xuất, nhập khẩu, sử dụng và bán túi nhựa mang hàng cùng các mặt hàng nhựa dùng một lần. Danh mục bị cấm gồm vật liệu đóng gói nhựa dùng một lần cho thực phẩm và sản phẩm khác, ống hút nhựa, thìa nĩa nhựa, dao nhựa, cốc nhựa, đĩa nhựa và bóng bay, cùng nhiều mặt hàng tương tự.",
+                    "Cơ quan Quản lý Môi trường Rwanda (REMA) lý giải nhựa dùng một lần phần lớn kết thúc ở bãi rác, sông, hồ và môi trường, không phân hủy sinh học, chặn dòng nước, ngăn nước thấm vào đất, gây ngập, ô nhiễm không khí khi đốt và làm mất mỹ quan. Túi nhựa còn góp phần gây ngập và giảm năng suất nông nghiệp, trong khi hóa chất độc từ nhựa có thể chuyển vào mô động vật rồi vào chuỗi thức ăn của con người."
+                ]
+            },
+            {
+                "h": "Lộ trình chuyển đổi: 3 tháng cho thương nhân, 2 năm cho nhà máy",
+                "p": [
+                    "Luật không áp dụng phạt ngay lập tức với mọi đối tượng. Thương nhân được gia hạn ba tháng kể từ ngày 23/9/2019 để tiêu thụ hết hàng tồn kho trước khi bị phạt, trong khi các nhà máy hiện hữu sản xuất đồ nhựa dùng một lần được hai năm kể từ ngày công bố luật để chuyển đổi, chỉ được sản xuất sản phẩm chưa có lựa chọn thay thế hoặc thuộc diện miễn trừ trong thời gian chuyển đổi.",
+                    "Bộ Môi trường khuyến khích chuyển sang sản phẩm thay thế như ly tái sử dụng, ống hút gỗ, dụng cụ ăn uống tái sử dụng, vật liệu trang trí sản xuất trong nước thay bóng bay, bìa giấy thay bìa nhựa. Lệnh cấm được áp dụng trước với mặt hàng đã có sản phẩm thay thế; mặt hàng chưa có thay thế được cấp phép đặc biệt theo hướng dẫn."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kigali2018.jpg/960px-Kigali2018.jpg"
+            },
+            {
+                "h": "Bảng phạt chi tiết theo từng khâu của chuỗi cung ứng",
+                "p": [
+                    "Mức phạt nặng nhất dành cho khâu sản xuất: đóng cửa hoạt động, tịch thu toàn bộ mặt hàng và phạt hành chính 10 triệu franc Rwanda. Người nhập khẩu bị tịch thu hàng và phạt gấp mười lần giá trị mặt hàng. Bán buôn bị phạt 700.000 franc kèm tịch thu; bán lẻ bị phạt 300.000 franc kèm tịch thu.",
+                    "Người chất đống hoặc xả rác túi nhựa và đồ nhựa dùng một lần ở nơi công cộng hay tư nhân không được phép bị phạt 50.000 franc, đồng thời bị buộc dọn sạch rác và sửa chữa thiệt hại gây ra. Tái phạm bị phạt gấp đôi. Người có giấy phép đặc biệt mà vi phạm bị phạt 5 triệu franc và bị đình chỉ hoặc thu hồi giấy phép. Hàng nhập khẩu đóng gói bằng vật liệu nhựa hoặc đồ nhựa dùng một lần còn chịu phí môi trường theo luật liên quan."
+                ]
+            },
+            {
+                "h": "Ngoại lệ có kiểm soát cho y tế, nông nghiệp và vệ sinh",
+                "p": [
+                    "Luật cho phép xin cấp phép đặc biệt theo Điều 4 cho các trường hợp thật sự cần thiết. Việc sử dụng đồ nhựa dùng một lần được chấp nhận cho mục đích y tế, nông nghiệp, thu gom rác và vệ sinh, xây dựng và một số lĩnh vực khác; thực phẩm, thuốc và thiết bị y tế mất chất lượng nếu không đóng gói nhựa có thể được dung thứ nhưng doanh nghiệp phải ký thỏa thuận quản lý với Bộ Môi trường, gồm thu gom và đưa đến nhà máy tái chế.",
+                    "Hồ sơ xin phép nộp cho REMA phải gồm đơn, bản mô tả dự án giải thích mục đích sử dụng, kế hoạch quản lý nêu cách thu gom rác để tái chế hoặc xử lý, bên chịu trách nhiệm, thời hạn và nguồn lực, kèm mẫu vật liệu, số lượng dự kiến và thông số kỹ thuật. Người xin phép phải chứng minh không có lựa chọn thay thế cho mặt hàng nhựa đó."
+                ]
+            },
+            {
+                "h": "Ai kiểm tra và nghĩa vụ thu gom, phân loại",
+                "p": [
+                    "Các cơ quan kiểm tra việc sản xuất, nhập khẩu, xuất khẩu, sử dụng và bán túi nhựa, đồ nhựa dùng một lần gồm Cảnh sát Quốc gia Rwanda, cơ quan hải quan, Cục Điều tra Rwanda, REMA, Cục Tiêu chuẩn, cơ quan thanh tra, cạnh tranh và bảo vệ người tiêu dùng, cùng chính quyền địa phương phân cấp. Mọi nhà sản xuất, bán buôn, bán lẻ phải có cơ chế thu gom, phân loại túi nhựa và đồ nhựa đã dùng để bàn giao cho nhà máy tái chế.",
+                    "Mô hình Rwanda cho thấy lệnh cấm nhựa chỉ hiệu quả khi đi kèm lộ trình chuyển đổi rõ ràng, sản phẩm thay thế sẵn có, ngoại lệ hẹp có kiểm soát và mức phạt đủ lớn ở khâu sản xuất, nhập khẩu — nơi một quyết định cung ứng tạo ra hàng triệu sản phẩm dùng một lần. Phạt người xả rác 50.000 franc là mắt xích cuối, còn trọng tâm thực thi nằm ở đầu chuỗi cung ứng. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "The New Times (Rwanda) — Disposable plastics: Errant businesses face hefty fines",
+                "link": "https://www.newtimes.co.rw/article/173809/News/disposable-plastics-errant-businesses-face-hefty-fines"
+            },
+            {
+                "ten": "The New Times (Rwanda) — How banning of single-use plastics will contribute to environment protection",
+                "link": "https://www.newtimes.co.rw/article/171697/News/featured-how-banning-of-single-use-plastics-will-contribute-to-environment-protection-for-rwandaas-green-development"
+            }
+        ]
+    },
+    {
+        "id": "kn-can-sa-56-gram-giay-phep-luong-tam",
+        "nuoc": "kn",
+        "tieuDe": "Saint Kitts và Nevis: giữ tới 56 gam cần sa chỉ bị phạt 50 đô la Đông Caribe, có giấy phép 'lương tâm' thì hợp pháp",
+        "tomTat": "Từ năm 2023, người trưởng thành ở Saint Kitts và Nevis giữ tối đa 56 gam cần sa hoặc 15 gam nhựa cần sa, cất xa trẻ em, chỉ nhận phiếu phạt cố định 50 EC$ và được giữ lại; người có giấy phép tự do lương tâm được sở hữu, trồng 5 cây và hút ở khu vực quy định một cách hợp pháp.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Basseterre_-_Colorful_House.jpg/960px-Basseterre_-_Colorful_House.jpg",
+        "muc": [
+            {
+                "h": "Bốn đạo luật tháng 6/2023 viết lại quy tắc cần sa",
+                "p": [
+                    "Saint Kitts và Nevis viết lại quy tắc cần sa vào tháng 6/2023 bằng bốn đạo luật: sửa đổi luật ma túy, Đạo luật Tự do lương tâm (Cần sa) 2023, Đạo luật Công nhận quyền Rastafari 2023 và Đạo luật Hút thuốc (Khu vực quy định). Trước đó, phán quyết của Tòa Tối cao năm 2019 về sở hữu riêng tư và các sửa đổi năm 2019–2020 đã biến lượng nhỏ thành vi phạm bị phạt tiền thay vì truy tố hình sự.",
+                    "Điểm khác biệt của mô hình Saint Kitts và Nevis là khung pháp lý dựa trên tự do lương tâm thay vì thị trường thương mại. Người trưởng thành xin giấy phép từ bộ phụ trách vấn đề tín ngưỡng; việc sử dụng cần sa cho nghi lễ Rastafari được công nhận trong đạo luật riêng, với giấy phép miễn phí cho nơi sinh hoạt tôn giáo đã đăng ký."
+                ]
+            },
+            {
+                "h": "Ngưỡng 56 gam, 15 gam nhựa và 5 cây tại nhà",
+                "p": [
+                    "Theo sửa đổi luật ma túy năm 2023, người trưởng thành giữ tối đa 56 gam cần sa hoặc 15 gam nhựa cần sa, ở nơi công cộng hay riêng tư, miễn cất giữ nơi trẻ em không lấy được, sẽ được giữ lại cần sa và nhận thông báo phạt cố định 50 EC$. Trồng tối đa năm cây trong khu vực an toàn tại nhà, tính theo hộ gia đình, cũng theo cơ chế tương tự.",
+                    "Giới hạn được giữ chặt ở phía trên: hơn 56 gam, mọi dấu hiệu bán, và sở hữu trong khuôn viên trường học là vấn đề hình sự; người dưới 18 tuổi không được sở hữu, trồng hay sử dụng cần sa. Giấy phép tự do lương tâm cho phép sở hữu lượng trên, trồng số cây trên và hút ở khu vực quy định một cách hợp pháp, không bị phiếu phạt; nơi công cộng được phép không bao gồm trường học, bệnh viện, nhà thờ, đồn cảnh sát và cơ quan nhà nước."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Saint_Kitts_and_Nevis_Government_building.JPG/960px-Saint_Kitts_and_Nevis_Government_building.JPG"
+            },
+            {
+                "h": "Giấy phép cho cả du khách, phí được miễn trong năm 2026",
+                "p": [
+                    "Đạo luật Tự do lương tâm cho phép 'người trưởng thành' nộp đơn mà không yêu cầu cư trú, biểu mẫu chấp nhận hộ chiếu, nên du khách cũng xin được. Giấy phép tạm thời tối đa bảy ngày có thể cấp ngay ngày nộp đơn; các nguồn đã đọc ghi phí tạm thời 300 EC$ và phí giấy phép dài hạn 100 EC$, đồng thời chính phủ miễn phí nộp đơn trong phần còn lại của năm 2026, biểu mẫu có từ tháng 4/2026 tại bộ phụ trách tín ngưỡng và Cơ quan Cần sa Y tế.",
+                    "Cần lưu ý các nguồn chưa thống nhất về thời hạn giấy phép dài hạn: một nguồn gọi là giấy phép năm, nguồn khác ghi giấy phép hai năm, nên bài viết chưa khẳng định thời hạn chính xác của giấy phép dài hạn. Giấy phép cũng không tạo ra nơi mua hợp pháp; nó chỉ biến phiếu phạt sở hữu thành sở hữu hợp pháp."
+                ]
+            },
+            {
+                "h": "Hút ở đâu: nhà riêng được, nơi công cộng phải đúng khu vực",
+                "p": [
+                    "Hút hoặc hút thuốc lá điện tử cần sa tại nhà riêng được phép. Ở nơi công cộng, quy định chặt hơn nhiều du khách tưởng: Đạo luật Hút thuốc (Khu vực quy định) coi khách sạn, nhà khách, cơ sở du lịch, quán bar và nhà hàng là nơi công cộng, và chỉ được hút cần sa trong khu vực được Giám đốc Y tế cấp phép hút thuốc. Hút ngoài khu vực quy định bị phạt 500 EC$ theo nguồn hướng dẫn cập nhật năm 2026; một bản tóm tắt khác trích dự luật năm 2019 ghi mức phạt cố định 1.000 đô la cho hút nơi công cộng, nên mức phạt hiện hành cần kiểm chứng thêm trước khi áp dụng vào trường hợp cụ thể.",
+                    "Du khách nên hỏi khách sạn hoặc chủ nhà cho thuê về quy định của cơ sở trước khi hút, vì bãi biển, quán bar và hồ bơi khách sạn đều có thể bị coi là nơi công cộng. Ba phiếu phạt hút nơi công cộng còn có thể khiến người giữ giấy phép tự do lương tâm mất giấy phép theo tóm tắt pháp lý đã đọc."
+                ]
+            },
+            {
+                "h": "Chưa có nơi bán hợp pháp dù cơ quan quản lý đã ra mắt",
+                "p": [
+                    "Cơ quan Cần sa Y tế chính thức ra mắt tháng 4/2025 theo Đạo luật Cần sa 2020, dưới Bộ Nông nghiệp, để cấp phép ngành cần sa y tế cho bệnh nhân có đơn thuốc được ủy quyền. Hướng dẫn của chính phủ nêu rõ cách duy nhất mua cần sa hợp pháp là từ cơ sở bán lẻ được cơ quan này cấp phép; tuy nhiên tính đến tháng 8–10/2026, cơ quan chưa cấp giấy phép thương mại nào và đang xây dựng hệ thống truy xuất từ hạt giống đến bán lẻ.",
+                    "Vì vậy, bất kỳ ai bán cần sa trên đường phố hay bãi biển đều bán trái pháp luật, và bán trái phép là tội nghiêm trọng; tặng cần sa cũng bị coi là cung cấp. Mang cần sa qua biên giới không phải lối thoát: không có con đường hợp pháp nhập khẩu, và buôn lậu ma túy chịu chế tài rất nặng, theo khuyến cáo của Bộ Ngoại giao Anh được trích dẫn, thẩm phán có thể phạt tới 400.000 EC$ hoặc gấp ba giá trị đường phố và tối đa 10 năm tù, còn Tòa Tối cao tuyên từ 15 năm đến chung thân. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "CannaCarib — Cannabis in St. Kitts & Nevis: Laws & Tourist Guide",
+                "link": "https://www.cannacarib.net/saint-kitts-and-nevis/"
+            },
+            {
+                "ten": "The Reefer — Cannabis laws in Saint Kitts and Nevis",
+                "link": "https://the-reefer.com/world-st-kitts-and-nevis.html"
+            }
+        ]
+    },
+    {
+        "id": "lc-can-sa-30-gram-khong-phai-toi",
+        "nuoc": "lc",
+        "tieuDe": "Saint Lucia: giữ tới 30 gam cần sa không phải tội, trồng 4 cây tại nhà, hút nơi công cộng phạt tới 1.500 EC$",
+        "tomTat": "Từ ngày 27/9/2021, người giữ tối đa 30 gam cần sa hoặc nhựa cần sa ở Saint Lucia không phạm tội, mỗi nhà được trồng tối đa bốn cây. Nhưng bán, nhập khẩu vẫn trái pháp luật, chưa có cơ sở bán lẻ được cấp phép, và hút nơi công cộng bị phạt tới 1.500 EC$.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Castries-4.jpg/960px-Castries-4.jpg",
+        "muc": [
+            {
+                "h": "Mốc phi hình sự hóa ngày 27/9/2021",
+                "p": [
+                    "Saint Lucia phi hình sự hóa cần sa ngày 27/9/2021 khi Đạo luật Sửa đổi Luật Phòng chống lạm dụng ma túy năm 2021 có hiệu lực. Quy tắc được bổ sung rất ngắn gọn: người sở hữu 30 gam cần sa hoặc nhựa cần sa trở xuống không phạm tội, và việc truy tố, trừng phạt theo điều khoản hình phạt chung không áp dụng cho lượng đó.",
+                    "Cách diễn đạt 'một người' không kèm điều kiện cư trú, quốc tịch hay tôn giáo, nên du khách được bảo vệ theo cùng điều kiện như người Saint Lucia đối với lượng nhỏ mang theo. Trẻ em và thanh thiếu niên bị phát hiện có cần sa được chuyển đến chương trình tư vấn ma túy được phê duyệt thay vì xử lý hình sự, gia đình có thể được yêu cầu đóng góp chi phí."
+                ]
+            },
+            {
+                "h": "Trên 30 gam: tội hình sự và suy đoán để cung cấp",
+                "p": [
+                    "Ngưỡng 30 gam là ranh giới rõ ràng. Sở hữu trên 30 gam vẫn là tội hình sự, và luật suy đoán người giữ nhằm cung cấp cho người khác trừ khi chứng minh được ngược lại; khi bị kết án theo thủ tục rút gọn, mức phạt có thể tới ba năm tù hoặc phạt 100.000 EC$ theo nguồn hướng dẫn đã đọc.",
+                    "Cung cấp hoặc chào cung cấp chất kiểm soát cho người khác là tội riêng, và ngoại lệ 30 gam chỉ bao phủ sở hữu chứ không bao phủ việc chia sẻ, tặng hay bán. Nhập khẩu và xuất khẩu chất kiểm soát bị cấm trừ khi quy định miễn trừ hoặc bộ trưởng cấp phép; ngoại lệ sở hữu không áp dụng cho việc mang cần sa qua biên giới, kể cả sản phẩm ăn được hay thuốc lá điện tử chứa cần sa."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Castries_-_panoramio.jpg/960px-Castries_-_panoramio.jpg"
+            },
+            {
+                "h": "Trồng tối đa bốn cây cho mỗi nhà",
+                "p": [
+                    "Quy định riêng về trồng trọt, có hiệu lực từ ngày 22/12/2021, cho phép tối đa bốn cây cần sa tại một nhà ở vào cùng thời điểm. Trần này tính theo nhà chứ không theo người, nên người ở chung nhà phải chia sẻ giới hạn; cây trồng trong nhà phải ở trong một phòng, và không được trồng trong vòng 100 yard (khoảng 91 mét) quanh trường học theo nguồn hướng dẫn.",
+                    "Quyền trồng tại nhà gắn với nhà ở của chính người trồng, vì vậy không giúp ích cho du khách thuê phòng ngắn hạn. Trồng vượt bốn cây hoặc trồng gần trường học rơi trở lại phạm vi xử lý của luật ma túy. Lái xe khi bị ma túy làm suy giảm khả năng kiểm soát phương tiện cũng là tội, phạt tới 5.000 EC$ hoặc tối đa một năm tù, và từ chối xét nghiệm say không có lý do chính đáng chịu cùng mức phạt."
+                ]
+            },
+            {
+                "h": "Hút nơi công cộng: phạt tới 1.500 EC$, không vào hồ sơ hình sự",
+                "p": [
+                    "Hút cần sa ở nơi công cộng bị phạt tối đa 1.500 EC$, và luật quy định khoản phạt này không nằm trong hồ sơ hình sự của người vi phạm. 'Nơi công cộng' được hiểu rộng, gồm quán bar, nhà hàng, câu lạc bộ, cơ quan nhà nước và mọi cơ sở mở cửa cho công chúng, trừ khu vực ban quản lý dành riêng cho hút thuốc; nhà riêng có người ở không dùng cho kinh doanh được miễn.",
+                    "Chủ cơ sở biết mà vẫn cho phép hút cần sa trong cơ sở của mình cũng phạm tội. Với du khách, bãi biển, quán bar và hồ bơi khách sạn đều tính là nơi công cộng; phòng thuê trả tiền có thể bị coi là cơ sở thương mại, nên cần hỏi chủ nhà hoặc dùng khu vực hút thuốc quy định."
+                ]
+            },
+            {
+                "h": "Thị trường hợp pháp vẫn đang ở giai đoạn dự luật",
+                "p": [
+                    "Chính phủ Saint Lucia xây dựng thị trường hợp pháp thông qua Cơ quan Chất được quản lý, thành lập tháng 12/2023 theo Đạo luật Chất được quản lý. Cơ quan đã công bố dự luật cần sa, đưa ra tham vấn công chúng tháng 1/2025 dưới tên Dự luật Cần sa và Cây gai dầu công nghiệp, với thời gian góp ý kết thúc ngày 7/2/2025, kèm dự thảo quy tắc cho cơ sở bán lẻ y tế, không gian tiêu thụ và giấy phép 'trải nghiệm cần sa', đồng thời chọn hệ thống truy xuất từ hạt giống đến bán lẻ vào tháng 4/2026.",
+                    "Tuy nhiên, tính đến tháng 10/2026, dự luật chưa được thông qua và chưa giấy phép nào được cấp; Phó Thủ tướng Ernest Hilaire nói tháng 8/2026 rằng nước này gần tới đích về luật cần sa nhưng không đưa ra ngày cụ thể, và dự thảo chưa nói du khách có được mua tại cơ sở bán lẻ hay không. Vì vậy Saint Lucia hiện ở trạng thái phi hình sự hóa lượng nhỏ nhưng chưa hợp pháp hóa thị trường: giữ 30 gam trở xuống không phải tội, nhưng không có nơi mua hợp pháp. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "CannaCarib — Cannabis in Saint Lucia: Laws & Tourist Guide",
+                "link": "https://www.cannacarib.net/saint-lucia/"
+            },
+            {
+                "ten": "The Reefer — Cannabis laws in Saint Lucia",
+                "link": "https://the-reefer.com/world-st-lucia.html"
+            }
+        ]
+    },
+    {
+        "id": "vc-tu-do-di-chuyen-caricom-2025",
+        "nuoc": "vc",
+        "tieuDe": "Saint Vincent and the Grenadines mở tự do di chuyển toàn phần trong CARICOM từ 1/10/2025",
+        "tomTat": "Từ ngày 1/10/2025, công dân Saint Vincent and the Grenadines cùng Barbados, Belize và Dominica được sang ba nước còn lại để cư trú, làm việc và ở lại vô thời hạn. Cơ chế mới bỏ giới hạn lưu trú tạm thời sáu tháng, đồng thời vẫn giữ kiểm tra an ninh, y tế và thủ tục đăng ký người mới đến.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kingstown_Saint_Vincent.jpg/960px-Kingstown_Saint_Vincent.jpg",
+        "muc": [
+            {
+                "h": "Bốn nước đi trước trong hội nhập sâu hơn",
+                "p": [
+                    "Ngày 1/10/2025, Barbados, Belize, Dominica và Saint Vincent and the Grenadines bắt đầu triển khai tự do di chuyển toàn phần giữa bốn nước. Quyết định đã được lãnh đạo Cộng đồng Caribe (CARICOM) phê duyệt vào tháng 7/2025, dựa trên Nghị định thư Hợp tác tăng cường của Hiệp ước Chaguaramas sửa đổi, cho phép một nhóm ít nhất ba nước thành viên hội nhập sâu hơn và các nước khác có thể tham gia sau.",
+                    "Với Saint Vincent and the Grenadines, Công báo số 49 ngày 30/9/2025 công bố các văn bản liên quan đã được Toàn quyền phê chuẩn, gồm Luật sửa đổi về hạn chế nhập cư số 15 năm 2025, đạo luật số 16 năm 2025 về Nghị định thư quyền phụ thuộc, cùng các quy định phụ về hợp tác tăng cường và miễn hộ chiếu. Đây là cơ sở pháp lý trong nước để cơ chế khu vực vận hành."
+                ]
+            },
+            {
+                "h": "Không còn giới hạn sáu tháng hay chỉ lao động có kỹ năng",
+                "p": [
+                    "Điểm thay đổi lớn nhất là công dân bốn nước không còn bị giới hạn nhập cảnh tạm thời tối đa sáu tháng, cũng không còn chỉ được làm việc theo cơ chế lao động có kỹ năng của CARICOM. Họ có thể đến nước còn lại để sinh sống, làm việc và ở lại vô thời hạn, với dấu đóng hoặc ghi nhận điện tử về quyền cư trú vô thời hạn khi nhập cảnh.",
+                    "Quyền này đi kèm tiếp cận chăm sóc y tế khẩn cấp và ban đầu, còn trẻ em được học tại trường công bậc tiểu học và trung học. Các nước thành viên thị trường chung CARICOM chưa tham gia vẫn áp dụng cơ chế cũ về lao động có kỹ năng, cung cấp dịch vụ và lập doanh nghiệp, vì vậy phạm vi tự do di chuyển toàn phần hiện chỉ áp dụng giữa bốn nước đi đầu."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kingstown%2C_St._Vincent.jpg/960px-Kingstown%2C_St._Vincent.jpg"
+            },
+            {
+                "h": "Đăng ký người mới đến để dự báo nhu cầu dịch vụ",
+                "p": [
+                    "Bốn chính phủ thiết lập hệ thống đăng ký người mới đến nhằm giúp người dân tiếp cận giáo dục, y tế và giúp cơ quan nhà nước dự báo nhu cầu trường học, bệnh viện, nhà ở. Cách làm này cho thấy tự do di chuyển không đồng nghĩa bỏ quản lý hành chính; quyền cư trú được mở rộng nhưng nhà nước vẫn cần dữ liệu để phân bổ dịch vụ công.",
+                    "Người dân vì vậy nên phân biệt quyền nhập cảnh, cư trú vô thời hạn với các thủ tục thực tế sau khi đến, như đăng ký địa phương, giấy tờ lao động, thuế và bảo hiểm theo luật nước tiếp nhận. CARICOM nhấn mạnh đăng ký là công cụ hỗ trợ tiếp cận quyền và hoạch định, không phải giấy phép cư trú có thời hạn như cơ chế cũ."
+                ]
+            },
+            {
+                "h": "An ninh và y tế công cộng vẫn là giới hạn",
+                "p": [
+                    "Tự do di chuyển không phải quyền tuyệt đối. Người bị coi là đe dọa an ninh quốc gia, y tế công cộng hoặc có nguy cơ trở thành gánh nặng công vẫn có thể bị từ chối nhập cảnh hoặc trục xuất theo quy định. Cơ quan thực thi và an ninh CARICOM IMPACS hỗ trợ các nước, còn hệ thống thông tin hành khách trước chuyến đi APIS yêu cầu gửi dữ liệu hành khách trước khi khởi hành.",
+                    "Những biện pháp này nhằm trả lời lo ngại rằng mở cửa hoàn toàn sẽ làm suy yếu kiểm soát biên giới. Trên thực tế, kiểm tra được chuyển một phần sang dữ liệu trước chuyến đi và phối hợp an ninh khu vực, thay vì chỉ dựa vào giới hạn thời gian lưu trú tại cửa khẩu."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Banco_de_San_Vicente_y_Granadinas_%28Kingstown%29.jpg/960px-Banco_de_San_Vicente_y_Granadinas_%28Kingstown%29.jpg"
+            },
+            {
+                "h": "Khiếu nại khi quyền di chuyển bị cản trở",
+                "p": [
+                    "Người cho rằng quyền của mình bị từ chối có thể khiếu nại tại cửa khẩu hoặc sau nhập cảnh theo thủ tục của thị trường chung CARICOM. Biểu mẫu được cung cấp tại cửa khẩu, hồ sơ được xem xét trong hai tuần và điều tra khi cần trong tám tuần, tạo một kênh xử lý chính thức thay vì chỉ phụ thuộc quyết định của nhân viên biên giới.",
+                    "Cơ chế bốn nước là bước thử nghiệm hội nhập sâu trong Caribe: nếu vận hành ổn định, các thành viên khác có thể tham gia sau. Hiệu quả lâu dài sẽ phụ thuộc vào khả năng đăng ký dân cư, chia sẻ dữ liệu an ninh và bảo đảm trường học, y tế không quá tải ở những đảo nhỏ tiếp nhận nhiều người mới. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "CARICOM — Barbados, Belize, Dominica and St. Vincent and the Grenadines Ready for Full Free Movement on 1 October 2025",
+                "link": "https://caricom.org/barbados-belize-dominica-and-st-vincent-and-the-grenadines-ready-for-full-free-movement-on-1-october-2025/"
+            },
+            {
+                "ten": "Government of Saint Vincent and the Grenadines — Gazette No. 49, 30 September 2025",
+                "link": "https://legal.gov.vc/legal/images/PDF/2025Gazettes/Gazette_No49_2025.pdf"
+            }
+        ]
+    },
+    {
+        "id": "ws-luat-nhan-dang-so-quoc-gia-2024",
+        "nuoc": "ws",
+        "tieuDe": "Samoa xây hệ thống nhận dạng số quốc gia với số SDIN 10 chữ số",
+        "tomTat": "Luật Nhận dạng số quốc gia 2024 của Samoa tạo nền tảng cho thẻ vật lý, thẻ số và xác thực bằng mã QR, vân tay. Quy định năm 2024 đặt điều kiện đăng ký, bảo mật sinh trắc học, nghĩa vụ của tổ chức sử dụng hệ thống và kênh khiếu nại cho người dân.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Samoa_-_Apia_Govt_buildings.jpg/960px-Samoa_-_Apia_Govt_buildings.jpg",
+        "muc": [
+            {
+                "h": "Luật mới và quy định triển khai",
+                "p": [
+                    "Quốc hội Samoa liệt kê Luật Nhận dạng số quốc gia 2024 trong nhóm đạo luật năm 2024, còn Quy định Nhận dạng số quốc gia 2024 được ban hành theo Điều 59 của luật này. Mục tiêu là tạo một hệ thống nhận dạng thống nhất để người dân chứng minh danh tính khi dùng dịch vụ công và giao dịch với tổ chức được phép kết nối.",
+                    "Quy định xác định chỉ công dân Samoa hoặc người cư trú đủ thời gian để đủ điều kiện thường trú mới là người có thể đăng ký. Chỉ người đủ điều kiện từ 18 tuổi trở lên mới được cấp thẻ vật lý, thẻ số hoặc cả hai, qua đó tách việc đăng ký dữ liệu khỏi việc cấp chứng thư sử dụng độc lập cho người trưởng thành."
+                ]
+            },
+            {
+                "h": "Số SDIN 10 chữ số và chứng thư nhận dạng",
+                "p": [
+                    "Mỗi người đăng ký được cấp số nhận dạng số Samoa, gọi tắt SDIN, gồm 10 chữ số tạo ngẫu nhiên bằng hệ thống. Văn bản quy định nêu cách tạo này cho khoảng 90 triệu tổ hợp, giúp số định danh không phản ánh trực tiếp ngày sinh, địa phương hay thông tin cá nhân khác.",
+                    "Chứng thư nhận dạng có thể là thẻ vật lý, biểu tượng mã hóa đọc bằng thiết bị quét, hoặc ứng dụng trên điện thoại và thiết bị liên lạc cá nhân. Mã QR có thể dùng cho giao dịch và xác thực trực tuyến, nhưng chủ thẻ phải nộp đơn văn bản để kích hoạt; QR có thể bị vô hiệu hóa khi thẻ mất, bị trộm, hư hỏng, bị truy cập trái phép, bị can thiệp hoặc SDIN, token bị vô hiệu hóa."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Apia_clock_tower%2C_Samoa_-_August_2016.jpg/960px-Apia_clock_tower%2C_Samoa_-_August_2016.jpg"
+            },
+            {
+                "h": "Sinh trắc học phải mã hóa và chỉ dùng để xác thực",
+                "p": [
+                    "Quy định yêu cầu dữ liệu sinh trắc học thu thập phải được mã hóa, chỉ được tìm kiếm cho mục đích xác thực và liên kết với dữ liệu nhân thân qua SDIN hoặc token. Xác thực có thể dựa trên dữ liệu nhân thân, SDIN hoặc quét vân tay, tùy mức độ và bối cảnh giao dịch.",
+                    "Thiết kế này đặt ra bài toán quen thuộc của hệ thống định danh quốc gia: tiện lợi càng cao, rủi ro tập trung dữ liệu càng lớn. Việc mã hóa, giới hạn mục đích tìm kiếm và dùng token thay cho chia sẻ trực tiếp dữ liệu gốc là các lớp bảo vệ được ghi trong quy định, nhưng hiệu quả thực tế còn phụ thuộc kiểm toán, quản trị khóa mã hóa và xử lý sự cố."
+                ]
+            },
+            {
+                "h": "Tổ chức muốn kết nối phải được xét duyệt",
+                "p": [
+                    "Tổ chức muốn trở thành bên dựa vào hệ thống phải nộp đơn, nêu mục đích sử dụng và danh sách người dùng. Tổng đăng ký xét duyệt, ký thỏa thuận, tổ chức đào tạo và có thể đánh giá, kiểm tra tại chỗ trước khi cho phép kết nối, nhằm tránh việc truy cập dữ liệu nhận dạng tùy tiện.",
+                    "Nghĩa vụ bảo mật gồm sao lưu hệ thống, sao lưu dữ liệu phía máy chủ hằng ngày, sao lưu giao dịch xác thực và nhật ký người dùng mỗi hai giờ, cập nhật bản vá, dùng mạng riêng ảo mã hóa và chống phần mềm độc hại. Nhân viên phải tuyên thệ bảo mật; vi phạm có thể dẫn tới kỷ luật, phạt tiền hoặc tù theo quy định."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Julie_Bishop_Samoan_MPs_2018.jpg/960px-Julie_Bishop_Samoan_MPs_2018.jpg"
+            },
+            {
+                "h": "Khiếu nại nhiều cấp cho người đăng ký",
+                "p": [
+                    "Người dân có khiếu nại gửi tới Trợ lý Giám đốc điều hành phụ trách bộ phận nhận dạng quốc gia. Nếu chưa được giải quyết, vụ việc có thể chuyển lên Tổng đăng ký, sau đó tới Thanh tra, Ủy ban Dịch vụ công hoặc Ban tư vấn nhận dạng tùy thẩm quyền, tạo nhiều nấc xem xét ngoài bộ phận trực tiếp vận hành.",
+                    "Hệ thống Samoa cho thấy xu hướng số hóa danh tính ở các quốc đảo Thái Bình Dương, nơi dịch vụ công phân tán và giấy tờ truyền thống dễ thất lạc. Thành công của luật sẽ được đo không chỉ bằng số thẻ cấp ra, mà bằng mức độ người dân tin rằng dữ liệu sinh trắc học được bảo vệ và sai sót có thể sửa chữa nhanh. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Samoa Bureau of Statistics — National Digital Identification Regulations 2024",
+                "link": "https://www.sbs.gov.ws/nid_docs/National_Digital_ID_Regulations_(Samoa)_datedFriday6Sep%202024.pdf"
+            },
+            {
+                "ten": "Parliament of Samoa — Bills, Acts and Regulations",
+                "link": "https://palemene.ws/bills-acts-and-regulations/"
+            }
+        ]
+    },
+    {
+        "id": "sm-sac-lenh-161-bao-luc-gioi-2024",
+        "nuoc": "sm",
+        "tieuDe": "San Marino sửa luật chống bạo lực giới bằng Sắc lệnh ủy quyền 161 năm 2024",
+        "tomTat": "Ngày 29/10/2024, San Marino ban hành Sắc lệnh ủy quyền số 161 sửa Luật số 97 năm 2008 và Bộ luật Hình sự để phòng ngừa, bảo vệ và hỗ trợ nạn nhân bạo lực đối với phụ nữ, bạo lực giới hiệu quả hơn. Ủy ban CEDAW của Liên Hợp Quốc ghi nhận cải cách này, đồng thời vẫn yêu cầu nước này khắc phục thiếu dữ liệu và chưa có luật chống phân biệt đối xử toàn diện.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Palazzo_Pubblico_-_esterno.jpg/960px-Palazzo_Pubblico_-_esterno.jpg",
+        "muc": [
+            {
+                "h": "Sửa định nghĩa bạo lực và căn cứ GREVIO",
+                "p": [
+                    "Sắc lệnh ủy quyền số 161 ngày 29/10/2024 sửa Luật số 97 ngày 20/6/2008 về phòng ngừa và trấn áp bạo lực đối với phụ nữ, bạo lực giới, cùng Bộ luật Hình sự. Phái đoàn San Marino trình bày tại Liên Hợp Quốc rằng mục tiêu là hệ thống phòng ngừa, bảo vệ và hỗ trợ nạn nhân hiệu quả hơn, trong đó định nghĩa bạo lực đối với phụ nữ và bạo lực giới được viết lại.",
+                    "Ủy ban CEDAW ghi nhận sắc lệnh nhằm phù hợp khuyến nghị của GREVIO, nhóm chuyên gia giám sát Công ước Istanbul của Hội đồng châu Âu. San Marino đã gia nhập Công ước Istanbul năm 2016, nên cải cách 2024 là bước đưa chuẩn khu vực vào luật trong nước rõ hơn, thay vì chỉ dựa vào chính sách hành chính."
+                ]
+            },
+            {
+                "h": "Cơ quan Bình đẳng cơ hội giữ dữ liệu bạo lực giới",
+                "p": [
+                    "Một điểm thực thi quan trọng là Cơ quan Bình đẳng cơ hội chịu trách nhiệm lưu giữ và phổ biến dữ liệu về bạo lực giới. Dữ liệu được cung cấp bởi các cơ quan tiếp xúc với nạn nhân, gồm tòa án, dịch vụ sức khỏe tâm thần, trung tâm tư vấn, cơ quan bảo vệ trẻ vị thành niên và ba lực lượng cảnh sát.",
+                    "Ở một quốc gia rất nhỏ, số vụ việc tuyệt đối có thể thấp nhưng dữ liệu phân tách vẫn cần thiết để biết nạn nhân là ai, quan hệ với người gây bạo lực và dịch vụ nào đã được dùng. CEDAW vẫn lo ngại San Marino thiếu dữ liệu phân tách trong bạo lực giới, chăm sóc không lương và chênh lệch lương, khiến đánh giá chính sách bị hạn chế."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Palazzo_Pubblico_at_night.jpg/960px-Palazzo_Pubblico_at_night.jpg"
+            },
+            {
+                "h": "Kế hoạch quốc gia 2024-2026 và trung tâm khẩn cấp",
+                "p": [
+                    "San Marino triển khai Kế hoạch quốc gia toàn diện chống bạo lực đối với phụ nữ giai đoạn 2024-2026, cùng kế hoạch nhiều năm về xóa bỏ bạo lực, quấy rối và phân biệt đối xử tại nơi làm việc theo Công ước 190 của Tổ chức Lao động Quốc tế. Dịch vụ trực 24 giờ của nhân viên xã hội và nhà tâm lý được quy định, đồng thời Trung tâm Khẩn cấp hỗ trợ nạn nhân, kể cả người có con, về tâm lý xã hội, y tế và pháp lý.",
+                    "Đại học San Marino tổ chức đào tạo nghề bắt buộc hằng năm cho thẩm phán, cảnh sát, hiệp hội nghề nghiệp, nhân viên y tế xã hội, trường học và hòa giải gia đình. Cách tiếp cận này thừa nhận luật hình sự chỉ là một phần; nạn nhân cần nơi trú ẩn, tư vấn và nhân viên tuyến đầu nhận diện bạo lực tâm lý, kiểm soát cưỡng ép."
+                ]
+            },
+            {
+                "h": "Quấy rối tình dục thành tội danh riêng từ 2024",
+                "p": [
+                    "CEDAW cũng ghi nhận Sắc lệnh ủy quyền số 62 ngày 20/3/2024 đưa tội quấy rối tình dục vào pháp luật San Marino. Cùng với sắc lệnh 161 cuối năm 2024, đây là hai bước liên tiếp mở rộng phạm vi hành vi bị xử lý, đặc biệt trong môi trường làm việc và quan hệ quyền lực.",
+                    "Tuy nhiên, các nguồn đã mở không nêu đầy đủ khung phạt cụ thể của từng hành vi sau sửa đổi, vì vậy bài viết không khẳng định mức phạt. Điểm chắc chắn là hướng lập pháp: định nghĩa rõ hơn, dữ liệu tập trung hơn và hỗ trợ nạn nhân được thể chế hóa, trong khi chi tiết chế tài cần tra văn bản luật gốc khi áp dụng từng vụ việc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Interior_of_the_Palazzo_pubblico.jpg/960px-Interior_of_the_Palazzo_pubblico.jpg"
+            },
+            {
+                "h": "Khoảng trống còn lại theo CEDAW",
+                "p": [
+                    "Trong kết luận quan sát ngày 10/7/2025, CEDAW khuyến nghị San Marino xem xét sửa Điều 4 Tuyên ngôn quyền công dân để ghi rõ chủng tộc, màu da, dòng dõi, nguồn gốc quốc gia hoặc dân tộc trong các căn cứ cấm phân biệt đối xử. Ủy ban cũng đề nghị ban hành luật dân sự chống phân biệt đối xử toàn diện, vì hiện chưa có đạo luật chung như vậy.",
+                    "Ủy ban còn lưu ý hiểu biết về Công ước CEDAW trong giới thẩm phán, luật sư và công chúng còn hạn chế, chưa có phán quyết tòa án viện dẫn trực tiếp công ước. Vì thế, cải cách 2024 được đánh giá tích cực nhưng chưa phải điểm kết thúc; hiệu quả sẽ phụ thuộc đào tạo, dữ liệu và khả năng nạn nhân tiếp cận công lý thực tế. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "OHCHR — Experts of the Committee on the Elimination of Discrimination against Women Commend San Marino",
+                "link": "https://www.ohchr.org/en/meeting-summaries/2025/06/experts-committee-elimination-discrimination-against-women-commend-san"
+            },
+            {
+                "ten": "United Nations CEDAW — Concluding observations on San Marino, 10 July 2025",
+                "link": "https://documents.un.org/doc/undoc/gen/n25/184/31/pdf/n2518431.pdf"
+            }
+        ]
+    },
+    {
+        "id": "st-quoc-tich-dau-tu-2025",
+        "nuoc": "st",
+        "tieuDe": "Sao Tome and Principe mở quốc tịch theo đóng góp từ 90.000 USD theo Sắc luật 07/2025",
+        "tomTat": "Sắc luật số 07/2025 lập chương trình quốc tịch theo đầu tư hoặc đóng góp của Sao Tome and Principe, chỉ với một tuyến đóng góp không hoàn lại vào Quỹ Chuyển đổi Quốc gia. Mức tối thiểu là 90.000 USD cho một người, 95.000 USD cho gia đình hai đến bốn người, cộng phí hồ sơ và giấy tờ.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sao_Tome_35_%2816062842099%29.jpg/960px-Sao_Tome_35_%2816062842099%29.jpg",
+        "muc": [
+            {
+                "h": "Cơ sở pháp lý từ Luật Quốc tịch 2022",
+                "p": [
+                    "Chương trình được lập bởi Sắc luật số 07/2025, đăng trên Công báo Diário da República ngày 1/8/2025 và có hiệu lực từ ngày công bố theo nguồn giới thiệu chương trình. Sắc luật triển khai Luật Quốc tịch số 7/2022, trong đó nhà nước có thể cấp quốc tịch cho người đầu tư hoặc đóng góp đáng kể.",
+                    "Hồ sơ do Đơn vị Quốc tịch theo Đầu tư và Đóng góp, gọi tắt UCID, tiếp nhận dưới sự giám sát của Bộ trưởng Tư pháp. Trang chính thức của đơn vị chương trình cho biết đại lý tiếp thị được cấp phép hướng dẫn người nộp, và phê duyệt có thể chỉ trong khoảng hai tháng theo giới thiệu chính thức; tuy nhiên một nguồn thương mại cập nhật tháng 10/2026 nói thực tế xét duyệt khoảng chín tháng, nên thời gian chưa nên coi là cam kết cố định."
+                ]
+            },
+            {
+                "h": "Chỉ một tuyến đóng góp, không có bất động sản",
+                "p": [
+                    "Khác nhiều chương trình Caribe, Sao Tome and Principe chỉ có một lựa chọn: đóng góp không hoàn lại vào Quỹ Chuyển đổi Quốc gia. Trang chính thức nêu phí nộp hồ sơ 5.000 USD cho mỗi hồ sơ, khoản đóng góp chỉ phải nộp sau khi được phê duyệt nguyên tắc.",
+                    "Mức đóng góp tối thiểu là 90.000 USD cho người nộp đơn độc, 95.000 USD cho gia đình từ hai đến bốn người, mỗi người phụ thuộc thêm cộng 5.000 USD. Giấy tờ quốc tịch tốn 750 USD mỗi người theo trang chính thức, vì vậy tổng chi phí nhà nước cho một người ít nhất gồm đóng góp, phí hồ sơ và phí giấy tờ, chưa kể phí đại lý, dịch thuật, công chứng hay chuyển tiền."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sao_Tome_6_%2816248990145%29.jpg/960px-Sao_Tome_6_%2816248990145%29.jpg"
+            },
+            {
+                "h": "Phí bổ sung sau phê duyệt",
+                "p": [
+                    "Trang chính thức cũng công bố phí đưa thêm người phụ thuộc sau khi đã có phê duyệt nguyên tắc: vợ hoặc chồng của công dân 10.000 USD, người phụ thuộc đủ điều kiện 5.000 USD, trẻ sơ sinh của công dân đến một tuổi 500 USD. Các mức này giúp gia đình thay đổi thành phần sau phê duyệt vẫn có đường bổ sung, nhưng chi phí tăng rõ rệt với vợ chồng.",
+                    "Nguồn thương mại Bridges cho biết khoản đóng góp phải nộp trong 90 ngày sau phê duyệt, quá hạn hồ sơ bị đóng. Vì đây không phải trang chính thức, người nộp cần đối chiếu điều khoản trong quyết định phê duyệt và hướng dẫn UCID trước khi chuyển tiền, đặc biệt về tài khoản nhận và chứng từ nguồn tiền."
+                ]
+            },
+            {
+                "h": "Không yêu cầu cư trú hay tiếng Bồ Đào Nha",
+                "p": [
+                    "Hồ sơ nộp điện tử qua nền tảng UCID thông qua đại lý được cấp phép. Luật Quốc tịch cho phép người đầu tư được miễn điều kiện thông thường gồm cư trú năm năm tại nước này và biết tiếng Bồ Đào Nha, còn lễ tuyên thệ có thể thực hiện trước quan chức tại Sao Tome hoặc viên chức lãnh sự ở nước ngoài theo nguồn chương trình.",
+                    "Điều kiện cá nhân được nguồn thương mại tóm tắt gồm trên 18 tuổi, không có hơn hai quốc tịch nước ngoài khi nộp, không bị kết án tù trên một năm và chứng minh nguồn tiền hợp pháp. Đây là tóm tắt của công ty bán dịch vụ, không thay thế văn bản sắc luật; thẩm định vẫn áp dụng cho người nộp chính và thành viên trưởng thành trong gia đình."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sao_Tome_10_%2816247155721%29.jpg/960px-Sao_Tome_10_%2816247155721%29.jpg"
+            },
+            {
+                "h": "Chương trình trẻ và đang bị thách thức pháp lý",
+                "p": [
+                    "Hồ sơ bắt đầu nhận từ tháng 9/2025 và hộ chiếu đầu tiên được cấp vào tháng 1/2026 theo Bridges. Nguồn này cũng cảnh báo một nhóm luật sư và phe đối lập đang thách thức sắc luật tại tòa, chưa có quyết định và chương trình vẫn vận hành; thông tin này cần được kiểm chứng thêm từ tòa án hoặc công báo trước khi coi là tình trạng pháp lý cuối cùng.",
+                    "Giá thấp là điểm hấp dẫn, nhưng hộ chiếu Sao Tome and Principe không mạnh về miễn thị thực châu Âu như các chương trình Caribe. Người mua quốc tịch thứ hai vì vậy phải cân nhắc rủi ro chính sách, thẩm định nguồn tiền, khả năng mở tài khoản ngân hàng và việc quốc tịch gốc có cho phép song tịch hay không. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Citizenship by Investment Unit Sao Tome and Principe — Investment Options",
+                "link": "https://cip.gov.st/investment-structure"
+            },
+            {
+                "ten": "Bridges — Citizenship of São Tomé and Príncipe by investment",
+                "link": "https://bridges.global/citizenship/investment/sao-tome/"
+            }
+        ]
+    },
+    {
+        "id": "sn-luat-an-xa-2024-sua-doi-2025",
+        "nuoc": "sn",
+        "tieuDe": "Senegal: Luật ân xá 2024 và phán quyết Hiến pháp chặn sửa đổi năm 2025",
+        "tomTat": "Luật ân xá tháng 3/2024 của Senegal bao phủ hành vi liên quan biểu tình giai đoạn 2021-2024 của cả người biểu tình và lực lượng an ninh. Năm 2025, Quốc hội muốn loại giết người, tra tấn và mất tích cưỡng bức khỏi ân xá, nhưng Hội đồng Hiến pháp tuyên một phần văn bản sửa đổi trái Hiến pháp, để lại cách hiểu trái ngược giữa hai phe.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/National_assembly_%28Dakar%2C_Senegal%29.jpg/960px-National_assembly_%28Dakar%2C_Senegal%29.jpg",
+        "muc": [
+            {
+                "h": "Bối cảnh biểu tình 2021-2024",
+                "p": [
+                    "Luật ân xá được thông qua tháng 3/2024 dưới thời Tổng thống Macky Sall, bao phủ hành vi của cả lực lượng an ninh và người biểu tình trong các cuộc biểu tình từ tháng 2/2021 đến tháng 2/2024. Biểu tình bùng lên vì lo ngại tổng thống tìm cách bịt miệng đối thủ và kéo dài quyền lực, điều ông Sall phủ nhận.",
+                    "Ân xá Quốc tế nói ít nhất 65 người thiệt mạng, phần lớn do đạn bắn, trong giai đoạn đối đầu được coi là một trong những biến cố bạo lực nhất của Senegal kể từ độc lập năm 1960. Tổng thống hiện nay Bassirou Diomaye Faye và Thủ tướng Ousmane Sonko từng bị giam và được thả sau khi luật ân xá có hiệu lực, trước cuộc bầu cử đưa họ lên nắm quyền."
+                ]
+            },
+            {
+                "h": "Vì sao ân xá bị chỉ trích",
+                "p": [
+                    "Chính quyền cũ và lực lượng an ninh phủ nhận sai phạm, trong khi nhân chứng nói với Reuters rằng lực lượng an ninh đã nổ súng vào đám đông. Tổ chức nhân quyền và luật sư yêu cầu bãi bỏ luật ân xá vì gia đình người chết không còn đường tìm công lý nếu mọi hành vi trong giai đoạn biểu tình đều được xóa trách nhiệm.",
+                    "Vấn đề pháp lý cốt lõi là ranh giới giữa hòa giải chính trị và miễn trừ hình sự. Ân xá có thể giúp hạ nhiệt xung đột, thả tù nhân chính trị và mở đường bầu cử, nhưng nếu bao phủ cả giết người, tra tấn thì bị phê phán là bảo vệ người gây bạo lực nghiêm trọng khỏi truy tố."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dakar_from_above.jpg/960px-Dakar_from_above.jpg"
+            },
+            {
+                "h": "Quốc hội bỏ phiếu sửa đổi 126-20",
+                "p": [
+                    "Đầu tháng 4/2025, Quốc hội dưới chính quyền mới thông qua văn bản sửa đổi với 126 phiếu thuận, 20 phiếu chống. Văn bản không bãi bỏ toàn bộ luật ân xá mà loại khỏi phạm vi ân xá các tội cụ thể như giết người, ám sát, tra tấn, hành vi dã man và mất tích cưỡng bức, bất kể động cơ hay người thực hiện theo cách diễn đạt được báo chí trích dẫn.",
+                    "Phe cầm quyền Pastef nói người phạm tội nghiêm trọng phải chịu trách nhiệm. Phe đối lập phản bác sửa đổi thiên vị, cho rằng nó bảo vệ người biểu tình bị cáo buộc kích động bạo lực và gây thiệt hại lớn, trong khi mở đường truy tố quan chức chính quyền cũ."
+                ]
+            },
+            {
+                "h": "Hội đồng Hiến pháp hủy một phần",
+                "p": [
+                    "Ngày 23/4/2025, Hội đồng Hiến pháp tuyên một điều khoản của văn bản sửa đổi trái Hiến pháp. Lý do được AFP tóm tắt là văn bản vẫn đưa vào ân xá những hành vi bị coi là tội phạm theo luật quốc tế và không có thời hiệu theo cam kết quốc tế của Senegal, vì vậy vi phạm Hiến pháp.",
+                    "Một chuyên gia luật hiến pháp nói với AFP rằng văn bản sửa đổi bị bác và không thể được nguyên thủ quốc gia ban hành. Nhưng cùng chuyên gia lưu ý Hội đồng cũng khẳng định tội phạm, tra tấn, ám sát là không hết thời hiệu và có thể bị xét xử, khiến phe cầm quyền coi phán quyết là thắng lợi về nguyên tắc."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ville_de_Dakar.jpg/960px-Ville_de_Dakar.jpg"
+            },
+            {
+                "h": "Hệ quả chưa thống nhất trong diễn giải",
+                "p": [
+                    "Cả phe cầm quyền và đối lập đều tuyên bố mình thắng sau phán quyết. Phe cầm quyền nói quyết định cho nạn nhân cơ hội nộp đơn khiếu nại tội bạo lực, còn đảng của cựu Tổng thống Sall gọi đây là sự bác bỏ mạnh mẽ đối với chính phủ.",
+                    "Vì các nguồn đã mở cho thấy diễn giải trái ngược, không nên khẳng định đơn giản rằng mọi vụ giết người, tra tấn giai đoạn 2021-2024 chắc chắn sẽ được truy tố, cũng không nên nói ân xá còn nguyên vẹn tuyệt đối. Điểm chắc chắn là sửa đổi năm 2025 không được ban hành như đã thông qua, còn khả năng khiếu nại tội nghiêm trọng theo luật quốc tế vẫn là vấn đề pháp lý trung tâm. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "The Straits Times / Reuters — Senegal lifts amnesty for some offences during deadly 2021-24 protests",
+                "link": "https://www.straitstimes.com/world/senegal-lifts-amnesty-for-some-offences-during-deadly-2021-24-protests"
+            },
+            {
+                "ten": "TRT World / AFP — Senegal court blocks govt's bid to repeal amnesty law for 'criminals'",
+                "link": "https://www.trtworld.com/article/cdda72270688/amp"
+            }
+        ]
+    },
+    {
+        "id": "rs-quy-cap-duong-2025",
+        "nuoc": "rs",
+        "tieuDe": "Serbia lập Quỹ cấp dưỡng: nhà nước tạm trả khi cha mẹ nợ hai tháng liên tiếp",
+        "tomTat": "Luật thực hiện quyền từ Quỹ cấp dưỡng của Serbia có hiệu lực ngày 25/6/2025, cho phép nhà nước tạm trả cấp dưỡng cho trẻ khi cha hoặc mẹ có nghĩa vụ theo bản án không trả ít nhất hai tháng liên tiếp. Quỹ trả tối đa khoảng 25.000 dinar mỗi tháng theo nguồn báo chí, sau đó nhà nước đòi lại tiền từ người nợ kèm lãi và chi phí.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/House_of_the_National_Assembly_of_Serbia_001.jpg/960px-House_of_the_National_Assembly_of_Serbia_001.jpg",
+        "muc": [
+            {
+                "h": "Quỹ ngân sách do bộ phụ trách gia đình quản lý",
+                "p": [
+                    "Dự luật được Ủy ban Quyền trẻ em của Quốc hội Serbia xem xét ngày 9/6/2025, với mục tiêu lập quỹ ngân sách do bộ phụ trách bảo vệ gia đình quản lý. Nguồn tiền gồm ngân sách Serbia, quyên góp và nguồn thu khác; nhà nước có quyền thu hồi tiền đã trả từ người nợ kèm lãi.",
+                    "Luật có hiệu lực ngày 25/6/2025 và lần đầu cho phép nhà nước đứng ra trả cấp dưỡng khi cha hoặc mẹ có nghĩa vụ không thực hiện. Báo NIN cho biết ngân sách năm 2025 dành 500 triệu dinar cho quỹ và nhà nước phải công bố báo cáo hoạt động sáu tháng một lần."
+                ]
+            },
+            {
+                "h": "Điều kiện kích hoạt hỗ trợ tạm thời",
+                "p": [
+                    "Trẻ được hưởng phải có bản án hoặc quyết định thi hành được về cấp dưỡng, và người có nghĩa vụ không trả ít nhất hai tháng liên tiếp. Giới hạn tuổi là trẻ vị thành niên, hoặc người trẻ đến 26 tuổi nếu đang học chính quy, theo luật sư gia đình trả lời NIN.",
+                    "Quy trình bắt đầu từ bản án ly hôn hoặc xác định cấp dưỡng cho trẻ sinh ngoài hôn nhân, sau đó thi hành qua chấp hành viên công quyền. Nếu người nợ không trả quá hai tháng, quỹ kích hoạt khoản hỗ trợ tạm thời, đặc biệt khi người nợ thất nghiệp, không có tài sản hoặc chuyển tài sản cho người khác để tránh thi hành."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Narodna_skupstina_Srbije.jpg/960px-Narodna_skupstina_Srbije.jpg"
+            },
+            {
+                "h": "Trần chi trả và việc đòi lại tiền",
+                "p": [
+                    "Luật không thay đổi mức cấp dưỡng do tòa ấn định, mà đặt trần số tiền quỹ chi trả. Luật sư Milan Carić nói trần là 25.000 dinar mỗi tháng theo ngân sách, vì vậy nếu bản án cao hơn, quỹ không nhất thiết bù toàn bộ phần chênh lệch.",
+                    "Nhà nước sau khi trả có quyền đòi lại từ người nợ, tính lãi chậm trả và chi phí thi hành. Không trả cấp dưỡng vẫn có thể là tội hình sự theo Bộ luật Hình sự, nên quỹ được mô tả là tuyến phòng thủ cuối cho trẻ, không phải cách xóa nghĩa vụ của cha mẹ hay thay thế truy cứu hình sự."
+                ]
+            },
+            {
+                "h": "Tranh cãi Điều 12 về người thừa kế",
+                "p": [
+                    "Điểm gây tranh cãi nhất là Điều 12: khi người nợ cấp dưỡng qua đời, người thừa kế chịu trách nhiệm thực hiện yêu cầu của nhà nước tối đa giá trị tài sản thừa kế. Vì trẻ nhận cấp dưỡng cũng có thể là người thừa kế của cha hoặc mẹ đã mất, luật sư phê phán trẻ có thể trở thành con nợ sau cái chết của người không trả cấp dưỡng.",
+                    "Các đề xuất sửa đổi gồm giới hạn rõ trách nhiệm trong giá trị thừa kế, hoãn thu hồi đối với người thừa kế vị thành niên, bảo đảm quyền phản đối và kháng cáo, cho phép từ chối thừa kế mà không chịu hậu quả tài chính. Đây là ví dụ cho thấy chính sách xã hội tốt vẫn có thể tạo hệ quả pháp lý ngược nếu điều khoản thu hồi viết chưa chặt."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/National_Assembly_of_Serbia_building_interior_in_2012.jpg/960px-National_Assembly_of_Serbia_building_interior_in_2012.jpg"
+            },
+            {
+                "h": "Kỳ vọng giảm nghèo cho trẻ và mẹ đơn thân",
+                "p": [
+                    "Trung tâm Phụ nữ Tự chủ kỳ vọng quỹ giảm số trẻ sống dưới ngưỡng nghèo và giảm gánh nặng cho mẹ đơn thân phải làm hai, ba việc. Tổ chức này từng đề xuất quỹ nhiều năm, đồng thời kiến nghị biện pháp hạn chế quyền của người không trả cấp dưỡng như đi lại, đăng ký xe để buộc họ trả nợ.",
+                    "Chuyên gia cảnh báo luật đơn thuần chưa đủ: nếu nhà nước không thu hồi hiệu quả từ người nợ có khả năng trả, quỹ có thể quá tải và trách nhiệm bị chuyển hẳn sang ngân sách. Hiệu quả của Serbia sẽ phụ thuộc tốc độ chi trả, minh bạch báo cáo sáu tháng và khả năng phân biệt người thật sự không có thu nhập với người cố tình trốn tránh. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "NIN — Rescue for children and mothers from irresponsible fathers: Law on the alimony fund",
+                "link": "https://www.nin.rs/english/news/82139/rescue-for-children-and-mothers-from-irresponsible-fathers-law-on-the-alimony-fund"
+            },
+            {
+                "ten": "National Assembly of the Republic of Serbia — Fifth Sitting of the Committee on the Rights of the Child",
+                "link": "http://Www.parlament.gov.rs/Fifth_Sitting_of_the_Committee_on_the_Rights_of_the_Child_.51295.537.html"
+            }
+        ]
+    },
+    {
+        "id": "sc-toi-pham-thu-ghet-2024",
+        "nuoc": "sc",
+        "tieuDe": "Seychelles lần đầu công nhận tội phạm thù ghét và tội phát ngôn thù ghét năm 2024",
+        "tomTat": "Luật sửa đổi Bộ luật Hình sự 2024 của Seychelles được Quốc hội thông qua với 18 phiếu thuận, 8 phiếu chống, coi thù ghét dựa trên đặc điểm được bảo vệ là yếu tố tăng nặng và tạo tội phát ngôn thù ghét. Khung phạt phát ngôn thù ghét được báo chí nêu tối đa 50.000 rupee Seychelles hoặc hai năm tù lần đầu, tăng lên 125.000 rupee hoặc ba năm khi tái phạm.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Victoria_%28Seychelles%29.jpg/960px-Victoria_%28Seychelles%29.jpg",
+        "muc": [
+            {
+                "h": "Lần đầu có luật tội phạm thù ghét",
+                "p": [
+                    "Quốc hội Seychelles thông qua Luật sửa đổi Bộ luật Hình sự 2024 với 18 phiếu thuận, 8 phiếu chống. Human Dignity Trust, tổ chức hỗ trợ kỹ thuật soạn thảo phần tội phạm thù ghét từ năm 2020, gọi đây là lần đầu trong lịch sử nước này có luật bảo vệ công dân khỏi tội phạm do định kiến và thù ghét dựa trên bản dạng.",
+                    "Sau Nam Phi, Seychelles được tổ chức này mô tả là nước châu Phi thứ hai bảo vệ chống mọi hình thức nạn nhân hóa do thù ghét. Phó Tổng thống Ahmed Afif trình bày sửa đổi nhằm bảo vệ nhóm dễ tổn thương khỏi phân biệt đối xử, bạo lực và đe dọa."
+                ]
+            },
+            {
+                "h": "Đặc điểm được bảo vệ trong bản luật 2024",
+                "p": [
+                    "Danh sách đặc điểm được bảo vệ khi ban hành gồm chủng tộc, tín ngưỡng tôn giáo, khuyết tật, xu hướng tính dục, bản dạng giới, đặc điểm giới tính, liên kết chính trị và tình trạng HIV/AIDS. Tòa có thể tăng nặng hình phạt nếu chứng minh tội phạm được thực hiện vì thù địch hoặc định kiến đối với nạn nhân dựa trên các đặc điểm này.",
+                    "Công báo Act 25 năm 2025 sau đó sửa định nghĩa đặc điểm được bảo vệ tại Điều 5 bằng cách bãi bỏ đoạn (g) và đánh số lại đoạn (h) thành (g); văn bản công báo đã mở không ghi tên đặc điểm bị bãi bỏ trong phần trích, vì vậy bài viết không tự khẳng định đoạn đó là đặc điểm nào nếu chỉ dựa trên trang công báo này."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Seychelles_National_Assembly_session.jpg/960px-Seychelles_National_Assembly_session.jpg"
+            },
+            {
+                "h": "Yếu tố thù ghét phải được chứng minh",
+                "p": [
+                    "Sửa đổi không tự động biến mọi vụ xô xát thành tội phạm thù ghét. Bên truy tố phải đưa đủ chứng cứ cho thấy thù ghét là yếu tố của hành vi, ví dụ lời nói thù ghét trong lúc tấn công dù cuộc ẩu đả ban đầu bùng phát vì lý do khác, theo ví dụ nêu tại Quốc hội.",
+                    "Khi yếu tố thù ghét được chứng minh, tội gốc bị coi là tăng nặng và tòa cân nhắc mức phạt cao hơn. Cách thiết kế này giữ nguyên tội danh nền như hành hung, phá hoại, đe dọa, đồng thời ghi nhận động cơ định kiến gây tổn hại thêm cho nạn nhân và cộng đồng."
+                ]
+            },
+            {
+                "h": "Tội phát ngôn thù ghét và ngoại lệ",
+                "p": [
+                    "Luật cũng đưa phát ngôn thù ghét vào Bộ luật Hình sự: cố ý kích động thù hận đối với cá nhân hoặc nhóm dựa trên đặc điểm được bảo vệ, bằng tuyên bố công khai hoặc điện tử có thể bị coi là đe dọa, lạm dụng, xúc phạm, cũng như xuất bản, trưng bày, phân phối tài liệu. Ý định của người nói, tác động và chuẩn mực xã hội được cân nhắc.",
+                    "Ngoại lệ gồm biểu đạt nghệ thuật thiện chí không nhằm kích động gây hại, nghiên cứu học thuật, báo cáo, bình luận, thông báo công cộng và tài liệu dùng trong điều tra hình sự. Khung phạt được báo chí Seychelles nêu là lần đầu phạt tối đa 50.000 rupee, tù tối đa hai năm hoặc cả hai; tái phạm phạt tối đa 125.000 rupee, tù tối đa ba năm hoặc cả hai."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Seventh_Seychelles_National_Assembly.jpg/960px-Seventh_Seychelles_National_Assembly.jpg"
+            },
+            {
+                "h": "Tranh luận về tự do biểu đạt",
+                "p": [
+                    "Hiệp hội Quyền, Thông tin và Dân chủ ARID phản đối luật, gọi đây là xâm phạm trực tiếp tự do biểu đạt và lo ngại chính phủ hiện tại hoặc tương lai dùng luật để hạn chế chỉ trích, nhất là đối với chính trị gia. Tổ chức này vẫn nói công dân không nên dùng tự do ngôn luận để khiêu khích, xúc phạm hay cổ vũ phân biệt đối xử, thù địch, bạo lực.",
+                    "Chính phủ trấn an sửa đổi không vi phạm quyền công dân. Cân bằng thực tế sẽ nằm ở cách cảnh sát, viện kiểm sát và tòa án phân biệt chỉ trích gay gắt, châm biếm chính trị với kích động thù hận có ý định rõ ràng, đồng thời khuyến khích nạn nhân báo cáo thay vì im lặng. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Africa-Press Seychelles — Law on hate speech and related offences approved by Seychelles' parliament",
+                "link": "https://www.africa-press.net/seychelles/all-news/law-on-hate-speech-and-related-offences-approved-by-seychelles-parliament"
+            },
+            {
+                "ten": "Human Dignity Trust — Seychelles passes Penal Code Amendment Act",
+                "link": "https://www.humandignitytrust.org/news/seychelles-act/"
+            },
+            {
+                "ten": "Official Gazette Seychelles — Penal Code (Amendment) Act 2025, Act 25 of 2025",
+                "link": "https://www.gazette.sc/sites/default/files/2025-12/Act%2025%202025%20-%20Penal%20Code%20%28Amendment%29%20Act%202025.pdf"
+            }
+        ]
+    },
+    {
+        "id": "sl-cam-tao-hon-2024",
+        "nuoc": "sl",
+        "tieuDe": "Sierra Leone cấm tảo hôn: kết hôn dưới 18 tuổi bị phạt tù không dưới 15 năm",
+        "tomTat": "Luật Cấm tảo hôn 2024 của Sierra Leone định nghĩa trẻ em là người dưới 18 tuổi, cấm kết hôn, đồng ý, chủ trì, cổ vũ, tham dự lễ cưới trẻ em và chung sống với trẻ em. Văn bản luật ghi hành vi kết hôn với trẻ em bị tù không dưới 15 năm hoặc phạt không dưới 100.000 leone, hoặc cả hai; luật được phê chuẩn 1/7/2024 và bắt đầu hiệu lực 14/12/2024.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sierra_Leone_House_of_Parliament_%281430592766%29.jpg/960px-Sierra_Leone_House_of_Parliament_%281430592766%29.jpg",
+        "muc": [
+            {
+                "h": "Tuổi 18 thống nhất, không ngoại lệ trong định nghĩa",
+                "p": [
+                    "Đạo luật số 5 năm 2024 được đăng Công báo phụ lục số 54 ngày 11/7/2024, phê chuẩn ngày 1/7/2024 và bắt đầu hiệu lực ngày 14/12/2024 theo văn bản luật. Trẻ em là người dưới 18 tuổi, còn tảo hôn là hôn nhân mà một hoặc cả hai bên là trẻ em.",
+                    "Human Rights Watch cho biết Quốc hội thông qua luật vào tháng 6/2024, biến hôn nhân dưới 18 tuổi thành tội hình sự. Luật sửa các văn bản liên quan, gồm luật quyền trẻ em và đăng ký hôn nhân tập quán, để thống nhất khung pháp lý thay vì để các hệ thống hôn nhân dân sự, tôn giáo, tập quán áp dụng tuổi khác nhau."
+                ]
+            },
+            {
+                "h": "Bối cảnh 30% trẻ em gái kết hôn trước 18 tuổi",
+                "p": [
+                    "Theo số liệu UNICEF được Human Rights Watch trích dẫn, 30% trẻ em gái và 4% trẻ em trai ở Sierra Leone kết hôn trước 18 tuổi, tỉ lệ cao hơn ở nông thôn. Khoảng 800.000 trẻ em gái đang trong hôn nhân, một nửa kết hôn trước 15 tuổi.",
+                    "Tảo hôn gắn với mang thai vị thành niên, trong đó biến chứng thai kỳ là nguyên nhân tử vong hàng đầu của trẻ em gái 15-19 tuổi theo Human Rights Watch. Luật vì vậy không chỉ là quy định hôn nhân, mà còn là biện pháp y tế công cộng và giáo dục, đi cùng luật giáo dục 2023 bảo đảm 13 năm học miễn phí. "
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Freetown-aerialview.jpg/960px-Freetown-aerialview.jpg"
+            },
+            {
+                "h": "Cấm cả người đồng ý, chủ trì, cổ vũ và tham dự",
+                "p": [
+                    "Luật cấm kết hôn với trẻ em; cha mẹ, người giám hộ hoặc người chăm sóc không được đồng ý cho trẻ kết hôn. Dùng vũ lực, ép buộc, lừa dối, bỏ rơi, tra tấn hoặc bỏ mặc để buộc trẻ đính hôn, giao dịch sính lễ hay kết hôn cũng bị cấm.",
+                    "Người chủ trì lễ cưới trẻ em, cổ vũ tảo hôn, tham dự lễ cưới, mưu toan, âm mưu hoặc tiếp tay đều có thể bị truy cứu. Luật đặt suy đoán người chủ trì, cổ vũ, tham dự biết một hoặc cả hai bên dưới 18 tuổi trừ khi chứng minh ngược lại, nhằm ngăn lập luận không biết tuổi trong cộng đồng nơi lễ cưới diễn ra công khai."
+                ]
+            },
+            {
+                "h": "Khung phạt tối thiểu rất nặng",
+                "p": [
+                    "Kết hôn với trẻ em, đồng ý cho tảo hôn, ép buộc đồng ý và cổ vũ tảo hôn đều bị tù không dưới 15 năm hoặc phạt không dưới 100.000 leone, hoặc cả hai theo văn bản luật. Chủ trì hoặc tham dự lễ cưới trẻ em bị tù không dưới 10 năm hoặc phạt không dưới 50.000 leone, hoặc cả hai.",
+                    "Mưu toan kết hôn với trẻ em bị tù không dưới 15 năm hoặc phạt không dưới 50.000 leone, hoặc cả hai; âm mưu khiến trẻ kết hôn bị tù không dưới 15 năm hoặc phạt không dưới 100.000 leone, hoặc cả hai. Cần lưu ý một số tóm tắt tổ chức viết mức phạt theo hướng tối đa, nhưng văn bản luật đã mở dùng cụm không dưới, nên bài viết ưu tiên văn bản luật."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Cotton_Tree_%28Sierra_Leone%29.jpg/960px-Cotton_Tree_%28Sierra_Leone%29.jpg"
+            },
+            {
+                "h": "Bảo vệ nạn nhân ngoài xử phạt",
+                "p": [
+                    "Luật cấm chung sống với trẻ em, bảo vệ lợi ích tốt nhất của trẻ, bảo đảm trẻ bị ảnh hưởng được tư vấn và bảo vệ an toàn. Các điều khoản về hủy hôn, bồi thường, tính hợp pháp của trẻ sinh ra từ tảo hôn, lệnh cấm và nhiệm vụ của bộ ngành cho thấy nhà lập pháp muốn xử lý hậu quả sau khi hôn nhân đã xảy ra.",
+                    "Human Rights Watch khuyến nghị chính phủ nâng cao nhận thức, nhất là nông thôn, đồng thời xử lý các tập quán có hại liên quan và giữ trẻ em gái ở trường. Nếu chỉ tăng phạt mà không có dịch vụ hỗ trợ, nạn nhân có thể ngại báo cáo người thân; hiệu quả luật phụ thuộc cán bộ phòng chống tảo hôn, trường học và cộng đồng địa phương. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "SierraLII — Prohibition of Child Marriage Act, 2024, Act 5 of 2024",
+                "link": "https://sierralii.gov.sl/akn/sl/act/2024/5/eng@2024-07-11/source.pdf"
+            },
+            {
+                "ten": "Human Rights Watch — Sierra Leone Acts to Ban Child Marriage",
+                "link": "https://www.hrw.org/news/2024/06/28/sierra-leone-acts-ban-child-marriage"
+            }
+        ]
+    },
+    {
+        "id": "sk-sua-bo-luat-hinh-su-2024-tham-nhung",
+        "nuoc": "sk",
+        "tieuDe": "Slovakia sửa Bộ luật Hình sự 2024: bãi bỏ công tố đặc biệt, giảm nhiều khung phạt tham nhũng",
+        "tomTat": "Luật số 40/2024 của Slovakia bãi bỏ Văn phòng Công tố đặc biệt, chuyển chức năng chống tham nhũng và tội phạm có tổ chức nghiêm trọng sang Văn phòng Tổng công tố và công tố khu vực. Nhiều khung phạt hối lộ được giảm, thời hiệu rút ngắn, gây tranh cãi về hiệu quả chống tham nhũng và số vụ án thuế bị dừng sau khi sửa đổi có hiệu lực tháng 8/2024.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/National_Council_of_the_Slovak_Republic%2C_Bratislava%2C_Slovakia.jpg/960px-National_Council_of_the_Slovak_Republic%2C_Bratislava%2C_Slovakia.jpg",
+        "muc": [
+            {
+                "h": "Bãi bỏ Văn phòng Công tố đặc biệt",
+                "p": [
+                    "Luật ngày 8/2/2024 số 40/2024 sửa Bộ luật Hình sự số 300/2005 và một số luật khác. Thay đổi thể chế lớn nhất là bãi bỏ Văn phòng Công tố đặc biệt, cơ quan phụ trách điều tra tham nhũng, tội liên quan tham nhũng và tội phạm có tổ chức nghiêm trọng.",
+                    "Chức năng của văn phòng được chuyển cho Văn phòng Tổng công tố và các văn phòng công tố khu vực. Giới phê phán lo ngại công tố địa phương thiếu kinh nghiệm chuyên sâu về vụ án tham nhũng phức tạp, trong khi lập luận cải cách thường nhấn mạnh tránh tập trung quyền lực truy tố vào một cơ quan đặc biệt."
+                ]
+            },
+            {
+                "h": "Nhận hối lộ: nhiều khung phạt giảm",
+                "p": [
+                    "Với tội nhận hối lộ thụ động tại Điều 328, trường hợp chung giảm từ tù 2-5 năm xuống tối đa 4 năm. Số tiền nghiêm trọng trên 20.000 euro bị tù 2-6 năm, trước đây 3-8 năm; số tiền đáng kể trên 250.000 euro bị tù 3-8 năm; số tiền lớn trên 650.000 euro bị tù 4-10 năm, trước đây 7-12 năm.",
+                    "Nhận hối lộ số tiền đáng kể trong mua sắm hàng hóa, công trình, dịch vụ vì lợi ích công tại Điều 329 giảm từ 10-15 năm xuống 5-10 năm. Các ngưỡng tiền tạo bậc thang rõ hơn, nhưng mức trần thấp hơn làm giảm sức răn đe đối với vụ hối lộ rất lớn theo đánh giá của chuyên gia chống tham nhũng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bratislava_Castle.jpg/960px-Bratislava_Castle.jpg"
+            },
+            {
+                "h": "Đưa hối lộ không phải mọi khung đều giảm",
+                "p": [
+                    "Tội đưa hối lộ chủ động tại Điều 331 có trường hợp chung tù sáu tháng đến ba năm, trước đây tối đa hai năm, cho thấy không phải mọi khung đều nhẹ đi. Số tiền đáng kể bị tù 2-7 năm, số tiền lớn trên ngưỡng cao bị tù 3-9 năm, trước đây 5-12 năm.",
+                    "Đưa hối lộ trong mua sắm công tại Điều 332 trường hợp chung giảm từ sáu tháng đến ba năm xuống tối đa hai năm, số tiền lớn giảm từ 5-12 năm xuống 3-9 năm. Luật cũng tạo hoặc điều chỉnh tội liên quan lợi thế không chính đáng và hối lộ ảnh hưởng lợi ích tài chính Liên minh châu Âu, nên cần đọc từng điều khoản thay vì kết luận toàn bộ đều giảm."
+                ]
+            },
+            {
+                "h": "Thời hiệu rút ngắn và miễn trách nhiệm",
+                "p": [
+                    "Thời hiệu đối với nhận hối lộ thụ động và một số dạng đưa hối lộ cho công chức, công chức nước ngoài liên quan lợi ích tài chính EU giảm xuống năm năm, trong khi trước đây tùy tội từ 10 đến 20 năm. Các dạng đưa hối lộ khác giảm xuống ba năm, trước đây 5-10 năm.",
+                    "Luật còn cho phép miễn trách nhiệm nếu người bị cáo nộp lại lợi ích phạm tội, bồi thường thiệt hại hoặc thỏa thuận bồi thường với nạn nhân. Chuyên gia cảnh báo cơ chế này có thể thành đường mua lối thoát, còn thời hiệu ngắn khiến vụ việc phát hiện muộn khó truy cứu và một số điều tra đang diễn ra phải dừng."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bratislava-Parliament_0739.jpg/960px-Bratislava-Parliament_0739.jpg"
+            },
+            {
+                "h": "Tòa Hiến pháp và hệ quả vụ án thuế",
+                "p": [
+                    "Tòa Hiến pháp Slovakia ngày 11/3/2024 đình chỉ thi hành quy định giảm nhẹ trách nhiệm và rút ngắn thời hiệu, nhưng ngày 3/7/2024 công nhận các sửa đổi phù hợp Hiến pháp theo nguồn chống tham nhũng. Sửa đổi có hiệu lực vào tháng 8/2024, sau quá trình thông qua bị phê phán là vội vàng, thiếu tham vấn chuyên gia và công chúng.",
+                    "Một phân tích nội bộ của Văn phòng Tổng công tố được báo chí dẫn lại cho biết hơn 2.300 vụ trốn thuế, gian lận VAT và không nộp bảo hiểm xã hội bị dừng từ tháng 8/2024 đến cuối tháng 2/2025 do ngưỡng thiệt hại và thời hiệu mới. Con số này là số liệu được báo cáo lại, cần đối chiếu báo cáo gốc của viện kiểm sát khi dùng cho nghiên cứu chính sách. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Anti-Corruption Portal — Slovakia Limits Fight against Corruption Crimes",
+                "link": "https://anticor.world/main/news_page/slovakia_limits_fight_against_corruption_crimes"
+            },
+            {
+                "ten": "InfoFusionX — Criminal law amendment halts thousands of tax crime cases, prosecutors warn",
+                "link": "https://infofusionx.com/crime/case-explained-criminal-law-amendment-halts-thousands-of-tax-crime-cases-prosecutors-warn-legal-perspective-2026-02-10-185900/"
+            }
+        ]
+    },
+    {
+        "id": "si-luat-sutar-an-ninh-2025",
+        "nuoc": "si",
+        "tieuDe": "Slovenia thông qua Luật Sutar: cảnh sát vào nhà không cần lệnh tòa để tịch thu súng",
+        "tomTat": "Quốc hội Slovenia ngày 18/11/2025 thông qua Luật Biện pháp khẩn cấp bảo đảm an toàn công cộng, thường gọi Luật Sutar, sau vụ Aleš Sutar thiệt mạng tại Novo Mesto. Luật cho cảnh sát vào nhà, cơ sở khác hoặc phương tiện trong khu vực rủi ro an ninh không cần lệnh tòa trong điều kiện nhất định để tịch thu súng, đồng thời mở rộng giám sát bằng drone và nhận diện biển số.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Dr%C5%BEavni_zbor.JPG/960px-Dr%C5%BEavni_zbor.JPG",
+        "muc": [
+            {
+                "h": "Ra đời trong chưa đầy một tháng sau vụ Novo Mesto",
+                "p": [
+                    "Ngày 18/11/2025, Quốc hội Slovenia thông qua Luật Biện pháp khẩn cấp bảo đảm an toàn công cộng, viết tắt ZNUZJV, thường gọi Luật Sutar. Luật được soạn và ban hành trong chưa đầy một tháng sau cái chết của Aleš Sutar, 48 tuổi, trong vụ đối đầu trước một câu lạc bộ đêm ở Novo Mesto với thanh niên Roma 21 tuổi theo báo chí.",
+                    "Vụ việc dẫn tới biểu tình lớn, triển khai cảnh sát tại khu định cư Roma và hai bộ trưởng từ chức. Thủ tướng Robert Golob hứa biện pháp an ninh mới, nói luật không nhắm vào nhóm dân tộc nào mà nhắm vào tội phạm, trong khi giới phê phán cho rằng luật đối xử cả một cộng đồng thiểu số như mối đe dọa an ninh."
+                ]
+            },
+            {
+                "h": "Vào nhà không lệnh tòa để tịch thu súng",
+                "p": [
+                    "Điều 16 cho cảnh sát, không cần lệnh tòa, vào nhà ở, cơ sở khác hoặc phương tiện và kiểm tra nhằm tịch thu súng khi có khả năng súng được giấu tại đó và vừa được dùng để gây nguy hiểm cho người. Báo chí diễn đạt điều kiện là thật sự cần thiết để tịch thu súng ngay nhằm bảo vệ người trong khu vực rủi ro an ninh.",
+                    "Phân tích pháp lý lưu ý luật Slovenia trước đó đã cho cảnh sát vào nhà không lệnh tòa khi nguy hiểm tức thời để bảo vệ người hoặc tài sản, và khám xét an ninh người, phương tiện để kiểm tra vũ khí. Điểm mới vì vậy không hoàn toàn là quyền chưa từng có, mà là quy định cụ thể hơn cho mục đích tịch thu súng, nhưng ngưỡng khả năng bị coi là thấp so với mức xâm phạm riêng tư."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/GovernmentPalace-Ljubljana.JPG/960px-GovernmentPalace-Ljubljana.JPG"
+            },
+            {
+                "h": "Khu vực rủi ro, drone và nhận diện biển số",
+                "p": [
+                    "Khu vực rủi ro an ninh được Tổng giám đốc Cảnh sát hoặc giám đốc sở cảnh sát xác định theo địa lý dựa trên đánh giá an ninh. Trong các khu vực này, cảnh sát có thể dùng phương tiện kỹ thuật chụp ảnh, ghi hình như drone hoặc hệ thống nhận diện biển số nếu đánh giá tính mạng, tài sản có nguy cơ.",
+                    "Luật cũng có quy định kéo dài tạm giam nếu nghi phạm chưa bị kết án trong thời hạn hai năm theo báo chí, khung tù nghiêm khắc hơn từ sáu tháng đến ba năm cho tội bạo lực, biện pháp tịch thu tài sản thu được bất hợp pháp và can thiệp phúc lợi xã hội như trường hợp cha mẹ vị thành niên. Các chi tiết này cần đọc văn bản luật khi áp dụng vì báo chí chỉ tóm tắt."
+                ]
+            },
+            {
+                "h": "Đề xuất dùng chứng cứ bất hợp pháp bị loại bỏ",
+                "p": [
+                    "Dự thảo ban đầu gây phản ứng mạnh vì đề xuất ngoại lệ đối với quy tắc loại trừ chứng cứ thu thập vi phạm quyền con người trong vụ án có khung tù từ tám năm trở lên. Sau nhiều ý kiến chuyên gia và sửa đổi, quy định bãi bỏ quy tắc loại trừ chứng cứ bất hợp pháp không còn trong văn bản cuối.",
+                    "Việc rút đề xuất này cho thấy quá trình lập pháp vẫn có điều chỉnh trước phê phán học thuật và nghề luật. Tuy nhiên quyền vào nhà, phương tiện để tịch thu súng vẫn được giữ, và phân tích pháp lý cảnh báo điều khoản nói biện pháp không phải khám nhà nhưng lại cho kiểm tra cơ sở, đồ đạc, vật dụng nơi thường cất súng, về bản chất gần với khám nhà. "
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ljubljana_Castle.jpg/960px-Ljubljana_Castle.jpg"
+            },
+            {
+                "h": "Ủy ban châu Âu yêu cầu không gây hậu quả không cân xứng",
+                "p": [
+                    "Ủy ban châu Âu kêu gọi Slovenia bảo đảm thực thi Luật Sutar không ảnh hưởng không cân xứng tới bất kỳ cộng đồng nào, không tạo thêm tổn thương cho cộng đồng đã gặp rủi ro, và phải phù hợp luật EU cùng quyền cơ bản. Amnesty International kêu gọi bỏ phiếu chống vì lo ngại áp dụng tùy tiện, phân biệt đối xử với người Roma.",
+                    "Tại thời điểm báo chí tháng 11/2025, Ủy ban châu Âu nói sẽ nghiên cứu luật sau khi Tổng thống ký và luật chính thức có hiệu lực, dự kiến năm 2026; vì vậy bài viết không khẳng định ngày hiệu lực chính xác chỉ từ nguồn tháng 11/2025. Tranh luận cốt lõi là an ninh công cộng sau một vụ chết người có thể biện minh tới đâu cho giám sát theo khu vực và xâm phạm nhà ở không lệnh tòa. Bài viết được tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Plus Partners — Sutar Act Adopted: Exclusionary Rule Retained, While Police Powers Are Expanded",
+                "link": "https://www.plus-partners.net/news/sutar-act-adopted-exclusionary-rule-retained-while-police-powers-affecting-the-inviolability-of-the-home-and-privacy-are-expanded"
+            },
+            {
+                "ten": "Vijesti / The Guardian — In Slovenia, all Roma have been given the status of security threat",
+                "link": "https://en.vijesti.me/svijet/balkan/783807/u-sloveniji-svi-romi-dobili-status-bezbjednosne-prijetnje"
+            }
+        ]
+    },
+    {
+        "id": "sb-giao-duc-bat-buoc-tu-6-tuoi",
+        "nuoc": "sb",
+        "tieuDe": "Solomon Islands: Luật Giáo dục 2023 ấn định tuổi đi học bắt buộc là 6 tuổi",
+        "tomTat": "Luật Giáo dục 2023 của Solomon Islands quy định trẻ 6 tuổi phải đến trường và tăng cường đăng ký giáo viên, trường học, cơ sở mầm non. Tuy nhiên báo cáo của Bộ Lao động Hoa Kỳ lưu ý văn bản chưa nêu rõ tuổi kết thúc giáo dục bắt buộc và chưa có luật giáo dục cơ bản miễn phí.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Honiara_View.jpg/960px-Honiara_View.jpg",
+        "muc": [
+            {
+                "h": "Tuổi bắt buộc đến trường là 6 tuổi",
+                "p": [
+                    "Văn phòng Tổng Chưởng lý Solomon Islands, trong bảng tổng hợp các ngưỡng tuổi theo luật nước này, ghi rõ Điều 3 Luật Giáo dục 2023 (Education Act 2023) quy định trẻ phải ở trường khi đủ 6 tuổi, vì 6 tuổi là tuổi đi học bắt buộc. Đây là mốc khởi đầu rõ ràng để phụ huynh và nhà trường xác định thời điểm nhập học của trẻ.",
+                    "Điểm đáng chú ý là mốc 6 tuổi được đặt cạnh nhiều ngưỡng tuổi khác trong hệ thống pháp luật Solomon Islands, như trẻ em trong luật phúc lợi gia đình là người từ lúc sinh đến 18 tuổi. Cách trình bày của cơ quan pháp lý nhà nước cho thấy giáo dục bắt buộc là một phần của khung bảo vệ trẻ em rộng hơn, chứ không đứng riêng lẻ."
+                ]
+            },
+            {
+                "h": "Luật siết quản lý giáo viên và cơ sở giáo dục",
+                "p": [
+                    "Theo báo cáo năm 2023 về các hình thức lao động trẻ em tồi tệ nhất của Bộ Lao động Hoa Kỳ, Solomon Islands ban hành Luật Giáo dục 2023 nhằm tăng cường quản lý giáo dục mầm non, tiểu học và trung học. Luật bao gồm đăng ký giáo viên, nhà cung cấp giáo dục, trường học và trung tâm giáo dục mầm non, đồng thời chính thức hóa việc đào tạo giáo viên.",
+                    "Việc đăng ký đồng bộ cả con người lẫn cơ sở giúp nhà nước biết trường nào đang hoạt động, ai được đứng lớp và cơ sở mầm non nào đáp ứng điều kiện. Với một quốc đảo nhiều cộng đồng xa trung tâm, khâu đăng ký là nền tảng để kiểm tra chất lượng thay vì chỉ dựa vào báo cáo tự nguyện."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Visale%2C_Solomon_Islands.JPG/960px-Visale%2C_Solomon_Islands.JPG"
+            },
+            {
+                "h": "Chưa rõ tuổi kết thúc và chuyện miễn phí",
+                "p": [
+                    "Báo cáo của Bộ Lao động Hoa Kỳ nêu một khoảng trống quan trọng: dù Luật Giáo dục nói tuổi đi học bắt buộc bắt đầu từ 6 tuổi, văn bản không xác định tuổi kết thúc giai đoạn bắt buộc. Báo cáo cũng nói chưa có luật quy định giáo dục cơ bản miễn phí tại Solomon Islands.",
+                    "Vì vậy, người đọc không nên tự suy ra rằng mọi trẻ đều được học miễn phí đến một độ tuổi cố định chỉ từ mốc nhập học 6 tuổi. Bài viết này không khẳng định tuổi kết thúc hay mức học phí, bởi các nguồn đã đọc chưa thống nhất và chưa đủ để kết luận hai điểm đó."
+                ]
+            },
+            {
+                "h": "Rào cản thực tế: học phí, đi lại và giáo viên vắng mặt",
+                "p": [
+                    "Cùng báo cáo trên chỉ ra các rào cản tiếp cận giáo dục gồm giáo viên vắng mặt, học phí và hạn chế về phương tiện đi lại. Trẻ khuyết tật còn gặp khó khăn do thiếu tòa nhà tiếp cận được và thiếu giáo viên chuyên biệt, khiến quyền đến trường trên giấy khó chuyển thành việc học đều đặn ngoài thực tế.",
+                    "Những rào cản này giải thích vì sao chỉ ấn định tuổi nhập học là chưa đủ. Nếu đường đến trường xa, chi phí vẫn đè lên gia đình hoặc lớp học thường xuyên thiếu giáo viên, trẻ vẫn có nguy cơ bỏ học sớm dù luật đã đặt mốc bắt buộc."
+                ]
+            },
+            {
+                "h": "Mối liên hệ với lao động trẻ em",
+                "p": [
+                    "Bộ Lao động Hoa Kỳ cũng lưu ý tuổi lao động tối thiểu tại Solomon Islands là 12 tuổi, thấp hơn chuẩn quốc tế 14 tuổi mà báo cáo viện dẫn, và nước này chưa ấn định rõ tuổi tối thiểu cho công việc nguy hiểm. Khoảng cách giữa tuổi đi học bắt buộc và tuổi được đi làm là điểm khiến các tổ chức lao động quan tâm.",
+                    "Tổng hợp lại, Luật Giáo dục 2023 tạo mốc nhập học rõ ràng và khung đăng ký chặt hơn, nhưng hiệu quả còn phụ thuộc vào việc lấp khoảng trống về thời lượng bắt buộc, chi phí và điều kiện học tập ở vùng xa. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Attorney General’s Chambers Solomon Islands — Age in the Laws of Solomon Islands",
+                "link": "https://attorneygenerals.gov.sb/age-in-the-laws-of-solomon-islands/"
+            },
+            {
+                "ten": "U.S. Department of Labor — Solomon Islands 2023 Findings on the Worst Forms of Child Labor",
+                "link": "https://www.dol.gov/sites/dolgov/files/ILAB/child_labor_reports/tda2023/Solomon-Islands.pdf"
+            }
+        ]
+    },
+    {
+        "id": "so-sua-doi-hien-phap-2024-tuoi-truong-thanh",
+        "nuoc": "so",
+        "tieuDe": "Somalia sửa hiến pháp 2024: nhiệm kỳ tổng thống 5 năm, tranh cãi tuổi trưởng thành 15",
+        "tomTat": "Ngày 30/3/2024, hai viện Quốc hội Somalia nhất trí thông qua sửa đổi bốn chương đầu của hiến pháp tạm thời, hướng tới bầu tổng thống trực tiếp và nhiệm kỳ 5 năm. Riêng điều khoản tuổi trưởng thành gây tranh cãi và có nguồn cho biết việc biểu quyết phần này đã bị hoãn, nên chưa thể khẳng định mốc 15 tuổi đã được thông qua hôm đó.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lido_beach_from_the_sea_in_Mogadishu.jpg/960px-Lido_beach_from_the_sea_in_Mogadishu.jpg",
+        "muc": [
+            {
+                "h": "Cuộc biểu quyết nhất trí ngày 30/3/2024",
+                "p": [
+                    "The Eastleigh Voice đưa tin phiên họp chung của hai viện Quốc hội Somalia ngày 30/3/2024 đã thông qua sửa đổi bốn chương đầu của hiến pháp tạm thời với 254 phiếu thuận, gồm 212 hạ nghị sĩ và 42 thượng nghị sĩ, không phiếu chống hay phiếu trắng. Mỗi chương được biểu quyết riêng trước khi thông qua tổng thể.",
+                    "Gói sửa đổi do Ủy ban Độc lập Rà soát và Thi hành Hiến pháp đề xuất sau nhiều tuần tranh luận. Bối cảnh là hiến pháp tạm thời năm 2012 đã được rà soát gần một thập kỷ và quá trình này tăng tốc từ cuối năm 2023, theo Human Rights Watch."
+                ]
+            },
+            {
+                "h": "Tổng thống bầu trực tiếp, nhiệm kỳ 5 năm",
+                "p": [
+                    "Nội dung chính được các nguồn thống nhất gồm: tổng thống tiếp theo được chọn theo nguyên tắc một người một phiếu trực tiếp, nhiệm kỳ của các cơ quan hiến định là 5 năm, và hệ thống ba đảng chính trị toàn quốc được thiết lập. Đây là thay đổi lớn so với cơ chế gián tiếp trước đây.",
+                    "Sửa đổi cũng trao cho tổng thống quyền bổ nhiệm và bãi nhiệm thủ tướng. Trước đó, tổng thống đề cử thủ tướng và quốc hội bỏ phiếu tín nhiệm, đồng thời quốc hội có quyền bãi nhiệm thủ tướng bằng phiếu bất tín nhiệm; cán cân quyền lực vì thế dịch chuyển rõ về phía tổng thống."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mogadishu_Beach.jpg/960px-Mogadishu_Beach.jpg"
+            },
+            {
+                "h": "Đề xuất tuổi trưởng thành 15 và tuổi trách nhiệm 18",
+                "p": [
+                    "Human Rights Watch, trong cảnh báo ngày 29/3/2024 trước cuộc biểu quyết, cho biết dự thảo định nghĩa trẻ em là người dưới 15 tuổi trưởng thành, trong khi tuổi trách nhiệm là 18. Hiến pháp tạm thời trước đó định nghĩa trẻ em là người dưới 18 tuổi, khớp với Công ước Quyền trẻ em của Liên Hợp Quốc.",
+                    "Tổ chức này lo ngại mốc trưởng thành 15 tuổi làm tăng nguy cơ tảo hôn, nhất là với trẻ gái, đồng thời làm mờ chuẩn tư pháp vị thành niên. Số liệu Girls Not Brides được Human Rights Watch viện dẫn cho thấy 17% trẻ gái Somalia kết hôn trước 15 tuổi và 36% trước 18 tuổi."
+                ]
+            },
+            {
+                "h": "Điểm chưa khẳng định: phần tuổi trưởng thành bị hoãn biểu quyết",
+                "p": [
+                    "The Eastleigh Voice ghi nhận các nghị sĩ đã hoãn biểu quyết ba nội dung: quyền sống ở Điều 13, tự do tôn giáo ở Điều 16 và tuổi trưởng thành ở Điều 28, để chờ ý kiến chuyên gia và sửa lại. Thông tin này khác với một số bản tin nói mốc 15 tuổi đã được thông qua ngay hôm đó.",
+                    "Do nguồn mâu thuẫn, bài viết không khẳng định tuổi trưởng thành 15 đã trở thành quy định hiến pháp được thông qua ngày 30/3/2024. Điều chắc chắn từ các nguồn đã đọc là đề xuất này từng được đưa ra, bị chỉ trích mạnh và ít nhất theo một nguồn tại chỗ, việc biểu quyết đã bị hoãn."
+                ]
+            },
+            {
+                "h": "Cắt bỏ bộ phận sinh dục nữ và tranh cãi đồng thuận",
+                "p": [
+                    "Human Rights Watch cũng nêu hiến pháp tạm thời gọi cắt bao quy đầu nữ là tập quán tàn nhẫn, hạ nhục và cấm cắt cho trẻ gái, nhưng chưa định nghĩa rõ có bao gồm mọi hình thức cắt bỏ bộ phận sinh dục nữ hay không. UNICEF được viện dẫn với tỷ lệ 99% phụ nữ và trẻ gái 15–49 tuổi ở Somalia từng bị cắt.",
+                    "Bên cạnh đó, một số khối chính trị và cựu tổng thống phản đối quá trình sửa hiến pháp vì cho rằng thiếu đồng thuận rộng rãi. Tổng hợp lại, gói sửa đổi 2024 mở đường cho bầu cử trực tiếp và nhiệm kỳ 5 năm, nhưng các điều khoản nhạy cảm về trẻ em vẫn cần theo dõi văn bản cuối cùng. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Human Rights Watch — Somalia: Constitutional Proposals Put Children at Risk",
+                "link": "https://www.hrw.org/news/2024/03/29/somalia-constitutional-proposals-put-children-risk"
+            },
+            {
+                "ten": "The Eastleigh Voice — Somalia Parliament unanimously approves constitutional amendments",
+                "link": "https://eastleighvoice.co.ke/regional/29695/somalia-parliament-unanimously-approves-constitutional-amendments"
+            }
+        ]
+    },
+    {
+        "id": "ss-luat-toi-pham-mang-2026",
+        "nuoc": "ss",
+        "tieuDe": "Nam Sudan ban hành Luật Tội phạm mạng 2026: tin giả, quấy rối trực tuyến đối mặt án tù",
+        "tomTat": "Tổng thống Salva Kiir đã ký Luật Tội phạm mạng và Lạm dụng máy tính 2026, hình sự hóa xâm nhập trái phép, lừa đảo qua mạng, hoán đổi SIM và phát tán thông tin sai lệch. Luật bắt đầu được triển khai từ tháng 7/2026 nhưng bị giới báo chí và xã hội dân sự cảnh báo có thể bị dùng để hạn chế tiếng nói phê phán.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/John_Garang_Mausoleum_Square_in_Juba.JPG/960px-John_Garang_Mausoleum_Square_in_Juba.JPG",
+        "muc": [
+            {
+                "h": "Khung luật toàn diện đầu tiên về tội phạm mạng",
+                "p": [
+                    "ITWeb Africa đưa tin Tổng thống Salva Kiir Mayardit đã ký Luật Tội phạm mạng và Lạm dụng máy tính, được mô tả là khung pháp lý toàn diện đầu tiên của Nam Sudan về lĩnh vực này. Luật nằm trong nhóm ba văn bản được ký cùng thời điểm, bên cạnh luật sửa đổi về kiểm toán và luật bảo tồn động vật hoang dã, khu bảo tồn.",
+                    "Bộ trưởng Thông tin Ateny Wek Ateny nói luật tạo cơ sở cho các tội liên quan đến hệ thống máy tính, giúp phát hiện, ngăn chặn, điều tra và truy tố tội phạm mạng kịp thời, hiệu quả. Luật cũng lập một bộ phận chuyên trách tội phạm mạng riêng trong Bộ Tư pháp."
+                ]
+            },
+            {
+                "h": "Hành vi bị hình sự hóa: hack, phishing, hoán đổi SIM",
+                "p": [
+                    "Theo ITWeb Africa, luật hình sự hóa xâm nhập hệ thống, lừa đảo giả mạo (phishing) và gian lận hoán đổi SIM, đồng thời cấm truy cập trái phép, gián điệp mạng và phát tán thông tin sai lệch. Luật cũng tăng cường an ninh mạng quốc gia, bảo vệ hạ tầng trọng yếu và lập cơ chế báo cáo sự cố suốt ngày đêm.",
+                    "Sudans Post bổ sung hai điều khoản gây chú ý: Điều 42 hình sự hóa việc đăng, phát tán nội dung bị coi là cổ súy chủ nghĩa bộ lạc, kích động bạo lực hoặc đe dọa an ninh quốc gia; Điều 44 cấm đăng thông tin sai hoặc gây hiểu lầm làm tổn hại danh tiếng, xói mòn niềm tin công chúng hoặc gây hoảng loạn."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sudan_Juba_bridge.jpg/960px-Sudan_Juba_bridge.jpg"
+            },
+            {
+                "h": "Khung phạt: các nguồn nêu phạm vi khác nhau",
+                "p": [
+                    "ITWeb Africa cho biết mức án dao động từ 2 đến 20 năm tù và tiền phạt có thể tới 7.700 đô la Mỹ. Trong khi đó Sudans Post nêu một số tội như bắt nạt, quấy rối trên mạng có mức phạt tới 5 năm tù; hai con số này không nhất thiết mâu thuẫn vì có thể áp cho các nhóm tội khác nhau.",
+                    "Vì chưa đọc được toàn văn luật trong các nguồn mở được, bài viết không gán một khung phạt cụ thể cho từng hành vi ngoài những gì hai nguồn trên đã nêu. Người dân và doanh nghiệp tại Nam Sudan cần đối chiếu văn bản chính thức trước khi kết luận một hành vi đăng tải cụ thể chịu mức án nào."
+                ]
+            },
+            {
+                "h": "Triển khai từ tháng 7/2026 với lực lượng chuyên trách",
+                "p": [
+                    "Sudans Post đưa tin chính phủ Nam Sudan chính thức bắt đầu triển khai luật theo Chỉ thị Tổng thống số 03/2026, với mục tiêu bảo vệ hạ tầng số trọng yếu và quá trình dân chủ trước cuộc tổng tuyển cử dự kiến tháng 12/2026. Lực lượng đặc nhiệm an ninh mạng quốc gia họp vận hành lần đầu ngày 16/7/2026.",
+                    "Ủy ban chỉ đạo an ninh mạng do Bộ trưởng Tư pháp và Hiến pháp chủ trì, quy tụ nhiều bộ ngành cùng ngân hàng trung ương, cơ quan an ninh và cơ quan quản lý truyền thông. Trách nhiệm hành chính, điều tra và truy tố chủ yếu thuộc Bộ Tư pháp và Bộ Thông tin, Công nghệ truyền thông và Bưu chính."
+                ]
+            },
+            {
+                "h": "Cảnh báo về tự do biểu đạt",
+                "p": [
+                    "Các tổ chức xã hội dân sự, nhà hoạt động quyền số và giới bảo vệ tự do báo chí cảnh báo nhiều điều khoản được viết rộng, có thể bị dùng để hình sự hóa phê phán chính phủ, hạn chế báo chí độc lập và bịt tiếng nói đối lập. Họ đặc biệt lo về khái niệm nội dung không mong muốn và thông tin sai lệch thiếu định nghĩa rõ.",
+                    "Giới phê phán kêu gọi việc thực thi phải tôn trọng bảo đảm hiến pháp về tự do biểu đạt và chuẩn nhân quyền quốc tế. Tổng hợp lại, luật 2026 lấp khoảng trống chống tội phạm mạng của Nam Sudan, nhưng ranh giới giữa chống tin giả và kiểm soát phát ngôn sẽ quyết định tác động thực tế của nó. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "ITWeb Africa — South Sudan's Cyber Crime Act takes effect",
+                "link": "https://itweb.africa/article/south-sudans-cyber-crime-act-takes-effect/8OKdWqDXP1aqbznQ"
+            },
+            {
+                "ten": "Sudans Post — South Sudan begins enforcing controversial Cybercrime Act amid free speech concerns",
+                "link": "https://www.sudanspost.com/south-sudan-begins-enforcing-controversial-cybercrime-act-amid-free-speech-concerns/"
+            }
+        ]
+    },
+    {
+        "id": "sd-dieu-51-dang-tai-truc-tuyen",
+        "nuoc": "sd",
+        "tieuDe": "Sudan mở rộng tội gây chiến chống nhà nước sang đăng tải trực tuyến, khung phạt tới tử hình",
+        "tomTat": "Các nguồn cuối năm 2026 cho biết Sudan sửa Điều 51(a) Bộ luật Hình sự 1991 để bao trùm việc ủng hộ hành vi đe dọa an ninh nhà nước qua đăng tải điện tử và truyền thông. Tuy nhiên tình trạng văn bản còn mâu thuẫn giữa các nguồn: một bên nói đã sửa ngày 19/10/2026, bên kia gọi đây là đề xuất đang được xây dựng.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%C2%A9Nile-Project_-Sari_Omer_0025.jpg/960px-%C2%A9Nile-Project_-Sari_Omer_0025.jpg",
+        "muc": [
+            {
+                "h": "Điều 51 và khung phạt nặng nhất",
+                "p": [
+                    "Darfur24 cho biết Điều 51 Bộ luật Hình sự Sudan quy định tử hình hoặc tù chung thân đối với người tập hợp, huấn luyện hoặc trang bị vũ khí cho người khác với ý định gây chiến chống nhà nước, cũng như người xúi giục, ủng hộ hoặc hỗ trợ hành vi đe dọa an ninh quốc gia.",
+                    "Đây là một trong những tội danh an ninh nghiêm khắc nhất trong luật hình sự Sudan. Việc mở rộng phạm vi của điều khoản này sang hoạt động đăng tải vì thế lập tức gây lo ngại, bởi cùng một khung phạt rất nặng có thể áp cho hành vi viết và chia sẻ thông tin."
+                ]
+            },
+            {
+                "h": "Điểm mới: ủng hộ qua ấn phẩm điện tử, truyền thông",
+                "p": [
+                    "Ủy ban Bảo vệ Nhà báo (CPJ) đưa tin ngày 19/10/2026 Sudan đã sửa Điều 51(a) về tội gây chiến chống nhà nước, theo đó việc thể hiện ủng hộ các hành vi đe dọa an ninh nhà nước qua bài đăng trực tuyến hoặc truyền thông bị coi là bất hợp pháp nghiêm ngặt. CPJ kêu gọi bãi bỏ sửa đổi này.",
+                    "Darfur24, trong bài ngày 26/10/2026, dẫn lời Bộ trưởng Tư pháp Abdullah Darf rằng nhà chức trách đang sửa Điều 51/A để ghi rõ bao gồm ủng hộ thông qua đăng tải trên phương tiện điện tử hoặc truyền thông. Cách diễn đạt hai nguồn khác nhau về trạng thái văn bản, nên bài viết không khẳng định ngày hiệu lực chính xác."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Khartoum_Market%2C_Sudan.jpg/960px-Khartoum_Market%2C_Sudan.jpg"
+            },
+            {
+                "h": "Giới báo chí cảnh báo nguy cơ bị truy tố vì tác nghiệp",
+                "p": [
+                    "Nghiệp đoàn Nhà báo Sudan ngày 23/10/2026 cảnh báo sửa đổi có thể khiến nhà báo bị truy tố vì chính công việc của họ và khuyến khích tự kiểm duyệt giữa lúc chiến tranh. Nghiệp đoàn cũng chỉ trích quyết định lập Cơ chế quốc gia chống tội phạm mạng, lo ngại giám sát truyền thông và mạng xã hội bị mở rộng.",
+                    "Chuyên gia pháp lý Othman Saleh nói với Darfur24 rằng bất kỳ ấn phẩm nào không phục vụ lợi ích của chính quyền hoặc khiến chính quyền khó chịu đều có thể bị diễn giải là xúi giục gây chiến chống nhà nước. Ông cho rằng thiếu bảo đảm cho hoạt động báo chí hợp pháp là điểm yếu cốt lõi."
+                ]
+            },
+            {
+                "h": "Chồng chéo với Luật Tội phạm mạng 2007",
+                "p": [
+                    "Một lập luận pháp lý được Darfur24 ghi nhận là các tội liên quan đến đăng tải đã được Luật Tội phạm mạng 2007 của Sudan điều chỉnh, với cơ quan truy tố, cảnh sát và cơ chế tư pháp chuyên biệt. Đưa cùng hành vi vào Bộ luật Hình sự có thể tạo xung đột thẩm quyền, trái nguyên tắc luật chuyên ngành được ưu tiên hơn luật chung.",
+                    "Sudan cũng đã phê chuẩn Công ước quốc tế về các quyền dân sự và chính trị, văn kiện bảo vệ tự do biểu đạt và chỉ cho phép hạn chế trong điều kiện nhất định. Đây là căn cứ để giới luật sư đặt câu hỏi về tính tương xứng của việc gắn khung phạt tử hình, chung thân với hành vi đăng tải."
+                ]
+            },
+            {
+                "h": "Bối cảnh chiến tranh và nhà báo bị hại",
+                "p": [
+                    "CPJ cho biết kể từ khi chiến tranh bùng phát tháng 4/2023, Lực lượng Hỗ trợ Nhanh đã giết ít nhất 16 nhà báo, nhân viên truyền thông và giam giữ ít nhất 6 nhà báo, trong khi quân đội Sudan cũng dùng Điều 51 để truy tố nhiều nhà báo. CPJ nói đã gửi thư đề nghị quân đội bình luận nhưng không nhận được phản hồi.",
+                    "Tổng hợp lại, sửa đổi Điều 51 đưa phát ngôn trực tuyến vào vùng tội danh an ninh nặng nhất của Sudan, nhưng trạng thái pháp lý cuối cùng của văn bản còn chưa thống nhất giữa các nguồn đã đọc và cần văn bản chính thức để khẳng định. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Committee to Protect Journalists — Sudan amends anti-state law to target online and media publishing",
+                "link": "https://cpj.org/2026/11/sudan-amends-anti-state-law-to-target-online-and-media-publishing/"
+            },
+            {
+                "ten": "Darfur24 — Sudan Legal Amendment Raises Fears for Press Freedom",
+                "link": "https://darfur24.com/en/2026/10/26/sudan-legal-amendment-raises-fears-for-press-freedom/"
+            }
+        ]
+    },
+    {
+        "id": "sr-bo-luat-dan-su-moi-tuoi-ket-hon-18",
+        "nuoc": "sr",
+        "tieuDe": "Suriname có Bộ luật Dân sự mới từ 1/5/2025, tuổi kết hôn tối thiểu nâng lên 18",
+        "tomTat": "Bộ luật Dân sự mới của Suriname được Quốc hội thông qua tháng 8/2024 và chính thức có hiệu lực ngày 1/5/2025, thay khung luật cũ từ thế kỷ 19. Điểm thay đổi dễ thấy nhất với người dân là tuổi kết hôn tối thiểu được nâng lên 18 cho cả nam và nữ, thay mốc cũ 15 tuổi với nữ và 17 tuổi với nam.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Paramaribo_city_collage.png/960px-Paramaribo_city_collage.png",
+        "muc": [
+            {
+                "h": "Mốc hiệu lực 1/5/2025 sau nhiều năm soạn thảo",
+                "p": [
+                    "Curaçao Chronicle đưa tin Bộ luật Dân sự mới của Suriname chính thức có hiệu lực ngày 1/5/2025, được coi là cột mốc lịch sử trong hiện đại hóa luật tư của nước này. Quốc hội Suriname thông qua bộ luật ngày 14/8/2024 và sắc lệnh tổng thống ngày 6/2/2025 ấn định ngày triển khai.",
+                    "Quá trình soạn thảo kéo dài nhiều năm với hỗ trợ pháp lý của Bộ Tư pháp Curaçao và Tòa án chung, bắt đầu từ chuyến thăm năm 2005 của Bộ trưởng Tư pháp và Cảnh sát Suriname khi đó. Bộ luật được lấy cảm hứng một phần từ Bộ luật Dân sự 2001 của vùng Antilles thuộc Hà Lan trước đây."
+                ]
+            },
+            {
+                "h": "Tuổi kết hôn tối thiểu 18 cho cả hai giới",
+                "p": [
+                    "Báo cáo nhân quyền 2024 của Bộ Ngoại giao Hoa Kỳ ghi nhận tháng 8/2024 Quốc hội Suriname sửa bộ luật dân sự, trong đó cập nhật luật hôn nhân để ấn định tuổi kết hôn tối thiểu là 18, và việc cần phép cha mẹ đối với cả nam, nữ kết thúc ở tuổi 21. Chính phủ khi đó hoãn triển khai để tuyên truyền cho các bên liên quan.",
+                    "Trước thay đổi, luật cũ ấn định tuổi kết hôn tối thiểu 15 với nữ và 17 với nam nếu cha mẹ đồng ý, đồng thời phép cha mẹ được yêu cầu tới tuổi 30. Báo cáo cũng lưu ý luật cũ không được thực thi đồng đều và trẻ em ở một số cộng đồng bộ tộc thường kết hôn sớm hơn tuổi luật định, nhiều cuộc hôn nhân không đăng ký."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Suriname_River.jpg/960px-Suriname_River.jpg"
+            },
+            {
+                "h": "Quy định cũ từ thế kỷ 19 và ngoại lệ dispensation",
+                "p": [
+                    "Trang Girls Not Brides trích Bộ luật Dân sự cũ: nam chưa đủ 17 tuổi và nữ chưa đủ 15 tuổi không được kết hôn, nhưng tổng thống có thể miễn trừ cấm đoán này vì lý do trọng yếu. Người chưa thành niên, tức chưa đủ 21 tuổi và chưa từng kết hôn, cần sự đồng ý của cha mẹ hoặc người giám hộ.",
+                    "Chính ngoại lệ miễn trừ khiến Girls Not Brides đánh giá Suriname trước đây không có tuổi kết hôn tối thiểu tuyệt đối khi tính mọi ngoại lệ. Việc nâng mốc lên 18 vì thế không chỉ đổi con số mà còn thu hẹp khoảng trống pháp lý từng cho phép kết hôn sớm hơn."
+                ]
+            },
+            {
+                "h": "Thực trạng tảo hôn vẫn cao ở vùng nội địa",
+                "p": [
+                    "Số liệu khảo sát được Girls Not Brides tổng hợp cho thấy 36% trẻ gái Suriname kết hôn hoặc sống chung trước 18 tuổi và 9% trước 15 tuổi, trong khi 20% trẻ trai kết hôn trước 18. Tỷ lệ cao hơn nhiều ở vùng nông thôn nội địa, như Sipaliwini 62% và Brokopondo 51% phụ nữ 20–24 tuổi từng kết hôn hoặc sống chung trước 18.",
+                    "Phần lớn các mối quan hệ này là sống chung không chính thức chứ không phải hôn nhân đăng ký, theo cùng nguồn. Điều đó đặt ra thách thức thực thi: đổi tuổi kết hôn trong luật chỉ chạm tới hôn nhân chính thức, còn tập quán sống chung sớm cần biện pháp giáo dục và bảo vệ trẻ em đi kèm."
+                ]
+            },
+            {
+                "h": "Cam kết quốc tế đứng sau cải cách",
+                "p": [
+                    "Suriname đã phê chuẩn Công ước Quyền trẻ em và Công ước xóa bỏ mọi hình thức phân biệt đối xử với phụ nữ vào năm 1993, đồng thời cam kết chấm dứt tảo hôn vào năm 2030 theo mục tiêu phát triển bền vững 5.3. Các cơ quan Liên Hợp Quốc nhiều lần khuyến nghị nước này nâng tuổi kết hôn tối thiểu lên 18 cho cả nam và nữ.",
+                    "Tổng hợp lại, Bộ luật Dân sự mới có hiệu lực từ 1/5/2025 hiện đại hóa khung luật tư của Suriname và chốt tuổi kết hôn 18, nhưng hiệu quả bảo vệ trẻ em còn phụ thuộc vào đăng ký hôn nhân và thay đổi tập quán ở vùng nội địa. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Curaçao Chronicle — New Civil Code of Suriname Comes into Effect",
+                "link": "https://www.curacaochronicle.com/post/main/new-civil-code-of-suriname-comes-into-effect-with-long-term-support-from-curacao/"
+            },
+            {
+                "ten": "U.S. Department of State — Suriname 2024 Human Rights Report",
+                "link": "https://www.stopvaw.org/res/USDOS+Human+Rights+Report+Suriname+2024.pdf"
+            },
+            {
+                "ten": "Girls Not Brides — Suriname",
+                "link": "https://www.girlsnotbrides.org/en/learning-resources/child-marriage-atlas/regions-and-countries/suriname/"
+            }
+        ]
+    },
+    {
+        "id": "sy-tuyen-ngon-hien-phap-2025",
+        "nuoc": "sy",
+        "tieuDe": "Syria ký tuyên ngôn hiến pháp 2025: chuyển tiếp 5 năm, tổng thống nắm quyền hành pháp",
+        "tomTat": "Ngày 13/3/2025, lãnh đạo lâm thời Syria Ahmed al-Sharaa ký tuyên ngôn hiến pháp điều chỉnh giai đoạn chuyển tiếp 5 năm sau khi chính quyền Bashar al-Assad bị lật đổ. Văn bản ghi nhận quyền của phụ nữ, tự do biểu đạt và độc lập tư pháp, đồng thời tập trung quyền hành pháp vào tổng thống và để tổng thống bổ nhiệm một phần ba quốc hội chuyển tiếp.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg/960px-Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg",
+        "muc": [
+            {
+                "h": "Ký ngày 13/3/2025, chuyển tiếp kéo dài 5 năm",
+                "p": [
+                    "AFP, qua Gulf News, đưa tin Ahmed al-Sharaa ngày 13/3/2025 ký tuyên ngôn hiến pháp điều chỉnh giai đoạn chuyển tiếp 5 năm của Syria, ba tháng sau khi lực lượng đối lập lật đổ chính quyền Bashar al-Assad. Chính quyền mới trước đó đã bãi bỏ hiến pháp thời Assad và giải tán quốc hội.",
+                    "Al Jazeera cũng xác nhận đây là hiến pháp tạm thời có hiệu lực trong giai đoạn chuyển tiếp 5 năm. Ủy ban soạn thảo gồm bảy thành viên, trong đó có hai phụ nữ, được thành lập đầu tháng 3/2025 sau hội nghị đối thoại quốc gia, và tuyên ngôn có hiệu lực khi được công bố chính thức."
+                ]
+            },
+            {
+                "h": "Quyền phụ nữ, tự do biểu đạt và báo chí",
+                "p": [
+                    "Thành viên ủy ban soạn thảo Abdul Hamid al-Awak cho biết tuyên ngôn ghi nhận quyền của phụ nữ tham gia lao động, giáo dục và được bảo đảm mọi quyền xã hội, chính trị, kinh tế. Văn bản cũng bảo đảm tự do ý kiến, biểu đạt và báo chí, theo cả AFP và Al Jazeera.",
+                    "Al-Awak mô tả văn bản nhằm cân bằng giữa an ninh xã hội và tự do trong bối cảnh chính trị mong manh của Syria. Đây là những cam kết được cộng đồng quốc tế và người dân Syria theo dõi sát, bởi giai đoạn chuyển tiếp bắt đầu sau nhiều thập kỷ cai trị cứng rắn và nội chiến."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Umayyad_Mosque%2C_Damascus.jpg/960px-Umayyad_Mosque%2C_Damascus.jpg"
+            },
+            {
+                "h": "Tổng thống phải là người Hồi giáo, luật Hồi giáo là nguồn chính",
+                "p": [
+                    "Tuyên ngôn duy trì yêu cầu tổng thống nước cộng hòa phải là người Hồi giáo và đặt học thuyết luật Hồi giáo là nguồn chính của lập pháp, tương tự một số yếu tố của hiến pháp trước. Phóng viên Al Jazeera tại Damascus cho biết tôn giáo của lãnh đạo từng là vấn đề gây tranh luận trong quá trình soạn thảo.",
+                    "Điểm này cho thấy văn bản chuyển tiếp không cắt đứt hoàn toàn với truyền thống hiến pháp cũ. Đồng thời, việc ghi nhận quyền phụ nữ và tự do báo chí trong cùng một văn bản tạo ra phép thử thực thi: các quyền trên giấy sẽ được tòa án và cơ quan hành pháp áp dụng ra sao."
+                ]
+            },
+            {
+                "h": "Quyền hành pháp tập trung vào tổng thống",
+                "p": [
+                    "Theo AFP, quyền hành pháp trong giai đoạn chuyển tiếp chỉ thuộc về tổng thống, với lý do cần hành động nhanh trước khó khăn, và quyền đặc biệt duy nhất được nêu là tuyên bố tình trạng khẩn cấp. Quốc hội nhân dân không thể luận tội tổng thống, và tổng thống cũng không thể bãi nhiệm nghị sĩ.",
+                    "Một phần ba thành viên quốc hội nhân dân do tổng thống bổ nhiệm, phần còn lại do một ủy ban bầu cử tối cao giám sát lựa chọn; cơ quan này đảm nhiệm toàn bộ lập pháp cho tới khi bầu cử được tổ chức. Al Jazeera ghi nhận ý kiến cho rằng về lý thuyết quốc hội có thể bãi nhiệm tổng thống nhưng trên thực tế rất khó vì nhiều thành viên do chính tổng thống bổ nhiệm."
+                ]
+            },
+            {
+                "h": "Tư pháp độc lập, công lý chuyển tiếp và phản ứng trái chiều",
+                "p": [
+                    "Tuyên ngôn khẳng định độc lập tư pháp, cấm lập tòa án đặc biệt và dự kiến thành lập ủy ban công lý chuyển tiếp để xác định trách nhiệm, làm rõ sự thật và mang lại công lý cho nạn nhân của chính quyền cũ. Một ủy ban khác sẽ soạn hiến pháp vĩnh viễn.",
+                    "Chính quyền do người Kurd lãnh đạo ở đông bắc Syria chỉ trích tuyên ngôn không phản ánh sự đa dạng của đất nước. Tổng hợp lại, tuyên ngôn 2025 đặt khung pháp lý cho 5 năm chuyển tiếp với cam kết quyền rõ ràng, nhưng mức độ bao trùm và cân bằng quyền lực vẫn là câu hỏi mở. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Gulf News (AFP) — Syria leader signs constitutional declaration, hailing ‘new history’",
+                "link": "https://gulfnews.com/world/mena/syria-leader-signs-constitutional-declaration-hailing-new-history-3-1.500059981"
+            },
+            {
+                "ten": "Al Jazeera — Syria’s al-Sharaa signs temporary constitution",
+                "link": "https://www.aljazeera.com/news/2025/3/13/syrias-al-sharaa-signs-five-year-temporary-constitution"
+            }
+        ]
+    },
+    {
+        "id": "tj-cam-trang-phuc-xa-la-hijab-2024",
+        "nuoc": "tj",
+        "tieuDe": "Tajikistan cấm trang phục xa lạ với văn hóa dân tộc, phạt cá nhân tới 7.920 somoni",
+        "tomTat": "Tháng 6/2024, thượng viện Tajikistan thông qua sửa đổi luật về lễ hội và nghi lễ, cấm nhập khẩu, bán, quảng bá và mặc trang phục bị coi là xa lạ với văn hóa dân tộc, trên thực tế nhắm vào hijab. Mức phạt nêu trong các nguồn là 7.920 somoni với cá nhân, 39.500 somoni với pháp nhân và cao hơn nhiều với quan chức, chức sắc tôn giáo.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Panorama_with_buildings%2C_Dushanbe.jpg/960px-Panorama_with_buildings%2C_Dushanbe.jpg",
+        "muc": [
+            {
+                "h": "Hai viện thông qua trong tháng 5 và 6/2024",
+                "p": [
+                    "Outlook India đưa tin hạ viện Majlisi Namoyandagon thông qua dự luật ngày 8/5/2024 và thượng viện Majlisi Milli phê chuẩn ngày 19/6/2024, sau lễ Eid. TheCable cũng xác nhận thượng viện thông qua vào thứ Tư tuần đó, khoảng hai tuần sau hạ viện.",
+                    "Tajikistan là nước Trung Á đa số dân theo Hồi giáo, với khoảng 98% dân số tự nhận là người Hồi giáo theo nghiên cứu Pew được Outlook India viện dẫn. Việc một nước như vậy chính thức cấm hijab vì thế thu hút chú ý lớn trong và ngoài khu vực."
+                ]
+            },
+            {
+                "h": "Nội dung cấm: nhập khẩu, bán, quảng bá và mặc",
+                "p": [
+                    "Luật sửa đổi mang tên về điều tiết lễ hội và nghi lễ cấm nhập khẩu, bán, quảng bá và mặc trang phục bị coi là xa lạ với văn hóa dân tộc. Các nguồn cho biết quy định này bao gồm hijab, khăn trùm đầu của phụ nữ Hồi giáo, và các trang phục gắn với Hồi giáo mà nhà lập pháp gọi là trang phục xa lạ, liên hệ với cực đoan.",
+                    "Luật cũng cấm Eidi, tục trẻ em nhận tiền mừng trong dịp Eid và Navroz, cùng các hạn chế quanh lễ Eid al-Fitr và Eid al-Adha. TheCable ghi nhận thượng viện đồng thời cấm các hoạt động mừng lễ của trẻ em trong hai dịp lễ Hồi giáo lớn này."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Iskander-kul%2C_Tajikistan.JPG/960px-Iskander-kul%2C_Tajikistan.JPG"
+            },
+            {
+                "h": "Mức phạt theo từng nhóm đối tượng",
+                "p": [
+                    "TheCable nêu mức phạt 7.920 somoni, khoảng 745 đô la Mỹ thời điểm đó, đối với cá nhân và 39.500 somoni đối với pháp nhân. Quan chức chính phủ và chức sắc tôn giáo đối mặt mức phạt cao hơn nhiều, lần lượt 54.000 và 57.600 somoni nếu bị kết tội.",
+                    "Outlook India đưa các con số tương tự, quy đổi khoảng 700 đô la với cá nhân và 3.500 đô la với doanh nghiệp để nhân viên mặc trang phục bị cấm. Bài viết giữ nguyên số somoni làm căn cứ chính, vì tỷ giá quy đổi thay đổi theo thời gian và chỉ mang tính tham khảo."
+                ]
+            },
+            {
+                "h": "Từ cấm không chính thức năm 2007 đến luật thành văn",
+                "p": [
+                    "Chiến dịch hạn chế hijab tại Tajikistan bắt đầu từ năm 2007, khi Bộ Giáo dục cấm cả trang phục Hồi giáo và váy ngắn kiểu phương Tây đối với học sinh. Lệnh cấm sau đó mở rộng sang mọi cơ quan công, một số tổ chức yêu cầu nhân viên và khách tháo khăn trùm đầu, chính quyền địa phương lập tổ công tác và cảnh sát kiểm tra chợ để giữ người vi phạm.",
+                    "Tổng thống Emomali Rahmon nhiều lần gắn hijab với việc xa lạ văn hóa và kêu gọi bảo vệ văn hóa Tajik, giảm biểu hiện tôn giáo nơi công cộng. Luật 2024 vì thế được nhìn như bước chính thức hóa một chính sách đã thực thi không chính thức suốt nhiều năm."
+                ]
+            },
+            {
+                "h": "Phản ứng về tự do tôn giáo",
+                "p": [
+                    "Hội đồng Quan hệ Hồi giáo Hoa Kỳ (CAIR) lên án lệnh cấm, gọi đây là vi phạm tự do tôn giáo và kêu gọi chính phủ Tajikistan đảo ngược quyết định. Nhiều nhóm vận động và người dân cũng cho rằng cá nhân phải được tự chọn trang phục.",
+                    "Tổng hợp lại, sửa đổi năm 2024 biến hạn chế trang phục tôn giáo tại Tajikistan thành quy định thành văn kèm khung phạt cụ thể, đồng thời mở thêm tranh luận về ranh giới giữa bảo vệ bản sắc dân tộc và quyền tự do tôn giáo, biểu đạt. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "TheCable — Tajikistan parliament approves law banning hijab, Eid celebrations",
+                "link": "https://www.thecable.ng/tajikistan-parliament-approves-law-banning-hijab-eid-celebrations/"
+            },
+            {
+                "ten": "Outlook India — With Over 90% Muslims, Why Did Tajikistan Ban The Hijab? Explained",
+                "link": "https://www.outlookindia.com/international/tajikistan-hijab-ban-why"
+            }
+        ]
+    },
+    {
+        "id": "tz-sua-doi-luat-lao-dong-2025",
+        "nuoc": "tz",
+        "tieuDe": "Tanzania sửa luật lao động 2025: nghỉ sinh non được cộng thêm, hợp đồng thời hạn theo 9 trường hợp",
+        "tomTat": "Đạo luật sửa đổi các luật lao động số 4 năm 2025 của Tanzania, được phê chuẩn ngày 4/3/2025 và công bố ngày 14/3/2025, bổ sung nghỉ thai sản có lương cho trường hợp sinh non, nâng nghỉ của cha lên 7 ngày khi sinh non và liệt kê 9 trường hợp được ký hợp đồng lao động xác định thời hạn. Luật cũng đặt trần bồi thường khi chấm dứt hợp đồng trái luật theo từng mức độ.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Street_in_Viwandani_ward%2C_Dodoma_City.jpg/960px-Street_in_Viwandani_ward%2C_Dodoma_City.jpg",
+        "muc": [
+            {
+                "h": "Văn bản số 4 năm 2025 và phạm vi áp dụng",
+                "p": [
+                    "Afriwise cho biết Đạo luật sửa đổi các luật lao động số 4 năm 2025 sửa đổi Đạo luật Quan hệ lao động và việc làm, cùng một số luật lao động khác, nhằm cải thiện môi trường việc làm tại Tanzania. Zatra bổ sung luật được phê chuẩn ngày 4/3/2025, công bố ngày 14/3/2025 và không có điều khoản hiệu lực riêng.",
+                    "Các quy định nghỉ thai sản, nghỉ của cha trong bài này thuộc phần áp dụng cho Tanzania đại lục; Zanzibar có luật riêng với số ngày khác. Người lao động thường cần ít nhất sáu tháng làm việc mới được hưởng nghỉ có lương theo phần này, dù bảo vệ chống sa thải vì mang thai áp dụng ngay từ ngày đầu."
+                ]
+            },
+            {
+                "h": "Hợp đồng xác định thời hạn chỉ trong 9 trường hợp",
+                "p": [
+                    "Sửa đổi Điều 14(1)(b) liệt kê các trường hợp được ký hợp đồng thời hạn: khối lượng việc tăng tạm thời không quá 12 tháng; đào tạo, thực tập của sinh viên mới tốt nghiệp tối đa 24 tháng; lao động mùa vụ; dự án cụ thể có thời hạn; người nước ngoài theo thời hạn giấy phép lao động; chương trình việc làm công; vị trí do nguồn ngoài tài trợ trong thời gian giới hạn; người đã tới tuổi nghỉ hưu; và công việc phụ thuộc vào việc trúng thầu.",
+                    "Danh sách đóng này giúp doanh nghiệp linh hoạt hơn trong các tình huống thật sự tạm thời, đồng thời hạn chế việc dùng hợp đồng thời hạn tràn lan cho công việc thường xuyên. Nếu người sử dụng lao động vi phạm nghiêm trọng hợp đồng thời hạn, trọng tài hoặc tòa lao động có thể buộc bồi thường bằng tiền lương của thời gian hợp đồng còn lại."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/960px-Kilimanjaro_from_Amboseli.jpg"
+            },
+            {
+                "h": "Sinh non: mẹ được cộng nghỉ, cha nghỉ 7 ngày",
+                "p": [
+                    "Mức nền tại Tanzania đại lục là ít nhất 84 ngày nghỉ thai sản có lương, hoặc 100 ngày khi sinh nhiều con cùng lúc, tối đa bốn kỳ nghỉ do người sử dụng lao động chi trả. Sửa đổi 2025 bổ sung: người sinh non được nghỉ có lương từ ngày sinh đến khi đủ 40 tuần thai, cộng thêm kỳ nghỉ thai sản thông thường.",
+                    "Với người cha, mức nền là ít nhất 3 ngày nghỉ có lương và sửa đổi nâng lên 7 ngày trong trường hợp sinh non, phải nghỉ trong vòng 7 ngày kể từ ngày sinh. Ví dụ được Zatra tính: sinh ở tuần 32 cho 8 tuần cộng thêm, tương đương 56 ngày, cộng 84 ngày thông thường thành 140 ngày nghỉ có lương."
+                ]
+            },
+            {
+                "h": "Nghỉ không lương tối đa 30 ngày và xử lý kỷ luật",
+                "p": [
+                    "Luật lần đầu ghi nhận nghỉ không lương: người sử dụng lao động có thể cho nghỉ tối đa 30 ngày theo đơn viết của người lao động, và thời gian này có thể kéo dài thêm nếu hai bên thỏa thuận. Đây là điểm mới vì trước đó đạo luật chưa quy định loại nghỉ này.",
+                    "Sửa đổi cũng cấm người sử dụng lao động khởi xướng hoặc tiếp tục thủ tục kỷ luật nếu tranh chấp đã được đưa ra Ủy ban Hòa giải và Trọng tài hoặc tòa án. Quy định này tránh việc cùng một vụ việc bị xử lý song song ở hai nơi, gây áp lực lên người lao động trong lúc chờ phân xử."
+                ]
+            },
+            {
+                "h": "Trần bồi thường khi chấm dứt trái luật",
+                "p": [
+                    "Trước đây biện pháp khắc phục gồm phục hồi việc làm, bố trí lại hoặc bồi thường không dưới 12 tháng lương. Luật 2025 đặt khung rõ hơn: sai thủ tục từ 6 đến 12 tháng lương; sai lý do từ 12 đến 18 tháng; sai cả thủ tục lẫn lý do từ 12 đến 24 tháng; phân biệt đối xử hoặc quấy rối từ 12 đến 24 tháng.",
+                    "Afriwise lưu ý rủi ro tài chính vẫn còn nếu tòa hoặc trọng tài ra lệnh phục hồi việc làm, nhất là vụ việc kéo dài. Tổng hợp lại, sửa đổi 2025 vừa mở linh hoạt hợp đồng vừa tăng bảo vệ cho lao động nữ sinh non và đặt giới hạn bồi thường dễ dự đoán hơn cho cả hai phía. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Afriwise — Key Changes to Tanzania's Employment and Labour Relations Act",
+                "link": "https://www.afriwise.com/blog/key-changes-to-tanzanias-employment-and-labour-relations-act"
+            },
+            {
+                "ten": "Zatra — Maternity and Paternity Leave Tanzania: 84 Days, Who Pays, Payroll Cost and Zanzibar",
+                "link": "https://www.zatra.co/post/maternity-paternity-leave-tanzania"
+            }
+        ]
+    },
+    {
+        "id": "tg-hien-phap-2024-che-do-nghi-vien",
+        "nuoc": "tg",
+        "tieuDe": "Togo chuyển sang chế độ nghị viện với hiến pháp 2024: quốc hội bầu tổng thống, quyền hành pháp thuộc chủ tịch hội đồng bộ trưởng",
+        "tomTat": "Hiến pháp mới của Togo, được công bố ngày 6/5/2024, chuyển nước này từ chế độ tổng thống sang chế độ nghị viện: tổng thống do quốc hội bầu và giữ vai trò nghi lễ, trong khi chủ tịch hội đồng bộ trưởng nắm quyền điều hành chính phủ. Cuộc bầu cử quốc hội ngày 29/4/2024 cho đảng cầm quyền UNIR 108 trong 113 ghế.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/C%E2%80%99est_Lom%C3%A9.jpg/960px-C%E2%80%99est_Lom%C3%A9.jpg",
+        "muc": [
+            {
+                "h": "Từ biểu quyết tháng 3 đến công bố ngày 6/5/2024",
+                "p": [
+                    "AFP, qua Punch, đưa tin các nghị sĩ Togo ngày 25/3/2024 thông qua hiến pháp mới với 89 phiếu thuận, 1 phiếu chống và 1 phiếu trắng, chuyển từ chế độ tổng thống sang nghị viện và trao cho quốc hội quyền bầu tổng thống. Văn bản khi đó được mô tả là mở ra nền cộng hòa thứ năm.",
+                    "Liên minh Nghị viện Thế giới (IPU) ghi nhận quốc hội sắp mãn nhiệm thông qua các sửa đổi với một số thay đổi vào ngày 19/4/2024, bầu cử quốc hội diễn ra ngày 29/4 và Tổng thống Faure Gnassingbé công bố hiến pháp mới ngày 6/5/2024. Vì văn bản còn được sửa giữa hai vòng, bài viết không khẳng định chi tiết nhiệm kỳ tổng thống từ bản tin tháng 3."
+                ]
+            },
+            {
+                "h": "Hai vị trí đứng đầu: tổng thống nghi lễ và chủ tịch hội đồng bộ trưởng",
+                "p": [
+                    "Phân tích của The Conversation, đăng lại trên The African Mirror, giải thích quyền hành pháp được chia cho hai nhân vật: tổng thống nước cộng hòa là nguyên thủ với quyền mang tính biểu tượng, còn chủ tịch hội đồng bộ trưởng là người đứng đầu chính phủ, điều hành chính sách quốc gia và lãnh đạo đa số nghị viện.",
+                    "AFP dẫn văn bản hiến pháp: chủ tịch hội đồng bộ trưởng có toàn quyền quản lý công việc chính phủ và chịu trách nhiệm tương ứng, là lãnh đạo đảng hoặc liên minh đa số sau bầu cử lập pháp, với nhiệm kỳ 6 năm. Không văn bản nào của tổng thống có hiệu lực nếu không được chủ tịch hội đồng bộ trưởng đồng ký, theo phân tích trên."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kpalime.jpg/960px-Kpalime.jpg"
+            },
+            {
+                "h": "Quốc hội 113 ghế và kết quả bầu cử 2024",
+                "p": [
+                    "IPU cho biết số ghế Quốc hội Togo tăng từ 91 lên 113 theo luật tháng 1/2024, nhiệm kỳ quốc hội là 6 năm thay vì 5 năm trước đây. Trong cuộc bầu cử ngày 29/4/2024, đảng Liên minh vì Cộng hòa (UNIR) của Tổng thống Gnassingbé giành 108 ghế, bốn đảng khác chia nhau 5 ghế còn lại.",
+                    "Tỷ lệ cử tri đi bầu được IPU ghi là 61,0% với hơn 4,2 triệu cử tri đăng ký. Trong hệ thống mới, bầu cử lập pháp trở nên quan trọng hơn bầu cử tổng thống vì kết quả của nó quyết định ai lãnh đạo chính phủ, điểm mà các nhà phân tích nhấn mạnh."
+                ]
+            },
+            {
+                "h": "Cải tổ tư pháp và cơ quan độc lập",
+                "p": [
+                    "Hiến pháp sửa đổi có 100 điều, giảm từ 159 điều trước đây. Hệ thống tư pháp được tổ chức lại dưới tòa phá án và tòa tối cao bị bãi bỏ; cơ quan điều tiết phát thanh, truyền hình và truyền thông số được mở rộng thẩm quyền sang nền tảng trực tuyến, mạng xã hội.",
+                    "Chức danh hòa giải viên của nước cộng hòa được thay bằng người bảo vệ công dân, phụ trách bảo vệ người dân trước lạm quyền hành chính. Thẩm phán tòa hiến pháp do chủ tịch hội đồng bộ trưởng, quốc hội và hội đồng tư pháp tối cao bổ nhiệm, mỗi bên một phần ba, với nhiệm kỳ duy nhất 9 năm không tái nhiệm."
+                ]
+            },
+            {
+                "h": "Tranh cãi về giới hạn nhiệm kỳ",
+                "p": [
+                    "Phe đối lập chỉ trích sửa đổi có thể giúp Tổng thống Gnassingbé, cầm quyền từ năm 2005, tiếp tục ở lại quyền lực, vì giới hạn nhiệm kỳ tổng thống không còn chạm tới vị trí chủ tịch hội đồng bộ trưởng nếu đảng của ông giữ đa số nghị viện. Một số tiếng nói đối lập gọi đây là đảo chính hiến pháp, nhất là khi không tổ chức trưng cầu dân ý.",
+                    "IPU ghi nhận các sửa đổi không áp dụng hồi tố và tổng thống từ nay do phiên họp chung của quốc hội bầu thay vì bầu trực tiếp. Tổng hợp lại, hiến pháp 2024 của Togo là thay đổi thể chế sâu nhất kể từ năm 1992, chuyển trọng tâm quyền lực sang quốc hội và người đứng đầu chính phủ do đa số nghị viện nâng đỡ. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "IPU Parline — Togo National Assembly April 2024 Election",
+                "link": "https://data.ipu.org/parliament/TG/TG-LC01/election/TG-LC01-E20240429/"
+            },
+            {
+                "ten": "Punch (AFP) — Togo lawmakers adopt new constitution",
+                "link": "https://punchng.com/togo-lawmakers-adopt-new-constitution/"
+            },
+            {
+                "ten": "The African Mirror (The Conversation) — Togo has adopted major constitutional changes to give parliament more power",
+                "link": "https://theafricanmirror.africa/special-features/special-features-analysis/togo-has-adopted-major-constitutional-changes-to-give-parliament-more-power-how-it-will-work/"
+            }
+        ]
+    },
+    {
+        "id": "to-luat-bao-ve-nguoi-tieu-dung-2025",
+        "nuoc": "to",
+        "tieuDe": "Tonga thông qua Luật Bảo vệ người tiêu dùng 2025: phạt tại chỗ, siết quảng cáo gây hiểu lầm và bán hàng đa cấp",
+        "tomTat": "Quốc hội Tonga ngày 19/9/2025 thông qua Luật Bảo vệ người tiêu dùng mới, đặt quy tắc rõ ràng về hành vi gây hiểu lầm, không công bằng và hoạt động trực tuyến. Đến tháng 5/2026, thanh tra viên đã được đào tạo để thực thi, gồm quyền phạt tại chỗ với lỗi như bán dược phẩm quá hạn, nhãn mác thiếu và không xuất hóa đơn.",
+        "ngay": "22/12/2026",
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Royal_Palace%2C_Nuku%27alofa%2C_Nov_18.jpg/960px-Royal_Palace%2C_Nuku%27alofa%2C_Nov_18.jpg",
+        "muc": [
+            {
+                "h": "Thông qua ngày 19/9/2025 sau nhiều năm cải cách",
+                "p": [
+                    "Sáng kiến Phát triển Khu vực Tư nhân Thái Bình Dương của Ngân hàng Phát triển Châu Á (ADB) đưa tin Quốc hội Tonga thông qua Luật Bảo vệ người tiêu dùng mới ngày 19/9/2025. Luật cập nhật đáng kể khung pháp lý bảo vệ quyền người tiêu dùng và thúc đẩy thương mại công bằng của quốc đảo này.",
+                    "Đây là kết quả chương trình cải cách nhiều năm do Bộ Thương mại và Phát triển Kinh tế dẫn dắt, sau tham vấn rộng rãi với cơ quan nhà nước, doanh nghiệp, người tiêu dùng và việc nội các năm 2023 thông qua chính sách quốc gia về bảo vệ người tiêu dùng và cạnh tranh. Thông cáo tháng 9/2025 nói luật có hiệu lực sau khi được hoàng gia phê chuẩn."
+                ]
+            },
+            {
+                "h": "Quy tắc về hành vi gây hiểu lầm và hoạt động trực tuyến",
+                "p": [
+                    "Luật đặt quy tắc rõ ràng quanh hành vi gây hiểu lầm và không công bằng, đồng thời xử lý các vấn đề mới nổi trong hoạt động trực tuyến. Luật trao quyền điều tra mới cho thanh tra viên và biện pháp khắc phục mới để thúc đẩy tuân thủ, theo ADB.",
+                    "Lãnh đạo Bộ Thương mại và Phát triển Kinh tế nói luật bảo đảm mọi người dân Tonga được đối xử công bằng, nhận thông tin chính xác và sản phẩm an toàn khi mua sắm. ADB nhấn mạnh luật bảo vệ người tiêu dùng giúp thị trường vận hành cho mọi người và tăng niềm tin giữa người mua, người bán."
+                ],
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tonga_ESA363260.jpg/960px-Tonga_ESA363260.jpg"
+            },
+            {
+                "h": "Phạt tại chỗ với lỗi thường gặp tại điểm bán",
+                "p": [
+                    "Trong khóa đào tạo ba ngày từ 19 đến 21/5/2026 cho cán bộ Cục Bảo vệ người tiêu dùng, ADB cho biết các quan ngại tại Tonga gồm dược phẩm bán quá hạn, nhãn sản phẩm không đầy đủ và thương nhân không xuất hóa đơn khiến người mua thiếu bằng chứng giao dịch. Luật cho thanh tra viên quyền phạt tại chỗ trong các tình huống phổ biến như vậy.",
+                    "Cách phạt ngay tại điểm bán giúp xử lý nhanh hành vi vi phạm nhỏ, thay vì đưa mọi vụ việc qua thủ tục dài. Luật được giới thiệu vào tháng 12/2025 theo trang đào tạo của ADB; bài viết không khẳng định ngày hiệu lực chính xác vì các nguồn đã đọc chưa nêu một ngày thống nhất."
+                ]
+            },
+            {
+                "h": "Vụ việc phức tạp: quảng cáo sai lệch, bán hàng kim tự tháp",
+                "p": [
+                    "Với vấn đề phức tạp hơn như quảng cáo gây hiểu lầm và bán hàng theo mô hình kim tự tháp, luật mở nhiều đường xử lý: người tiêu dùng tự kiện, khởi kiện đại diện, cam kết có thể thi hành của cơ quan có thẩm quyền và tiền phạt dân sự do tòa án áp đặt. Đây là tầng xử lý nặng hơn phạt tại chỗ.",
+                    "Khóa đào tạo tháng 5/2026 đi qua các điều khoản vận hành cốt lõi gồm bảo đảm cho hàng hóa, dịch vụ; thương mại công bằng và hành vi gian dối; thông báo vi phạm và phạt tại chỗ; quảng cáo gây hiểu lầm; cùng quyền điều tra, khám xét, với tài liệu được dịch sang tiếng Tonga."
+                ]
+            },
+            {
+                "h": "Ý nghĩa với thị trường đảo nhỏ",
+                "p": [
+                    "Với một thị trường nhỏ, nơi người mua ít lựa chọn thay thế và hàng hóa phần lớn nhập khẩu, quy tắc nhãn mác, hóa đơn và hạn dùng có tác động trực tiếp tới túi tiền và sức khỏe. Quyền phạt tại chỗ của thanh tra viên, kể cả thanh tra từ các đảo ngoài, là công cụ để luật không nằm trên giấy.",
+                    "Tổng hợp lại, Luật Bảo vệ người tiêu dùng 2025 của Tonga kết hợp bảo đảm chất lượng hàng hóa, dịch vụ với chế tài nhanh cho lỗi thường gặp và đường kiện tụng cho hành vi gian dối lớn hơn, hướng tới thị trường công bằng và đáng tin cậy hơn. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "ADB Pacific PSDI — New Consumer Protection Act to safeguard consumers, strengthen markets in Tonga",
+                "link": "https://pacificpsdi.org/news-and-insights/new-releases/read/new-consumer-protection-act-to-safeguard-consumers-strengthen-markets-in-tongaadb"
+            },
+            {
+                "ten": "ADB Pacific PSDI — PSDI delivers 3-day training program to support implementation of Tonga's new Consumer Protection Act",
+                "link": "https://pacificpsdi.org/news-and-insights/news/read/psdi-delivers-3-day-training-program-to-support-implementation-of-tongas-new-consumer-protection-act"
+            }
+        ]
+    },
+    {
+        "id": "tt-can-sa-30-gram-khong-phai-toi",
+        "nuoc": "tt",
+        "tieuDe": "Trinidad và Tobago: giữ tối đa 30 gram cần sa không phải tội, nhưng bán vẫn bị coi là buôn ma túy",
+        "tomTat": "Từ cuối năm 2019, Trinidad và Tobago phi hình sự hóa lượng cần sa nhỏ cho nhu cầu cá nhân: tối đa 30 gram cần sa, 5 gram nhựa cần sa hoặc 4 cây đang trồng không phải là tội. Vượt ngưỡng, hút nơi công cộng, lái xe khi bị ảnh hưởng hoặc bán đều bị phạt rất nặng theo thang bậc.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/POS_SKYLINE_2024_BEAUTIFUL_EVAN-P_2024_10-8.jpg/960px-POS_SKYLINE_2024_BEAUTIFUL_EVAN-P_2024_10-8.jpg",
+        "muc": [
+            {
+                "h": "Ngưỡng cá nhân được phi hình sự hóa từ năm 2019",
+                "p": [
+                    "Đạo luật sửa đổi về ma túy nguy hiểm năm 2019 (Dangerous Drugs (Amendment) Act 2019, Act No. 24 of 2019) được phê chuẩn ngày 18/12/2019 và có hiệu lực theo tuyên bố của Tổng thống từ ngày 23/12/2019. Điểm cốt lõi là phân biệt lượng nhỏ dùng cá nhân với hành vi buôn bán: người giữ không quá 30 gram cần sa hoặc không quá 5 gram nhựa cần sa thì không phạm tội, và người trồng hoặc giữ không quá 4 cây cần sa đang sinh trưởng cũng được loại trừ khỏi tội trồng cây.",
+                    "Luật định nghĩa cần sa gồm toàn bộ cây hoặc bất kỳ bộ phận nào của cây, kể cả hạt, cùng các hợp chất và chiết xuất từ cây; nhựa cần sa cũng thuộc phạm vi điều chỉnh. Một số thứ được loại trừ như dầu từ hạt, sợi từ thân và hạt không thể nảy mầm. Vì vậy, việc cân đo lượng giữ trong người là yếu tố quyết định, chứ không phải chỉ dựa vào mục đích sử dụng mà người giữ khai báo."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/POS_Redhouse.JPG/960px-POS_Redhouse.JPG"
+            },
+            {
+                "h": "Vượt ngưỡng: thang phạt tăng dần theo số gram",
+                "p": [
+                    "Giữ trên 30 đến 60 gram cần sa, hoặc trên 5 đến 10 gram nhựa, là tội bị phạt tiền tối đa 50.000 đô la Trinidad và Tobago (TT$) khi xét xử rút gọn; nếu không nộp được, tòa có thể buộc lao động công ích 30 giờ. Ở mức trên 60 đến 100 gram, hoặc trên 10 đến 14 gram nhựa, mức phạt tiền tối đa tăng lên 75.000 TT$, hoặc 50 giờ lao động công ích nếu không có khả năng nộp phạt.",
+                    "Trên 100 gram cần sa hoặc trên 14 gram nhựa, khung phạt nhảy vọt: tối đa 250.000 TT$ và 5 năm tù khi xét xử rút gọn, hoặc 1.000.000 TT$ và 15 năm tù nếu bị truy tố theo thủ tục trọng tội. Trồng trên 4 cây cũng rất nặng: tối đa 750.000 TT$ và 10 năm tù ở cấp xét xử rút gọn, còn khi truy tố trọng tội có thể tới 2.000.000 TT$ hoặc 10 lần giá trị đường phố, tùy mức nào cao hơn, kèm tù chung thân."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Port_of_SpainT%26T_03_2012_0986.JPG/960px-Port_of_SpainT%26T_03_2012_0986.JPG"
+            },
+            {
+                "h": "Bán, cho, hoặc giữ gần trường học vẫn là buôn ma túy",
+                "p": [
+                    "Phi hình sự hóa không đồng nghĩa với hợp pháp hóa thị trường. Bán cần sa vẫn bị coi là buôn ma túy, với khung khi truy tố trọng tội lên tới 3.000.000 TT$ hoặc 10 lần giá trị đường phố, tùy mức nào cao hơn, và tù chung thân. Điều này tạo ra nghịch lý thường được nhắc tới: người dân được giữ lượng nhỏ và trồng tối đa 4 cây, nhưng không có kênh bán lẻ hợp pháp để mua.",
+                    "Giữ cần sa trong phạm vi 500 mét quanh trường học cũng bị xếp vào tội buôn ma túy với cùng khung phạt tối đa nêu trên. Ngoài ra, giữ cần sa trên xe buýt trường học, trong cơ sở giáo dục hoặc tại hoạt động thể thao, văn hóa có trẻ em bị phạt tối đa 250.000 TT$ và 5 năm tù. Các quy định này cho thấy nhà làm luật đặt trọng tâm bảo vệ trẻ em và môi trường học đường cao hơn nhiều so với hành vi giữ lượng nhỏ thông thường."
+                ]
+            },
+            {
+                "h": "Hút nơi công cộng và lái xe khi bị ảnh hưởng",
+                "p": [
+                    "Hút hoặc sử dụng cần sa, nhựa cần sa tại nơi công cộng bị phạt tối đa 50.000 TT$. Chủ và người vận hành nơi công cộng có nghĩa vụ bảo đảm khách không hút tại cơ sở của mình, nên việc hút trong quán bar cũng bị cấm. Quy định về hút bao gồm cả thiết bị hút điện tử tạo hơi, vì vậy dùng vape cần sa nơi công cộng cũng là hành vi bị cấm; với thực phẩm chứa cần sa, cơ quan trợ giúp pháp lý của nước này lưu ý luật chưa rõ ràng vì khó đo lượng cần sa trong món ăn.",
+                    "Điều khiển hoặc kiểm soát thực tế xe cơ giới, máy bay hay tàu thủy khi đang bị ảnh hưởng bởi cần sa bị phạt tối đa 250.000 TT$ và tối đa 5 năm tù. Không giống rượu, cần sa không có một ngưỡng nồng độ lái xe cố định được nêu trong các nguồn đã đọc, nên việc xác định tình trạng bị ảnh hưởng phụ thuộc vào đánh giá của cơ quan thực thi và tòa án. Đây là điểm người lái xe cần đặc biệt thận trọng."
+                ]
+            },
+            {
+                "h": "Xóa án tích cũ và khoảng trống cấp phép",
+                "p": [
+                    "Luật cũng mở đường xử lý các vụ việc cũ: người từng bị buộc tội giữ dưới 60 gram cần sa hoặc dưới 10 gram nhựa trước khi sửa đổi có thể xin tòa đình chỉ nếu vụ việc còn đang chờ xử; người đã bị kết án vì giữ dưới 100 gram hoặc dưới 14 gram nhựa có thể đề nghị Ủy viên Cảnh sát xóa khỏi hồ sơ. Sau khi được xóa, người đó còn có thể xin ân xá theo Điều 87 Hiến pháp.",
+                    "Trong khi đó, Đạo luật Kiểm soát Cần sa năm 2022, văn bản dự kiến cấp phép cho mục đích y tế, nghiên cứu và tôn giáo, theo các nguồn đã đọc vẫn chưa được tuyên bố có hiệu lực tính tới cuối năm 2026, nên chưa hình thành thị trường cấp phép như kỳ vọng. Bài viết này chưa khẳng định thời điểm đạo luật đó sẽ có hiệu lực, vì các nguồn hiện có chỉ ghi nhận tình trạng chờ tuyên bố. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Legal Aid and Advisory Authority (Trinidad và Tobago) — The Decriminalization of Marijuana: The Do's and Don'ts",
+                "link": "https://laaa.org.tt/news-and-events/148-the-decriminalization-of-marijuana-the-dos-and-donts"
+            },
+            {
+                "ten": "Parliament of Trinidad and Tobago — Dangerous Drugs (Amendment) Act, 2019 (Act No. 24 of 2019)",
+                "link": "https://www.ttparliament.org/wp-content/uploads/2022/01/a2019-24g.pdf"
+            },
+            {
+                "ten": "Law Office TT — Is marijuana legal in Trinidad and Tobago, and how much?",
+                "link": "https://lawofficett.com/commentary/criminal/is-marijuana-legal"
+            }
+        ]
+    },
+    {
+        "id": "tn-sec-khong-du-tien-5000-dinar",
+        "nuoc": "tn",
+        "tieuDe": "Tunisia: séc không đủ tiền từ 5.000 dinar trở xuống không còn là tội hình sự, ngân hàng phải trả thay",
+        "tomTat": "Luật số 2024-41 của Tunisia, áp dụng cho séc từ ngày 02/02/2025, đặt trần 30.000 dinar cho mỗi tờ séc, bắt buộc mẫu séc mới có mã QR và nền tảng kiểm tra TuniChèque. Séc thiếu tiền từ 5.000 dinar trở xuống không còn bị truy cứu hình sự, trong khi mức trên 5.000 dinar chỉ khởi tố theo đơn của người thụ hưởng sau hòa giải.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Vue_de_Tunis.jpg/960px-Vue_de_Tunis.jpg",
+        "muc": [
+            {
+                "h": "Luật 2024-41 và mốc áp dụng 02/02/2025",
+                "p": [
+                    "Luật số 2024-41 ngày 02/08/2024 sửa đổi Bộ luật Thương mại của Tunisia, đặc biệt các điều 410 đến 412 và điều 732, được công bố trên Công báo (JORT) cùng ngày. Các quy định về séc có hiệu lực sáu tháng sau, tức ngày 02/02/2025. Trước cải cách, séc thường được dùng như công cụ trả chậm, với sức ép hình sự rất lớn khi séc bị trả lại vì thiếu tiền; luật mới chuyển trọng tâm sang kiểm tra trước khi giao dịch và giảm hình sự hóa các khoản nhỏ.",
+                    "Mục tiêu thể hiện rõ trong cấu trúc luật: một mặt bảo vệ người thụ hưởng bằng cơ chế kiểm tra quỹ và trách nhiệm của ngân hàng ở ngưỡng thấp, mặt khác vẫn giữ chế tài hình sự nhưng nhẹ hơn cho khoản lớn. Reuters sau đó ghi nhận tiền mặt lưu thông tại Tunisia tăng mạnh và các nhà phân tích cho rằng luật séc chặt chẽ hơn là một yếu tố khiến người dân giữ tiền mặt nhiều hơn, cho thấy cải cách có tác động hành vi đáng kể."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Vue_ville_Tunis.jpg/960px-Vue_ville_Tunis.jpg"
+            },
+            {
+                "h": "Mẫu séc mới: trần 30.000 dinar, ghi tên người thụ hưởng, mã QR",
+                "p": [
+                    "Sổ séc cũ không còn được dùng. Mỗi tờ séc mới có hạn mức do ngân hàng ấn định theo uy tín tín dụng của khách hàng nhưng không bao giờ vượt 30.000 dinar Tunisia (TND) cho một tờ, và cả cuốn sổ séc cũng có trần tổng. Séc phải in thời hạn hiệu lực tối thiểu sáu tháng, mặc định là séc gạch chéo để trả vào tài khoản thay vì trả tiền mặt, ghi rõ tên người thụ hưởng thay cho séc vô danh, và mang mã QR liên kết dữ liệu kiểm tra điện tử.",
+                    "Ngân hàng Trung ương Tunisia vận hành nền tảng thống nhất TuniChèque mà mọi ngân hàng phải tham gia. Người thụ hưởng có thể kiểm tra miễn phí xem tài khoản có đủ tiền hay không, séc có bị báo mất, bị chặn thanh toán, tài khoản có bị đóng hoặc bị cấm phát hành séc hay không; đồng thời có thể yêu cầu phong tỏa, giữ lại số tiền cho mình và nhận thông báo về tình trạng tờ séc. Đây là thay đổi thực tiễn lớn nhất đối với thương nhân."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ave_Habib_Bourguiba%2C_Tunis.JPG/960px-Ave_Habib_Bourguiba%2C_Tunis.JPG"
+            },
+            {
+                "h": "Ngưỡng 5.000 dinar: ngân hàng trả thay sau 7 ngày làm việc",
+                "p": [
+                    "Với séc từ 5.000 TND trở xuống mà tài khoản không đủ tiền, hành vi không còn là tội hình sự. Thay vào đó, ngân hàng của người phát hành bị coi là bên mắc nợ đối với số tiền thiếu: nếu sau bảy ngày làm việc kể từ khi xuất trình mà người phát hành vẫn không bổ sung tiền, ngân hàng phải trả cho người thụ hưởng rồi tự thu hồi từ khách hàng của mình. Séc drawn trên tài khoản ngoại tệ hoặc dinar chuyển đổi bị loại trừ khỏi cơ chế này.",
+                    "Một số bình luận cho rằng sự bảo vệ này gắn với điều kiện séc đúng mẫu mới và đã được kiểm tra trên nền tảng, nên thương nhân được khuyến nghị luôn kiểm tra TuniChèque và xác nhận với ngân hàng cách áp dụng cho từng trường hợp. Nói cách khác, ngưỡng 5.000 dinar không có nghĩa là khoản nợ biến mất; nó chỉ chuyển rủi ro thu hồi từ người thụ hưởng sang ngân hàng trong giới hạn luật định."
+                ]
+            },
+            {
+                "h": "Trên 5.000 dinar: hòa giải trước, tối đa 2 năm tù",
+                "p": [
+                    "Với séc trên 5.000 TND thiếu tiền, thủ tục chỉ bắt đầu khi người thụ hưởng khiếu nại, thay vì tự động truy tố như trước. Trước khi truy cứu, công tố viên phải thử hòa giải giữa người phát hành và người thụ hưởng; người phát hành có chín tháng để thanh toán, có thể gia hạn tối đa ba tháng, và việc thanh toán xong sẽ chấm dứt thủ tục. Ngân hàng cấp giấy chứng nhận không thanh toán và người phát hành về nguyên tắc bị cấm dùng séc.",
+                    "Khung phạt mới là tối đa hai năm tù và phạt tiền bằng 20% số tiền ghi trên séc, giảm mạnh so với mức năm năm tù và 40% theo điều 411 cũ. Với người phạm tội lần đầu, thẩm phán có thể thay tù bằng lao động công ích, và việc dàn xếp vẫn có thể thực hiện ngay cả sau khi đã có phán quyết. Sự giảm nhẹ này phản ánh chủ trương không biến khó khăn tài chính thành án tù dài, nhưng vẫn giữ sức răn đe cho khoản lớn."
+                ]
+            },
+            {
+                "h": "Séc bảo đảm bị cấm và bài học cho thương nhân",
+                "p": [
+                    "Điểm gây sốc nhất với thói quen cũ là phát hành hoặc nhận séc với tư cách bảo đảm đều bị xử phạt, và các kế hoạch trả góp bằng séc ghi ngày sau cũng bị nhắm tới. Chồng séc cầm cố cho giao dịch tương lai không còn là vật bảo đảm an toàn mà trở thành rủi ro pháp lý cho cả hai phía. Thương nhân được khuyến nghị kiểm tra mọi tờ séc trên TuniChèque trước khi giao hàng, yêu cầu giữ tiền với khoản lớn, nộp séc nhanh và đa dạng hóa phương thức thanh toán như chuyển khoản, thẻ hoặc hối phiếu.",
+                    "Theo số liệu Ngân hàng Trung ương được một nguồn tổng hợp dẫn lại, tới cuối tháng 6/2026 giá trị thanh toán bằng séc đã giảm hơn 60% trong hai năm, trong khi chuyển khoản, hối phiếu và ghi nợ trực tiếp tăng lên. Con số này cho thấy luật không xóa bỏ séc nhưng đã thay đổi căn bản vai trò của nó trong thương mại Tunisia; người giao dịch vẫn cần đối chiếu văn bản chính thức và hướng dẫn của ngân hàng trước khi nhận séc. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "FactiPro — Bounced Cheque in Tunisia: What the New Law Changes (Law No. 2024-41)",
+                "link": "https://factipro.com/en/blog/tunisia-bounced-cheque-new-law/"
+            },
+            {
+                "ten": "Reuters — Tunisia's cash holdings hit a record $10.5 billion, straining banks",
+                "link": "https://www.reuters.com/world/africa/tunisias-cash-holdings-hit-record-105-billion-straining-banks-2026-08-24/"
+            }
+        ]
+    },
+    {
+        "id": "tm-luat-tai-san-ao-2026",
+        "nuoc": "tm",
+        "tieuDe": "Turkmenistan: luật tài sản ảo có hiệu lực từ 01/01/2026, cấp phép sàn giao dịch và đào tiền mã hóa",
+        "tomTat": "Turkmenistan đã ban hành Luật về Tài sản ảo, được ký cuối tháng 11/2025 và có hiệu lực từ ngày 01/01/2026, lần đầu đặt hoạt động tạo lập, lưu trữ, lưu thông tài sản số, sàn giao dịch và đào tiền mã hóa vào khung cấp phép của nhà nước. Tài sản ảo không được công nhận là tiền pháp định, tiền tệ hay chứng khoán.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Neutrality-Road-Ashgabat-2015.JPG/960px-Neutrality-Road-Ashgabat-2015.JPG",
+        "muc": [
+            {
+                "h": "Từ khoảng trống pháp lý tới luật chuyên ngành",
+                "p": [
+                    "Ngày 28/11/2025, hãng tin Trend dẫn nguồn Văn phòng Tổng thống Turkmenistan cho biết Tổng thống Serdar Berdimuhamedov đã ký Luật về Tài sản ảo, thiết lập khung pháp lý quốc gia cho việc sử dụng và quản lý công nghệ tài sản số. Một bản tóm tắt toàn văn luật ghi luật được thông qua ngày 22/11/2025, mang số 298 và có hiệu lực ngày 01/01/2026; Reuters cũng đưa tin luật có hiệu lực từ ngày 01/01. Hai mốc ký và thông qua khác nhau vài ngày giữa các nguồn, nhưng ngày hiệu lực 01/01/2026 thống nhất.",
+                    "Luật nằm trong lộ trình số hóa rộng hơn của Turkmenistan, gắn với Khái niệm phát triển kinh tế số 2019-2025 và dự thảo Lộ trình quản lý tài sản ảo, triển khai công nghệ đào tiền mã hóa giai đoạn 2026-2030 được chính phủ xem xét ngày 22/11/2025. Với một quốc gia giàu khí đốt, việc hợp pháp hóa có kiểm soát đào tiền mã hóa và sàn giao dịch được xem là bước đa dạng hóa, nhưng dưới sự giám sát chặt của nhà nước."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Ashgabat%2C_new_avenue_-_panoramio.jpg/960px-Ashgabat%2C_new_avenue_-_panoramio.jpg"
+            },
+            {
+                "h": "Phạm vi điều chỉnh và các loại trừ quan trọng",
+                "p": [
+                    "Luật quy định cơ sở pháp lý, kinh tế và tổ chức cho hoạt động liên quan tài sản ảo, bao gồm tạo lập, phát hành, lưu trữ, lưu thông và sử dụng. Văn bản đưa ra định nghĩa chính thức cho các khái niệm như chuỗi khối (blockchain), token số và token không thể thay thế (NFT), đào tiền mã hóa, thiết bị đào, hợp đồng thông minh và nhà cung cấp dịch vụ tài sản ảo. Việc định nghĩa rõ giúp cơ quan quản lý phân loại hoạt động để cấp phép và giám sát.",
+                    "Đồng thời luật nói rõ phạm vi không mở rộng tới chứng khoán, tiền tệ, tiền điện tử, tiền gửi ngân hàng hay hoạt động cờ bạc. Quan trọng hơn, tài sản ảo không phải là tiền pháp định, không phải tiền tệ và không phải chứng khoán tại Turkmenistan; chúng được đối xử như tài sản số thuộc quyền sở hữu. Điều này có nghĩa người dân không thể buộc đối tác nhận tiền mã hóa như tiền thanh toán hợp pháp, và các quy định về tiền tệ vẫn tách biệt."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Panorama_of_Ashgabat.jpg/960px-Panorama_of_Ashgabat.jpg"
+            },
+            {
+                "h": "Đào tiền mã hóa: phân biệt quy mô công nghiệp và cá nhân",
+                "p": [
+                    "Luật phân biệt đào tiền mã hóa quy mô công nghiệp với đào cá nhân, đồng thời đặt yêu cầu đối với nhà vận hành sàn và nền tảng giao dịch tiền mã hóa. Reuters mô tả đây là luật hợp pháp hóa và quản lý tài sản số, bao gồm cấp phép cho sàn giao dịch tiền mã hóa và công ty đào tiền mã hóa. Cách tiếp cận này khác với mô hình cấm đoán: hoạt động được phép nhưng phải đi qua cửa cấp phép.",
+                    "Các nguồn tổng hợp cho biết cả cư dân và tổ chức nước ngoài đều có thể vận hành dịch vụ đào và sàn giao dịch được cấp phép, dưới sự giám sát của Ngân hàng Trung ương Turkmenistan cùng các cơ quan nhà nước liên quan. Tuy nhiên, chi tiết điều kiện vốn, tiêu chuẩn kỹ thuật và mức phí cấp phép cần đối chiếu văn bản luật và nghị định hướng dẫn; bài viết chưa khẳng định các ngưỡng cụ thể vì các nguồn đã đọc chưa nêu đầy đủ."
+                ]
+            },
+            {
+                "h": "Kiểm soát chặt: định danh khách hàng và cấm ví ẩn danh",
+                "p": [
+                    "Khung quản lý được mô tả là kiểm soát nhà nước rất chặt. Các tổ chức được cấp phép phải tuân thủ quy định biết khách hàng (KYC) và chống rửa tiền (AML), bao gồm cấm hoàn toàn ví và giao dịch ẩn danh theo một nguồn tổng hợp thị trường. Ngân hàng Trung ương có vai trò trung tâm trong việc cho phép sổ cái phân tán hoặc vận hành hạ tầng chuỗi khối của riêng mình, và mọi sàn giao dịch, dịch vụ lưu ký đều phải có giấy phép của ngân hàng trung ương.",
+                    "Một số nguồn còn cho biết chính phủ có thể dừng, hủy hoặc buộc hoàn tiền các đợt phát hành token, và tổ chức tín dụng bị cấm cung cấp dịch vụ tiền mã hóa. Những chi tiết này cho thấy Turkmenistan chọn mô hình mở cửa có điều kiện: công nghệ được công nhận, nhưng quyền quyết định cuối cùng nằm trong tay cơ quan nhà nước, và người dùng không có không gian ẩn danh như ở một số thị trường khác."
+                ]
+            },
+            {
+                "h": "Ý nghĩa thực tiễn và điểm chưa rõ",
+                "p": [
+                    "Đối với doanh nghiệp, luật tạo ra con đường hợp pháp để xin phép đào và vận hành sàn thay vì hoạt động trong vùng xám, đồng thời đặt nghĩa vụ tuân thủ KYC/AML ngay từ đầu. Đối với người dùng cá nhân, thông điệp chính là tài sản ảo chỉ là tài sản số, không thay thế đồng manat, và giao dịch qua kênh không cấp phép có thể đối mặt rủi ro pháp lý mà các nguồn hiện có chưa mô tả đầy đủ chế tài.",
+                    "Vì luật mới có hiệu lực từ 01/01/2026 và lộ trình triển khai kéo dài tới 2030, nhiều quy định chi tiết sẽ phụ thuộc vào văn bản dưới luật của Ngân hàng Trung ương và chính phủ. Người quan tâm cần theo dõi bản chính thức tiếng Turkmen hoặc tiếng Nga trên cổng thông tin chính phủ trước khi đầu tư thiết bị đào hay mở tài khoản tại sàn. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Trend News Agency — Turkmenistan adopts new law regulating virtual assets",
+                "link": "https://www.trend.az/business/4123131.html"
+            },
+            {
+                "ten": "News Central Asia (nCa) — Law of Turkmenistan 'On Virtual Assets'",
+                "link": "https://www.newscentralasia.net/2025/12/05/law-of-turkmenistan-on-virtual-assets/"
+            },
+            {
+                "ten": "Inside Telecom / Reuters — Turkmenistan passes law regulating cryptocurrency mining and exchanges",
+                "link": "https://insidetelecom.com/turkmenistan-passes-law-regulating-cryptocurrency-mining-and-exchanges/"
+            }
+        ]
+    },
+    {
+        "id": "tv-hien-phap-2023-nha-nuoc-vinh-vien",
+        "nuoc": "tv",
+        "tieuDe": "Tuvalu: Hiến pháp 2023 tuyên bố nhà nước tồn tại vĩnh viễn dù mất lãnh thổ vì biến đổi khí hậu",
+        "tomTat": "Hiến pháp sửa đổi của Tuvalu có hiệu lực từ 01/10/2023 tuyên bố nhà nước Tuvalu tồn tại vĩnh viễn bất chấp tác động biến đổi khí hậu làm mất lãnh thổ vật lý, đồng thời cố định vùng biển và đường cơ sở. Văn bản cũng cấm phân biệt đối xử theo giới tính và khuyết tật, công nhận hội đồng trưởng lão Falekaupule và cải cách tư pháp.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Funafuti.jpg/960px-Funafuti.jpg",
+        "muc": [
+            {
+                "h": "Hiến pháp mới có hiệu lực ngày Quốc khánh 01/10/2023",
+                "p": [
+                    "Quốc hội Tuvalu thông qua Đạo luật Hiến pháp Tuvalu 2023 với sự nhất trí vào tháng 9/2023, và các sửa đổi có hiệu lực ngày 01/10/2023, đúng kỷ niệm 45 năm độc lập. Đây là kết quả quá trình rà soát hiến pháp bắt đầu từ tháng 11/2016, qua hai chính phủ, với Ủy ban chọn lọc của Quốc hội được thành lập tháng 7/2020. Đạo luật hợp nhất mọi sửa đổi từ năm 2008 và bổ sung bốn nhóm nội dung: khủng hoảng khí hậu và tư cách nhà nước, ổn định quản trị, cải cách tư pháp, quyền và văn hóa.",
+                    "Tuvalu là quốc đảo san hô thấp ở Thái Bình Dương, nơi nước biển dâng đe dọa trực tiếp đất ở, nước ngọt và sinh kế. Việc đưa biến đổi khí hậu vào hiến pháp, văn bản pháp lý cao nhất, là bước đi được mô tả là tiên phong, nhằm củng cố vị thế pháp lý của nước này trong đàm phán khí hậu quốc tế và bảo vệ các quyền lợi biển đảo ngay cả trong kịch bản xấu nhất."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Funafuti_township.jpg/960px-Funafuti_township.jpg"
+            },
+            {
+                "h": "Nhà nước vĩnh viễn và đường cơ sở không đổi",
+                "p": [
+                    "Điều khoản then chốt tuyên bố Nhà nước Tuvalu, trong khuôn khổ lịch sử, văn hóa và pháp lý của mình, sẽ tồn tại vĩnh viễn trong tương lai bất chấp tác động của biến đổi khí hậu hoặc các nguyên nhân khác gây mất lãnh thổ vật lý. Hiến pháp cũng khẳng định tọa độ đường cơ sở nêu trong phụ lục giữ nguyên, không thay đổi dù mực nước thấp rút lui hay đặc điểm địa lý bờ biển, đảo thay đổi do nước biển dâng, trừ khi Quốc hội quy định khác bằng đạo luật.",
+                    "Các vùng biển, tư cách nhà nước và các quyền lợi khác được tuyên bố là vĩnh viễn. Về mặt pháp lý quốc tế, tuyên bố đơn phương trong hiến pháp không tự động buộc các nước khác công nhận, nên Tuvalu đồng thời thúc đẩy công nhận song phương và đa phương. Ý kiến tư vấn của Tòa án Công lý Quốc tế về biến đổi khí hậu ngày 23/07/2025, theo một nguồn phân tích, cũng nêu việc mất một yếu tố cấu thành không nhất thiết làm một nhà nước đã thành lập bị tiêu vong."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Tuvalu_Funafuti_atoll_beach.jpg/960px-Tuvalu_Funafuti_atoll_beach.jpg"
+            },
+            {
+                "h": "Ổn định chính trị: hạn chế bỏ phiếu bất tín nhiệm",
+                "p": [
+                    "Để tăng ổn định quản trị, Quốc hội nay phải họp hai lần trong 12 tháng thay vì một lần như trước, và từ một nửa số nghị sĩ trở lên có thể yêu cầu triệu tập kỳ họp nếu kỳ họp không diễn ra đúng lịch. Bỏ phiếu bất tín nhiệm không được tổ chức trong 12 tháng đầu và 12 tháng cuối của nhiệm kỳ Quốc hội, nhằm giảm thay đổi chính phủ liên tục và tăng hiệu quả giám sát.",
+                    "Hiến pháp cũng làm rõ định nghĩa, chức năng và nhiệm kỳ của chính phủ lâm thời, mở thêm cơ chế bãi nhiệm nghị sĩ mất năng lực, và điều chỉnh cách đề cử Toàn quyền để luân phiên cân bằng giữa tám đảo của đất nước. Những thay đổi này phản ánh đặc thù một quốc gia rất nhỏ, nơi bất ổn chính trị có thể làm tê liệt bộ máy nhà nước vốn mỏng."
+                ]
+            },
+            {
+                "h": "Cải cách tư pháp và phi thực dân hóa",
+                "p": [
+                    "Trước đây, để trở thành thẩm phán Tòa án Tối cao, một người phải từng giữ chức vụ tư pháp ở một nước có hệ thống pháp luật tương tự Tuvalu, khiến công dân Tuvalu gần như không thể làm thẩm phán tối cao ngay tại nước mình dù đã là thẩm phán cấp dưới, luật sư biện hộ hay luật sư tư vấn. Sửa đổi 2023 bỏ yêu cầu đó; người Tuvalu từng hành nghề các chức danh trên trong nước nay đủ điều kiện.",
+                    "Tính độc lập tư pháp cũng được tăng cường bằng cách loại bỏ vai trò của Nội các trong bổ nhiệm và đình chỉ thẩm phán Tòa án Tối cao. Thẩm phán do nguyên thủ quốc gia bổ nhiệm theo tư vấn của Ủy ban Dịch vụ Tư pháp, gồm Chủ tịch Ủy ban Dịch vụ Công, Thư ký Chính phủ, Tổng chưởng lý, Ủy viên Cảnh sát và Chủ tịch Giáo hội Cơ đốc Tuvalu. Cách thiết kế này vừa giảm can thiệp hành pháp vừa giữ yếu tố cộng đồng địa phương."
+                ]
+            },
+            {
+                "h": "Quyền, văn hóa và Hiệp ước Falepili với Australia",
+                "p": [
+                    "Hiến pháp bổ sung Hiến chương Nghĩa vụ và Trách nhiệm bên cạnh Tuyên ngôn Nhân quyền, nhấn mạnh cá nhân vừa là chủ thể quyền vừa là thành viên cộng đồng có nghĩa vụ với nhau. Falekaupule, hội đồng trưởng lão của tám đảo, được công nhận là cơ quan quản trị truyền thống; Tuvalu được tuyên bố là quốc gia Cơ đốc giáo. Đồng thời, hiến pháp cấm phân biệt đối xử đối với người khuyết tật và trên cơ sở giới tính, dù một nguồn tin lưu ý việc bảo vệ này được đặt trong cân bằng với giá trị truyền thống.",
+                    "Song song với hiến pháp, Hiệp ước Liên minh Falepili giữa Tuvalu và Australia ký ngày 09/11/2023 và có hiệu lực ngày 28/08/2024 mở lộ trình di cư theo bốc thăm tối đa 280 suất mỗi năm cho công dân Tuvalu. Kết hợp hiến pháp tuyên bố nhà nước vĩnh viễn, công nhận quốc tế và lộ trình di cư, Tuvalu đang xây dựng một chiến lược pháp lý nhiều lớp trước nguy cơ mất đất; hiệu quả cuối cùng vẫn phụ thuộc vào sự công nhận của cộng đồng quốc tế. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Devpolicy Blog (Australian National University) — Tuvalu Constitution updated: culture, climate change and decolonisation",
+                "link": "https://devpolicy.org/tuvalu-constitution-updated-culture-climate-change-and-decolonisation-20230921/"
+            },
+            {
+                "ten": "Pacific Islands Report — Tuvalu's 2023 Constitution",
+                "link": "https://pireport.org/2024/05/18/tuvalus-2023-constitution/?amp=1"
+            },
+            {
+                "ten": "PINA — Tuvalu outlaws discrimination on basis of sex, disability in new constitution",
+                "link": "https://pina.com.fj/2023/10/04/tuvalu-outlaws-discrimination-on-basis-of-sex-disability-in-new-constitution/"
+            }
+        ]
+    },
+    {
+        "id": "ug-luat-chong-dong-tinh-2023",
+        "nuoc": "ug",
+        "tieuDe": "Uganda: luật chống đồng tính 2023 giữ khung tù chung thân và tử hình cho trường hợp tăng nặng sau phán quyết 2024",
+        "tomTat": "Đạo luật Chống đồng tính năm 2023 của Uganda quy định tù chung thân cho quan hệ tình dục đồng giới, tử hình cho trường hợp tăng nặng và tối đa 20 năm tù cho hành vi cổ xúy. Ngày 03/04/2024, Tòa Hiến pháp chỉ hủy bốn điều khoản, giữ nguyên phần cốt lõi của luật.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Kampala_from_old_mosque.jpg/960px-Kampala_from_old_mosque.jpg",
+        "muc": [
+            {
+                "h": "Từ Bộ luật Hình sự thời thuộc địa tới đạo luật 2023",
+                "p": [
+                    "Hình sự hóa quan hệ đồng giới ở Uganda không bắt đầu năm 2023: Điều 145 Bộ luật Hình sự năm 1950 thời thuộc địa Anh đã phạt quan hệ tình dục giữa nam giới tới tù chung thân, và năm 2000 Quốc hội mở rộng sang quan hệ giữa phụ nữ. Đạo luật Chống đồng tính năm 2023 (Anti-Homosexuality Act, Act No. 6 of 2023), được Tổng thống Yoweri Museveni ký ngày 26/05/2023 sau khi Quốc hội thông qua lại ngày 02/05/2023, bổ sung các tội danh chi tiết và khung phạt nặng hơn trên nền cũ.",
+                    "Luật cấm mọi hình thức quan hệ tình dục giữa người cùng giới và cấm cổ xúy hay công nhận quan hệ đó. Đây được mô tả là một trong những đạo luật khắc nghiệt nhất thế giới đối với người LGBT, và đã bị Hoa Kỳ, Anh, Canada, Đức, Liên minh châu Âu cùng nhiều tổ chức phi chính phủ lên án. Việc hiểu luật cần tách bạch giữa hành vi tình dục, hành vi mưu toan, hôn nhân đồng giới và hành vi cổ xúy, vì mỗi nhóm có khung phạt riêng."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/KampalaSkyline.jpg/960px-KampalaSkyline.jpg"
+            },
+            {
+                "h": "Tội cơ bản: tù chung thân, mưu toan tối đa 10 năm",
+                "p": [
+                    "Người thực hiện hành vi tình dục với người cùng giới, hoặc tự nhận là thực hiện hành vi đó, bị phạt tối đa tù chung thân; sự đồng thuận giữa người trưởng thành không phải là căn cứ bào chữa. Hành vi mưu toan phạm tội đồng tính bị phạt tối đa 10 năm tù ngay cả khi chưa chứng minh được hành vi hoàn thành, một điểm bị phê phán vì luật không định nghĩa chi tiết thế nào là mưu toan, trao quyền tùy nghi lớn cho cơ quan truy tố.",
+                    "Hôn nhân và kết hợp dân sự đồng giới bị xử lý riêng: người bước vào hoặc mưu toan bước vào quan hệ như vậy bị tối đa 10 năm tù, và người chủ trì, thực hiện nghi lễ cũng chịu cùng khung. Người biết mà cho phép sử dụng nhà, đất hay cơ sở cho hành vi đồng giới bị tối đa 7 năm tù, quy định chạm tới chủ khách sạn, chủ nhà cho thuê và người quản lý bất động sản dù họ không có mặt tại hiện trường."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kampala_WV_banner.jpg/960px-Kampala_WV_banner.jpg"
+            },
+            {
+                "h": "Trường hợp tăng nặng và án tử hình",
+                "p": [
+                    "Tội đồng tính tăng nặng bị phạt tử hình khi có một trong các tình tiết như nạn nhân dưới 18 tuổi, nạn nhân cao tuổi hoặc khuyết tật, người phạm tội ở vị trí quyền lực đối với nạn nhân, tái phạm nhiều lần, dùng ma túy hay chất kích thích để chế ngự nạn nhân, hoặc nạn nhân là thành viên gia đình. Mưu toan phạm tội tăng nặng bị tối đa 14 năm tù theo một nguồn tổng hợp.",
+                    "Cần lưu ý một điểm các nguồn chưa thống nhất trong cách trình bày: văn bản gốc liệt kê người sống chung với HIV là tình tiết tăng nặng, nhưng điều khoản tương ứng, Điều 3(2)(c), nằm trong số bốn điều khoản bị Tòa Hiến pháp hủy năm 2024. Vì vậy bài viết không khẳng định tình tiết HIV còn hiệu lực; người đọc cần đối chiếu văn bản luật sau phán quyết. Tính tới giữa năm 2025, các nguồn cho biết chưa có người nào bị tuyên án tử hình theo điều khoản tăng nặng, và Uganda không có vụ hành quyết nào được ghi nhận từ năm 2005."
+                ]
+            },
+            {
+                "h": "Cổ xúy bị phạt tối đa 20 năm, tổ chức bị rút giấy phép",
+                "p": [
+                    "Hành vi cổ xúy đồng tính được định nghĩa rộng, bao gồm tài trợ, bảo trợ, xuất bản hoặc phát sóng tài liệu khuyến khích quan hệ đồng giới, bị phạt tối đa 20 năm tù đối với cá nhân. Tổ chức bị kết án có thể bị hủy giấy phép hoạt động tối đa 10 năm, điều đặc biệt ảnh hưởng tới các tổ chức phi chính phủ trong lĩnh vực y tế, giáo dục và nhân quyền nhận tài trợ quốc tế.",
+                    "Ngôn ngữ mơ hồ của tội cổ xúy khiến nhiều tổ chức không chắc chương trình hay thông điệp nào có thể bị truy cứu. Các báo cáo nhân quyền còn ghi nhận việc dùng mạng xã hội và ứng dụng hẹn hò để giăng bẫy người LGBT, với tin nhắn bị dùng làm chứng cứ bắt giữ. Đây là khía cạnh thực thi khiến luật tác động vượt xa hành vi tình dục riêng tư."
+                ]
+            },
+            {
+                "h": "Phán quyết 03/04/2024 và hệ quả quốc tế",
+                "p": [
+                    "Ngày 03/04/2024, Tòa Hiến pháp Uganda tuyên đạo luật hợp hiến ngoại trừ bốn điều khoản: các Điều 3(2)(c), 9, 11(2)(d) và 14. Trong số bị hủy có nghĩa vụ bắt buộc báo cáo người bị nghi là đồng tính cho cảnh sát trong 24 giờ và các hạn chế tiếp cận chăm sóc y tế. Tòa bác bỏ các thách thức còn lại về bình đẳng, riêng tư, tự do biểu đạt và quyền làm việc; án tử hình cho trường hợp tăng nặng, tù chung thân cho tội cơ bản và 20 năm cho cổ xúy đều được giữ nguyên. Kháng cáo lên Tòa Tối cao vẫn đang chờ xử theo các nguồn tới giữa năm 2025.",
+                    "Về kinh tế, Hoa Kỳ áp dụng hạn chế thị thực và trừng phạt một số quan chức, chuyển hướng hơn 5 triệu USD tài trợ PEPFAR, và Uganda mất điều kiện hưởng ưu đãi AGOA từ 01/01/2024; Ngân hàng Thế giới đóng băng cho vay mới khoảng hai năm trước khi dỡ bỏ tháng 6/2025 sau khi thống nhất biện pháp chống phân biệt đối xử trong dự án. Trong hai năm đầu, ít nhất 122 vụ bắt giữ liên quan đã được báo cáo, ảnh hưởng 197 người. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "LegalClarity — Uganda's Homosexuality Law: Offenses and Penalties",
+                "link": "https://legalclarity.org/ugandas-homosexuality-law-offenses-and-penalties/"
+            },
+            {
+                "ten": "Access Now — How Uganda's anti-LGBTQ+ laws lead to entrapment",
+                "link": "https://www.accessnow.org/uganda-anti-lgbtq-entrapment-laws/"
+            }
+        ]
+    },
+    {
+        "id": "ua-luat-dong-vien-2024-tuoi-25",
+        "nuoc": "ua",
+        "tieuDe": "Ukraine: luật động viên 2024 hạ tuổi gọi nhập ngũ xuống 25, nam giới 18-60 phải mang giấy đăng ký quân sự",
+        "tomTat": "Luật động viên mới của Ukraine được Quốc hội thông qua ngày 11/04/2024, Tổng thống ký ngày 16/04/2024 và có hiệu lực giữa tháng 5/2024, hạ tuổi động viên từ 27 xuống 25 và yêu cầu nam giới 18-60 luôn mang giấy đăng ký quân sự. Luật bỏ quy định giải ngũ sau 36 tháng từng có trong dự thảo.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kyiv_montage.png/960px-Kyiv_montage.png",
+        "muc": [
+            {
+                "h": "Quá trình thông qua trong bối cảnh chiến tranh",
+                "p": [
+                    "Ngày 11/04/2024, Verkhovna Rada, Quốc hội Ukraine, thông qua dự luật số 10449 về cải thiện một số vấn đề động viên, đăng ký quân sự và nghĩa vụ quân sự với 283 phiếu ủng hộ. Tổng thống Volodymyr Zelenskyy ký luật ngày 16/04/2024. Luật có hiệu lực một tháng sau khi công bố; một hãng luật ghi luật công bố trên báo Holos Ukrainy ngày 17/04/2024 nên hiệu lực từ 18/05/2024, trong khi một nguồn tin khác ghi 16/05/2024. Bài viết ghi nhận sự khác nhau này và lấy mốc giữa tháng 5/2024 làm thời điểm áp dụng.",
+                    "Thay đổi gây tranh luận nhất so với dự thảo ban đầu là việc bỏ quy định giải ngũ và luân chuyển quân nhân sau 36 tháng phục vụ mà không cần quyết định bổ sung của Bộ Tổng tư lệnh. Ủy ban An ninh và Quốc phòng đã loại bỏ nội dung này ở lần đọc thứ hai và Quốc hội yêu cầu Nội các trình một đạo luật riêng về giải ngũ, luân chuyển. Điều đó khiến nhiều quân nhân đang phục vụ từ đầu cuộc xâm lược toàn diện chưa có mốc kết thúc nghĩa vụ rõ ràng trong chính văn bản này."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Kiev_-_panoramio_%2880%29.jpg/960px-Kiev_-_panoramio_%2880%29.jpg"
+            },
+            {
+                "h": "Tuổi động viên 25-60 và huấn luyện cơ bản 18-25",
+                "p": [
+                    "Luật quy định nam công dân từ 25 đến 60 tuổi thuộc diện động viên. Trước đó, một đạo luật riêng hạ tuổi đăng ký tối đa từ 27 xuống 25, được Quốc hội thông qua ngày 30/05/2023 nhưng tới 02/04/2024 mới được Tổng thống ký, cho phép huy động nhóm 25-26 tuổi. Chỉ nam giới trên tuổi nghĩa vụ bắt buộc, cùng nam giới 18-25 đã có kinh nghiệm quân sự trước đó, mới bị động viên cho nỗ lực chiến tranh theo cách giải thích của báo chí Ukraine.",
+                    "Thay cho nghĩa vụ quân sự bắt buộc kiểu cũ, công dân 18-25 tuổi trải qua huấn luyện quân sự cơ bản hoặc phục vụ quân sự cơ bản, dự kiến bắt đầu từ 01/09/2025, với năm thực hiện do công dân tự chọn trước tuổi 24. Người dưới 25 đã hoàn thành huấn luyện cơ bản không bị gọi phục vụ trong thời gian động viên, tức động viên dưới 25 tuổi về nguyên tắc là tự nguyện. Phụ nữ không bị động viên cưỡng bức; việc tham gia huấn luyện cơ bản đối với nữ là tự nguyện."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Panorama_of_Podil.jpg/960px-Panorama_of_Podil.jpg"
+            },
+            {
+                "h": "Nghĩa vụ mang giấy tờ và cập nhật dữ liệu trong 60 ngày",
+                "p": [
+                    "Cho tới khi động viên được thu hồi, nam giới 18-60 tuổi phải luôn mang theo giấy đăng ký quân sự và xuất trình theo yêu cầu của cảnh sát, cán bộ trung tâm tuyển quân hoặc biên phòng, kể cả tại điểm kiểm soát và dải biên giới. Tất cả người thuộc diện nghĩa vụ phải cập nhật dữ liệu cá nhân cho trung tâm tuyển quân trong 60 ngày kể từ khi luật có hiệu lực, gồm địa chỉ cư trú, số điện thoại và thư điện tử, qua trung tâm, trung tâm dịch vụ hành chính hoặc tủ điện tử của người đăng ký.",
+                    "Nghĩa vụ cập nhật cũng áp dụng cho người đang ở nước ngoài, qua thư điện tử của trung tâm tuyển quân hoặc điện thoại. Dịch vụ lãnh sự cho nam giới ở nước ngoài gắn với việc xuất trình giấy đăng ký quân sự. Công dân cư trú thường xuyên ở nước ngoài cũng phải đăng ký quân sự tại Ukraine. Các quy định này nhằm bịt khoảng trống dữ liệu nhân lực mà chính phủ cho là cản trở việc bổ sung quân số năm 2024."
+                ]
+            },
+            {
+                "h": "Sổ đăng ký điện tử và bãi bỏ phân loại đủ sức khỏe hạn chế",
+                "p": [
+                    "Cùng đợt, Tổng thống ký luật về sổ đăng ký thống nhất người đăng ký, người thuộc diện nghĩa vụ và quân nhân dự bị, tạo tủ điện tử và giấy đăng ký quân sự số. Bộ Quốc phòng được tiếp cận số điện thoại, thư điện tử và nhiều dữ liệu bổ sung như tình trạng khuyết tật, kinh nghiệm chuyên môn, ngoại ngữ, quyền hoãn, kết quả khám sức khỏe và giấy phép lái xe; luật không yêu cầu sự đồng ý của người đăng ký cho việc lưu trữ, xử lý các dữ liệu này.",
+                    "Phân loại đủ sức khỏe hạn chế bị bãi bỏ, chỉ còn hai nhóm kết luận y tế là đủ hoặc không đủ sức khỏe. Nam dân sự 25-55 tuổi được công nhận khuyết tật nhóm II và III từ khi bắt đầu xâm lược toàn diện, trừ quân nhân, phải khám lại để xác thực tình trạng. Người trước đây thuộc nhóm đủ sức khỏe một phần phải khám lại trong chín tháng, tới tháng 02/2025 theo dự thảo được báo chí mô tả."
+                ]
+            },
+            {
+                "h": "Miễn, hoãn và những điểm còn chờ luật riêng",
+                "p": [
+                    "Luật xác định rõ các nhóm được miễn hoặc hoãn động viên vì lý do sức khỏe và gia đình; người khuyết tật chỉ phục vụ theo hợp đồng nếu tự nguyện, người được thả khỏi bị giam cầm và người dưới 25 đã qua huấn luyện cơ bản cũng chỉ phục vụ theo nguyện vọng. Sinh viên đại học và sau đại học học liên tục được giữ quyền hoãn theo bản dự thảo cuối được mô tả. Nam giới dưới 60 chưa qua huấn luyện cơ bản hoặc chưa phục vụ quân sự sẽ không được vào công chức, trừ miễn trừ sức khỏe.",
+                    "Các chế tài đối với người không đến trung tâm tuyển quân theo giấy triệu tập, như hạn chế lái xe hay phong tỏa tài khoản, từng xuất hiện trong dự thảo và gây tranh luận về tính hiệu quả; bài viết không khẳng định mọi chế tài dự thảo đều nằm trong văn bản cuối, vì các nguồn đã đọc mô tả ở các giai đoạn khác nhau. Điểm chắc chắn là khung tuổi, nghĩa vụ giấy tờ và cập nhật dữ liệu đã trở thành trục chính của hệ thống động viên Ukraine từ tháng 5/2024. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Ukrinform — Zelensky signs mobilization bill into law",
+                "link": "https://www.ukrinform.net/rubric-polytics/3853071-zelensky-signs-mobilization-bill-into-law.html"
+            },
+            {
+                "ten": "Ukrainska Pravda — Zelenskyy signs bill on mobilisation",
+                "link": "https://www.Pravda.Com.Ua/eng/news/2024/04/16/7451485/"
+            },
+            {
+                "ten": "Kyiv Independent — Zelensky signs several laws on mobilization, making younger men eligible for draft",
+                "link": "https://kyivindependent.com/zelensky-signs-several-laws-on-mobilization/"
+            }
+        ]
+    },
+    {
+        "id": "uy-luat-chet-dignidad-2025",
+        "nuoc": "uy",
+        "tieuDe": "Uruguay: Luật Cái chết phẩm giá 2025 hợp pháp hóa trợ tử, nước đầu tiên ở Mỹ Latinh làm bằng đạo luật",
+        "tomTat": "Luật số 20.431 về Cái chết phẩm giá của Uruguay, được Thượng viện thông qua ngày 15/10/2025 và ban hành ngày 24/10/2025, cho phép người trưởng thành minh mẫn mắc bệnh nan y hoặc không thể chữa khỏi gây đau đớn không chịu nổi yêu cầu bác sĩ thực hiện trợ tử. Nghị định hướng dẫn có hiệu lực ngày 21/04/2026 và ca đầu tiên diễn ra tháng 5/2026.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/The_City_%28198895997%29.jpeg/960px-The_City_%28198895997%29.jpeg",
+        "muc": [
+            {
+                "h": "Năm năm tranh luận và cuộc bỏ phiếu lịch sử",
+                "p": [
+                    "Dự luật trợ tử lần đầu được trình tháng 3/2020 dưới thời Tổng thống Luis Lacalle Pou nhưng bị hoãn vì đại dịch COVID-19, rồi được trình lại tháng 3/2025 khi Tổng thống Yamandú Orsi nhậm chức. Hạ viện thông qua vào tháng 8/2025 với khoảng 64 phiếu thuận, các nguồn ghi số nghị sĩ có mặt khác nhau, và Thượng viện phê chuẩn cuối cùng ngày 15/10/2025 với 20 trên 31 phiếu. Luật số 20.431 được ban hành ngày 24/10/2025 và công bố ngày 05/11/2025.",
+                    "Uruguay trở thành nước đầu tiên ở Mỹ Latinh, khu vực đa số Công giáo, hợp pháp hóa trợ tử bằng đạo luật của Quốc hội, và nằm trong nhóm khoảng một tá quốc gia trên thế giới cho phép hình thức này. Trước đó, Bộ luật Hình sự 1933 của Uruguay đã có điều khoản về giết người vì lòng trắc ẩn cho phép thẩm phán ân xá, nhưng đó là cơ chế tha thứ sau sự việc chứ không phải quyền y tế được quy định trước."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Letras_Montevideo_solo.JPG/960px-Letras_Montevideo_solo.JPG"
+            },
+            {
+                "h": "Ai đủ điều kiện: trưởng thành, minh mẫn, đau đớn không chịu nổi",
+                "p": [
+                    "Người yêu cầu phải là người trưởng thành, minh mẫn về tinh thần, là công dân Uruguay hoặc đã cư trú tại nước này ít nhất một năm. Về y tế, người đó phải ở giai đoạn cuối của bệnh nan y, không thể đảo ngược, hoặc mắc tình trạng không thể chữa khỏi, không thể đảo ngược gây đau đớn không chịu nổi, kèm suy giảm nghiêm trọng và tiến triển chất lượng sống, không có triển vọng hồi phục hợp lý.",
+                    "Khác với luật ở một số bang Hoa Kỳ, Australia hay New Zealand giới hạn tiên lượng sống không quá sáu tháng hoặc một năm, Uruguay không đặt giới hạn thời gian sống còn lại và không yêu cầu chẩn đoán phải là bệnh giai đoạn cuối nếu đau đớn không chịu nổi. Trẻ vị thành niên không được phép. Với tình trạng sức khỏe tâm thần như trầm cảm, luật không cấm tuyệt đối theo một nguồn tin, nhưng yêu cầu hai bác sĩ xác nhận người bệnh đủ năng lực tâm lý để quyết định."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Piscinas_Trouville.jpg/960px-Piscinas_Trouville.jpg"
+            },
+            {
+                "h": "Thủ tục bảo đảm: hai bác sĩ, nhân chứng, quyền rút lại",
+                "p": [
+                    "Quy trình gồm nhiều lớp bảo đảm: hai bác sĩ độc lập phải xác nhận chẩn đoán và điều kiện đủ tư cách; nếu bất đồng, một hội đồng y khoa được triệu tập để đánh giá. Sau khi được xác nhận, người bệnh phải phê chuẩn quyết định trước hai nhân chứng, ít nhất một người không nhận lợi ích tài chính từ cái chết, để chứng thực quyết định tự nguyện, không bị áp lực bên ngoài. Người bệnh có thể rút yêu cầu bất cứ lúc nào mà không cần thủ tục hình thức.",
+                    "Các nguồn chưa thống nhất về thời gian chờ: một tổ chức vận động ghi quy trình không thể hoàn tất trong dưới mười ngày để bảo đảm thời gian suy ngẫm, trong khi hãng tin AP được dẫn lại nói luật không yêu cầu thời gian chờ. Bài viết ghi nhận mâu thuẫn này và chưa khẳng định mốc chờ chính xác; người quan tâm cần đối chiếu văn bản Luật 20.431 và nghị định hướng dẫn. Điểm thống nhất là thuốc do bác sĩ, hoặc nhân viên y tế theo lệnh bác sĩ, thực hiện; luật không bao gồm tự tử có trợ giúp do người bệnh tự dùng thuốc."
+                ]
+            },
+            {
+                "h": "Bảo vệ bác sĩ và quyền từ chối vì lương tâm",
+                "p": [
+                    "Luật bảo vệ bác sĩ và đội ngũ y tế tham gia khỏi trách nhiệm hình sự và dân sự khi thực hiện đúng quy trình, đồng thời bảo vệ tự do lương tâm: nhân viên y tế có thể từ chối tham gia vì lý do tôn giáo hoặc lương tâm với tư cách người phản đối vì lương tâm. Trong trường hợp đó, cơ sở y tế phải xác định người thay thế, luôn bảo đảm dịch vụ được cung cấp, để quyền của người bệnh không bị vô hiệu bởi một cá nhân từ chối.",
+                    "Hiệp hội Y khoa Uruguay không đưa ra lập trường chung, để bác sĩ thành viên hành động theo lương tâm. Khảo sát được dẫn lại cho thấy hơn 60% người Uruguay ủng hộ trợ tử hợp pháp và chỉ 24% phản đối, bối cảnh xã hội giúp dự luật vượt qua sự phản đối chủ yếu từ cánh hữu tôn giáo. Luật đứng cạnh Điều 37 Bộ luật Hình sự về giết người vì trắc ẩn chứ không thay thế điều khoản đó."
+                ]
+            },
+            {
+                "h": "Nghị định 2026 và ca thực hiện đầu tiên",
+                "p": [
+                    "Việc triển khai phụ thuộc vào quy định của Bộ Y tế trong 180 ngày kể từ khi luật ban hành. Nghị định số 76/2026 có hiệu lực ngày 21/04/2026, kèm quy trình cho cơ sở y tế và thành lập Ủy ban Rà soát Danh dự; ca trợ tử đầu tiên theo luật diễn ra tháng 5/2026. Một nguồn vận động cho biết ca đầu tiên được báo cáo là một phụ nữ 69 tuổi mắc ung thư tuyến tụy di căn tại Bệnh viện Quân y, và các tổ chức xã hội dân sự đang giám sát cả những trường hợp bị từ chối mà họ cho là không công bằng.",
+                    "Như vậy, mốc pháp lý cần phân biệt là luật ban hành tháng 10/2025 và khả năng thực hiện thực tế từ tháng 4-5/2026 sau khi có nghị định. Người nước ngoài có thể tiếp cận nếu cư trú ít nhất một năm, điều đã thu hút một số yêu cầu tư vấn di cư theo tổ chức vận động; tuy nhiên mọi trường hợp cụ thể đều phải qua đánh giá y khoa và thủ tục của Uruguay. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "The Hindu / AP — In a regional first, Uruguay passes law allowing euthanasia",
+                "link": "https://www.thehindu.com/news/international/in-a-regional-first-uruguay-passes-law-allowing-euthanasia/article70169866.ece"
+            },
+            {
+                "ten": "DIGNITAS — Uruguay: Assisted dying legalized after a 5-year debate",
+                "link": "https://dignitas.ch/en/news/uruguay-assisted-dying-legalized-after-a-5-year-debate/"
+            },
+            {
+                "ten": "WFRTDS — Uruguay: Law on Dignified Death (Law 20.431)",
+                "link": "https://wfrtds.org/uruguay/"
+            }
+        ]
+    },
+    {
+        "id": "uz-bao-luc-gia-dinh-dieu-126-1",
+        "nuoc": "uz",
+        "tieuDe": "Uzbekistan: bạo lực gia đình thành tội riêng từ 2023, bỏ thời gian hòa giải bắt buộc khi ly hôn năm 2025",
+        "tomTat": "Luật số ZRU-829 ký ngày 11/04/2023 đưa bạo lực gia đình thành tội danh riêng tại Điều 126-1 Bộ luật Hình sự Uzbekistan và kéo dài lệnh bảo vệ tới một năm. Năm 2025, nước này bỏ thời gian hòa giải bắt buộc do tòa ấn định trong vụ ly hôn có bạo lực gia đình.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Toshkent_Panoramasi.jpg/960px-Toshkent_Panoramasi.jpg",
+        "muc": [
+            {
+                "h": "Bước ngoặt 2023: bạo lực gia đình là tội riêng",
+                "p": [
+                    "Ngày 11/04/2023, Tổng thống Uzbekistan ký Luật số ZRU-829 tăng cường bảo vệ quyền của phụ nữ và trẻ em, bổ sung Điều 126-1 về bạo lực gia đình vào Bộ luật Hình sự. Tổ chức Ân xá Quốc tế ghi nhận Uzbekistan trở thành nước thứ năm ở Đông Âu và Trung Á coi bạo lực gia đình là tội riêng, sau Georgia, Kyrgyzstan, Moldova và Ukraine. Cùng luật, lệnh bảo vệ được kéo dài từ 30 ngày, gia hạn một lần, lên tối đa một năm.",
+                    "Điều 126-1 bảo vệ vợ hoặc chồng, vợ chồng cũ, người sống chung hộ và người có con chung với người phạm tội; trẻ em được bổ sung vào một số khoản vào tháng 10/2024. Cải cách cũng đặt trách nhiệm hành chính và hình sự cho quấy rối tình dục, theo dõi rình rập, cùng hành vi tiết lộ thông tin xâm phạm danh dự và đời tư. Đây là thay đổi nền tảng vì trước đó bạo lực trong nhà thường bị xử lý qua các tội chung chung hoặc hòa giải."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Barakhan_Madrasah_Tashkent.jpg/960px-Barakhan_Madrasah_Tashkent.jpg"
+            },
+            {
+                "h": "Hai tầng chế tài: hành chính và hình sự",
+                "p": [
+                    "Ở tầng dưới ngưỡng hình sự, Điều 59-2 Bộ luật Trách nhiệm Hành chính phạt tiền hoặc giam hành chính tối đa 10 ngày đối với các hình thức không dùng vũ lực như cản trở tiếp cận tài sản, giáo dục, y tế, việc làm, làm hư hỏng đồ đạc, làm nhục, đe dọa hoặc cô lập khỏi người thân gây hại sức khỏe; đánh đập hoặc gây thương tích nhẹ có thể bị giam tối đa 15 ngày. Mức phạt tiền được tính theo đơn vị tính cơ sở, thay đổi theo thời gian nên bài viết không cố định một con số som duy nhất.",
+                    "Ở tầng hình sự, Điều 126-1 có tám khoản với khung tăng dần theo mức độ và hậu quả. Các khoản đầu áp dụng cho hành vi không vũ lực sau khi đã bị phạt hành chính, với phạt tiền, lao động công ích hoặc lao động cải tạo tối đa hai năm; khoản nặng nhất, khi hành vi thuộc khoản sáu thực hiện với hai người trở lên, tái phạm hoặc gây chết người, có khung 10 đến 12 năm tù. Cấu trúc này cho thấy luật nhắm cả bạo lực tâm lý, kinh tế lẫn bạo lực thể chất."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Nest_One_Tashkent.jpg/960px-Nest_One_Tashkent.jpg"
+            },
+            {
+                "h": "Số liệu thực thi: hàng nghìn vụ mỗi năm",
+                "p": [
+                    "Theo Tòa án Tối cao Uzbekistan, trong phần còn lại của năm 2023 sau khi luật có hiệu lực, 203 người bị kết án theo Điều 126-1, trong đó 59 người vào tù và 144 người nhận hình phạt không giam giữ; thêm 8.928 người bị xử phạt hành chính. Mười tháng đầu năm 2024 có 15.826 người bị tuyên án vì bạo lực gia đình, gồm 15.427 vụ hành chính và 399 vụ hình sự.",
+                    "Riêng nửa đầu năm 2025, 4.952 người bị xử lý hành chính theo Điều 59-2, trong đó 3.200 người bị phạt tiền và 1.752 người bị giam hành chính; 231 người bị kết án hình sự theo Điều 126-1, gồm 65 án tù. Cùng kỳ, 986 người bị xử lý vì quấy rối tình dục và 99 người bị kết án vì tiết lộ thông tin xâm phạm danh dự, đời tư. Human Rights Watch dẫn số liệu hơn 10.000 người bị truy cứu bạo lực gia đình trong mười tháng đầu năm 2025."
+                ]
+            },
+            {
+                "h": "Bỏ hòa giải bắt buộc khi ly hôn có bạo lực",
+                "p": [
+                    "Một sửa đổi quan trọng năm 2025 chấm dứt thực tiễn tòa án ấn định thời gian hòa giải bắt buộc trong vụ ly hôn liên quan bạo lực gia đình, thực tiễn từng trì hoãn thủ tục và đôi khi buộc phụ nữ ở lại quan hệ bạo hành. Human Rights Watch ghi mốc tháng 02/2025, trong khi Thanh tra viên Uzbekistan cho biết luật sửa đổi được Tổng thống ký ngày 09/04/2025, bổ sung vào Điều 40 Bộ luật Gia đình quy định theo yêu cầu của người bị bạo lực gia đình, tòa không ấn định thời gian hòa giải. Bài viết ghi cả hai mốc vì các nguồn mô tả các giai đoạn khác nhau của cùng cải cách.",
+                    "Ý nghĩa thực tiễn rất lớn: nạn nhân không còn phải chờ hết thời gian hòa giải do tòa đặt ra mới ly hôn được, giảm khoảng thời gian tiếp xúc cưỡng bức với người bạo hành. Đây là ví dụ cải cách thủ tục bổ sung cho tội danh hình sự, vì bảo vệ nạn nhân không chỉ nằm ở việc trừng phạt người phạm tội mà còn ở khả năng thoát khỏi hôn nhân an toàn và nhanh chóng."
+                ]
+            },
+            {
+                "h": "Khoảng trống: hòa giải vẫn đóng hơn nửa số vụ",
+                "p": [
+                    "Dù luật được dùng rộng rãi, các nghiên cứu cho thấy thực thi còn khoảng trống lớn. Một rà soát được UNDP hỗ trợ trên 882 hồ sơ tòa án 2023-2024 phát hiện 501 vụ, tương đương 56,8%, bị đóng vì nạn nhân và bị cáo hòa giải; hơn 90% nạn nhân không có đại diện pháp lý. Báo cáo tháng 12/2025 của International Partnership for Human Rights cũng chỉ ra việc tiếp tục dùng hòa giải, hạn chế tiếp cận nơi trú ẩn, dịch vụ và trợ giúp pháp lý.",
+                    "Tháng 02/2026, chính phủ phê duyệt chương trình nhà nước mới tăng hình phạt bạo lực với phụ nữ và trẻ em, cải thiện thực thi, mở rộng dịch vụ hỗ trợ và đặt chỉ tiêu đo lường. Bức tranh tổng thể là Uzbekistan đã có khung luật tương đối đầy đủ từ 2023-2025, nhưng hiệu quả bảo vệ phụ thuộc vào việc giảm hòa giải cưỡng bức, bảo đảm luật sư cho nạn nhân và nơi trú ẩn thực tế. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Human Rights Watch — Uzbekistan's Domestic Violence Reforms Fall Short",
+                "link": "https://www.hrw.org/news/2026/03/04/uzbekistans-domestic-violence-reforms-fall-short"
+            },
+            {
+                "ten": "Kun.uz — Uzbekistan prosecutes over 6,000 people for harassment and domestic violence in H1 2025",
+                "link": "https://kun.uz/en/news/2025/08/05/uzbekistan-prosecutes-over-6000-people-for-harassment-and-domestic-violence-in-h1-2025"
+            },
+            {
+                "ten": "Ombudsman of Uzbekistan — Equality and Respect: Guaranteeing Women's Rights",
+                "link": "https://ombudsman.uz/en/docs/tenglik-va-hurmat-ayollarning-huquqlari-kafolati-jamiyat-taraqqiyoti-omili"
+            }
+        ]
+    },
+    {
+        "id": "vu-quoc-tich-dau-tu-sinh-trac-2025",
+        "nuoc": "vu",
+        "tieuDe": "Vanuatu: siết chương trình quốc tịch đầu tư, bắt buộc sinh trắc học từ 01/07/2025 sau khi EU bỏ miễn thị thực",
+        "tomTat": "Vanuatu vẫn duy trì chương trình quốc tịch theo đóng góp với mức đóng góp chính thức từ 80.000 USD cho người độc thân theo quy định sửa đổi năm 2024, nhưng từ 01/07/2025 mọi ứng viên phải đăng ký sinh trắc học trực tiếp. Liên minh châu Âu đã chấm dứt miễn thị thực cho hộ chiếu Vanuatu, áp dụng yêu cầu thị thực từ 03/02/2025.",
+        "ngay": "22/12/2026",
+        "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Port_Vila_aerial.jpg/960px-Port_Vila_aerial.jpg",
+        "muc": [
+            {
+                "h": "Chương trình đóng góp và mức tiền chính thức",
+                "p": [
+                    "Quốc tịch theo đóng góp của Vanuatu dựa trên Đạo luật Quốc tịch [CAP 112]. Quy định sửa đổi Chương trình Đóng góp, Lệnh số 40 năm 2024, có hiệu lực ngày 29/02/2024, thay mức đóng góp thành 80.000 USD cho người độc thân, 100.000 USD cho cặp vợ chồng, 115.000 USD cho cặp vợ chồng với một con, 130.000 USD với hai con, mỗi con thêm 10.000 USD và mỗi người phụ thuộc cư trú thêm 10.000 USD; quy định cũng nêu mức tương đương bằng đô la Australia và New Zealand.",
+                    "Cần phân biệt tiền đóng góp chính thức với giá bán tối thiểu của chương trình Hỗ trợ Phát triển (DSP): một nguồn phân tích ghi giá bán tối thiểu là 130.000 USD cho ứng viên độc thân, trong khi phí chính phủ theo luật bắt đầu từ 80.000 USD, hai con số thường bị trộn lẫn trong quảng cáo. Quy định 2024 còn đặt hạn ngạch 6 nhà đầu tư mỗi năm cho mỗi đại lý được chỉ định, thủ tục sàng lọc và thông báo trong 48 giờ."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Port_Vila%2C_Vanuatu%2C_29_Nov._2006_-_Flickr_-_PhillipC.jpg/960px-Port_Vila%2C_Vanuatu%2C_29_Nov._2006_-_Flickr_-_PhillipC.jpg"
+            },
+            {
+                "h": "Nhiều chương trình song song và sửa đổi 2025",
+                "p": [
+                    "Bên cạnh chương trình đóng góp, Vanuatu có Kế hoạch Nhập cư Đầu tư Vốn (CIIP). Lệnh sửa đổi số 95 năm 2025, có hiệu lực 26/05/2025, nâng một mức tiền lên 160.000 USD, đặt mức khác 50.000 USD, yêu cầu đại lý dùng tiền đầu tư vào lĩnh vực của mình và nộp doanh thu đầu tư vào tài khoản chính phủ sau năm năm, đồng thời tăng quyền kiểm toán của Ủy ban Quốc tịch với báo cáo kiểm toán trong ba tháng sau mỗi năm tài chính.",
+                    "Quốc hội cũng thông qua Đạo luật Sửa đổi Quốc tịch 2025 với 36 phiếu thuận và 10 phiếu trắng theo một nguồn ngành, nhằm làm chương trình độc lập, minh bạch, giảm can thiệp chính trị và tăng thẩm định. Mọi đại lý CIIP và DSP phải đăng ký, tuân thủ hướng dẫn vận hành chặt hơn, và ngăn người có tiền án hoặc lệnh truy nã đỏ Interpollấy được quốc tịch. Các sửa đổi liên tục cho thấy chương trình đang bị tái cấu trúc dưới áp lực quốc tế."
+                ],
+                "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Port_Vila_banner.jpg/960px-Port_Vila_banner.jpg"
+            },
+            {
+                "h": "EU bỏ miễn thị thực, Anh đã yêu cầu thị thực từ 2023",
+                "p": [
+                    "Hệ quả quốc tế lớn nhất là mất quyền đi lại miễn thị thực. Hội đồng Liên minh châu Âu chính thức chấm dứt thỏa thuận miễn thị thực với Vanuatu vào tháng 12/2024 sau quá trình đình chỉ bắt đầu từ 2022; Quy định (EU) 2025/11 chuyển Vanuatu sang diện yêu cầu thị thực từ ngày 03/02/2025. Vương quốc Anh đã yêu cầu thị thực từ tháng 7/2023. Một nguồn phân tích gọi Vanuatu là nước quốc tịch đầu tư duy nhất bị EU chuyển từ miễn thị thực sang yêu cầu thị thực bằng sửa đổi quy định.",
+                    "Điều này làm thay đổi căn bản giá trị của hộ chiếu: người mua không còn mua được quyền vào châu Âu không thị thực như trước, và cũng không đủ điều kiện ETIAS năm 2026 theo một nguồn ngành. Chính phủ Vanuatu được cho là đang đối thoại với EU và coi cải cách sinh trắc học, thẩm định là đáp ứng yêu cầu của châu Âu, nhưng bài viết chưa khẳng định miễn thị thực sẽ được khôi phục."
+                ]
+            },
+            {
+                "h": "Sinh trắc học trực tiếp từ 01/07/2025, hộ chiếu sinh trắc học",
+                "p": [
+                    "Từ ngày 01/07/2025, sinh trắc học là bắt buộc đối với mọi ứng viên, kể cả trẻ em, chấm dứt mô hình hoàn toàn từ xa. Phí đăng ký được một nguồn ngành nêu là 1.000 USD mỗi người tại Vanuatu, 3.000 USD tại Dubai hoặc 3.000 USD cộng chi phí đi lại cho chuyến lãnh sự. Từ 18/07/2025, hồ sơ hộ chiếu còn phải kèm thẻ căn cước quốc gia Vanuatu với phí 1.000 USD mỗi người theo cùng nguồn.",
+                    "Từ tháng 11/2025, Vanuatu bắt đầu cấp hộ chiếu sinh trắc học theo chuẩn ICAO, đồng thời mở cổng nộp hồ sơ trực tuyến để tải tài liệu và theo dõi trạng thái, cùng trung tâm đăng ký nhập cư và hộ chiếu tại Dubai. Việc phải xuất hiện trực tiếp làm tăng chi phí và thời gian, nhưng là điều kiện để chương trình đáp ứng chuẩn an ninh giấy tờ quốc tế."
+                ]
+            },
+            {
+                "h": "Người mua cần kiểm tra điều gì trước khi nộp tiền",
+                "p": [
+                    "Trước hết, cần xác định đúng chương trình, phân biệt đóng góp chính phủ, giá bán tối thiểu của đại lý, phí thẩm định và phí sinh trắc học, tránh tin vào con số quảng cáo duy nhất. Thứ hai, cần kiểm tra đại lý có được chỉ định và đăng ký hợp lệ hay không, hạn ngạch và quy trình sàng lọc của cảnh sát, đơn vị tình báo tài chính. Thứ ba, cần tính lại giá trị đi lại sau khi EU và Anh yêu cầu thị thực, thay vì dựa trên danh sách miễn thị thực cũ.",
+                    "Vanuatu vẫn bán quốc tịch, nhưng tài sản pháp lý đã thay đổi: thẩm định chặt hơn, sinh trắc học trực tiếp, hộ chiếu sinh trắc học và quyền đi lại thu hẹp. Người quan tâm nên đối chiếu quy định mới nhất trên trang Quốc hội Vanuatu và tư vấn độc lập về thuế, ngân hàng và khả năng bị thu hồi quốc tịch trước khi cam kết. Bài viết tổng hợp từ các nguồn nước ngoài nêu ở cuối bài; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "nguon": [
+            {
+                "ten": "Parliament of Vanuatu — Citizenship (Contribution Program) Regulation (Amendment), Order No. 40 of 2024",
+                "link": "https://parliament.gov.vu/bills-laws/archive/3374"
+            },
+            {
+                "ten": "Parliament of Vanuatu — Citizenship (Capital Investment Immigration Plan) Regulation (Amendment) Order No. 95 of 2025",
+                "link": "https://parliament.gov.vu/bills-laws/archive/941"
+            },
+            {
+                "ten": "Vanuatu Advance — Vanuatu Citizenship by Investment: What's Changed",
+                "link": "https://vanuatuadvance.com/post/vanuatu-cbi-whats-changed-2026"
+            }
+        ]
+    },
+    {
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/960px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg",
+        "id": "va-xam-nhap-trai-phep-vatican-phat-tu-25-000-euro",
+        "muc": [
+            {
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Saint_Peter%27s_Basilica%2C_Vatican_%28fa%C3%A7ade%29.jpg/960px-Saint_Peter%27s_Basilica%2C_Vatican_%28fa%C3%A7ade%29.jpg",
+                "h": "Sắc lệnh an ninh ban hành cuối năm 2024, đưa tin rộng rãi tháng 1/2025",
+                "p": [
+                    "Nhà nước Thành Vatican đã tăng đáng kể các chế tài đối với người cố xâm nhập trái phép vào lãnh thổ ở những khu vực không cho phép ra vào tự do. Văn bản do Hồng y Fernando Vérguez Alzaga, Chủ tịch Ủy ban Giáo hoàng về Nhà nước Thành Vatican, ký; EWTN Vatican đưa tin ngày 15/01/2025 rằng sắc lệnh được ban hành vào tháng trước đó, còn FSSPX News ngày 14/01/2025 ghi sắc lệnh có hiệu lực ngay sau khi công bố. Một nguồn ghi ngày ban hành là 19/12 nhưng ghi nhầm năm, vì vậy bài này chỉ khẳng định mốc tháng 12/2024 suy ra từ thời điểm đưa tin, không khẳng định ngày chính xác nếu chưa đối chiếu bản gốc tiếng Ý.",
+                    "Bối cảnh được các nguồn nêu là nhu cầu bảo đảm an ninh cho một lãnh thổ rất nhỏ nhưng có ý nghĩa tôn giáo và ngoại giao đặc biệt, nhất là trong Năm Thánh với lượng khách hành hương dự kiến rất lớn. Vatican có dân số chỉ hơn 800 người và diện tích khoảng 0,17 dặm vuông theo EWTN, nhưng mỗi ngày đón lượng khách tham quan gấp nhiều lần dân số thường trú, nên ranh giới giữa khu vực mở cho công chúng và khu vực hạn chế được quản lý chặt bằng tường bao, cổng kiểm soát và giấy phép."
+                ]
+            },
+            {
+                "h": "Vào bằng bạo lực, đe dọa hoặc gian dối: phạt 10.000–25.000 euro, tù 1–4 năm",
+                "p": [
+                    "Mức chế tài nặng nhất áp dụng cho người vào lãnh thổ Vatican bằng bạo lực, đe dọa hoặc gian dối, bao gồm hành vi lách qua kiểm soát biên giới hoặc hệ thống an ninh một cách gian lận. Cả hai nguồn đã đọc đều thống nhất khung hình phạt: phạt tiền từ 10.000 đến 25.000 euro và tù từ 1 đến 4 năm. Đây là bước tăng mạnh so với trước, đưa hành vi tưởng như chỉ là vi phạm trật tự tham quan thành tội có thể bị giam giữ thực tế.",
+                    "Hình phạt còn có thể bị tăng nặng nếu hành vi thực hiện bằng súng, chất ăn mòn hoặc chất nguy hiểm, do người cải trang thực hiện, hoặc do nhiều người cùng thực hiện. Riêng trường hợp xâm nhập bằng phương tiện cơ giới, mức phạt có thể tăng thêm tới hai phần ba. Cách quy định này cho thấy nhà làm luật nhắm tới các kịch bản đột nhập có tổ chức hoặc dùng xe lao qua cổng kiểm soát, chứ không chỉ người đi lạc vào khu vực cấm."
+                ]
+            },
+            {
+                "h": "Giấy phép hết hạn hoặc không đủ điều kiện: phạt hành chính 2.000–5.000 euro",
+                "p": [
+                    "Không phải mọi vi phạm đều bị xử lý hình sự. Người vào bằng giấy phép đã hết hạn hoặc không đáp ứng các điều kiện đã quy định sẽ chịu chế tài hành chính từ 2.000 đến 5.000 euro theo EWTN Vatican. FSSPX News cũng nhắc tới các khoản phạt hành chính đối với người không tuân thủ quy định cư trú hoặc sử dụng tài sản do Nhà nước cấp, cho thấy sắc lệnh đồng thời siết cả kỷ luật nội bộ đối với người được phép ở lại hoặc làm việc trong Vatican.",
+                    "Sự phân tầng này quan trọng với khách tham quan thông thường: Vương cung thánh đường Thánh Phêrô và Bảo tàng Vatican là khu vực ra vào tự do nhưng vẫn phải qua kiểm tra an ninh, trong khi các cổng như Porta Santa Ana, Piazza del Sant'Uffizio hay Porta Perugino dành cho nhân viên được ủy quyền hoặc khách có giấy phép đặc biệt. Đi nhầm cổng, dùng giấy tờ hết hạn và cố tình lách kiểm soát là ba tình huống khác nhau với hậu quả pháp lý khác nhau rõ rệt."
+                ]
+            },
+            {
+                "h": "Drone và bay không phép: tù 6 tháng đến 3 năm, phạt tới 25.000 euro",
+                "p": [
+                    "Sắc lệnh bổ sung quy định rõ về không phận: bay qua lãnh thổ Vatican mà không được phép, kể cả bằng thiết bị bay không người lái điều khiển từ xa, có thể bị tù từ 6 tháng đến 3 năm kèm khoản phạt có thể tới 25.000 euro. FSSPX News tóm tắt mức tù tối đa cho hành vi này là 3 năm, phù hợp với khung EWTN nêu. Với một quốc gia nằm trọn trong lòng Roma và thường xuyên có các sự kiện đông người tại Quảng trường Thánh Phêrô, việc cấm drone không phép là biện pháp an ninh dễ hiểu.",
+                    "Người bị kết án về xâm nhập trái phép còn có thể bị cấm vào lãnh thổ Vatican trong thời gian lên tới 15 năm; nếu vi phạm lệnh cấm, người đó có thể bị tù từ 1 đến 5 năm. Cần lưu ý hai nguồn diễn đạt hơi khác nhau: EWTN nói lệnh cấm áp dụng cho người bị kết án nói chung, còn FSSPX News nói khả năng cấm tới 15 năm dành cho người tái phạm, nên bài này ghi nhận cả hai cách diễn đạt và không khẳng định tuyệt đối về phạm vi áp dụng khi chưa đọc toàn văn sắc lệnh."
+                ]
+            },
+            {
+                "h": "Thủ tục truy tố nhanh và điều khách tham quan cần nhớ",
+                "p": [
+                    "Về thủ tục, EWTN cho biết công tố viên của Vatican (promoter of justice) có thể triệu tập người phạm tội ra tòa vào ngày hôm sau khi nhận đơn khiếu nại hoặc ngay sau khi thẩm vấn. Quy định này cho thấy các vụ xâm nhập có thể được xử lý rất nhanh, không kéo dài như nhiều vụ án thông thường, điều đặc biệt đáng lưu ý với người nước ngoài chỉ ở Roma trong thời gian ngắn.",
+                    "Tóm lại, luật mới không cấm khách tham quan các khu vực mở của Vatican, nhưng đặt mức giá rất cao cho hành vi vượt rào kiểm soát, dùng giấy phép không còn hiệu lực hoặc bay drone không phép. Bài viết tổng hợp từ EWTN Vatican/CNA và FSSPX News; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "ngay": "22/12/2026",
+        "nguon": [
+            {
+                "link": "https://ewtnvatican.com/articles/vatican-cracks-down-on-illegal-entry-into-its-territory-4245",
+                "ten": "EWTN Vatican / CNA — Vatican cracks down on illegal entry into its territory"
+            },
+            {
+                "link": "https://fsspx.news/en/news/vatican-tougher-penalties-for-illegal-immigrants",
+                "ten": "FSSPX News — Vatican: Tougher penalties for illegal immigrants"
+            }
+        ],
+        "nuoc": "va",
+        "tieuDe": "Vatican siết luật xâm nhập trái phép: phạt tới 25.000 euro, tù 1–4 năm và cấm drone bay không phép",
+        "tomTat": "Sắc lệnh an ninh mới của Nhà nước Thành Vatican tăng mạnh chế tài đối với hành vi vào khu vực không mở tự do bằng bạo lực, đe dọa hoặc gian dối, với mức phạt 10.000–25.000 euro kèm tù 1–4 năm. Bay qua lãnh thổ Vatican không phép, kể cả bằng drone, cũng có thể bị tù 6 tháng đến 3 năm."
+    },
+    {
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/CaracasAvila.jpg/960px-CaracasAvila.jpg",
+        "id": "ve-luat-simon-bolivar-ung-ho-trung-phat-25-30-nam-tu",
+        "muc": [
+            {
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/El_centro_de_Caracas%2C_las_torres_de_Parque_Central.jpg/960px-El_centro_de_Caracas%2C_las_torres_de_Parque_Central.jpg",
+                "h": "Luật được thông qua cuối tháng 11/2024 sau bầu cử gây tranh cãi",
+                "p": [
+                    "Ngày 28/11/2024, Quốc hội Venezuela, nơi đảng cầm quyền chiếm đa số tuyệt đối, thông qua luật mang tên người anh hùng độc lập Simón Bolívar, với tên đầy đủ được IPS dịch là Luật hữu cơ Simón Bolívar chống phong tỏa đế quốc và bảo vệ Cộng hòa. Al Jazeera và AFP đều đưa tin luật được thông qua ngay sau khi Hạ viện Mỹ thông qua đạo luật BOLIVAR nhằm cấm các cơ quan chính phủ Mỹ giao dịch với chính quyền của Tổng thống Nicolás Maduro, và một ngày sau khi Mỹ áp trừng phạt lên 21 quan chức an ninh, nội các cấp cao của Venezuela.",
+                    "Bối cảnh chính trị là cuộc bầu cử tổng thống ngày 28/07/2024: cơ quan bầu cử và tư pháp Venezuela tuyên bố ông Maduro tái đắc cử nhiệm kỳ 6 năm thứ ba bắt đầu từ 10/01/2025, trong khi phe đối lập công bố biên bản bỏ phiếu và khẳng định ứng viên Edmundo González mới là người thắng. Các tổ chức nhân quyền được IPS trích dẫn coi luật mới là một mắt xích trong loạt luật thu hẹp không gian dân sự sau bầu cử, cùng với luật chống thù hận, luật chống phát xít và luật kiểm soát tổ chức phi chính phủ."
+                ]
+            },
+            {
+                "h": "Hành vi bị cấm và khung tù 25–30 năm",
+                "p": [
+                    "Điều khoản cốt lõi được cả Al Jazeera, AFP và IPS trích dẫn thống nhất: bất kỳ ai thúc đẩy, xúi giục, yêu cầu, viện dẫn, tạo điều kiện, ủng hộ hoặc tham gia vào việc áp dụng các biện pháp cưỡng chế đơn phương chống lại dân chúng hoặc các cơ quan quyền lực của Venezuela sẽ bị phạt tù từ 25 đến 30 năm. Đây là khung tù tối đa trong hệ thống hình phạt Venezuela, nên chỉ một hành vi ủng hộ trừng phạt cũng có thể dẫn tới mức án ngang các tội nghiêm trọng nhất.",
+                    "Luật còn coi các biện pháp trừng phạt và hạn chế chống Venezuela là tội ác chống nhân loại theo cách diễn đạt của IPS, đồng thời liệt kê các hành vi gây nguy hiểm cho quốc gia và dân chúng, bao gồm việc không công nhận các cơ quan công quyền được thiết lập hợp pháp, các hành vi hoặc quan chức của họ. AFP cho biết hình phạt tương tự cũng áp dụng cho người ủng hộ hoặc tham gia các hành động vũ trang, dùng vũ lực chống lại đất nước. Phạm vi diễn đạt rộng này là điểm bị giới bảo vệ nhân quyền phê phán mạnh nhất."
+                ]
+            },
+            {
+                "h": "Phạt tiền, cấm tranh cử 60 năm và sổ đăng ký người bị nghi liên quan",
+                "p": [
+                    "Ngoài tù giam, IPS cho biết người vi phạm còn bị phạt tiền tương đương từ 100.000 đến 1 triệu USD, còn AFP tóm tắt là phạt trên 1 triệu USD trong một số trường hợp; hai cách nêu không hoàn toàn trùng nhau nên cần đọc văn bản luật gốc để xác định chính xác từng trường hợp. Người từng thúc đẩy hoặc ủng hộ các biện pháp bị coi là gây hại có thể bị cấm tranh cử chức vụ dân cử trong thời gian lên tới 60 năm, một thời hạn mà luật sư Alí Daniels của tổ chức Acceso a la Justicia nhận xét là trên thực tế dài hơn tuổi thọ trung bình của người trưởng thành Venezuela.",
+                    "Luật còn lập một sổ đăng ký ghi danh cá nhân, tổ chức trong và ngoài nước mà cơ quan chức năng cho là có lý do xác đáng để tin rằng họ liên quan tới các hành vi trái với giá trị và quyền bất khả xâm phạm của Nhà nước. Theo IPS, sổ này dùng để áp các biện pháp kinh tế hành chính tạm thời, và giới phê phán lo ngại chỉ cần nghi ngờ của một quan chức cũng có thể dẫn tới phong tỏa tài sản, cấm mua bán, mà không qua xét xử trước và không rõ cơ chế khiếu nại."
+                ]
+            },
+            {
+                "h": "Truyền thông đối mặt đóng cửa và phạt nặng",
+                "p": [
+                    "Đối với báo chí, Al Jazeera cho biết luật cho phép đóng cửa cơ quan truyền thông phát thanh, truyền hình nếu ủng hộ trừng phạt, trong khi truyền thông dạng văn bản có thể bị phạt tới 51,7 triệu USD. IPS diễn đạt tổng quát hơn: cơ quan truyền thông và nền tảng số bị phạt nặng kèm đóng cửa hoặc bị từ chối cấp phép hoạt động. Con số 51,7 triệu USD chỉ xuất hiện trong bản tin Al Jazeera đã đọc, nên bài này ghi rõ nguồn của con số thay vì khẳng định đó là mức trần chung cho mọi loại hình truyền thông.",
+                    "Việc kết hợp hình phạt tù tối đa, cấm tranh cử gần như trọn đời, phong tỏa tài sản qua sổ đăng ký và chế tài đóng cửa truyền thông khiến luật Simón Bolívar trở thành một trong những văn bản gây tranh cãi nhất của Venezuela những năm gần đây. Chính quyền Caracas lập luận luật đáp trả các biện pháp trừng phạt từ bên ngoài và bảo vệ chủ quyền, trong khi phe đối lập và tổ chức nhân quyền coi đây là công cụ trừng phạt bất đồng chính kiến."
+                ]
+            },
+            {
+                "h": "Điều cần thận trọng khi đọc thông tin về luật này",
+                "p": [
+                    "Các nguồn đã đọc thống nhất về khung tù 25–30 năm và thời hạn cấm tranh cử tới 60 năm, nhưng khác nhau ở chi tiết phạt tiền tùy đối tượng, và chưa nguồn nào trong số đã đọc cung cấp toàn văn luật để đối chiếu từng điều. Vì vậy, khi trích dẫn mức phạt tiền cụ thể cho từng trường hợp, người đọc nên kiểm tra văn bản chính thức công bố tại Venezuela thay vì chỉ dựa vào tóm tắt báo chí.",
+                    "Bài viết tổng hợp từ Al Jazeera, AFP qua Jamaica Observer và Inter Press Service qua Global Issues; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "ngay": "22/12/2026",
+        "nguon": [
+            {
+                "link": "https://www.aljazeera.com/amp/news/2024/11/28/venezuela-approves-bill-targeting-domestic-supporters-of-us-sanctions",
+                "ten": "Al Jazeera — Venezuela approves bill targeting domestic supporters of US sanctions"
+            },
+            {
+                "link": "https://www.jamaicaobserver.com/2024/11/29/maduro-regime-turns-screw-opponents/",
+                "ten": "AFP / Jamaica Observer — Maduro regime turns the screw on opponents"
+            },
+            {
+                "link": "https://www.globalissues.org/amp/news/2024/12/18/38648",
+                "ten": "Inter Press Service / Global Issues — New legislation outlaws dissenters in Venezuela"
+            }
+        ],
+        "nuoc": "ve",
+        "tieuDe": "Luật Simón Bolívar của Venezuela: ủng hộ trừng phạt quốc tế có thể bị tù 25–30 năm, cấm tranh cử 60 năm",
+        "tomTat": "Cuối tháng 11/2024, Quốc hội Venezuela thông qua Luật hữu cơ Simón Bolívar, quy định tù 25–30 năm cho người thúc đẩy hoặc ủng hộ các biện pháp cưỡng chế của nước ngoài. Luật còn kèm phạt tiền lớn, cấm giữ chức vụ dân cử tới 60 năm và khả năng đóng cửa cơ quan truyền thông."
+    },
+    {
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Old_City_Sana%27a_skyline.jpg/960px-Old_City_Sana%27a_skyline.jpg",
+        "id": "ye-yemen-khong-co-tuoi-ket-hon-toi-thieu",
+        "muc": [
+            {
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Old_City_Market%2C_Sanaa_%2810035332343%29.jpg/960px-Old_City_Market%2C_Sanaa_%2810035332343%29.jpg",
+                "h": "Ngưỡng 15 tuổi bị bỏ năm 1999, không có ngưỡng thay thế",
+                "p": [
+                    "Theo phân tích của LegalClarity dựa trên Luật Nhân thân số 20 năm 1992, Điều 15 ban đầu cấm kết hôn dưới 15 tuổi đối với cả nam và nữ. Năm 1999, Quốc hội Yemen sửa luật, bỏ hẳn ngưỡng tuổi bằng số: hợp đồng hôn nhân có thể được ký ở bất kỳ tuổi nào, chỉ việc chung sống vợ chồng mới bị hạn chế cho tới khi bé gái đủ 15 tuổi hoặc được coi là đủ khả năng thể chất. UNFPA và Girls Not Brides đều xác nhận hệ quả hiện nay: Yemen không có tuổi kết hôn tối thiểu theo luật, kể cả khi tính mọi ngoại lệ.",
+                    "Cần phân biệt hai câu hỏi pháp lý khác nhau. Thứ nhất, hợp đồng hôn nhân ký được khi nào: ở mọi tuổi, do người giám hộ nam ký thay cho trẻ. Thứ hai, việc chung sống được phép khi nào: khi đủ 15 tuổi hoặc được đánh giá là sẵn sàng về thể chất, điều kiện nào đến trước. Chính chữ hoặc trong quy định thứ hai làm hàng rào bảo vệ trở nên mong manh, vì luật không nói rõ ai đánh giá khả năng thể chất, không yêu cầu khám y tế và không định nghĩa tiêu chí."
+                ]
+            },
+            {
+                "h": "Người giám hộ ký thay và quy tắc im lặng được coi là đồng ý",
+                "p": [
+                    "Trong hệ thống này, người giám hộ nam gọi là Wali, thường là cha hoặc họ hàng nam khác, có quyền sắp xếp và hoàn tất hợp đồng hôn nhân thay cho người chưa thành niên, và sự đồng ý của chính đứa trẻ không phải điều kiện để hợp đồng có hiệu lực. Điều 23 Luật Nhân thân quy định sự im lặng của người phụ nữ chưa từng kết hôn khi được hỏi về cuộc hôn nhân được coi là đồng ý, trong khi người đã từng kết hôn phải bày tỏ đồng ý bằng lời. Với một bé gái sợ hãi và im lặng, quy tắc này trên thực tế biến sự im lặng thành sự đồng ý hợp pháp.",
+                    "Điều 10 của luật tuyên bố hợp đồng hôn nhân dựa trên cưỡng ép đối với vợ hoặc chồng là vô hiệu, và Bộ luật Hình sự số 12 năm 1994 hình sự hóa việc bắt cóc, tước tự do nhằm ép kết hôn. Tuy nhiên, các bảo vệ này chủ yếu nhắm vào bắt cóc và cưỡng ép từ người ngoài, chứ không chạm tới trường hợp phổ biến nhất là trẻ bị chính người giám hộ gả đi, vì hành vi của người giám hộ được luật coi là hợp pháp. Điều 40 về nghĩa vụ vâng phục của người vợ và việc Yemen không hình sự hóa cưỡng hiếp trong hôn nhân càng làm khoảng trống bảo vệ thêm sâu."
+                ]
+            },
+            {
+                "h": "Thực trạng: khoảng 30% bé gái kết hôn trước 18 tuổi",
+                "p": [
+                    "Girls Not Brides dẫn số liệu cho biết 30% bé gái Yemen kết hôn trước 18 tuổi và 7% trước 15 tuổi; tính tới năm 2024, Yemen có khoảng 3,8 triệu bé gái và phụ nữ từng kết hôn trước 18, trong đó 1,3 triệu người kết hôn trước 15. UNFPA cũng ghi nhận gần một phần ba phụ nữ Yemen kết hôn trước 18 và nhấn mạnh không có tuổi kết hôn tối thiểu theo luật. Nghiên cứu của UNFPA tại ba tỉnh cho thấy tỷ lệ cao nhất ở nhóm dân di dời: cứ năm bé gái từ 10 đến 19 tuổi thì một em đã kết hôn, so với một trên tám ở cộng đồng sở tại.",
+                    "Các động lực được Girls Not Brides liệt kê gồm nghèo đói, khi gia đình gả con gái để nhận sính lễ trong lúc xung đột đẩy họ vào cảnh túng quẫn; mất cơ hội học tập, khi hơn hai triệu trẻ em mất trường học từ khi xung đột bắt đầu; và quan niệm danh dự gia đình. UNFPA cảnh báo kết hôn sớm làm tăng nguy cơ tử vong do biến chứng thai sản, mang thai vị thành niên ngoài ý muốn và bỏ học, khép lại cơ hội việc làm về sau."
+                ]
+            },
+            {
+                "h": "Các nỗ lực đặt tuổi 18 đều bị xung đột chặn lại",
+                "p": [
+                    "Năm 2014, Hội nghị Đối thoại Quốc gia với 565 thành viên, diễn đàn được lập để đặt nền cho hiến pháp mới, khuyến nghị đặt tuổi kết hôn tối thiểu là 18 kèm hình phạt cho người ép trẻ kết hôn. Girls Not Brides ghi nhận một nhóm nghị sĩ bảo thủ phản đối việc đặt tuổi tối thiểu với lập luận điều đó trái luật Hồi giáo và làm suy yếu giá trị gia đình, và khủng hoảng chính trị sau đó làm tê liệt hành động của Quốc hội. Khi xung đột leo thang từ năm 2015, nỗ lực cải cách sụp đổ hoàn toàn.",
+                    "Yemen đã phê chuẩn Công ước Quyền trẻ em năm 1991 và gia nhập Công ước xóa bỏ mọi hình thức phân biệt đối xử với phụ nữ năm 1984, đồng thời cam kết chấm dứt hôn nhân trẻ em, sớm và cưỡng ép vào năm 2030 theo mục tiêu phát triển bền vững 5.3. Tuy vậy, Girls Not Brides nhận định tình hình Yemen hiện không thuận lợi cho tiến bộ lập pháp và hôn nhân trẻ em không phải ưu tiên của chính quyền; UNFPA và UNICEF chủ yếu làm việc với các cơ quan thực tế kiểm soát lãnh thổ để hỗ trợ bé gái dễ bị tổn thương nhất."
+                ]
+            },
+            {
+                "h": "Một khoảng trống pháp lý chưa có lịch sửa đổi",
+                "p": [
+                    "Cho tới nay, chưa có tuổi kết hôn tối thiểu nào được ban hành trở lại tại Yemen, và các nguồn đã đọc không ghi nhận một cơ quan lập pháp ổn định nào đang chuẩn bị thông qua quy định như vậy. Điều đó có nghĩa là hàng rào duy nhất còn lại là hạn chế chung sống tới 15 tuổi hoặc khi được coi là đủ khả năng thể chất, một tiêu chuẩn mơ hồ, không cơ chế thực thi, không giám sát y tế bắt buộc và không hình phạt cho vi phạm theo phân tích của LegalClarity.",
+                    "Bài viết tổng hợp từ UNFPA, Girls Not Brides và LegalClarity; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "ngay": "22/12/2026",
+        "nguon": [
+            {
+                "link": "https://www.UNFPA.org/news/despite-steep-funding-cuts-heroic-teacher-determined-keep-girls-school-and-out-child-marriage",
+                "ten": "UNFPA — Despite steep funding cuts, heroic teacher determined to keep girls in school and out of child marriage in Yemen"
+            },
+            {
+                "link": "https://www.girlsnotbrides.org/en/learning-resources/child-marriage-atlas/regions-and-countries/yemen/",
+                "ten": "Girls Not Brides — Yemen country profile on child marriage"
+            },
+            {
+                "link": "https://legalclarity.org/yemen-age-of-consent-no-minimum-marriage-age-in-law/",
+                "ten": "LegalClarity — Yemen age of consent: no minimum marriage age in law"
+            }
+        ],
+        "nuoc": "ye",
+        "tieuDe": "Yemen không có tuổi kết hôn tối thiểu: hợp đồng hôn nhân ký được ở mọi tuổi, chỉ hạn chế việc chung sống",
+        "tomTat": "Luật Nhân thân Yemen hiện không đặt tuổi tối thiểu cho hợp đồng hôn nhân, sau khi sửa đổi năm 1999 bỏ ngưỡng 15 tuổi trước đây. UNFPA và Girls Not Brides đều ghi nhận khoảng 30% bé gái Yemen kết hôn trước 18 tuổi, trong bối cảnh mọi nỗ lực đặt tuổi 18 đều bị xung đột làm gián đoạn."
+    },
+    {
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lusaka%2C_Zambia_CBD_Kafue_Roundabout.jpg/960px-Lusaka%2C_Zambia_CBD_Kafue_Roundabout.jpg",
+        "id": "zm-zambia-luat-an-ninh-mang-va-toi-pham-mang-2025",
+        "muc": [
+            {
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_City_of_Lusaka_2022_1.jpg/960px-The_City_of_Lusaka_2022_1.jpg",
+                "h": "Hai luật mới thay thế luật năm 2021, hiệu lực từ 12/05/2025",
+                "p": [
+                    "Zambia đã ban hành Luật An ninh mạng số 3 năm 2025 và Luật Tội phạm mạng số 4 năm 2025, bãi bỏ và thay thế Luật An ninh mạng và Tội phạm mạng năm 2021. Theo ICTM, cả hai luật được phê chuẩn ngày 08/04/2025 và cùng có hiệu lực từ 12/05/2025, lần lượt theo văn bản dưới luật số 22 và số 23 năm 2025; văn bản Luật Tội phạm mạng công bố trên trang Quốc hội Zambia cũng ghi ngày phê chuẩn 08/04/2025. Hãng luật Bowmans nhận xét việc tách bạch chức năng quản lý và chức năng hình sự là điểm mới cốt lõi của đợt cải cách này.",
+                    "Luật An ninh mạng tập trung vào quản lý nhà cung cấp dịch vụ an ninh và hạ tầng thông tin trọng yếu, trong khi Luật Tội phạm mạng quy định các tội phạm liên quan tới máy tính, bảo vệ người dân trước tội phạm mạng và bảo vệ trẻ em trên mạng. Việc Zambia sửa luật chỉ khoảng năm năm sau đạo luật an ninh mạng đầu tiên cho thấy tốc độ thay đổi nhanh của khung pháp lý số tại nước này, đồng thời đặt ra yêu cầu cập nhật liên tục cho doanh nghiệp."
+                ]
+            },
+            {
+                "h": "Cơ quan An ninh mạng Zambia và các ngành trọng yếu",
+                "p": [
+                    "Điều 3 Luật An ninh mạng thành lập Cơ quan An ninh mạng Zambia đặt tại Văn phòng Tổng thống, với nhiệm vụ chỉ định và phân loại thông tin trọng yếu, hạ tầng thông tin trọng yếu, tiếp nhận thông báo sự cố và cấp phép cho nhà cung cấp dịch vụ an ninh mạng. Các ngành trọng yếu được liệt kê tại Điều 8 gồm quốc phòng và an ninh, khu vực công, ngân hàng và tài chính, y tế, giao thông, hưu trí và bảo hiểm, công nghệ thông tin và truyền thông, năng lượng, giáo dục và khai khoáng.",
+                    "Bowmans giải thích thông tin trọng yếu được định nghĩa rộng, bao gồm dữ liệu máy tính liên quan tới an toàn công cộng, sức khỏe cộng đồng, ổn định kinh tế, an ninh quốc gia và cả dữ liệu cá nhân lưu trữ hoặc truyền qua hạ tầng trọng yếu. Hạ tầng thông tin trọng yếu là hệ thống, thiết bị, mạng hoặc tập dữ liệu thiết yếu tới mức nếu bị phá hủy, suy giảm hay can thiệp sẽ gây tác động nghiêm trọng tới an ninh quốc gia, kinh tế, sức khỏe và an toàn công cộng hoặc tính liên tục của dịch vụ thiết yếu. Việc chỉ định cụ thể được thực hiện bằng thông báo trên Công báo, nên tổ chức trong các ngành trên cần xác nhận với Cơ quan xem hệ thống của mình có bị chỉ định hay không."
+                ]
+            },
+            {
+                "h": "Nghĩa vụ của bên quản lý hạ tầng trọng yếu: 30 ngày, lưu trữ trong nước, kiểm toán hằng năm",
+                "p": [
+                    "Khi thông tin hoặc hạ tầng bị chỉ định là trọng yếu, bên quản lý phải đăng ký với Cơ quan trong vòng 30 ngày kể từ ngày chỉ định, tuân thủ yêu cầu an ninh cơ sở, và lưu trữ thông tin, hạ tầng đó trong lãnh thổ Zambia trừ khi được Cơ quan cho phép lưu trữ ở nơi khác. Bên quản lý còn phải thông báo thay đổi quyền sở hữu trong 7 ngày, hằng năm chỉ định kiểm toán viên công nghệ thông tin để kiểm toán an ninh mạng và chịu chi phí, nộp báo cáo nhận thức tình hình an ninh mạng, và tham gia các cuộc diễn tập an ninh mạng quốc gia theo chỉ đạo.",
+                    "Về sự cố, Điều 17 yêu cầu thông báo ngay cho Cơ quan khi nhận thấy hoặc thực tế xảy ra sự cố an ninh mạng ảnh hưởng tới thông tin, hạ tầng trọng yếu hoặc hệ thống kết nối với chúng; báo cáo sơ bộ phải nộp trong 12 giờ kể từ thông báo, tiếp theo là báo cáo tình trạng theo chu kỳ Cơ quan ấn định và báo cáo chi tiết khi sự cố được xử lý xong. Nếu sự cố liên quan dữ liệu cá nhân, nghĩa vụ riêng theo Luật Bảo vệ dữ liệu là thông báo cho Ủy viên Bảo vệ dữ liệu trong 24 giờ cũng có thể áp dụng đồng thời. Không tuân thủ các nghĩa vụ của Luật An ninh mạng có thể bị phạt tới 1.200.000 kwacha Zambia, tù tới 10 năm, hoặc cả hai, theo Bowmans."
+                ]
+            },
+            {
+                "h": "Cấp phép dịch vụ an ninh mạng và các tội phạm mạng chính",
+                "p": [
+                    "Điều 42 Luật An ninh mạng cấm cung cấp dịch vụ an ninh mạng mà không có giấy phép, và cấm bên quản lý hạ tầng trọng yếu đã đăng ký thuê nhà cung cấp không có phép. Các dịch vụ thuộc diện cấp phép tại Điều 41 gồm kiểm thử xâm nhập, dịch vụ trung tâm điều hành an ninh, đánh giá rủi ro an toàn thông tin, đánh giá lỗ hổng, ứng phó sự cố, kiểm toán an ninh mạng và kiểm thử đội đỏ. Doanh nghiệp thuê ngoài các dịch vụ này tại Zambia vì vậy cần kiểm tra tình trạng giấy phép của nhà cung cấp trước khi ký hợp đồng.",
+                    "Luật Tội phạm mạng quy định hàng loạt tội danh, từ truy cập trái phép, can thiệp hệ thống và dữ liệu, tiết lộ hoặc chiếm hữu trái phép dữ liệu liên quan hạ tầng trọng yếu, đưa phần mềm độc hại vào hệ thống, gian lận máy tính, tống tiền mạng, tội phạm liên quan danh tính, tới các tội bảo vệ trẻ em trên mạng như nội dung xâm hại trẻ em, dụ dỗ và buôn người trực tuyến. Điều 3 của luật, theo văn bản Quốc hội công bố, phạt hành vi cố ý truy cập hoặc giám sát trái phép hệ thống của người khác với mức phạt tới 500.000 đơn vị phạt, tù tới 5 năm, hoặc cả hai. Bowmans tóm tắt khung chế tài của luật này lên tới phạt 600.000 kwacha và tù tới 25 năm tùy tội danh."
+                ]
+            },
+            {
+                "h": "Doanh nghiệp cần làm gì và giới hạn của bài viết",
+                "p": [
+                    "Với doanh nghiệp hoạt động trong các ngành trọng yếu tại Zambia, các bước thực tế được ICTM khuyến nghị gồm lập danh mục hệ thống và chủ sở hữu, xác định nơi lưu trữ hệ thống trọng yếu, xây dựng quy trình ứng phó sự cố có sẵn bước thông báo ngay và báo cáo sơ bộ trong 12 giờ, lưu giữ nhật ký để phục vụ kiểm toán, và kiểm tra giấy phép của nhà cung cấp dịch vụ an ninh. Ngay cả tổ chức chưa bị chỉ định cũng chịu tác động, vì nghĩa vụ cấp phép áp dụng cho mọi nhà cung cấp dịch vụ thuộc Điều 41 và Luật Tội phạm mạng áp dụng cho mọi người.",
+                    "Bài viết tổng hợp từ văn bản Luật Tội phạm mạng số 4/2025 trên trang Quốc hội Zambia, phân tích của hãng luật Bowmans và ICTM; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "ngay": "22/12/2026",
+        "nguon": [
+            {
+                "link": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Acts No. 4 of 2025, The Cyber Crimes.pdf",
+                "ten": "Quốc hội Zambia — Cyber Crimes Act No. 4 of 2025 (văn bản luật)"
+            },
+            {
+                "link": "https://bowmanslaw.com/insights/zambia-new-laws-to-strengthen-cybersecurity-and-cybercrime-capacities/",
+                "ten": "Bowmans — Zambia: New laws to strengthen cybersecurity and cybercrime capacities"
+            },
+            {
+                "link": "https://ictm.ontech.co.zm/zambia/cyber-security-act-2025",
+                "ten": "ICTM — Cyber Security Act 2025 Zambia: Duties explained"
+            }
+        ],
+        "nuoc": "zm",
+        "tieuDe": "Zambia ban hành hai luật mạng 2025: đăng ký hạ tầng trọng yếu trong 30 ngày, báo sự cố trong 12 giờ",
+        "tomTat": "Zambia thay luật mạng năm 2021 bằng Luật An ninh mạng số 3/2025 và Luật Tội phạm mạng số 4/2025, cùng có hiệu lực từ 12/05/2025. Tổ chức quản lý hạ tầng thông tin trọng yếu phải đăng ký trong 30 ngày, lưu trữ trong nước, kiểm toán hằng năm và báo cáo sơ bộ sự cố trong 12 giờ."
+    },
+    {
+        "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Harare_movers_and_shakers.jpg/960px-Harare_movers_and_shakers.jpg",
+        "id": "zw-zimbabwe-bai-bo-an-tu-hinh-2024",
+        "muc": [
+            {
+                "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/First_Street%2C_Harare%2C_Zimbabwe_2.jpg/960px-First_Street%2C_Harare%2C_Zimbabwe_2.jpg",
+                "h": "Luật được ký ngày cuối cùng của năm 2024",
+                "p": [
+                    "Ngày 31/12/2024, Tổng thống Emmerson Mnangagwa ký Luật Bãi bỏ án tử hình năm 2024, sau khi Thượng viện thông qua dự luật. Dự luật ban đầu do nghị sĩ Edwin Mushoriwa trình theo hình thức dự luật của nghị sĩ cá nhân vào tháng 11/2023, được Nội các ủng hộ vào tháng 02/2024, rồi lần lượt qua Quốc hội và Thượng viện trước khi được Tổng thống phê chuẩn. The Death Penalty Project ghi nhận Zimbabwe trở thành quốc gia châu Phi thứ 30 bãi bỏ án tử hình đối với tội thông thường hoặc mọi tội.",
+                    "Zimbabwe đã không thi hành án tử nào trong gần hai thập kỷ, lần thi hành cuối cùng vào năm 2005. Tuy nhiên, trước khi luật mới ra đời, tòa án vẫn có thể tuyên án tử đối với tội giết người có tình tiết tăng nặng, khiến người bị kết án sống nhiều năm trong điều kiện giam giữ khắc nghiệt với nỗi bất định rằng việc thi hành án có thể nối lại bất cứ lúc nào. Luật mới chấm dứt tình trạng lửng lơ đó về mặt pháp lý."
+                ]
+            },
+            {
+                "h": "Điều 2: không tòa nào được tuyên án tử, không án tử nào được thi hành",
+                "p": [
+                    "Điều 2 của luật, theo văn bản do Veritas công bố, quy định bất kể luật nào khác: không tòa án nào được tuyên án tử đối với bất kỳ tội nào, dù tội phạm thực hiện khi nào, mà phải tuyên hình phạt hợp lệ khác phù hợp với hoàn cảnh vụ án; Tòa án Tối cao không được xác nhận án tử đã tuyên mà phải thay bằng hình phạt hợp lệ khác; và không án tử nào, dù tuyên khi nào, được thi hành. Cách viết này bao phủ cả án đã tuyên trước ngày luật có hiệu lực.",
+                    "Luật đồng thời sửa một loạt văn bản liên quan: bãi bỏ các điều về tuyên án tử trong Luật Tố tụng hình sự và Chứng cứ, thay hình phạt diệt chủng thành tù chung thân, xóa án tử khỏi các tội phản quốc, nổi dậy, phá hoại, khủng bố và vi phạm nghiêm trọng các Công ước Geneva. Việc rà soát đồng bộ này nhằm bảo đảm không còn kẽ hở nào để án tử tồn tại trong hệ thống luật dân sự thông thường."
+                ]
+            },
+            {
+                "h": "Giết người sau bãi bỏ: chung thân hoặc tối thiểu 20 năm, 15 năm tùy trường hợp",
+                "p": [
+                    "Đối với tội giết người, điều khoản sửa đổi quy định người bị kết án chịu tù chung thân hoặc tù có thời hạn không dưới 20 năm nếu tội phạm thực hiện trong hoàn cảnh tăng nặng; trong các trường hợp còn lại, mức án là tù chung thân hoặc tù có thời hạn không dưới 15 năm, hoặc không dưới 5 năm nếu có hoàn cảnh đặc biệt. Như vậy, bãi bỏ án tử hình không đồng nghĩa giảm nhẹ hình phạt cho giết người, mà thay hình phạt cao nhất bằng các khung tù dài có mức sàn rõ ràng.",
+                    "Các tội nghiêm trọng khác cũng được ấn định lại theo hướng tù chung thân, như diệt chủng và các tội nổi dậy, cướp bóc, phá hoại hoặc khủng bố với khung chung thân hoặc tù có thời hạn. Cách thiết kế này giúp hệ thống hình phạt vẫn giữ mức răn đe cao nhất là tước tự do trọn đời, đồng thời loại bỏ tính không thể đảo ngược của án tử khi xảy ra sai sót tư pháp."
+                ]
+            },
+            {
+                "h": "Khoảng 62 người đang chịu án tử được tuyên án lại",
+                "p": [
+                    "The Death Penalty Project cho biết khoảng 62 người đang chịu án tử theo các báo cáo sẽ được tuyên án lại hoặc được giảm án, chấm dứt khu tử tù tại Zimbabwe. Điều khoản chuyển tiếp của luật yêu cầu Bộ trưởng Tư pháp, Tổng công tố và Tổng cục trưởng Trại giam phối hợp đưa từng tù nhân chịu án tử ra Tòa án Cấp cao để tuyên án lại càng sớm càng khả thi sau ngày luật có hiệu lực, với quyền có luật sư bào chữa như khi bị truy tố giết người tại Tòa án Cấp cao.",
+                    "Khi tuyên án lại, Tòa án Cấp cao phải cân nhắc tính chất và hoàn cảnh của tội phạm, hoàn cảnh cá nhân của tù nhân, lợi ích của xã hội, thời gian đã chịu án tử và cách đối xử trong thời gian đó, cùng khả năng tái phạm. Tòa cũng có thể ấn định thời điểm bắt đầu tính án tù từ trước ngày tuyên án lại, và bản án mới được kháng cáo như án tù thông thường. Quyền ân xá của Tổng thống theo Hiến pháp vẫn được giữ nguyên."
+                ]
+            },
+            {
+                "h": "Ngoại lệ duy nhất: án tử quân sự bị đình chỉ, khôi phục khi khẩn cấp công cộng",
+                "p": [
+                    "Điểm cần đọc kỹ là luật không bãi bỏ tuyệt đối án tử trong lĩnh vực quốc phòng. Điều khoản sửa Luật Quốc phòng quy định án tử theo luật này bị đình chỉ kể từ khi Luật Bãi bỏ án tử hình được ban hành, nhưng việc đình chỉ tự động chấm dứt trong thời gian có tình trạng khẩn cấp công cộng tuyên bố theo Điều 113 Hiến pháp, và tự động có hiệu lực trở lại khi tuyên bố khẩn cấp bị thu hồi hoặc hết hiệu lực. Án tử do tòa án quân sự tuyên trong thời gian đình chỉ được tự động chuyển thành tù chung thân tại nhà tù dân sự, với thời gian không được thả tối thiểu 20 năm hoặc ngắn hơn do tòa án quân sự ấn định.",
+                    "Vì vậy, cách mô tả chính xác là Zimbabwe đã bãi bỏ án tử hình đối với các tội thông thường và đình chỉ án tử quân sự ngoài tình trạng khẩn cấp, thay vì bãi bỏ vô điều kiện trong mọi hoàn cảnh. Bài viết tổng hợp từ văn bản Luật Bãi bỏ án tử hình số 4/2024 do Veritas công bố và The Death Penalty Project; nội dung chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+                ]
+            }
+        ],
+        "ngay": "22/12/2026",
+        "nguon": [
+            {
+                "link": "https://veritaszim.net/sites/veritas_d/files/Death Penalty Abolition Act,  Act No. 4 of 2024.pdf",
+                "ten": "Veritas — Death Penalty Abolition Act No. 4 of 2024, Chapter 9:26 (văn bản luật)"
+            },
+            {
+                "link": "https://deathpenaltyproject.org/press-release-zimbabwe-takes-historic-decision-to-abolish-the-death-penalty/",
+                "ten": "The Death Penalty Project — Zimbabwe takes historic decision to abolish the death penalty"
+            }
+        ],
+        "nuoc": "zw",
+        "tieuDe": "Zimbabwe bãi bỏ án tử hình từ 31/12/2024: giết người tăng nặng chuyển thành tù chung thân hoặc ít nhất 20 năm",
+        "tomTat": "Tổng thống Zimbabwe ký Luật Bãi bỏ án tử hình ngày 31/12/2024, chấm dứt việc tuyên và thi hành án tử đối với các tội thông thường sau gần hai thập kỷ không thi hành án nào kể từ năm 2005. Khoảng 62 người đang chịu án tử sẽ được tuyên án lại, riêng án tử theo luật quốc phòng chỉ bị đình chỉ và có thể khôi phục khi có tình trạng khẩn cấp công cộng."
     }
   ]
 };
