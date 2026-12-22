@@ -5,12 +5,34 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Ba 22/12/2026 — bản tin chiều",
+  "capNhat": "Thứ Tư 23/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ít nhất 17 người thiệt mạng và 30 người bị thương trong vụ tấn công ngày 22/12 nhằm vào trại Ahfad Bilal ở khu Bani al-Harith, ngoại ô thủ đô Sanaa do Houthi kiểm soát. Cơ quan y tế do Houthi điều hành cho biết trong số nạn nhân có phụ nữ và trẻ em, đồng thời cảnh báo con số thương vong có thể tăng do nhiều người bị thương nặng và công tác tìm kiếm, nhận dạng vẫn đang tiếp diễn. Trại này là nơi sinh sống của cộng đồng Muhamasheen, nhóm người Yemen da đen thường chịu cảnh nghèo đói và phân biệt đối xử, trong những căn nhà tạm bằng tôn, bùn và bê tông giữa vùng đất trống ngoài thành phố.",
+            "Houthi cáo buộc máy bay Saudi Arabia thực hiện vụ tấn công. Ngược lại, người phát ngôn quân sự của chính phủ Yemen được quốc tế công nhận và Saudi Arabia hậu thuẫn nói lực lượng của họ phát hiện một tên lửa đạn đạo của Houthi phóng từ tỉnh Dhamar rồi rơi xuống Bani al-Harith. Reuters xác minh được vị trí bệnh viện Majli trong đoạn hình ảnh do truyền hình Al Masirah của Houthi công bố, nhưng không thể kiểm chứng độc lập nguồn gốc vụ tấn công, thời điểm quay video hay nguyên nhân tử vong của những người xuất hiện trong hình ảnh.",
+            "Vụ việc xảy ra khi giao tranh giữa Houthi và Saudi Arabia leo thang trở lại sau khi thỏa thuận ngừng bắn kéo dài bốn năm trong cuộc nội chiến Yemen sụp đổ hồi tháng 7, dẫn tới các đợt tấn công qua lại gần như hằng ngày. Truyền hình Al Masirah còn đưa tin một vụ tấn công khác ở Sanaa làm một người chết, trong khi phóng viên AFP ghi nhận dấu vết cháy đen trên một tòa nhà trong thành phố. Hai cáo buộc trái ngược cho thấy trách nhiệm về vụ Ahfad Bilal vẫn chưa được xác định bằng bằng chứng độc lập."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.dhakatribune.com/world/middle-east/428282/yemen%E2%80%99s-houthis-say-17-killed-in-saudi-strike-on",
+              "ten": "AFP qua Dhaka Tribune"
+            },
+            {
+              "link": "https://www.straitstimes.com/world/middle-east/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+              "ten": "The Straits Times"
+            }
+          ],
+          "tieuDe": "Tấn công trại Ahfad Bilal ngoại ô Sanaa làm ít nhất 17 người chết, 30 người bị thương, Houthi và chính phủ Yemen được Saudi hậu thuẫn đổ lỗi cho nhau"
+        },
         {
           "tieuDe": "Nga đánh trúng cầu ở Zaporizhzhia và hai tàu hàng hướng về cảng Chornomorsk: hai người bị thương, Moscow tiếp tục dồn đòn vào hạ tầng giao thông – năng lượng của thành phố hơn 700.000 dân",
           "baiViet": [
@@ -54,29 +76,6 @@ window.TIN_TUC = {
               "link": "https://news.un.org/en/story/2026/12/1169042"
             }
           ]
-        },
-        {
-          "tieuDe": "Vật thể lạ đánh trúng cầu cảng Jazan của Saudi Arabia, một công nhân Philippines thiệt mạng và hai người bị thương: liên quân cáo buộc Houthi, cảng vẫn vận hành bình thường",
-          "baiViet": [
-            "Một công nhân người Philippines thiệt mạng và hai người khác bị thương khi một vật thể thù địch đánh trúng một phần cầu cảng biển tại cảng Jazan City for Primary and Downstream Industries ở tây nam Saudi Arabia hôm Chủ nhật 20/12, Reuters, Anadolu Agency và Al Jazeera cùng đưa tin dẫn lời một quan chức Bộ Năng lượng Saudi Arabia qua hãng thông tấn nhà nước SPA. Vụ đánh gây cháy hạn chế, được khống chế ngay và không ảnh hưởng hoạt động của cảng; hai người bị thương đã được chăm sóc y tế cần thiết. Bộ Năng lượng không nêu ai đứng sau vụ tấn công.",
-            "Liên quân quân sự do Saudi Arabia dẫn đầu, ủng hộ chính phủ Yemen được quốc tế công nhận, sáng thứ Hai 21/12 cho biết lực lượng Houthi liên minh với Iran ở Yemen đã tấn công một cầu cảng tại cảng công nghiệp Jazan ở phía nam vương quốc, đồng thời cảnh báo các đòn đánh vào dân thường và hạ tầng dân sự sẽ bị đáp trả. Cùng ngày Chủ nhật, Houthi tuyên bố ba chiến dịch nhằm vào các cơ sở của Saudi Arabia, trong đó có cảng Jazan, công ty khí GASCO cùng cảng Jeddah, và một trạm bơm trên đường ống dầu Đông – Tây ở vùng Riyadh, theo Anadolu; phía Saudi Arabia chưa bình luận các tuyên bố này.",
-            "Vụ Jazan diễn ra ngay sau đòn drone đánh vào cơ sở khí Khazeen ở Jeddah cùng ngày Chủ nhật và nối dài chuỗi tấn công của Houthi vào hạ tầng năng lượng, cảng biển của Saudi Arabia, trong bối cảnh giao tranh giữa Riyadh và Houthi leo thang từ khi thỏa thuận ngừng bắn kéo dài bốn năm sụp đổ. Jazan nằm gần biên giới Yemen và có nhà máy lọc dầu công suất khoảng 400.000 thùng/ngày, nên mỗi đòn đánh vào cảng này đều lập tức làm dấy lên lo ngại về an toàn tuyến vận tải Biển Đỏ và nguồn cung năng lượng vùng Vịnh."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/saudi-arabia-says-one-killed-two-wounded-attack-jazan-port-2026-12-21/"
-            },
-            {
-              "ten": "Anadolu Agency",
-              "link": "https://www.aa.com.tr/en/middle-east/1-killed-2-injured-as-projectile-hits-port-in-saudi-arabia-s-jazan-province/4165726"
-            },
-            {
-              "ten": "Al Jazeera",
-              "link": "https://www.aljazeera.com/amp/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
-            }
-          ],
-          "gio": "Chiều, Dec 21"
         }
       ]
     },
@@ -84,6 +83,28 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Kinh tế Anh tăng trưởng 0,6% trong giai đoạn tháng 7–9/2026, thấp hơn mức ước tính ban đầu 0,7% nhưng vẫn cao hơn mức 0,5% của quý II. So với cùng kỳ năm trước, GDP tăng 1,8%, cũng bị điều chỉnh giảm từ 1,9%. Phần lớn các nhà kinh tế được Reuters khảo sát trước đó dự báo con số quý III sẽ được giữ nguyên, vì vậy mức hạ 0,1 điểm phần trăm tuy nhỏ vẫn đi ngược kỳ vọng chung và xuất hiện trong bối cảnh nhiều dấu hiệu cho thấy đà tăng trưởng đang chậm lại vào cuối năm.",
+            "Áp lực lên hộ gia đình là một điểm đáng chú ý trong số liệu mới. Thu nhập khả dụng bình quân đầu người trong quý III đi ngang, sau khi tăng 0,8% ở quý II. Trước đó, GDP tháng 10 không tăng và một khảo sát doanh nghiệp cũng cho thấy hoạt động kinh tế suy yếu, trong khi Ngân hàng Trung ương Anh tuần trước quyết định giữ nguyên lãi suất. Những dữ kiện này khiến triển vọng quý IV và năm tới thận trọng hơn, dù tăng trưởng quý III vẫn nhanh hơn quý trước.",
+            "Ở mặt tài khóa, chính phủ Anh vay 8,7 tỷ bảng trong tháng 11, thấp hơn dự báo trung vị 10,5 tỷ bảng của các nhà kinh tế và thấp hơn 0,6 tỷ bảng so với dự báo của Văn phòng Trách nhiệm Ngân sách. Tổng vay nợ trong tám tháng đầu năm tài chính đạt 117,1 tỷ bảng. Tuy nhiên, con số tháng 11 được hỗ trợ bởi việc đóng băng ngưỡng trả nợ vay sinh viên, yếu tố làm giảm vay nợ ghi nhận gần 6 tỷ bảng, trong khi chi phí lãi vay lên tới 8,1 tỷ bảng. Vì vậy, bức tranh ngân sách tốt hơn dự báo nhưng vẫn chịu sức ép lớn từ chi phí trả lãi."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.businesstimes.com.sg/international/uk-economic-growth-revised-down-q3-slowdown-signs-mount",
+              "ten": "Reuters qua The Business Times"
+            },
+            {
+              "link": "https://www.wsj.com/world/uk/u-k-government-cut-borrowing-in-november-b974437c",
+              "ten": "The Wall Street Journal"
+            },
+            {
+              "link": "https://www.lse.co.uk/news/uk-gdp-growth-revised-down-in-3rd-quarter-government-borrowing-drops-gpnky6qrzyk8cft.html",
+              "ten": "Alliance News qua London Stock Exchange"
+            }
+          ],
+          "tieuDe": "Kinh tế Anh tăng 0,6% trong quý III, thấp hơn ước tính đầu 0,7%, trong khi vay nợ chính phủ tháng 11 giảm còn 8,7 tỷ bảng"
+        },
         {
           "tieuDe": "Phe đối lập trung tả Italy chốt cương lĩnh chung thách thức Thủ tướng Meloni trong bầu cử 2027: thỏa hiệp về Ukraine và thuế tài sản trên 30 triệu euro, khối đối lập đang dẫn 44,2% so với 40,1%",
           "baiViet": [
@@ -123,29 +144,6 @@ window.TIN_TUC = {
               "link": "https://www.straitstimes.com/world/middle-east/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says"
             }
           ]
-        },
-        {
-          "tieuDe": "Ngân hàng Trung ương Nhật Bản có thể nâng lãi suất lên 2,0% qua hai đợt tăng nữa trước tháng 7/2027 rồi tạm dừng: cựu thành viên hội đồng Sakurai cảnh báo lạm phát ăn sâu và năm 2027 rất thách thức",
-          "baiViet": [
-            "Ngân hàng Trung ương Nhật Bản (BOJ) nhiều khả năng nâng lãi suất lên 2,0% qua hai đợt tăng nữa vào khoảng tháng 7/2027, cựu thành viên hội đồng chính sách Makoto Sakurai nói hôm thứ Hai 21/12, vì ông dự báo lạm phát vẫn vượt mục tiêu 2% sâu vào năm tới, Reuters, Channel News Asia và The Straits Times cùng đưa tin. Ông Sakurai, người vẫn giữ liên lạc chặt chẽ với các nhà hoạch định chính sách đương nhiệm, nói trọng tâm của BOJ trong nửa đầu 2027 là đưa lãi suất chính sách lên 2,0% — quanh mức được coi là trung tính, không làm nguội cũng không làm nóng nền kinh tế — rồi tạm dừng khi lạm phát hạ nhiệt.",
-            "Nhận định này đến ngay sau khi BOJ hôm thứ Sáu 18/12 nâng lãi suất lên 1,5%, mức cao nhất 31 năm, và phát tín hiệu thắt chặt thêm, trong bối cảnh đồng yên trượt giá trở lại làm đội chi phí nhập khẩu vốn đã cao. Lạm phát tiêu dùng lõi hằng năm của Nhật Bản chạm 2,6% trong tháng 11, cao hơn nhiều so với mục tiêu của BOJ và là tốc độ nhanh nhất trong một năm. Ông Sakurai cho rằng lạm phát nội sinh đang ăn sâu khi doanh nghiệp ngày càng quen chuyển chi phí vận chuyển, nhiên liệu và nguyên liệu thô tăng vọt do chiến tranh Trung Đông sang giá bán; lạm phát toàn phần có thể tăng tốc lên quanh 3% và vượt mức đó trong những tháng tới, đạt đỉnh khoảng tháng 6 đến tháng 8.",
-            "Về lý thuyết, lãi suất trung tính của Nhật Bản có thể cao tới 2,5%, nhưng BOJ nhiều khả năng chờ đợi sau khi đẩy lãi suất lên 2,0% trước tháng 7, ông Sakurai nói, đồng thời gọi 2027 là năm rất thách thức đối với ngân hàng trung ương. Đối với nhóm G7, lộ trình của BOJ đáng chú ý vì Nhật Bản là nền kinh tế lớn cuối cùng rời bỏ kỷ nguyên tiền rẻ: mỗi đợt tăng lãi suất ở Tokyo đều tác động tới tỷ giá yên, dòng vốn toàn cầu và chi phí vay của doanh nghiệp châu Á trong năm tới."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/markets/currencies/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-2026-12-21/"
-            },
-            {
-              "ten": "Channel News Asia (Reuters)",
-              "link": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says"
-            }
-          ],
-          "gio": "Chiều, Dec 21"
         }
       ]
     },
@@ -153,6 +151,24 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Ủy ban Cạnh tranh Ấn Độ sẽ xem xét cáo buộc Meta lạm dụng vị thế thống lĩnh khi chặn các trợ lý và tác nhân trí tuệ nhân tạo của bên thứ ba trên WhatsApp. Vụ việc bắt nguồn từ đơn khiếu nại mật dài 505 trang do tổ chức phi lợi nhuận Together We Fight Society nộp ngày 19/12. Theo đơn, các tác nhân AI đối thủ bị chặn khỏi nền tảng doanh nghiệp của WhatsApp vào ngày 14/12, rồi Meta ra mắt trợ lý AI Muse tại Ấn Độ chỉ hai ngày sau đó, ngày 16/12.",
+            "Ấn Độ là thị trường lớn nhất của WhatsApp với hơn 500 triệu người dùng, nên bên khiếu nại cho rằng Meta đang dùng mạng lưới nhắn tin này để tạo lợi thế cho Muse trong thị trường tác nhân AI đang hình thành. Tổ chức này đề nghị cơ quan cạnh tranh ra lệnh tạm thời khôi phục quyền truy cập cho các trợ lý đối thủ trong lúc xem xét vụ việc; nếu không, họ muốn Meta bị ngăn cung cấp hoặc quảng bá Muse trên WhatsApp tại Ấn Độ chừng nào các trợ lý bên thứ ba còn bị loại trừ. Ủy ban Cạnh tranh Ấn Độ đã xác nhận nhận đơn nhưng chưa yêu cầu bổ sung thông tin, và việc xem xét chưa đồng nghĩa cơ quan này kết luận Meta vi phạm luật cạnh tranh.",
+            "Chính sách của Meta cũng đang chịu sự giám sát chống độc quyền tại Liên minh châu Âu, Brazil và Anh. Tại Ấn Độ, các quan chức chính phủ dự kiến triệu tập lãnh đạo Meta để thảo luận về việc chặn tác nhân AI đối thủ. Meta không trả lời yêu cầu bình luận của Reuters về khiếu nại mới, trong khi Together We Fight Society trước đó cũng nộp một khiếu nại chống độc quyền liên quan tới Apple. Diễn biến tiếp theo sẽ phụ thuộc vào việc cơ quan cạnh tranh Ấn Độ có áp dụng biện pháp tạm thời hay chỉ tiến hành điều tra dài hạn."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+              "ten": "TechCrunch"
+            }
+          ],
+          "tieuDe": "Ấn Độ xem xét khiếu nại Meta chặn trợ lý AI đối thủ trên WhatsApp có hơn 500 triệu người dùng, hai ngày trước khi ra mắt Muse"
+        },
         {
           "tieuDe": "Hàn Quốc và Mỹ nối lại đàm phán cấp làm việc về tàu ngầm hạt nhân sau thượng đỉnh Mar-a-Lago: Washington bỏ gắn kết với đầu tư và quy định công nghệ, Seoul đã rót 10 tỷ USD vào Mỹ trong năm nay",
           "baiViet": [
@@ -192,29 +208,6 @@ window.TIN_TUC = {
               "link": "https://www.zaobao.com.sg/en/news/china/he-lifeng-closer-china-japan-economic-and-trade-ties-serve-both-sides-interests-require-sound"
             }
           ]
-        },
-        {
-          "tieuDe": "Sinh viên hơn 30 đại học Hàn Quốc chuẩn bị tuần hành 5.000 người phản đối luận tội Chánh án Jo Hee-de: phong trào học đường lớn nhất kể từ khủng hoảng thiết quân luật tháng 12/2024",
-          "baiViet": [
-            "Hội sinh viên của hơn 30 đại học Hàn Quốc dự kiến tham gia cuộc tuần hành khoảng 5.000 người hôm thứ Tư 23/12 để phản đối việc Quốc hội luận tội Chánh án Tòa án Tối cao Jo Hee-de, Reuters, Korea JoongAng Daily và The Korea Herald cùng đưa tin. Người biểu tình sẽ tập trung lúc 17 giờ tại khu đại học Sinchon ở phía tây Seoul rồi đi qua cầu Seogang tới tòa nhà Quốc hội ở Yeongdeungpo. Đây sẽ là hành động phối hợp đầu tiên của giới sinh viên kể từ khủng hoảng thiết quân luật ngày 3/12/2024, khi các liên minh sinh viên từng tổ chức biểu tình đòi cựu Tổng thống Yoon Suk Yeol từ chức.",
-            "Quốc hội Hàn Quốc ngày 10/12 bỏ phiếu luận tội ông Jo — lần đầu tiên trong lịch sử hiện đại của nước này một chánh án đương nhiệm bị luận tội — với sáu căn cứ, gồm cáo buộc không bảo vệ độc lập tư pháp trong và sau tuyên bố thiết quân luật của ông Yoon, xử lý gấp vụ án luật bầu cử của Tổng thống Lee Jae Myung và chậm đề cử một thẩm phán Tòa án Tối cao. Việc thông qua kiến nghị lập tức đình chỉ chức vụ của ông Jo; Tòa án Hiến pháp sẽ quyết định giữ nguyên luận tội hay phục chức cho ông. Phe đối lập cáo buộc đảng Dân chủ cầm quyền luận tội vì động cơ chính trị và làm suy yếu độc lập tư pháp.",
-            "Phong trào bắt đầu ngày 18/12 khi sinh viên Đại học Korea thông qua nghị quyết lên án luận tội với 98,4% trong số 2.201 người bỏ phiếu, rồi lan sang Đại học Quốc gia Seoul, Yonsei, Chung-Ang, Pusan National và Ewha, nơi các đại hội sinh viên toàn trường — hình thức hiếm hoi, cần hàng trăm chữ ký và ít nhất 10% sinh viên tham dự — được triệu tập trong tuần này. Khảo sát của liên minh hội sinh viên với 13.803 phản hồi cho thấy 94,78% phản đối luận tội. Chủ tịch đảng Dân chủ Kim Min-seok nói đảng coi trọng lo ngại của sinh viên, trong lúc tỷ lệ ủng hộ Tổng thống Lee Jae Myung trong khảo sát Realmeter hằng tuần lần đầu rơi xuống dưới 30%, còn 29,3%."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/asia-pacific/south-korean-university-students-plan-march-against-impeachment-top-judge-2026-12-21/"
-            },
-            {
-              "ten": "Korea JoongAng Daily",
-              "link": "https://www.koreajoongangdaily.com/korea/students-from-30plus-universities-to-march-on-assembly-over-chief-justice-impeachment/13032304"
-            },
-            {
-              "ten": "The Korea Herald",
-              "link": "https://m.koreaherald.com/article/10975117"
-            }
-          ],
-          "gio": "Chiều, Dec 21"
         }
       ]
     }
