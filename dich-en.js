@@ -83,7 +83,7 @@
     "≥180 tấn": "≥180 tons",
     "★ >180 tấn — chở xe cháy nổ, hôi tanh": "★ >180 tons — carries fuel and gas vehicles, flammable and odorous cargo",
     "★ <100 tấn — hàng cháy nổ, hôi tanh": "★ <100 tons — flammable and odorous cargo",
-    "Phà tự hành ≥180 tấn chạy các chuyến trong ngày. Riêng chuyến 14h00 từ Bến Đồng Bài (đánh dấu ★) là chuyến tăng cường chở xe xăng dầu, xe gas, hàng cháy nổ, hôi tanh. Phà tự hành 20 tấn bảo đảm an toàn giao thông khẩn cấp: 04 chuyến/ngày.": "Self-propelled ferries of 180 tons and over run the day's departures. The 14:00 sailing from Dong Bai (marked ★) is an extra departure for fuel and gas vehicles and flammable or odorous cargo. A 20-ton ferry ensures emergency transport safety: 4 sailings per day.",
+    "Phà tự hành ≥180 tấn chạy các chuyến trong ngày. Riêng chuyến 14h00 từ Bến Đồng Bài (đánh dấu ★) là chuyến tăng cường chở xe xăng dầu, xe gas, hàng cháy nổ, hôi tanh.": "Self-propelled ferries of 180 tons and over run the day's departures. The 14:00 sailing from Dong Bai (marked ★) is an extra departure for fuel and gas vehicles and flammable or odorous cargo.",
     "🎫 Giá vé": "🎫 Ticket Prices",
     "🎫 Giá vé phà": "🎫 Ferry Ticket Prices",
     "I. Giá dịch vụ chung": "I. Standard Prices",
