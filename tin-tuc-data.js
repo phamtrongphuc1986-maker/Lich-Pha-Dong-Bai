@@ -5,12 +5,34 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Tư 23/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Tư 23/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "tieuDe": "Hezbollah chặn đường khắp Beirut và thung lũng Bekaa trong đợt biểu tình rộng nhất hơn ba tuần, giao thông tới sân bay gần như tê liệt",
+          "baiViet": [
+            "Ngày 23/12, người ủng hộ Hezbollah dựng rào chắn cháy, lốp xe và thùng rác trên nhiều tuyến chính ở thủ đô Beirut, các vùng ngoại ô phía đông và thung lũng Bekaa, trong đợt huy động được các nguồn an ninh mô tả là rộng nhất kể từ khi biểu tình hằng ngày bắt đầu hôm 1/12. Al Jazeera ghi nhận các điểm chặn phối hợp khiến cầu, cao tốc và đường vào sân bay quốc tế Beirut gần như tê liệt, hành khách phải kéo hành lý đi bộ; Reuters cho biết đường cũng bị chặn ở một số khu ngoại ô chủ yếu là người Kitô giáo.",
+            "Ngòi nổ là quyết định của nội các Lebanon chuyển vụ một nhóm bị cáo buộc buôn lậu chất nổ cho Hezbollah sang Hội đồng Tư pháp, tòa an ninh cao nhất của nước này. Hezbollah yêu cầu chính phủ được Mỹ hậu thuẫn rút lại quyết định ngày 1/12, đồng thời bỏ quyết định hồi tháng 3 cấm các hoạt động quân sự của tổ chức. Ngược lại, Tổng thống Joseph Aoun và Thủ tướng Nawaf Salam khẳng định sẽ không đảo ngược, vì mục tiêu của nhà nước là độc quyền vũ khí.",
+            "Đêm trước đợt chặn đường, một cây thông Giáng sinh ở Quảng trường Tử đạo tại Beirut bị đốt; ban tổ chức biểu tình phủ nhận liên quan và nói vụ việc xảy ra trước khi hoạt động ngày 23/12 bắt đầu. Diễn biến cho thấy tranh cãi về vũ khí của Hezbollah đã chuyển từ nghị trường xuống đường phố đúng mùa lễ, đặt chính phủ Lebanon trước lựa chọn khó: nhượng bộ sẽ làm suy yếu chủ trương nhà nước kiểm soát vũ khí, còn giữ nguyên quyết định có nguy cơ kéo dài tê liệt giao thông và đối đầu chính trị."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/middle-east/hezbollah-steps-up-anti-government-protests-lebanon-2026-12-23/"
+            },
+            {
+              "ten": "Al Jazeera",
+              "link": "https://www.aljazeera.com/amp/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon?ref=latest"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Ít nhất 17 người thiệt mạng và 30 người bị thương trong vụ tấn công ngày 22/12 nhằm vào trại Ahfad Bilal ở khu Bani al-Harith, ngoại ô thủ đô Sanaa do Houthi kiểm soát. Cơ quan y tế do Houthi điều hành cho biết trong số nạn nhân có phụ nữ và trẻ em, đồng thời cảnh báo con số thương vong có thể tăng do nhiều người bị thương nặng và công tác tìm kiếm, nhận dạng vẫn đang tiếp diễn. Trại này là nơi sinh sống của cộng đồng Muhamasheen, nhóm người Yemen da đen thường chịu cảnh nghèo đói và phân biệt đối xử, trong những căn nhà tạm bằng tôn, bùn và bê tông giữa vùng đất trống ngoài thành phố.",
@@ -54,28 +76,6 @@ window.TIN_TUC = {
               "link": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
             }
           ]
-        },
-        {
-          "tieuDe": "Hội đồng Bảo an đề cử Catherine Pollard làm Tổng thư ký Liên Hợp Quốc lâm thời hai tháng: lần đầu từ năm 1961 không chọn được người kế nhiệm, bà sẽ là phụ nữ đầu tiên dẫn dắt tổ chức 81 năm tuổi",
-          "baiViet": [
-            "Hội đồng Bảo an Liên Hợp Quốc hôm thứ Hai 21/12 nhất trí thông qua nghị quyết 2846 đề nghị Đại hội đồng bổ nhiệm bà Catherine Pollard, quan chức cấp cao người Guyana, làm Tổng thư ký lâm thời từ 1/1 đến 28/2/2027, Reuters, AP và UN News cùng đưa tin. Quyết định được thông qua bằng hình thức đồng thuận không bỏ phiếu trong phiên họp kín, sau nhiều tháng đàm phán bế tắc không chọn nổi người kế nhiệm ông António Guterres — lần đầu tiên Hội đồng Bảo an thất bại trong việc này kể từ năm 1961. Nhiệm kỳ năm năm thứ hai của ông Guterres kết thúc ngày 31/12, trong khi Hiến chương Liên Hợp Quốc không quy định cách xử lý khoảng trống lãnh đạo.",
-            "Bà Pollard, 66 tuổi, gia nhập Liên Hợp Quốc từ năm 1989 và hiện là Phó Tổng thư ký phụ trách chiến lược quản lý, chính sách và tuân thủ — vị trí nắm ngân sách của tổ chức. Nghị quyết ghi rõ người giữ vai trò lâm thời sẽ không được xét bổ nhiệm làm Tổng thư ký chính thức tiếp theo, và Đại hội đồng 193 nước thành viên, cơ quan có quyền bổ nhiệm, dự kiến bỏ phiếu trong những ngày tới. Nếu được thông qua, bà Pollard sẽ là người phụ nữ đầu tiên dẫn dắt Liên Hợp Quốc trong lịch sử 81 năm, dù chỉ trong hai tháng.",
-            "Giải pháp lâm thời khép lại một năm đặc biệt khó khăn của Liên Hợp Quốc, khi tổ chức bị gạt ra bên lề trong nỗ lực hòa giải nhiều cuộc chiến lớn và phải cắt giảm ngân sách mạnh do các nhà tài trợ hàng đầu, gồm cả Mỹ, thu hẹp đóng góp. Việc chọn một quan chức nội bộ kỳ cựu thay vì một gương mặt chính trị được xem là cách giữ bộ máy vận hành ổn định trong lúc quá trình chọn Tổng thư ký chính thức tiếp tục sang đầu năm 2027."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/china/un-security-council-recommends-insider-caretaker-leader-after-deadlock-2026-12-21/"
-            },
-            {
-              "ten": "AP qua Arab News",
-              "link": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332"
-            },
-            {
-              "ten": "UN News",
-              "link": "https://news.un.org/en/story/2026/12/1169042"
-            }
-          ]
         }
       ]
     },
@@ -83,6 +83,28 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "tieuDe": "Nhật Bản nâng dự báo tăng trưởng năm tài khóa 2027 lên 1,4% nhờ cắt thuế thực phẩm và đầu tư doanh nghiệp, cao hơn hẳn dự báo tư nhân 0,94%",
+          "baiViet": [
+            "Chính phủ Nhật Bản ngày 23/12 nâng dự báo tăng trưởng GDP thực năm tài khóa 2027, bắt đầu từ tháng 4/2027, lên 1,4% từ mức 1,1% đưa ra hồi tháng 7; dự báo năm tài khóa hiện tại kết thúc tháng 3/2027 cũng được nâng từ 0,9% lên 1,0%. Con số 1,4% lạc quan hơn đáng kể so với mức 0,94% trong khảo sát kinh tế tư nhân của Trung tâm Nghiên cứu Kinh tế Nhật Bản, phản ánh kỳ vọng chính sách của chính phủ sẽ tạo lực đẩy lớn hơn giới phân tích tính toán.",
+            "Trụ cột của dự báo là kế hoạch giảm thuế tiêu dùng đối với thực phẩm và đồ uống từ 8% xuống 1% trong hai năm kể từ tháng 4/2027. Tokyo ước tính biện pháp này kéo lạm phát tiêu dùng xuống 1,5 điểm phần trăm trong năm tài khóa 2027, đưa lạm phát từ 2,3% năm nay xuống 1,2%, qua đó cải thiện lương thực và sức mua. Tiêu dùng tư nhân được dự báo tăng 1,5% sau mức chỉ 0,3% của năm hiện tại.",
+            "Chính phủ Thủ tướng Sanae Takaichi cũng kỳ vọng chi tiêu vốn của doanh nghiệp tăng 3,5% trong năm tài khóa 2027, từ 1,3% năm nay, nhờ ưu đãi đầu tư trong chiến lược tăng trưởng và phát triển vùng. Kyodo cho biết chính phủ sẽ cập nhật dự báo hằng quý và đánh giá chi tiết hơn, một phần để đáp lại lo ngại về sức khỏe tài khóa. Vì vậy, bài kiểm tra của dự báo mới không chỉ là tăng trưởng 1,4%, mà là liệu cắt thuế và đầu tư có đủ bù chi phí ngân sách hay không."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-2026-12-23/"
+            },
+            {
+              "ten": "Kyodo News",
+              "link": "https://english.kyodonews.net/articles/-/95407"
+            },
+            {
+              "ten": "Channel News Asia",
+              "link": "https://www.channelnewsasia.com/business/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-6733616"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Kinh tế Anh tăng trưởng 0,6% trong giai đoạn tháng 7–9/2026, thấp hơn mức ước tính ban đầu 0,7% nhưng vẫn cao hơn mức 0,5% của quý II. So với cùng kỳ năm trước, GDP tăng 1,8%, cũng bị điều chỉnh giảm từ 1,9%. Phần lớn các nhà kinh tế được Reuters khảo sát trước đó dự báo con số quý III sẽ được giữ nguyên, vì vậy mức hạ 0,1 điểm phần trăm tuy nhỏ vẫn đi ngược kỳ vọng chung và xuất hiện trong bối cảnh nhiều dấu hiệu cho thấy đà tăng trưởng đang chậm lại vào cuối năm.",
@@ -122,28 +144,6 @@ window.TIN_TUC = {
               "link": "https://WWW.STRAITSTIMES.COM/world/europe/italys-opposition-agrees-common-platform-to-challenge-meloni-in-2027-election"
             }
           ]
-        },
-        {
-          "tieuDe": "Đạn pháo Israel đánh trúng kho viện trợ Liên Hợp Quốc ở Gaza, ba người chết gồm một trẻ em: vụ việc xảy ra ngay trước cuộc gặp Eisenkot – Trump tại Florida bàn kế hoạch hòa bình 20 điểm",
-          "baiViet": [
-            "Ba người, gồm một người đàn ông, một phụ nữ và một trẻ em, thiệt mạng khi đạn pháo Israel đánh trúng một kho của UNRWA đang làm nơi trú ẩn cho người Palestine di tản ở thành phố Gaza hôm thứ Hai 21/12, Reuters, Al Jazeera và Straits Times cùng đưa tin dẫn lời cơ quan phòng vệ dân sự Gaza. Một đợt không kích riêng cùng ngày giết thêm ba người đàn ông; quân đội Israel cho biết đang kiểm tra báo cáo về kho viện trợ và nói đợt không kích nhắm vào một tay súng. UNRWA cho biết thông tin sơ bộ cho thấy hai quả đạn pháo trúng một trung tâm phân phối của cơ quan này, cơ sở hiện không hoạt động và không có nhân viên tại chỗ.",
-            "Các đòn đánh diễn ra một ngày trước khi Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Mỹ Donald Trump tại Florida. Ông Eisenkot, cựu tổng tham mưu trưởng thay ông Benjamin Netanyahu từ ngày 10/12, cam kết tôn trọng các cam kết của người tiền nhiệm với kế hoạch hòa bình Gaza 20 điểm của ông Trump — kế hoạch dự kiến Israel rút quân khỏi vùng đất bị tàn phá trong khi Hamas hạ vũ khí. Cùng ngày thứ Hai, ông Eisenkot điện đàm với Tổng thống Ai Cập Abdel Fattah al-Sisi và gặp cựu Thủ tướng Anh Tony Blair cùng đặc phái viên Gaza Nickolay Mladenov tại Jerusalem để bàn về kế hoạch.",
-            "Theo số liệu được các hãng tin dẫn lại, hơn 40 người Palestine đã thiệt mạng ở Gaza kể từ khi ông Eisenkot nhậm chức, trong đó ít nhất sáu trẻ em và ba phụ nữ; quân đội Israel nói các đòn đánh nhắm vào tay súng và đã nêu tên ít nhất 20 người chết là thành viên Hamas, trong khi Reuters cho biết không kiểm chứng độc lập được danh tính. Vụ kho UNRWA vì thế trở thành phép thử sớm cho cam kết thực thi kế hoạch hòa bình của chính phủ mới Israel ngay trước cuộc gặp tại Mar-a-Lago."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/"
-            },
-            {
-              "ten": "Al Jazeera",
-              "link": "https://www.aljazeera.com/amp/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/world/middle-east/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says"
-            }
-          ]
         }
       ]
     },
@@ -151,6 +151,28 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "tieuDe": "Trung Quốc cân nhắc siết xuất khẩu đất hiếm, kể cả cấm hoàn toàn, để đáp trả dự luật chip của Mỹ; đình chiến thương mại hết hạn 10/01",
+          "baiViet": [
+            "Trung Quốc đang xem xét các hạn chế xuất khẩu đất hiếm rộng hơn nhiều, bao gồm khả năng cấm hoàn toàn, nhằm đáp trả đạo luật của Mỹ về quyền tiếp cận chip trí tuệ nhân tạo tiên tiến và thiết bị sản xuất chip, hai nguồn thạo tin nói với Reuters ngày 23/12. Bắc Kinh cũng cân nhắc mở rộng kiểm soát sang thiết bị sản xuất chip do nước ngoài chế tạo nhưng chứa đất hiếm Trung Quốc, động thái có thể tạo đòn bẩy lên nhà sản xuất bán dẫn trên toàn thế giới, kể cả tại Mỹ.",
+            "Quốc hội Mỹ hôm thứ Hai đã thông qua đạo luật gây sức ép lên đồng minh như Hà Lan và Nhật Bản siết bán thiết bị sản xuất chip cho Trung Quốc, nếu không sẽ đối mặt hạn chế đơn phương của Washington; Tổng thống Donald Trump chưa nói có ký hay không. Reuters chưa xác định được Bắc Kinh đã quyết định áp dụng biện pháp nào hay thị trường nào sẽ bị nhắm tới, trong khi Bộ Thương mại Trung Quốc hôm thứ Ba dọa biện pháp đối phó không nêu cụ thể và hiệp hội bán dẫn nước này kêu gọi trừng phạt công ty nước ngoài cổ súy hạn chế đơn phương.",
+            "Sức nặng của đe dọa nằm ở vị thế thống trị chuỗi cung ứng: Trung Quốc chiếm 91% sản lượng đất hiếm tinh luyện dùng cho nam châm và 94% sản lượng nam châm vĩnh cửu thiêu kết hiệu năng cao toàn cầu năm 2024 theo Cơ quan Năng lượng Quốc tế. Kiểm soát hiện tại mới yêu cầu giấy phép với 7 trong 17 nguyên tố đất hiếm, còn gói hạn chế rộng công bố tháng 10/2025 đang bị đình chỉ theo đình chiến thương mại với Washington và thời hạn đình chỉ hết vào 10/01, khi hai nước vẫn đang đàm phán gia hạn."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://www.straitstimes.com/asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say"
+            },
+            {
+              "ten": "The Economic Times",
+              "link": "https://economictimes.indiatimes.com/news/international/world-news/china-weighs-wider-rare-earth-export-curbs-in-retaliation-for-us-chip-bill/articleshow/136975823.cms"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Ủy ban Cạnh tranh Ấn Độ sẽ xem xét cáo buộc Meta lạm dụng vị thế thống lĩnh khi chặn các trợ lý và tác nhân trí tuệ nhân tạo của bên thứ ba trên WhatsApp. Vụ việc bắt nguồn từ đơn khiếu nại mật dài 505 trang do tổ chức phi lợi nhuận Together We Fight Society nộp ngày 19/12. Theo đơn, các tác nhân AI đối thủ bị chặn khỏi nền tảng doanh nghiệp của WhatsApp vào ngày 14/12, rồi Meta ra mắt trợ lý AI Muse tại Ấn Độ chỉ hai ngày sau đó, ngày 16/12.",
@@ -184,28 +206,6 @@ window.TIN_TUC = {
             {
               "ten": "The Straits Times",
               "link": "https://WWW.STRAITSTIMES.COM/asia/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says"
-            }
-          ]
-        },
-        {
-          "tieuDe": "Phó Thủ tướng Trung Quốc Hà Lập Phong nói quan hệ kinh tế với Nhật Bản cần “nền tảng chính trị lành mạnh”: đoàn doanh nghiệp Kansai lần đầu tới Bắc Kinh sau hai năm, đề nghị nới thủ tục xuất khẩu đất hiếm",
-          "baiViet": [
-            "Phó Thủ tướng Trung Quốc Hà Lập Phong hôm thứ Hai 21/12 nói với đoàn doanh nghiệp vùng Kansai của Nhật Bản đang thăm Bắc Kinh rằng tăng cường hợp tác kinh tế – thương mại phục vụ lợi ích chung của hai nước nhưng cần một nền tảng chính trị lành mạnh, Reuters, Straits Times và Lianhe Zaobao cùng đưa tin dẫn hãng thông tấn Tân Hoa Xã. Ông Hà kêu gọi giới doanh nghiệp Kansai phát huy truyền thống lấy giao lưu nhân dân thúc đẩy quan hệ chính phủ, đồng thời khuyến khích phía Nhật Bản giữ lập trường đúng đắn để tạo điều kiện thuận lợi cho hợp tác song phương.",
-            "Đoàn Kansai, gồm đại diện Liên đoàn Kinh tế Kansai và Phòng Thương mại – Công nghiệp Osaka do ông Masayoshi Matsumoto dẫn đầu, có chuyến thăm Bắc Kinh đầu tiên sau hai năm, theo NHK được Zaobao dẫn lại. Kyodo dẫn các nguồn thạo tin cho biết tại cuộc gặp, đoàn đề nghị thủ tục cấp phép xuất khẩu và thông quan đất hiếm cùng khoáng sản trọng yếu được thông suốt hơn; trong phần trao đổi kín, ông Hà nói kinh tế và chính trị không hoàn toàn tách rời, đồng thời bày tỏ không đồng tình với phát biểu của Thủ tướng Sanae Takaichi về Đài Loan và việc Nhật Bản sửa ba văn kiện an ninh quốc gia.",
-            "Quan hệ Trung – Nhật rơi xuống mức thấp nhất nhiều năm sau khi phát biểu của bà Takaichi về Đài Loan hồi tháng 11/2025 làm Bắc Kinh nổi giận. Cuộc gặp tại Đại lễ đường Nhân dân vì thế mang hai thông điệp song song: cánh cửa hợp tác kinh tế vẫn mở với giới doanh nghiệp Nhật Bản, nhưng Bắc Kinh gắn nó với điều kiện chính trị, trong khi phía doanh nghiệp Kansai tìm cách tháo gỡ các nút thắt thực tế như đất hiếm — mặt hàng mà chuỗi cung ứng công nghiệp Nhật Bản phụ thuộc nặng vào Trung Quốc."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/china/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-2026-12-21/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://WWW.STRAITSTIMES.COM/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation"
-            },
-            {
-              "ten": "Lianhe Zaobao",
-              "link": "https://www.zaobao.com.sg/en/news/china/he-lifeng-closer-china-japan-economic-and-trade-ties-serve-both-sides-interests-require-sound"
             }
           ]
         }
