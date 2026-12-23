@@ -5,12 +5,34 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Tư 23/12/2026 — bản tin chiều",
+  "capNhat": "Thứ Năm 24/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Đại hội đồng Liên Hợp Quốc ngày 23/12 đã thông qua bằng hình thức đồng thuận khuyến nghị của Hội đồng Bảo an, cử bà Catherine Pollard, quan chức cấp cao người Guyana, làm quyền Tổng thư ký từ 01/01 đến 28/02/2027. Bà Pollard, 66 tuổi, làm việc tại Liên Hợp Quốc từ năm 1989 và hiện là Phó Tổng thư ký phụ trách chiến lược quản lý, chính sách và tuân thủ, đồng thời quản lý ngân sách của tổ chức. Bà sẽ là người phụ nữ đầu tiên lãnh đạo Liên Hợp Quốc trong 81 năm lịch sử, dù chỉ trong vai trò tạm quyền, khi nhiệm kỳ 10 năm của Tổng thư ký António Guterres kết thúc ngày 31/12.",
+            "Giải pháp tạm quyền xuất hiện sau 11 vòng bỏ phiếu thăm dò kín từ tháng 7 mà Hội đồng Bảo an không thống nhất được người kế nhiệm: không ứng viên nào trong bảy người vào vòng cuối giành được sự ủng hộ của cả năm nước thường trực có quyền phủ quyết là Anh, Trung Quốc, Pháp, Nga và Mỹ. Theo CNN, Anh phản đối nhà ngoại giao UAE Lana Nusseibeh, còn Nga phản đối cựu Phó Tổng thống Costa Rica Rebeca Grynspan — người duy nhất thường xuyên đạt tối thiểu chín phiếu cần thiết. Đây là lần đầu tiên kể từ năm 1961, khi Tổng thư ký Dag Hammarskjöld thiệt mạng trong tai nạn máy bay, Hội đồng Bảo an không chọn được lãnh đạo mới; Hiến chương Liên Hợp Quốc cũng không quy định cách xử lý khoảng trống lãnh đạo.",
+            "Nghị quyết của Hội đồng Bảo an nêu rõ bà Pollard không được coi là ứng viên cho ghế Tổng thư ký chính thức, và theo đại sứ Pakistan tại Liên Hợp Quốc, bà sẽ xử lý công việc thường ngày trong khi các quyết định dài hạn chờ người kế nhiệm. Các nước Mỹ Latinh và Caribe yêu cầu giữ truyền thống luân phiên khu vực, vì bốn trong bảy ứng viên vòng cuối đến từ khu vực này. Tuy nhiên, chuyên gia Richard Gowan của Nhóm Khủng hoảng Quốc tế cảnh báo kỳ vọng Hội đồng Bảo an phá được bế tắc chỉ trong hai tháng đầu năm 2027 là 'rõ ràng lạc quan', trong bối cảnh tổ chức đang bị cắt ngân sách mạnh từ Mỹ và bị gạt ra ngoài nỗ lực hòa giải ở nhiều cuộc chiến lớn."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/un-appoints-senior-insider-temporary-caretaker-after-deadlock-2026-12-23/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.cnn.com/2026/12/23/world/un-secretary-general-caretaker-named-intl?cid=external-feeds_iluminar_meta",
+              "ten": "CNN"
+            },
+            {
+              "link": "https://www.arabnews.com/world/catherine-pollard-sworn-in-as-un-interim-leader-3017574",
+              "ten": "Arab News"
+            }
+          ],
+          "tieuDe": "Liên Hợp Quốc lần đầu từ năm 1961 không chọn được Tổng thư ký mới: Catherine Pollard làm quyền lãnh đạo hai tháng, trở thành người phụ nữ đầu tiên đứng đầu tổ chức"
+        },
         {
           "tieuDe": "Hezbollah chặn đường khắp Beirut và thung lũng Bekaa trong đợt biểu tình rộng nhất hơn ba tuần, giao thông tới sân bay gần như tê liệt",
           "baiViet": [
@@ -54,28 +76,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Tấn công trại Ahfad Bilal ngoại ô Sanaa làm ít nhất 17 người chết, 30 người bị thương, Houthi và chính phủ Yemen được Saudi hậu thuẫn đổ lỗi cho nhau"
-        },
-        {
-          "tieuDe": "Nga đánh trúng cầu ở Zaporizhzhia và hai tàu hàng hướng về cảng Chornomorsk: hai người bị thương, Moscow tiếp tục dồn đòn vào hạ tầng giao thông – năng lượng của thành phố hơn 700.000 dân",
-          "baiViet": [
-            "Quân đội Nga hôm thứ Ba 22/12 đánh trúng một cây cầu ở thành phố Zaporizhzhia miền nam Ukraine, một tàu hàng trong cảng Chornomorsk bên Biển Đen và một tàu khác đang trên đường tới cảng này, Reuters và Straits Times cùng đưa tin dẫn thông báo của Bộ Quốc phòng Nga trên Telegram. Thống đốc vùng Zaporizhzhia Mykhailo Semikin cho biết hai người bị thương trong thành phố, còn dịch vụ điện thoại di động và internet đã được khôi phục một phần sau các đợt tấn công gần đây. Reuters cho biết chưa kiểm chứng độc lập được các báo cáo, trong khi Moscow phủ nhận cố ý nhắm vào dân thường.",
-            "Các đòn đánh mới nối tiếp chiến dịch tăng cường tấn công vào vùng Zaporizhzhia những tuần gần đây, nơi Nga chỉ kiểm soát một phần lãnh thổ: cầu, điện và hạ tầng khác liên tục bị nhắm tới, gây thương vong cho cư dân. Một ngày trước đó, các đòn đánh vào hạ tầng năng lượng Ukraine gây mất điện diện rộng ở nhiều vùng, trong đó có Sumy ở phía bắc và Ternopil ở phía tây, buộc Tổng thống Volodymyr Zelenskiy kêu gọi tăng nhập khẩu điện; đường dây khẩn cấp 103 ở Zaporizhzhia cũng từng ngừng hoạt động vì sự cố kỹ thuật sau khi đường truyền thông bị hư hại.",
-            "Ngoại trưởng Ukraine Andrii Sybiha cáo buộc Nga tấn công có hệ thống vào cầu, giao thông công cộng, nhà ở và hạ tầng năng lượng nhằm làm tê liệt thành phố hơn 700.000 dân. Việc tàu hàng ở Chornomorsk bị đánh trúng cùng ngày cho thấy áp lực không chỉ dồn lên lưới điện và cầu đường bộ mà còn lên tuyến hàng hải Biển Đen — mạch xuất khẩu ngũ cốc và hàng hóa của Ukraine — đúng lúc Kyiv đang phải xoay xở nhập thêm điện để giữ hệ thống vận hành qua mùa đông."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/world/europe/russia-hits-bridge-in-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says"
-            },
-            {
-              "ten": "Reuters (mất điện)",
-              "link": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
-            }
-          ]
         }
       ]
     },
@@ -83,6 +83,28 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Trung tướng Steve Boivin, Tư lệnh Bộ Tư lệnh Tác chiến Liên quân Canada, cho CBC News biết Mỹ đã loại quân đội Canada khỏi hai cuộc tập trận cấp thấp, và ông chỉ được phía Mỹ thông báo vào giữa tháng 12. Ông Boivin không nêu tên hai cuộc tập trận hay thời gian dự kiến, đồng thời cho biết cấp dưới đang yêu cầu Washington làm rõ quyết định được đưa ra ở cấp tham mưu hay cấp chỉ huy. Theo ông, cả hai sự kiện đều không có binh sĩ, khí tài, tàu hay máy bay Canada tham gia; Ottawa nhiều khả năng chỉ cử sĩ quan liên lạc, nên tác động thực tế 'rất tối thiểu'.",
+            "Người phát ngôn Lầu Năm Góc Sean Parnell nói với Reuters rằng Mỹ đang thực hiện các bước để bảo đảm hoạt động hợp tác với Canada phục vụ 'mục tiêu quốc phòng cụ thể của Mỹ' và hướng tới quan hệ quốc phòng được làm mới. Ông khẳng định động thái này không ảnh hưởng hợp tác tình báo quốc phòng, công việc chung tại NATO hay Bộ Tư lệnh Phòng không Bắc Mỹ NORAD — cơ quan chung Mỹ–Canada giám sát và bảo vệ không phận Bắc Mỹ. Bộ Quốc phòng Canada không bình luận khi được Reuters hỏi.",
+            "Dù quy mô nhỏ, đây là trường hợp loại trừ đầu tiên được xác nhận sau khi truyền thông Mỹ đưa tin về các văn bản nội bộ của Lầu Năm Góc phác thảo kế hoạch gạt lực lượng Canada khỏi một số cuộc tập trận và diễn tập chiến tranh do Mỹ tổ chức, giữa lúc Washington chỉ trích cam kết chi tiêu quốc phòng của Ottawa. Bộ trưởng Quốc phòng Canada David McGuinty cho biết ông chưa trao đổi với Bộ trưởng Chiến tranh Mỹ Pete Hegseth kể từ khi giới chức quốc phòng Mỹ bắt đầu chỉ trích vào tháng trước. Ông Boivin nhấn mạnh quan hệ quân sự song phương vẫn 'cực kỳ vững chắc', nhưng việc hai đồng minh G7 và NATO phải giải thích công khai về quyền tham dự tập trận cho thấy rạn nứt đã vượt khỏi phạm vi phát biểu."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/americas/us-excludes-canadian-military-two-exercises-general-tells-cbc-news-2026-12-23/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://terramonitor.org/article/6374/pentagon-bars-canada-from-2-low-level-military-exercises-general-says",
+              "ten": "CBC News (qua TerraMonitor)"
+            },
+            {
+              "link": "https://www.cnbctv18.com/world/us-excludes-canadian-military-from-two-exercises-general-tells-cbc-news-20059881.htm",
+              "ten": "CNBC-TV18"
+            }
+          ],
+          "tieuDe": "Mỹ loại Canada khỏi hai cuộc tập trận cấp thấp: Ottawa nói tác động tối thiểu nhưng đây là dấu hiệu cụ thể đầu tiên của sức ép từ Lầu Năm Góc"
+        },
         {
           "tieuDe": "Nhật Bản nâng dự báo tăng trưởng năm tài khóa 2027 lên 1,4% nhờ cắt thuế thực phẩm và đầu tư doanh nghiệp, cao hơn hẳn dự báo tư nhân 0,94%",
           "baiViet": [
@@ -126,24 +148,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Kinh tế Anh tăng 0,6% trong quý III, thấp hơn ước tính đầu 0,7%, trong khi vay nợ chính phủ tháng 11 giảm còn 8,7 tỷ bảng"
-        },
-        {
-          "tieuDe": "Phe đối lập trung tả Italy chốt cương lĩnh chung thách thức Thủ tướng Meloni trong bầu cử 2027: thỏa hiệp về Ukraine và thuế tài sản trên 30 triệu euro, khối đối lập đang dẫn 44,2% so với 40,1%",
-          "baiViet": [
-            "Các đảng đối lập trung tả Italy hôm thứ Ba 22/12 thông báo đã nhất trí cương lĩnh chung cho cuộc bầu cử quốc hội năm tới, khép lại nhiều tháng bất đồng và mở đường cho vòng bầu chọn nội bộ để tìm ứng viên thách thức Thủ tướng Giorgia Meloni, Reuters và Straits Times cùng đưa tin. Thỏa thuận ký trong đêm quy tụ Đảng Dân chủ (PD), Phong trào Năm Sao (M5S), Liên minh Xanh – Cánh tả (AVS) cùng các đồng minh trung dung nhỏ hơn. Khối đối lập tuyên bố đã xây dựng một cương lĩnh chính sách chung tiên tiến, phản ánh các truyền thống chính trị khác nhau nhưng thống nhất bởi mong muốn tạo lựa chọn thay thế phe cánh hữu.",
-            "Đàm phán từng bế tắc ở hai điểm: hỗ trợ quân sự cho Ukraine, điều M5S phản đối, và đề xuất thuế tài sản, yêu cầu then chốt của AVS mà các đảng trung tả khác ban đầu ngần ngại. Thỏa hiệp cuối cùng cam kết viện trợ cho Kyiv phù hợp với Hiến chương Liên Hợp Quốc và Hiến pháp Italy — không nhắc tới vũ khí — đồng thời kêu gọi một sáng kiến ngoại giao nghiêm túc để chấm dứt chiến tranh. Về thuế, các đảng đồng ý đánh thuế tài sản trên 30 triệu euro, cao hơn nhiều so với ngưỡng 5 triệu euro AVS đề xuất ban đầu, theo phần thỏa thuận Reuters được xem.",
-            "Bước tiếp theo là vòng bầu chọn nội bộ đầu năm tới để chọn ứng viên thủ tướng, với hai gương mặt chính là lãnh đạo PD Elly Schlein và cựu thủ tướng Giuseppe Conte của M5S — yêu cầu bắt buộc theo luật bầu cử mới do liên minh của bà Meloni ban hành, theo đó mỗi khối phải nêu tên ứng viên thủ tướng trước khi bỏ phiếu. Nhiệm kỳ quốc hội hiện tại hết hạn vào tháng 10, nhưng các nghị sĩ liên minh cầm quyền nói với Reuters rằng bà Meloni có thể tìm cách bầu cử sớm trước mùa hè. Khảo sát Ipsos công bố tuần trước đặt khối đối lập ở 44,2% so với 40,1% của liên minh Meloni, bên đang mất một phần ủng hộ vào tay đảng cực hữu mới của cựu tướng Roberto Vannacci — nghĩa là nếu giữ được đoàn kết, khối trung tả là mối đe dọa nghiêm trọng cho cơ hội tái cử của bà Meloni."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/europe/italys-opposition-agrees-common-platform-challenge-meloni-2027-election-2026-12-22/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://WWW.STRAITSTIMES.COM/world/europe/italys-opposition-agrees-common-platform-to-challenge-meloni-in-2027-election"
-            }
-          ]
         }
       ]
     },
@@ -151,6 +155,28 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Chỉ số giá tiêu dùng IPCA-15 của Brazil tăng 0,67% trong tháng tính đến giữa tháng 12, mạnh hơn nhiều mức 0,22% của tháng trước và sát dự báo 0,66% của giới kinh tế, theo số liệu cơ quan thống kê IBGE công bố ngày 23/12. Tính theo 12 tháng, lạm phát đạt 5,08%, tăng từ 4,64% và là mức cao nhất kể từ tháng 9/2025, gần như khớp dự báo 5,07% trong khảo sát của Reuters. Đây là kỳ IPCA-15 cuối cùng của năm — chỉ số được coi là bản xem trước của lạm phát chính thức IPCA, với giá thu thập từ 17/11 đến 15/12; số liệu chính thức cả năm sẽ công bố ngày 12/01.",
+            "Động lực chính đến từ thực phẩm và đồ uống, tăng 1,34% trong tháng và đóng góp 0,30 điểm phần trăm — gần một nửa mức tăng chung. Tám trong chín nhóm hàng hóa, dịch vụ được khảo sát đều tăng giá, trong đó thực phẩm, giao thông và nhà ở là ba nhóm kéo chỉ số đi lên mạnh nhất. Đáng chú ý, trung bình năm thước đo lạm phát lõi mà ngân hàng trung ương theo dõi tăng 0,46%, gấp ba lần mức 0,15% của tháng 11, cho thấy áp lực giá không chỉ nằm ở các mặt hàng biến động mạnh như vé máy bay, cà chua hay thịt.",
+            "Mức 5,08% vượt trần 4,5% trong khung mục tiêu lạm phát 3% cộng trừ 1,5 điểm phần trăm của Ngân hàng Trung ương Brazil, dù IPCA-15 không phải chỉ số chính thức để đánh giá mục tiêu. Ngân hàng trung ương đã giữ lãi suất cơ bản Selic ở 13,75% trong cuộc họp thứ hai liên tiếp hồi tháng 12 và không đưa ra định hướng cho bước đi tiếp theo. Khảo sát Focus mới nhất cho thấy thị trường dự báo lạm phát năm 2026 ở 5,20% và năm 2027 ở 5,38%, nghĩa là nền kinh tế lớn nhất Mỹ Latinh nhiều khả năng bước vào năm mới với lạm phát vẫn trên trần mục tiêu và dư địa nới lỏng tiền tệ bị thu hẹp."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/americas/brazil-annual-inflation-tops-5-mid-december-food-prices-climb-2026-12-23/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://pensemercado.com/en/news/ipca-15-sobe-067-em-dezembro-e-encerra-2026-em-508-acima-da-meta-3104df",
+              "ten": "Pense Mercado"
+            },
+            {
+              "link": "https://wisewallet.eu/news/brazil-ipca-15-december-2026-inflation-5-08-percent-food-airfares-selic-13-75",
+              "ten": "WiseWallet.eu"
+            }
+          ],
+          "tieuDe": "Lạm phát Brazil vượt 5% lần đầu từ tháng 9/2025: IPCA-15 tăng 0,67% trong tháng, thực phẩm đóng góp gần một nửa, lãi suất Selic vẫn ở 13,75%"
+        },
         {
           "tieuDe": "Trung Quốc cân nhắc siết xuất khẩu đất hiếm, kể cả cấm hoàn toàn, để đáp trả dự luật chip của Mỹ; đình chiến thương mại hết hạn 10/01",
           "baiViet": [
@@ -190,24 +216,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ấn Độ xem xét khiếu nại Meta chặn trợ lý AI đối thủ trên WhatsApp có hơn 500 triệu người dùng, hai ngày trước khi ra mắt Muse"
-        },
-        {
-          "tieuDe": "Hàn Quốc và Mỹ nối lại đàm phán cấp làm việc về tàu ngầm hạt nhân sau thượng đỉnh Mar-a-Lago: Washington bỏ gắn kết với đầu tư và quy định công nghệ, Seoul đã rót 10 tỷ USD vào Mỹ trong năm nay",
-          "baiViet": [
-            "Hàn Quốc và Mỹ sẽ nối lại đàm phán cấp làm việc về các vấn đề an ninh, trong đó có tàu ngầm chạy bằng năng lượng hạt nhân, sau cuộc gặp giữa lãnh đạo hai nước tuần trước, Reuters và Straits Times cùng đưa tin dẫn lời một quan chức cấp cao Hàn Quốc hôm thứ Ba 22/12. Theo quan chức này, đàm phán đã bị đình chỉ hai lần trong năm qua vì Washington gắn chúng với cảm nhận về chậm trễ đầu tư của Hàn Quốc vào Mỹ, lo ngại về hợp tác tình báo và việc Seoul quy định các công ty công nghệ Mỹ; tiến triển xử lý các vấn đề đó đã khiến Washington bỏ mối gắn kết với đàm phán an ninh.",
-            "Đàm phán về làm giàu và tái chế uranium cũng sẽ nối lại khi các nhà đàm phán cấp làm việc theo đuổi các mục tiêu trong bản ghi nhớ chung tháng 11/2025 của hai nước, và phía Mỹ ủng hộ tiến trình này, quan chức Hàn Quốc cho biết với điều kiện giấu tên vì tính nhạy cảm. Ông cũng nói những phát biểu của Tổng thống Donald Trump về mất cân bằng thương mại và chi phí đóng quân Mỹ tại Hàn Quốc, vốn chiếm sóng truyền thông quanh cuộc gặp Mar-a-Lago tuần trước, nên được xem là phong cách mặc cả hơn là chính sách sắp xảy ra.",
-            "Dòng đầu tư của Hàn Quốc vào Mỹ trong năm nay đạt 10 tỷ USD, so với con số tối đa 20 tỷ USD mỗi năm nêu trong bản ghi nhớ, theo cùng quan chức. Việc nối lại đàm phán tàu ngầm hạt nhân và chu trình nhiên liệu hạt nhân cho thấy liên minh Seoul – Washington đang tách các hồ sơ an ninh chiến lược khỏi tranh chấp thương mại – công nghệ, dù mức đầu tư thực tế mới bằng một nửa trần cam kết hằng năm vẫn là điểm Washington có thể quay lại gây sức ép trong các vòng đàm phán tới."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/asia-pacific/south-korea-us-resume-nuclear-submarine-talks-after-summit-seoul-official-says-2026-12-22/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://WWW.STRAITSTIMES.COM/asia/south-korea-us-to-resume-nuclear-submarine-talks-after-summit-seoul-official-says"
-            }
-          ]
         }
       ]
     }
