@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "22/12/2026",
+  capNhat: "23/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -11036,6 +11036,198 @@ window.LUAT_QUOC_TE = {
         "nuoc": "zw",
         "tieuDe": "Zimbabwe bãi bỏ án tử hình từ 31/12/2024: giết người tăng nặng chuyển thành tù chung thân hoặc ít nhất 20 năm",
         "tomTat": "Tổng thống Zimbabwe ký Luật Bãi bỏ án tử hình ngày 31/12/2024, chấm dứt việc tuyên và thi hành án tử đối với các tội thông thường sau gần hai thập kỷ không thi hành án nào kể từ năm 2005. Khoảng 62 người đang chịu án tử sẽ được tuyên án lại, riêng án tử theo luật quốc phòng chỉ bị đình chỉ và có thể khôi phục khi có tình trạng khẩn cấp công cộng."
-    }
+    },
+{
+    "id": "jp-the-xanh-xe-dap-2026",
+    "nuoc": "jp",
+    "tieuDe": "Nhật Bản phạt xe đạp bằng \"thẻ xanh\" từ 01/04/2026: cầm điện thoại 12.000 yên, vượt đèn đỏ 6.000 yên",
+    "tomTat": "Từ 01/04/2026, người đi xe đạp từ 16 tuổi ở Nhật Bản bị áp dụng cơ chế thông báo vi phạm giao thông (thẻ xanh) như lái xe ô tô: 113 loại vi phạm nhẹ bị phạt tiền cố định tại chỗ, cao nhất 12.000 yên nếu cầm điện thoại khi đang đạp xe. Nộp phạt trong 7 ngày thì vụ việc khép lại, không có tiền án; không nộp sẽ chuyển sang thủ tục hình sự.",
+    "ngay": "23/12/2026",
+    "anh": "https://commons.wikimedia.org/wiki/Special:FilePath/Worker_on_bicycle_at_Tsukiji_Fish_Market.jpg?width=960",
+    "muc": [
+        {
+            "h": "Thẻ xanh là gì, áp dụng cho ai từ khi nào?",
+            "p": [
+                "Cơ quan Cảnh sát Quốc gia Nhật Bản (NPA) cho biết từ ngày 01/04/2026, cơ chế thông báo vi phạm giao thông — thường gọi là \"thẻ xanh\" (ao-kippu) — chính thức áp dụng cho xe đạp. Đây là cơ chế đơn giản hóa thủ tục đã áp dụng lâu nay cho ô tô: người vi phạm nộp một khoản tiền phạt cố định trong thời hạn quy định thì vụ việc được xử lý xong, không phải ra tòa hình sự hay tòa gia đình.",
+                "Thẻ xanh chỉ áp dụng cho người đạp xe từ 16 tuổi trở lên. Người dưới 16 tuổi vi phạm vẫn chủ yếu bị nhắc nhở, hướng dẫn như trước, một số tỉnh phát \"thẻ hướng dẫn an toàn xe đạp\" để gia đình cùng trao đổi với trẻ. Theo The Japan News (Yomiuri Shimbun), hệ thống mới bao phủ 113 loại vi phạm tương đối nhẹ, trong bối cảnh tai nạn liên quan đến xe đạp ở Nhật vẫn quanh mức 70.000 vụ mỗi năm."
+            ]
+        },
+        {
+            "h": "Các mức phạt thường gặp: điện thoại đắt nhất, 12.000 yên",
+            "p": [
+                "Bảng mức phạt chính thức của NPA cho xe đạp và phương tiện nhẹ quy định: cầm điện thoại để nghe gọi hoặc nhìn màn hình khi đang đạp xe bị phạt 12.000 yên — mức cao nhất trong nhóm vi phạm nhẹ. Vào đường ngang khi rào chắn đang hạ hoặc đã hạ bị phạt 7.000 yên. Vượt đèn đỏ, đi ngược chiều (đi bên phải), đi trên vỉa hè nơi không được phép, hoặc cản trở người đi bộ đang qua đường đều bị phạt 6.000 yên.",
+                "Nhóm 5.000 yên gồm: không dừng lại ở biển dừng bắt buộc, không bật đèn khi trời tối, phanh hỏng, và vi phạm quy định của từng tỉnh như cầm ô khi đạp xe hoặc đeo tai nghe khiến không nghe được tiếng giao thông. Nhóm 3.000 yên gồm đi hai xe song song nơi không được phép, chở thêm người trên xe một yên, và đi nhanh trên vỉa hè được phép đi xe đạp mà không nhường người đi bộ."
+            ],
+            "anh": "https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_CityCycle_LadiesType.jpg?width=960"
+        },
+        {
+            "h": "Không phải cứ vi phạm là bị phạt ngay: nhắc nhở vẫn là nguyên tắc",
+            "p": [
+                "NPA nhấn mạnh cách xử lý cơ bản không thay đổi: đa số vi phạm xe đạp vẫn chỉ bị cảnh sát dừng lại hướng dẫn, nhắc nhở tại chỗ; chỉ những hành vi bị coi là ác ý hoặc nguy hiểm mới bị lập thẻ xanh. Ví dụ, chỉ đơn thuần đi trên vỉa hè thì về nguyên tắc là nhắc nhở — vỉa hè có biển cho phép xe đạp, hoặc lòng đường quá nguy hiểm, đông xe thì vẫn được đi.",
+                "Tuy nhiên, ba hành vi có thể bị phạt ngay không cần nhắc trước: dùng điện thoại khi đạp xe, đi xe không có phanh (như xe fixed-gear tháo phanh), và lao vào đường ngang khi rào chắn đang hạ. Điện thoại gắn trên giá đỡ cũng không an toàn tuyệt đối: nếu người đạp xe nhìn chằm chằm vào màn hình khi đang di chuyển, cảnh sát vẫn có thể lập thẻ xanh."
+            ]
+        },
+        {
+            "h": "Nhận thẻ xanh rồi phải làm gì? Nộp trong 7 ngày, tuyệt đối không đưa tiền mặt tại chỗ",
+            "p": [
+                "Người bị lập thẻ xanh nhận một tờ thông báo ghi rõ hành vi vi phạm kèm phiếu nộp tiền. Nếu thừa nhận vi phạm, người đó mang phiếu tới quầy ngân hàng hoặc bưu điện nộp tiền phạt, về nguyên tắc trong vòng 7 ngày kể từ ngày hôm sau ngày bị dừng xe. Nộp xong, vụ việc kết thúc, không bị truy tố và không để lại tiền án.",
+                "Nếu không nộp trong đợt đầu, người vi phạm phải đến Trung tâm thông báo vi phạm giao thông vào ngày ghi trên thẻ để nhận thông báo và phiếu nộp tiền mới, rồi nộp trong 10 ngày kể từ ngày hôm sau khi nhận thông báo; vẫn không nộp nữa thì vụ việc chuyển sang thủ tục hình sự. NPA cảnh báo cảnh sát không bao giờ thu tiền phạt tại hiện trường — ai tự xưng cảnh sát đòi tiền mặt tại chỗ là lừa đảo, cần gọi số 110."
+            ]
+        },
+        {
+            "h": "Vi phạm nặng vẫn là \"thẻ đỏ\" hình sự, riêng say rượu đạp xe có thể đi tù",
+            "p": [
+                "Thẻ xanh chỉ xử lý vi phạm nhẹ. Theo The Japan News và The Straits Times, 24 loại vi phạm nghiêm trọng — như đạp xe khi say rượu, đạp xe hung hăng cản trở người khác, dùng điện thoại gây nguy hiểm giao thông, hoặc bỏ trốn khỏi hiện trường tai nạn — vẫn bị lập \"thẻ đỏ\", tức điều tra và xử lý hình sự như trước.",
+                "Lý do Nhật Bản siết chặt là số liệu tai nạn: NPA cho biết trong các vụ tai nạn chết người và thương tích nặng liên quan đến xe đạp năm 2024, khoảng ba phần tư số vụ có lỗi vi phạm pháp luật từ phía người đi xe đạp. Trước đây, nhiều vụ vi phạm xe đạp bị chuyển sang viện kiểm sát rồi kết thúc bằng quyết định không truy tố, khiến trách nhiệm không được xử lý thực chất. Người Việt sống, học tập, làm việc hoặc du lịch Nhật Bản và thuê xe đạp cần nhớ: ở Nhật, xe đạp là phương tiện giao thông, đi bên trái đường, và từ 01/04/2026 vi phạm có giá tiền cụ thể. Bài viết chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Cơ quan Cảnh sát Quốc gia Nhật Bản (NPA) — Chế độ mới cho xe đạp: thẻ xanh từ 01/04/2026",
+            "link": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html"
+        },
+        {
+            "ten": "Cơ quan Cảnh sát Quốc gia Nhật Bản (NPA) — Bảng hành vi vi phạm và mức tiền phạt cho xe đạp, phương tiện nhẹ (PDF)",
+            "link": "https://www.npa.go.jp/bureau/traffic/bicycle/pdf/jitensyahansokukoui.pdf"
+        },
+        {
+            "ten": "The Japan News (Yomiuri Shimbun) — Japan's 'Blue Ticket' Fines for Cyclists Pedaled Out Nationwide (02/04/2026)",
+            "link": "https://japannews.yomiuri.co.jp/society/general-news/20260402-320026/"
+        },
+        {
+            "ten": "The Straits Times — Japan launches 'blue ticket' system targeting rule-breaking cyclists (04/2026)",
+            "link": "https://www.straitstimes.com/asia/east-asia/japan-launches-blue-ticket-system-targeting-rule-breaking-cyclists"
+        }
+    ]
+},
+{
+    "id": "au-cam-mang-xa-hoi-duoi-16-2025",
+    "nuoc": "au",
+    "tieuDe": "Úc cấm trẻ dưới 16 tuổi có tài khoản mạng xã hội: nền tảng vi phạm bị phạt tới 109,2 triệu đô la Úc",
+    "tomTat": "Từ 10/12/2025, Úc là nước đầu tiên trên thế giới buộc các nền tảng mạng xã hội lớn phải ngăn người dưới 16 tuổi tạo và giữ tài khoản. Trẻ em và phụ huynh không bị phạt; trách nhiệm dồn lên công ty công nghệ, với mức phạt dân sự tối đa hiện nay tương đương 109,2 triệu đô la Úc theo cơ quan eSafety.",
+    "ngay": "23/12/2026",
+    "anh": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_-_Dec_2008.jpg?width=960",
+    "muc": [
+        {
+            "h": "Luật có hiệu lực từ 10/12/2025, áp dụng cho nền tảng nào?",
+            "p": [
+                "Đạo luật sửa đổi An toàn trực tuyến về độ tuổi tối thiểu dùng mạng xã hội (Online Safety Amendment — Social Media Minimum Age Act 2024) của Úc bắt đầu có hiệu lực ngày 10/12/2025. Theo Ủy viên An toàn điện tử Úc (eSafety Commissioner), từ ngày này Facebook, Instagram, Kick, Reddit, Snapchat, Threads, TikTok, Twitch, X và YouTube phải thực hiện các bước hợp lý để ngăn người Úc dưới 16 tuổi có tài khoản trên nền tảng của mình. Một số dịch vụ khác như BlueSky, Lemon8, Wizz cũng tự đánh giá thuộc diện bị giới hạn tuổi và đã thông báo cho eSafety.",
+                "Luật không nêu tên từng ứng dụng trong văn bản gốc mà đặt ra tiêu chí: dịch vụ có mục đích duy nhất hoặc mục đích đáng kể là tương tác xã hội trực tuyến, cho phép người dùng kết nối, tương tác và đăng nội dung, đồng thời có tính năng gợi ý nội dung hoặc tính năng dành cho người đã đăng nhập theo quy định ban hành tháng 07/2025, sửa đổi tháng 03/2026. Danh sách nền tảng vì vậy có thể thay đổi khi dịch vụ mới xuất hiện hoặc thay đổi tính năng."
+            ]
+        },
+        {
+            "h": "Trẻ dưới 16 tuổi và phụ huynh không bị phạt — chỉ công ty bị phạt",
+            "p": [
+                "Điểm khác biệt lớn nhất của luật Úc là không hình sự hóa trẻ em. eSafety khẳng định rõ: không có hình phạt nào cho người dưới 16 tuổi truy cập tài khoản trên nền tảng bị giới hạn tuổi, cũng không phạt cha mẹ hay người chăm sóc. Nếu một đứa trẻ vẫn còn tài khoản, em không vi phạm pháp luật và không bị truy cứu hình sự hay phạt tiền; chỉ nền tảng mới đối diện chế tài nếu không thực hiện các bước hợp lý.",
+                "Ngược lại, tòa án có thể áp phạt dân sự rất nặng lên nền tảng. Khi luật mới có hiệu lực, mức tối đa được báo chí quốc tế nêu là 49,5 triệu đô la Úc. Tháng 09/2026, Quốc hội Úc tăng gấp đôi khung phạt và tăng quyền thu thập tài liệu cho eSafety; eSafety hiện công bố mức phạt tối đa tương đương 109,2 triệu đô la Úc. Ai nhắn tin đòi tiền phạt vì trẻ dưới 16 tuổi dùng mạng xã hội đều là lừa đảo — eSafety cảnh báo tuyệt đối không trả tiền."
+            ],
+            "anh": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_steps_and_Harbour_Bridge_pano.jpg?width=960"
+        },
+        {
+            "h": "Dịch vụ nào được miễn, trẻ còn xem được gì?",
+            "p": [
+                "Các dịch vụ có mục đích duy nhất hoặc chính là nhắn tin, gọi thoại, gọi video, chơi game trực tuyến, chia sẻ thông tin sản phẩm, kết nối nghề nghiệp, giáo dục hoặc y tế được loại trừ. Theo eSafety, Discord, GitHub, Google Classroom, LEGO Play, Messenger, Pinterest, Roblox, Steam, WhatsApp và YouTube Kids hiện không thuộc diện nền tảng mạng xã hội bị giới hạn tuổi.",
+                "Trẻ dưới 16 tuổi vẫn được xem nội dung công khai không cần đăng nhập tài khoản, gồm phần lớn video trên YouTube, nếu nền tảng cho phép truy cập không cần tài khoản. Điều luật cấm là việc có tài khoản cá nhân để đăng bài, tương tác và nhận nội dung gợi ý theo thuật toán — chính phủ Úc gọi đây là \"trì hoãn\" chứ không phải cấm tuyệt đối việc nhìn thấy nội dung trên mạng."
+            ]
+        },
+        {
+            "h": "Kiểm tra tuổi thế nào, có bắt buộc xuất trình giấy tờ chính phủ không?",
+            "p": [
+                "Mỗi nền tảng tự chọn cách xác minh tuổi hợp lý, có thể kết hợp nhiều biện pháp theo thời gian. Luật Úc cấm nền tảng ép người dân cung cấp giấy tờ tùy thân do chính phủ cấp hoặc dùng dịch vụ định danh số được chính phủ Úc công nhận để chứng minh tuổi; nền tảng phải đưa ra lựa chọn thay thế hợp lý. eSafety cho biết nền tảng ép dùng giấy tờ chính phủ cũng có thể bị phạt tới mức tối đa tương đương 109,2 triệu đô la Úc.",
+                "Nếu nền tảng nghi ngờ hoặc biết người dùng dưới 16 tuổi, tài khoản phải bị ngăn sử dụng, xóa hoặc vô hiệu hóa, kể cả khi người dùng từng qua được một lần kiểm tra tuổi. Tài khoản bị khóa nhầm của người từ 16 tuổi trở lên có cơ chế khiếu nại với nền tảng."
+            ]
+        },
+        {
+            "h": "Sau một năm: hàng triệu tài khoản bị gỡ, nhưng hiệu quả vẫn còn tranh luận",
+            "p": [
+                "Theo Al Jazeera dẫn số liệu eSafety, trong nửa đầu tháng 12/2025 các nền tảng đã gỡ quyền truy cập của khoảng 4,7 triệu tài khoản được xác định thuộc về trẻ dưới 16 tuổi. Đến tháng 12/2026, eSafety lần đầu phạt TikTok 364.000 đô la Úc vì không cung cấp tài liệu chứng minh tuân thủ — mức phạt đầu tiên kể từ khi luật có hiệu lực, dù nhỏ hơn nhiều so với khung tối đa.",
+                "Hiệu quả thực tế vẫn bị đặt dấu hỏi: dữ liệu đánh giá của eSafety được Anadolu Agency dẫn lại cho thấy tỉ lệ trẻ dùng mạng xã hội bằng tài khoản giảm từ 49,3% xuống 42,3% trong sáu tháng đầu thực thi, trong khi tỉ lệ dùng không cần tài khoản tăng từ 31% lên 34%. Gia đình người Việt có con học tập tại Úc cần lưu ý tài khoản của trẻ dưới 16 tuổi có thể bị khóa bất cứ lúc nào, và không nên dùng tài khoản đứng tên người lớn để lách luật. Bài viết chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "eSafety Commissioner (Úc) — Social media 'ban' or delay FAQs",
+            "link": "https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions/faqs"
+        },
+        {
+            "ten": "eSafety Commissioner (Úc) — Social media age restrictions and your family",
+            "link": "https://www.esafety.gov.au/parents/social-media-age-restrictions"
+        },
+        {
+            "ten": "Al Jazeera — One year on, has Australia's social media ban for under-16s worked? (09/12/2026)",
+            "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australia-social-media-ban-for-under-16s-worked"
+        },
+        {
+            "ten": "The Korea Times — Social media ban for children under 16 starts in Australia (10/12/2025)",
+            "link": "https://www.koreatimes.co.kr/world/20251210/social-media-ban-for-children-under-16-starts-in-australia"
+        }
+    ]
+},
+{
+    "id": "sg-luat-vape-etomidate-tvca-2026",
+    "nuoc": "sg",
+    "tieuDe": "Singapore siết luật vape từ 01/05/2026: dùng vape phạt tới 10.000 đô la, vape chứa etomidate tới 10 năm tù",
+    "tomTat": "Singapore cấm mua, sở hữu và sử dụng thuốc lá điện tử từ năm 2018. Từ 01/05/2026, Đạo luật Kiểm soát Thuốc lá và Thiết bị bay hơi (TVCA) nâng phạt người dùng vape lên tối đa 10.000 đô la Singapore; vape chứa etomidate (Kpod) bị coi như chất hướng thần chỉ định: người dùng đối diện tới 20.000 đô la và 10 năm tù, người nhập khẩu 3–20 năm tù kèm 5–15 roi.",
+    "ngay": "23/12/2026",
+    "anh": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina_Bay_Singapore-3499.jpg?width=960",
+    "muc": [
+        {
+            "h": "Từ cấm vape năm 2018 đến luật TVCA ngày 01/05/2026",
+            "p": [
+                "Theo Cơ quan Khoa học Y tế Singapore (HSA), từ 01/02/2018 việc mua, sở hữu và sử dụng các sản phẩm thuốc lá mới và giả thuốc lá — gồm thiết bị bay hơi (vape) — đã bị cấm tại Singapore, bổ sung cho lệnh cấm nhập khẩu, bán và phân phối có từ trước. Vape ở Singapore vì vậy không phải mặt hàng được phép mang theo cho nhu cầu cá nhân, kể cả với du khách.",
+                "Ngày 06/03/2026, Quốc hội Singapore thông qua dự luật sửa đổi với sự nhất trí, đổi tên Đạo luật Kiểm soát Quảng cáo và Bán thuốc lá thành Đạo luật Kiểm soát Thuốc lá và Thiết bị bay hơi (Tobacco and Vaporisers Control Act, gọi tắt TVCA). Luật mới có hiệu lực từ 01/05/2026, hợp nhất cơ chế thực thi, cai nghiện và giáo dục đối với người dùng vape, đồng thời tăng mạnh hình phạt sở hữu, sử dụng, nhập khẩu và cung cấp."
+            ]
+        },
+        {
+            "h": "Vape thường: người dùng phạt tới 10.000 đô la, người bán và nhập khẩu đi tù",
+            "p": [
+                "Với vape và các sản phẩm bị cấm nói chung, HSA công bố khung phạt từ 01/05/2026 như sau: cá nhân mua, dùng hoặc sở hữu bị phạt tiền tối đa 10.000 đô la Singapore — tăng gấp năm lần mức 2.000 đô la trước đó theo Channel NewsAsia. Người cung cấp, bán vape đối diện án tù bắt buộc tới 6 năm và phạt tiền tới 200.000 đô la; người nhập khẩu đối diện án tù bắt buộc tới 9 năm và phạt tiền tới 300.000 đô la.",
+                "Trước đó, từ 01/09/2025 Singapore đã tăng mức phạt tại chỗ: người vi phạm lần đầu dưới 18 tuổi bị phạt 500 đô la, người trưởng thành 700 đô la; lần thứ hai phải tham gia chương trình cai nghiện ba tháng, không hoàn thành sẽ bị truy tố; từ lần thứ ba bị đưa ra tòa với mức phạt tối đa khi đó là 2.000 đô la. Hơn 3.500 người đã bị bắt và phạt vì sở hữu, sử dụng vape chỉ trong bốn tháng đầu của khung tăng nặng, tính đến 31/12/2025, theo Bộ Y tế Singapore."
+            ],
+            "anh": "https://commons.wikimedia.org/wiki/Special:FilePath/Singapore_-_Merlion_0003.jpg?width=960"
+        },
+        {
+            "h": "Vape chứa etomidate (Kpod): từ ma túy loại C đến chất hướng thần chỉ định",
+            "p": [
+                "Etomidate là chất gây mê bị pha vào một số vape, thường gọi là Kpod. Từ 01/09/2025, Singapore tạm xếp etomidate và các chất tương tự vào nhóm ma túy loại C theo Đạo luật Lạm dụng Ma túy để áp dụng hình phạt nặng kiểu ma túy. Từ 01/05/2026, khi TVCA có hiệu lực, etomidate được chuyển sang danh mục chất hướng thần chỉ định (Specified Psychoactive Substances, SPS) trong TVCA và đồng thời bị gỡ khỏi Đạo luật Lạm dụng Ma túy, nhưng khung phạt nặng được giữ nguyên.",
+                "Theo HSA, với sản phẩm chứa SPS như etomidate: người cung cấp bị 2–10 năm tù và 2–5 roi; người nhập khẩu bị 3–20 năm tù và 5–15 roi; cá nhân sở hữu, mua hoặc sử dụng có thể bị phạt tới 20.000 đô la, tù tới 10 năm, hoặc cả hai. Đây là lý do mang một chiếc Kpod vào Singapore nguy hiểm hơn rất nhiều so với vape thường — về bản chất pháp lý, nó bị xử lý gần như ma túy."
+            ]
+        },
+        {
+            "h": "Cai nghiện bắt buộc và kiểm tra nước tiểu, tóc",
+            "p": [
+                "Bên cạnh hình phạt, Singapore duy trì cai nghiện bắt buộc: từ 01/09/2025, người dùng vape chứa etomidate và người tái phạm vape thường phải tham gia chương trình cai nghiện. Theo TVCA, lãnh đạo HSA có quyền ra lệnh cai nghiện tại cộng đồng hoặc điều trị, cai nghiện tập trung, đồng thời yêu cầu người thuộc diện cai nghiện cung cấp mẫu nước tiểu hoặc tóc để kiểm tra còn sử dụng SPS hay không; không tuân thủ có thể bị truy tố.",
+                "Trong khung áp dụng từ tháng 09/2025, người dùng etomidate lần đầu bị phạt và phải cai nghiện tới sáu tháng; lần thứ hai bị bắt, điều tra, xét nghiệm nước tiểu và giám sát bắt buộc sáu tháng; từ lần thứ ba, người từ 16 tuổi trở lên vào chế độ 12 tháng gồm giam giữ tại Trung tâm Cai nghiện Ma túy rồi xét nghiệm, giám sát tiếp. Bộ Y tế Singapore cho biết trong sáu tháng đầu khung tăng nặng đã có hơn 5.100 người bị bắt vì các vi phạm liên quan đến vape."
+            ]
+        },
+        {
+            "h": "Chủ nhà, chủ quán bar cũng có nghĩa vụ pháp lý — du khách cần nhớ gì?",
+            "p": [
+                "Từ 01/05/2026, chủ sở hữu và người chiếm hữu đất, tòa nhà, mặt bằng phải thực hiện nghĩa vụ cẩn trọng hợp lý để ngăn việc lưu trữ vape và sản phẩm thuốc lá bị cấm trong cơ sở của mình. Chủ hoặc quản lý các cơ sở giải trí như vũ trường, quán rượu, quán bar, phòng chờ, hộp đêm và KTV phải yêu cầu khách bỏ vape ngay, rời khỏi cơ sở nếu không tuân thủ, và liên hệ HSA nếu khách từ chối; không thực hiện nghĩa vụ có thể bị phạt tới 1.000 đô la lần đầu và 2.000 đô la khi tái phạm.",
+                "Với du khách và lao động nước ngoài, thông điệp thực tế rất rõ: không mang vape, pod, tinh dầu hay Kpod vào Singapore, không mua, không cầm hộ, không dùng thử. Vape thường đã có thể tốn tới 10.000 đô la tiền phạt; vape chứa etomidate có thể dẫn tới án tù nhiều năm và roi. Bài viết tổng hợp từ HSA, Bộ Y tế Singapore và Channel NewsAsia, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Health Sciences Authority Singapore (HSA) — Vaping enforcement (cập nhật 31/10/2026)",
+            "link": "https://www.hsa.gov.sg/tobacco-regulation/vaping-enforcement/"
+        },
+        {
+            "ten": "Bộ Y tế Singapore (MOH) — More than 3,500 persons caught for possession and use of e-vaporisers since 1 September 2025 (29/01/2026)",
+            "link": "https://www.moh.gov.sg/newsroom/more-than-3-500-persons-caught-for-possession-and-use-of-e-vaporisers-since-1-september-2025--8-persons-have-completed-rehabilitation/"
+        },
+        {
+            "ten": "Channel NewsAsia — Stiffer penalties for selling, importing or using vapes after law passed in parliament (06/03/2026)",
+            "link": "https://www.channelnewsasia.com/singapore/vapes-new-law-punishment-youth-rehabilitation-storage-moh-5976651"
+        },
+        {
+            "ten": "Channel NewsAsia — Higher fines for vape users, caning for Kpod suppliers among harsher penalties to kick in from September (28/08/2025)",
+            "link": "https://www.channelnewsasia.com/singapore/kpod-etomidate-vape-penalties-fines-caning-5317151"
+        }
+    ]
+}
   ]
 };
