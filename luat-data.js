@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "23/12/2026",
+  capNhat: "24/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -11226,6 +11226,186 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "Channel NewsAsia — Higher fines for vape users, caning for Kpod suppliers among harsher penalties to kick in from September (28/08/2025)",
             "link": "https://www.channelnewsasia.com/singapore/kpod-etomidate-vape-penalties-fines-caning-5317151"
+        }
+    ]
+},
+{
+    "id": "th-hon-nhan-dong-gioi-2025",
+    "nuoc": "th",
+    "tieuDe": "Thái Lan hợp pháp hóa hôn nhân đồng giới từ 23/01/2025: nước đầu tiên ở Đông Nam Á, tuổi kết hôn nâng lên 18",
+    "tomTat": "Đạo luật sửa đổi Bộ luật Dân sự và Thương mại Thái Lan (số 24) B.E. 2567, thường gọi là Luật Hôn nhân Bình đẳng, có hiệu lực từ 23/01/2025. Thái Lan trở thành nước đầu tiên ở Đông Nam Á và nước thứ ba ở châu Á công nhận hôn nhân đồng giới với đầy đủ quyền về tài sản, thừa kế, thuế, y tế và nhận con nuôi chung; đồng thời tuổi kết hôn tối thiểu được nâng từ 17 lên 18.",
+    "ngay": "24/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bangkok_Pride_2024_%2801-06-2024%29_-_img_04.jpg/960px-Bangkok_Pride_2024_%2801-06-2024%29_-_img_04.jpg",
+    "muc": [
+        {
+            "h": "Luật nào, hiệu lực từ khi nào, vị trí của Thái Lan ra sao?",
+            "p": [
+                "Văn bản chính thức là Đạo luật sửa đổi Bộ luật Dân sự và Thương mại (số 24) B.E. 2567 (2024), thường gọi là Luật Hôn nhân Bình đẳng. Theo Hội đồng Phát triển Kinh tế và Xã hội Quốc gia Thái Lan (NESDC), đạo luật chính thức có hiệu lực ngày 23/01/2025, đưa Thái Lan thành nước đầu tiên trong ASEAN và nước thứ ba ở châu Á có luật công nhận hôn nhân cho người thuộc mọi xu hướng tính dục và bản dạng giới. Phát biểu của Bộ trưởng Thái Lan tại Liên Hợp Quốc tháng 3/2025 còn xếp Thái Lan là nước thứ 37 trên thế giới ban hành luật dạng này.",
+                "Cách sửa luật rất gọn: thay các từ mang giới tính trong Bộ luật bằng từ trung tính — \"chồng-vợ\" thành \"bạn đời\" (spouse), \"nam-nữ\" thành \"hai người\" (person). Nhờ vậy toàn bộ chế định hôn nhân sẵn có tự động áp dụng cho mọi cặp đôi mà không cần lập một chế độ \"kết hợp dân sự\" riêng yếu quyền hơn. Văn phòng Nhân quyền Liên Hợp Quốc tại Đông Nam Á gọi đây là thành quả sau hơn một thập kỷ vận động của cộng đồng LGBTIQ+ Thái Lan."
+            ]
+        },
+        {
+            "h": "Điều kiện kết hôn: đủ 18 tuổi, đăng ký ở đâu, người nước ngoài thì sao?",
+            "p": [
+                "Luật nâng tuổi đính hôn và kết hôn tối thiểu từ 17 lên 18 tuổi (Điều 1435 và 1448 Bộ luật Dân sự và Thương mại), phù hợp Công ước về Quyền trẻ em mà Thái Lan là thành viên từ năm 1992. NESDC lưu ý trường hợp có lý do chính đáng, tòa án vẫn có thể cho phép kết hôn trước tuổi 18; người dưới 20 tuổi kết hôn cần sự đồng ý của cha mẹ theo bảng đối chiếu của cơ quan này.",
+                "Hôn nhân thành lập khi hai người đồng ý làm bạn đời và tuyên bố công khai sự đồng ý đó trước viên chức hộ tịch, viên chức ghi nhận vào sổ đăng ký (Điều 1458). Người nước ngoài kết hôn theo luật Thái Lan có thể đăng ký tại văn phòng quận ở Thái Lan (gồm các quận ở Bangkok), hoặc thực hiện ở nước ngoài tại đại sứ quán, tổng lãnh sự quán Thái Lan. Đây là điểm du khách và người Việt sinh sống, làm việc tại Thái Lan cần nắm: quyền đăng ký không giới hạn ở công dân Thái Lan."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/View_of_the_Grand_Palace_from_the_Chao_Phraya_in_Bangkok.jpg/960px-View_of_the_Grand_Palace_from_the_Chao_Phraya_in_Bangkok.jpg"
+        },
+        {
+            "h": "Quyền lợi cụ thể: tài sản, thừa kế, thuế và phúc lợi",
+            "p": [
+                "Về tài sản, hai bạn đời cùng quản lý tài sản chung của vợ chồng; việc bán hay quản lý tài sản chung cần sự đồng ý của người còn lại, còn tài sản riêng mỗi người tự quản lý như thường. Khi một người qua đời không để lại di chúc, người bạn đời còn sống là người thừa kế theo pháp luật ngang hàng với các cặp vợ chồng khác giới trước đây — trước luật này, bạn đời đồng giới không có phần thừa kế đương nhiên nào.",
+                "Về thuế, NESDC dẫn Điều 47(1)(b) Bộ luật Thuế: khoản giảm trừ cho bạn đời là 60.000 baht; tiền, tài sản nhận tặng cho từ bạn đời tối đa 20 triệu baht mỗi năm tính thuế không tính vào thu nhập chịu thuế thu nhập cá nhân theo Điều 42(27). Bạn đời cũng được hưởng các phúc lợi an sinh xã hội dành cho vợ chồng như trợ cấp mai táng, chi phí tang lễ, trợ cấp con và lương hưu theo Luật An sinh xã hội, cùng quyền đổi sang họ của bạn đời, giữ họ gốc hoặc dùng họ bạn đời làm tên đệm."
+            ]
+        },
+        {
+            "h": "Con nuôi, y tế và ly hôn: bình đẳng cả khi chia tay",
+            "p": [
+                "Hai bạn đời được nhận con nuôi chung, cho con nuôi mang họ của bạn đời và chăm sóc con với tư cách cha mẹ ngang nhau, với điều kiện người nhận nuôi lớn hơn con nuôi ít nhất 15 tuổi (Điều 1598/26). Văn phòng Nhân quyền Liên Hợp Quốc xác nhận quyền bình đẳng này bao gồm cả lĩnh vực y tế, tài sản, thừa kế, thuế và nhận con nuôi.",
+                "Khi một người bệnh nặng không tự quyết định được, bạn đời có quyền ký đồng ý điều trị thay và lo việc hậu sự cho người kia, vì bạn đời nằm trong nhóm người thừa kế theo pháp luật được thông báo trước theo Luật Y tế Quốc gia và Luật Sức khỏe Tâm thần. Luật cũng công nhận quyền ly hôn cho mọi cặp đôi (Điều 1516), với ngôn ngữ trung tính về ngoại tình: người bị bạn đời ngoại tình có thể kiện ly hôn và đòi bồi thường từ người thứ ba mà không phân biệt giới tính."
+            ]
+        },
+        {
+            "h": "Những khoảng trống còn lại sau luật hôn nhân bình đẳng",
+            "p": [
+                "NESDC thẳng thắn chỉ ra giới hạn: sửa đổi Bộ luật Dân sự và Thương mại không bao phủ các trường hợp luật chuyên ngành quy định riêng về gia đình, thừa kế hoặc quyền, nghĩa vụ, địa vị pháp lý của \"chồng-vợ\", nên một số quyền có thể chưa đến ngay với các cặp đôi đăng ký theo luật mới. Ví dụ được nêu là mang thai hộ: luật hiện hành vẫn viết theo hướng thụ tinh nhân tạo cho \"phụ nữ có chồng hợp pháp\" và mang thai hộ cho \"vợ chồng hợp pháp\", chưa được sửa theo ngôn ngữ trung tính.",
+                "Văn phòng Nhân quyền Liên Hợp Quốc cũng lưu ý người LGBTIQ+ ở Thái Lan vẫn đối mặt kỳ thị trong việc làm, giáo dục, y tế và rào cản ở một số luật liên quan đến làm cha mẹ; cơ quan này kêu gọi Thái Lan thông qua thêm dự luật chống phân biệt đối xử và dự luật công nhận giới tính. Nói ngắn gọn: hôn nhân đã bình đẳng trên giấy tờ dân sự, nhưng bình đẳng đầy đủ trong mọi luật chuyên ngành vẫn là việc đang làm dở. Bài viết chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Hội đồng Phát triển Kinh tế và Xã hội Quốc gia Thái Lan (NESDC) — Marriage Equality, bước tiến hướng tới bình đẳng",
+            "link": "https://sdgs.nesdc.go.th/en/a-significant-step-for-thai-society-toward-equality-dismantling-the-binary-gender-system-in-law-through-marriage-equality-to-create-a-new-society-that-embraces-all-diversity/"
+        },
+        {
+            "ten": "Văn phòng Nhân quyền Liên Hợp Quốc tại Đông Nam Á — Hoan nghênh Luật Hôn nhân Bình đẳng Thái Lan (23/01/2025)",
+            "link": "https://thailand.un.org/en/288067-un-human-rights-office-welcomes-enactment-historic-marriage-equality-law-thailand-legalising"
+        },
+        {
+            "ten": "Liên Hợp Quốc tại Thái Lan — Luật Hôn nhân Bình đẳng: tình yêu thắng, không ai bị bỏ lại",
+            "link": "https://thailand.un.org/en/287933-thailand%E2%80%99s-marriage-equality-law-love-wins-and-no-one-left-behind"
+        }
+    ]
+},
+{
+    "id": "kr-cam-thit-cho-2027",
+    "nuoc": "kr",
+    "tieuDe": "Hàn Quốc cấm thịt chó từ 07/02/2027: giết mổ tới 3 năm tù hoặc 30 triệu won, ăn thì không bị phạt",
+    "tomTat": "Đạo luật đặc biệt chấm dứt nuôi, giết mổ và phân phối chó để làm thực phẩm của Hàn Quốc được Quốc hội thông qua tháng 01/2024 với 3 năm chuyển tiếp. Từ 07/02/2027, giết chó làm thực phẩm bị phạt tới 3 năm tù hoặc 30 triệu won; nuôi, phân phối, bán chó hoặc món ăn từ chó bị phạt tới 2 năm tù hoặc 20 triệu won. Luật nhắm vào chuỗi cung ứng, không phạt người ăn.",
+    "ngay": "24/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Seoul-Gyeongbokgung-03.jpg/960px-Seoul-Gyeongbokgung-03.jpg",
+    "muc": [
+        {
+            "h": "Luật được thông qua ra sao, vì sao phải chờ tới 2027?",
+            "p": [
+                "Ngày 09/01/2024, Quốc hội Hàn Quốc thông qua dự luật cấm sản xuất và bán thịt chó — tập quán nhiều thế kỷ đang mất dần chỗ đứng khi lo ngại về quyền động vật và hình ảnh quốc tế tăng lên. AP ghi nhận kết quả biểu quyết 208 phiếu thuận, 0 phiếu chống; Reuters ghi 208 phiếu thuận và 2 phiếu trắng. Mục đích ghi trong luật là \"xóa bỏ việc tiêu thụ chó\".",
+                "Luật được ban hành tháng 02/2024 nhưng dành 3 năm chuyển tiếp để trang trại, lò mổ, nhà phân phối và nhà hàng đóng cửa hoặc chuyển đổi ngành nghề, có chương trình hỗ trợ đóng cửa của chính phủ và chính quyền địa phương. Hết thời gian chuyển tiếp, lệnh cấm và chế tài hình sự áp dụng đầy đủ từ 07/02/2027. Đây là mô hình cấm theo lộ trình: công bố trước nhiều năm, phạt nặng khi hết hạn, thay vì cấm đột ngột."
+            ]
+        },
+        {
+            "h": "Từ 07/02/2027, hành vi nào bị cấm và phạt bao nhiêu?",
+            "p": [
+                "Theo Korea Herald và SBS dẫn quy định của đạo luật đặc biệt: giết mổ chó để làm thực phẩm cho người bị phạt tù tới 3 năm hoặc phạt tiền tới 30 triệu won. Nuôi hoặc nhân giống chó để làm thực phẩm, cũng như phân phối, bán chó hoặc thực phẩm, món ăn chế biến từ chó cho mục đích đó, bị phạt tù tới 2 năm hoặc phạt tiền tới 20 triệu won.",
+                "Điểm nhiều người hiểu nhầm: luật không quy định hình phạt cho hành vi ăn thịt chó. AP và Reuters đều nhấn mạnh điều này từ khi luật được thông qua. Chiến lược của nhà làm luật là cắt chuỗi cung ứng thương mại — trang trại, lò mổ, phân phối, nhà hàng — để món ăn tự biến mất khỏi thị trường, thay vì hình sự hóa người tiêu dùng. Với lao động và du khách Việt Nam tại Hàn Quốc, rủi ro pháp lý nằm ở việc tham gia nuôi, giết mổ, vận chuyển, bán, chứ không phải ở việc từng ăn."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Christmas_dog_%28336908613%29.jpg/960px-Christmas_dog_%28336908613%29.jpg"
+        },
+        {
+            "h": "Chuyển tiếp diễn ra thế nào: ví dụ đảo Jeju đóng cửa toàn bộ trang trại",
+            "p": [
+                "Ngày 20/12/2026, chính quyền Đặc khu tự trị Jeju thông báo đã hoàn tất chương trình hỗ trợ đóng cửa cho toàn bộ 42 trang trại nuôi chó làm thực phẩm trên đảo: 34 trang trại đóng năm trước, 8 trang trại còn lại đóng trong năm 2026. Trong 11 lò mổ chó của tỉnh, 10 nơi đã đóng, nơi cuối cùng được vận động đóng trước khi luật áp dụng đầy đủ ngày 07/02/2027.",
+                "Jeju cho biết sẽ tăng kiểm tra hiện trường cùng các cơ quan liên quan để ngăn trang trại đã đóng mở lại nuôi chó làm thực phẩm và xử lý hoạt động trái phép. Ví dụ này cho thấy giai đoạn chuyển tiếp không chỉ là chờ đợi: nhà nước chi tiền hỗ trợ đóng cửa, đếm từng cơ sở, rồi kiểm tra chống tái hoạt động — bài học quản lý đáng chú ý với bất kỳ lệnh cấm ngành nghề nào."
+            ]
+        },
+        {
+            "h": "Cùng lúc, luật bảo vệ động vật siết người ngược đãi thú cưng",
+            "p": [
+                "Korea Herald cho biết sửa đổi Luật Bảo vệ Động vật được công bố ngày 27/10/2026, phần lớn quy định hiệu lực từ 28/10/2027. Người bị kết án một số tội ngược đãi động vật sẽ bị cấm nhận, nhận nuôi động vật qua chính quyền địa phương, và địa phương được tra cứu tiền án để kiểm tra. Với người có nguy cơ tái phạm, như làm bị thương, giết động vật, công tố viên có thể đề nghị tòa cấm nuôi, quản lý, bảo vệ động vật từ 1 đến 5 năm.",
+                "Chủ nuôi không chăm sóc đúng nghĩa vụ — ví dụ không che chắn đủ trước nóng, lạnh cực đoan — có thể bị phạt hành chính tới 1 triệu won. Chủ chó thuộc 5 giống bị xếp loại \"chó dữ\" (Tosa, American pit bull terrier, American Staffordshire terrier, Staffordshire bull terrier và rottweiler) phải gia hạn giấy phép nuôi mỗi 3 năm; cơ sở nhân giống động vật phải gia hạn giấy phép mỗi 5 năm. Hàn Quốc đang đi cùng lúc hai hướng: chấm dứt chó làm thực phẩm và nâng chuẩn nuôi chó làm thú cưng."
+            ]
+        },
+        {
+            "h": "Người Việt ở Hàn Quốc cần nhớ gì?",
+            "p": [
+                "Thứ nhất, mốc 07/02/2027 là mốc hình sự: sau ngày này, nuôi, giết mổ, phân phối, bán chó làm thực phẩm không còn là \"nghề cũ được du di\" mà là tội với khung tới 2–3 năm tù. Ai được thuê làm việc liên quan đến trang trại, lò mổ, quán thịt chó cần kiểm tra kỹ tính hợp pháp của công việc trước khi nhận.",
+                "Thứ hai, nuôi thú cưng ở Hàn Quốc ngày càng có điều kiện: giấy phép với giống chó dữ phải gia hạn định kỳ, bỏ bê chăm sóc có thể bị phạt tiền, ngược đãi có thể bị tòa cấm nuôi động vật nhiều năm. Bài viết tổng hợp từ Korea Herald, SBS và Reuters/AP, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "The Korea Herald — Thay đổi quy định thú cưng ở Hàn Quốc năm 2027, gồm cấm thịt chó từ 07/02",
+            "link": "https://www.koreaherald.com/article/10968938"
+        },
+        {
+            "ten": "SBS News — Jeju đóng cửa toàn bộ trang trại chó làm thực phẩm, còn một lò mổ (20/12/2026)",
+            "link": "https://news.sbs.co.kr/english/article.do?news_id=N1008901293"
+        },
+        {
+            "ten": "Reuters qua The Japan News — Quốc hội Hàn Quốc thông qua dự luật cấm thịt chó (01/2024)",
+            "link": "https://japannews.yomiuri.co.jp/news-services/reuters/20240111-161279/"
+        }
+    ]
+},
+{
+    "id": "gb-mang-xa-hoi-tuoi-16-2027",
+    "nuoc": "gb",
+    "tieuDe": "Anh nâng tuổi dùng mạng xã hội lên 16 từ 26/05/2027: nền tảng không chặn bị phạt tới 18 triệu bảng hoặc 10% doanh thu toàn cầu",
+    "tomTat": "Sau khi nghĩa vụ bảo vệ trẻ em của Đạo luật An toàn Trực tuyến buộc các nền tảng kiểm tra tuổi thật chặt từ 25/07/2025, chính phủ Anh trình quy định mới ngày 08/12/2026: từ 26/05/2027, trẻ dưới 16 tuổi không được dùng các mạng xã hội có nguồn cấp vô hạn hoặc tính năng gây nghiện. Ofcom có thể phạt tới 18 triệu bảng Anh hoặc 10% doanh thu toàn cầu đủ điều kiện, mức nào cao hơn.",
+    "ngay": "24/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Young_girl_using_smartphone.jpg/960px-Young_girl_using_smartphone.jpg",
+    "muc": [
+        {
+            "h": "Nền tảng pháp lý: Đạo luật An toàn Trực tuyến và mốc 25/07/2025",
+            "p": [
+                "Đạo luật An toàn Trực tuyến 2023 (Online Safety Act) của Anh được phê chuẩn hoàng gia ngày 26/10/2023 và được triển khai theo giai đoạn. Từ 25/07/2025, các nền tảng có nghĩa vụ pháp lý bảo vệ trẻ em trên mạng: phải dùng biện pháp xác minh tuổi \"hiệu quả cao\" để ngăn trẻ dưới 18 tuổi tiếp cận nội dung khiêu dâm hoặc nội dung khuyến khích tự hại, tự tử, rối loạn ăn uống; đồng thời ngăn trẻ tiếp cận các nội dung độc hại khác như bắt nạt, thù ghét, xúi giục hành vi nguy hiểm.",
+                "Chính phủ Anh dẫn số liệu của Ofcom, cơ quan quản lý an toàn trực tuyến: trẻ nhỏ tới 8 tuổi đã từng tiếp cận nội dung khiêu dâm trên mạng, và 16% thanh thiếu niên đã thấy nội dung kỳ thị hình thể hoặc cổ vũ rối loạn ăn uống trong 4 tuần gần nhất. Hiệp hội các nhà cung cấp xác minh tuổi ghi nhận thêm khoảng 5 triệu lượt kiểm tra tuổi mỗi ngày tại Anh sau khi quy định áp dụng — cho thấy kiểm tra tuổi đã thành việc thường ngày, không còn là ô tự khai \"tôi trên 18 tuổi\"."
+            ]
+        },
+        {
+            "h": "Kiểm tra tuổi bằng cách nào, dữ liệu cá nhân ra sao, VPN có bị cấm không?",
+            "p": [
+                "Nền tảng phải dùng phương pháp an toàn như quét khuôn mặt ước lượng tuổi, đối chiếu ảnh giấy tờ tùy thân hoặc kiểm tra thẻ tín dụng. Chính phủ Anh yêu cầu biện pháp kiểm tra xác nhận tuổi mà không thu thập, lưu trữ dữ liệu cá nhân trừ khi thật cần thiết: công cụ ước lượng tuổi qua khuôn mặt có thể đoán tuổi từ hình ảnh mà không lưu ảnh, không nhận diện người dùng; nhiều giải pháp bên thứ ba chỉ trả cho nền tảng đáp án \"trên hay dưới 18\" mà không chia sẻ thêm thông tin định danh. Dịch vụ vẫn phải tuân thủ luật bảo vệ dữ liệu của Anh, lạm dụng dữ liệu cá nhân có thể bị phạt nặng.",
+                "VPN vẫn hợp pháp tại Anh. Tuy nhiên nền tảng có trách nhiệm ngăn trẻ em lách biện pháp bảo vệ, gồm chặn nội dung quảng bá VPN hoặc cách lách luật nhắm vào người dùng trẻ; nền tảng cố ý nhắm vào trẻ em Anh và quảng bá dùng VPN để lách có thể bị xử lý, gồm phạt tiền lớn. Nội dung hợp pháp cho người lớn không bị cấm — luật nhắm vào việc trẻ em tiếp cận nội dung gây hại, không phải kiểm duyệt tranh luận chính trị."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Big_Ben_2011.jpg/960px-Big_Ben_2011.jpg"
+        },
+        {
+            "h": "Bước mới tháng 12/2026: mạng xã hội từ 16 tuổi, áp dụng 26/05/2027",
+            "p": [
+                "Ngày 08/12/2026, chính phủ Anh trình Quốc hội quy định nâng tuổi mở tài khoản mạng xã hội lên 16, áp dụng từ 26/05/2027. Các nền tảng dự kiến thuộc diện điều chỉnh gồm YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord và Pinterest. Danh sách chính thức do Ofcom công bố vào tháng 5/2027; các dịch vụ lớn nhất phải tự trình diện với Ofcom chậm nhất 29/04/2027, Ofcom công bố danh sách dịch vụ lớn thuộc diện điều chỉnh chậm nhất 07/05/2027.",
+                "Tiêu chí không phải cứ là \"mạng xã hội\" thì bị cấm với trẻ dưới 16: quy định nhắm vào nền tảng nơi người dùng xem nội dung của người dùng khác và có nguồn cấp vô hạn khiến trẻ cuộn hàng giờ, hoặc dùng tính năng thuyết phục giữ chân người dùng như hiển thị lượt thích, nội dung giới hạn thời gian kiểu story, thuật toán gợi ý, kèm khả năng tương tác nổi bật với người dùng khác. Nếu một dịch vụ tự bỏ nguồn cấp vô hạn, chỉ còn nguồn cấp xem đơn giản, dịch vụ đó có thể ra khỏi diện bị hạn chế — luật đánh vào thiết kế gây nghiện, không đánh vào công nghệ nói chung."
+            ]
+        },
+        {
+            "h": "Dịch vụ nào trẻ dưới 16 vẫn được dùng?",
+            "p": [
+                "Trẻ em vẫn dùng được nền tảng giáo dục, sức khỏe và dịch vụ chủ yếu để nghe nhạc — chính phủ Anh nêu ví dụ Duolingo, Strava và Spotify — cùng ứng dụng nhắn tin để liên lạc với bạn bè, gia đình và nền tảng an toàn cho trẻ như Lego Play. Danh sách miễn trừ theo chức năng chính gồm: nhắn tin, email, gọi thoại, gọi video; trò chơi trực tuyến; chia sẻ thông tin sản phẩm, dịch vụ; mạng lưới nghề nghiệp; giáo dục, sức khỏe; phát âm thanh; thương mại điện tử; hỗ trợ sản xuất phần mềm, văn bản; điều hướng; và bách khoa toàn thư trực tuyến.",
+                "Chậm nhất tháng 5/2027, chính phủ Anh dự kiến trình thêm quy định: hạn chế trẻ dưới 16 liên lạc với người lạ và livestream bản thân trên mọi dịch vụ có tính năng đó, trừ khi doanh nghiệp chứng minh được rủi ro được kiểm soát an toàn; bật mặc định giờ giới nghiêm ban đêm và tắt tự phát video cho nhóm 16–17 tuổi, muốn dùng phải tự chọn bật; và ngăn mạng xã hội lách lệnh cấm tài khoản bằng cách mở tính năng gây nghiện như nguồn cấp vô hạn cho người không có tài khoản. Cần phân biệt: đây là quy định dự kiến trình, chưa phải luật đang áp dụng tại thời điểm bài viết."
+            ]
+        },
+        {
+            "h": "Chế tài: phạt tới 18 triệu bảng hoặc 10% doanh thu toàn cầu",
+            "p": [
+                "Ofcom được cấp thêm 20 triệu bảng trong năm tới, lấy từ phí ngành, để triển khai và thực thi Đạo luật An toàn Trực tuyến cùng các nghĩa vụ mới. Ofcom có thể điều tra và phạt doanh nghiệp không thực thi quy định tuổi 16 từ tháng 5/2027 tới 18 triệu bảng Anh hoặc 10% doanh thu toàn cầu đủ điều kiện, mức nào cao hơn — cùng trần phạt áp dụng cho các nghĩa vụ an toàn trẻ em hiện hành; trường hợp vi phạm nghiêm trọng nhất, Ofcom có thể đề nghị tòa án chặn dịch vụ.",
+                "Với gia đình người Việt có con học tập, sinh sống tại Anh, hệ quả thực tế là: từ 26/05/2027, tài khoản mạng xã hội của trẻ dưới 16 trên các nền tảng thuộc diện điều chỉnh sẽ bị chặn bằng kiểm tra tuổi hiệu quả cao, không lách được bằng khai gian năm sinh; nhắn tin, học tập và nghe nhạc vẫn mở. Phụ huynh nên chuẩn bị tinh thần trẻ sẽ bị yêu cầu xác minh tuổi khi đăng ký hoặc đăng nhập lại. Bài viết tổng hợp từ GOV.UK, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "GOV.UK — Chính phủ Anh nâng tuổi dùng mạng xã hội lên 16 từ 26/05/2027 (08/12/2026)",
+            "link": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027"
+        },
+        {
+            "ten": "GOV.UK — Giữ trẻ em an toàn trên mạng: giải thích thay đổi của Đạo luật An toàn Trực tuyến (01/08/2025)",
+            "link": "https://www.gov.uk/government/news/keeping-children-safe-online-changes-to-the-online-safety-act-explained"
+        },
+        {
+            "ten": "GOV.UK — Đạo luật An toàn Trực tuyến 2023, mục An toàn trẻ em từ 25/07/2025",
+            "link": "https://www.gov.uk/government/collections/online-safety-act"
         }
     ]
 }
