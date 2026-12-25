@@ -137,7 +137,89 @@ function chuyenTiepTheo(danhSachGio, bayGioPhut) {
 var dongBangTuDong = false;
 var thongBaoTuDong = null;
 
+// ===== TRANG THAI DIEU HANH THAT (cap nhat nhanh, khong can day GitHub) =====
+// Hai ve ca ap nguong dung pha vi gio khac nhau (ghi nhan 25/12/2026: ve ca kia
+// dung pha tu sang du mo hinh gio chi 4,3 m/s; tuan truoc ca Phuc gio >9 m/s van
+// chay) nen mo hinh gio khong du de khang dinh pha dung/chay. Trang thai that do
+// nguoi xac nhan nam o file tren CloudSun, trang tu doc moi 60 giay (kem chong
+// cache). Phuc nhan mot cau ("dung pha toi 11:30" / "pha chay lai roi"), Muse
+// ghi lai file trang thai bang cap-nhat-trang-thai-pha.sh. Het gio hetHan thi
+// thong bao tu go, lich tu tro lai binh thuong. Trang thai that thang mo hinh:
+// tam-dung -> dong bang + thong bao khan; hoat-dong-lai -> go dong bang tu dong.
+var trangThaiPha = null;
+var thongBaoTrangThai = null;
+
+function trangThaiConHieuLuc() {
+  if (!trangThaiPha || !trangThaiPha.trangThai) return false;
+  if (trangThaiPha.trangThai === "binh-thuong") return false;
+  if (trangThaiPha.hetHan) {
+    var t = Date.parse(trangThaiPha.hetHan);
+    if (!isNaN(t) && Date.now() > t) return false;
+  }
+  return true;
+}
+
+function thoatHtml(txt) {
+  return String(txt == null ? "" : txt).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function gioNgayVN(iso) {
+  var t = Date.parse(iso || "");
+  if (isNaN(t)) return "";
+  var d = new Date(t);
+  function hai(n) { return (n < 10 ? "0" : "") + n; }
+  return hai(d.getHours()) + ":" + hai(d.getMinutes()) + " " +
+    hai(d.getDate()) + "/" + hai(d.getMonth() + 1) + "/" + d.getFullYear();
+}
+
+function apDungTrangThaiPha(tt) {
+  trangThaiPha = tt || null;
+  thongBaoTrangThai = null;
+  if (trangThaiConHieuLuc()) {
+    var dung = trangThaiPha.trangThai === "tam-dung";
+    var noiDung = trangThaiPha.noiDung || (dung
+      ? "Các chuyến phà Đồng Bài – Cái Viềng tạm dừng hoạt động. Hành khách vui lòng theo dõi mục thông báo này để cập nhật giờ chạy lại."
+      : "Phà Đồng Bài – Cái Viềng đã hoạt động trở lại theo lịch.");
+    var html = "<p style='margin:4px 0'>" + thoatHtml(noiDung) + "</p>";
+    if (dung && trangThaiPha.duKienChayLai) {
+      html += "<p style='margin:4px 0'>Dự kiến hoạt động trở lại khoảng <strong>" +
+        thoatHtml(trangThaiPha.duKienChayLai) + "</strong> (có thể thay đổi theo điều kiện thực tế tại bến).</p>";
+    }
+    thongBaoTrangThai = {
+      loai: dung ? "khan" : "thuong",
+      ngay: trangThaiPha.capNhat ? "Cập nhật lúc " + gioNgayVN(trangThaiPha.capNhat) : "",
+      tieuDe: trangThaiPha.tieuDe || (dung ? "⛔ Phà tạm dừng hoạt động" : "✅ Phà đã hoạt động trở lại"),
+      noiDung: html
+    };
+  }
+  veTheDanhSach(dsThongBaoHienThi(), "danhSachThongBao", "Hiện chưa có thông báo mới. Bến hoạt động bình thường theo lịch.");
+  veBangLich();
+}
+
+function taiTrangThaiPha() {
+  var s = document.createElement("script");
+  s.src = "https://gia.hialo.vn/anh-bai-viet/trang-thai-pha.js?t=" + Date.now();
+  s.onload = function () {
+    apDungTrangThaiPha(window.__TRANG_THAI_PHA__ || null);
+    if (s.parentNode) s.parentNode.removeChild(s);
+  };
+  s.onerror = function () { if (s.parentNode) s.parentNode.removeChild(s); };
+  document.head.appendChild(s);
+}
+
 function lichDangDongBang() {
+  if (trangThaiConHieuLuc()) {
+    if (trangThaiPha.trangThai === "tam-dung") return true;
+    if (trangThaiPha.trangThai === "hoat-dong-lai") {
+      // Trang thai that da xac nhan chay lai: thang dong bang tu dong theo gio,
+      // chi con co thu cong trong danh sach thong bao tinh (neu co) moi dong bang.
+      for (var j = 0; j < thongBao.length; j++) {
+        if (thongBao[j].dongBangLich === true) return true;
+      }
+      return false;
+    }
+  }
   if (dongBangTuDong === true) return true;
   for (var i = 0; i < thongBao.length; i++) {
     if (thongBao[i].dongBangLich === true) return true;
@@ -146,7 +228,11 @@ function lichDangDongBang() {
 }
 
 function dsThongBaoHienThi() {
-  return thongBaoTuDong ? [thongBaoTuDong].concat(thongBao) : thongBao;
+  var ds = [];
+  if (trangThaiConHieuLuc() && thongBaoTrangThai) ds.push(thongBaoTrangThai);
+  // Da co trang thai that thi khong hien trung thong bao tu dong theo mo hinh gio.
+  if (thongBaoTuDong && !trangThaiConHieuLuc()) ds.push(thongBaoTuDong);
+  return ds.concat(thongBao);
 }
 
 // ===== DONG BANG TU DONG THEO GIO (du lieu the Thoi tiet, tram Ben Dong Bai) =====
@@ -359,6 +445,8 @@ function veTatCa() {
 
 window.onload = function () {
   veTatCa();
+  taiTrangThaiPha();
+  setInterval(taiTrangThaiPha, 60000); // doc trang thai dieu hanh that moi 60 giay
   khoiDongThoiTiet();
   taiTiGiaVang();
   taiGiaXangDau();
