@@ -5,12 +5,56 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Năm 24/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Sáu 25/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Trong thánh lễ đêm Giáng sinh tối 24/12 tại Vương cung thánh đường Thánh Phêrô, Giáo hoàng Leo than phiền về những 'sợi chỉ rối ren' của tình hình thế giới và so sánh căng thẳng địa chính trị hiện nay với giai đoạn đỉnh điểm của Chiến tranh Lạnh những năm 1960. Hàng nghìn người dự lễ bên trong thánh đường, trong khi hàng nghìn người khác theo dõi qua màn hình ở Quảng trường Thánh Phêrô trong đêm đông lạnh ở Rome; trước thánh lễ, ngài ra chào đám đông bằng nhiều ngôn ngữ. Đây là mùa Giáng sinh thứ hai của vị giáo hoàng đầu tiên sinh tại Mỹ, người đứng đầu khoảng 1,4 tỷ tín hữu Công giáo trên toàn thế giới.",
+            "Bài giảng không nêu tên bất kỳ cuộc xung đột nào, nhưng Giáo hoàng Leo trích lại thông điệp Giáng sinh năm 1964 của Giáo hoàng Phaolô VI — văn kiện mà ngài nói được đưa ra vào thời điểm 'không kém phần phức tạp' so với hiện nay. Ngài cũng nhắc tới nhiều khoảnh khắc nhân loại bất lực trước những vết thương do chính sai lầm, bất công và dối trá của mình gây ra. Thông điệp cốt lõi được ngài gói trong một chuẩn mực sống: chia sẻ với người khác, với con đường của đời sống nằm ở bác ái, khiêm nhường và hiến dâng. Trong 19 tháng tại vị, Giáo hoàng Leo nhiều lần chỉ trích hướng đi của giới lãnh đạo toàn cầu và kêu gọi chấm dứt các cuộc xung đột ở Ukraine, Iran và Gaza, nên sự im lặng có chủ ý về tên từng cuộc chiến trong đêm Giáng sinh càng khiến lời kêu gọi đoàn kết mang tính phổ quát hơn.",
+            "Theo lịch phụng vụ của Tòa Thánh, sáng 25/12 Giáo hoàng Leo chủ sự thánh lễ Giáng sinh lúc 10 giờ giờ Rome và đến trưa đọc thông điệp cùng ban phép lành 'Urbi et Orbi' — gửi tới thành Rome và toàn thế giới — từ ban công trung tâm của Vương cung thánh đường Thánh Phêrô. Đây là một trong hai dịp mỗi năm giáo hoàng đọc thông điệp này, và giới quan sát chờ xem liệu ngài có nêu đích danh các cuộc xung đột đang diễn ra hay tiếp tục giữ giọng điệu kêu gọi hòa bình chung như trong đêm Giáng sinh."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/pope-leo-christmas-eve-appeals-unity-complicated-world-2026-12-24/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.vaticanreport.com/flash/215321af-5e44-4195-bb99-db93b39b6cfc?lang=en",
+              "ten": "Vatican Report (lịch phụng vụ Tòa Thánh)"
+            },
+            {
+              "link": "https://eurovisionnews.ebu.ch/news-event/religion-(planned)/59739",
+              "ten": "Eurovision News (EBU)"
+            }
+          ],
+          "tieuDe": "Giáo hoàng Leo kêu gọi đoàn kết trong thánh lễ đêm Giáng sinh: thế giới hôm nay 'không kém phần phức tạp' so với đỉnh điểm Chiến tranh Lạnh"
+        },
+        {
+          "baiViet": [
+            "Lệnh ngừng bắn Giáng sinh kéo dài 48 giờ giữa Ukraine và Nga đã có hiệu lực từ 23 giờ 01 phút giờ Kyiv ngày 23/12 và dự kiến kết thúc cùng giờ ngày 25/12. Ngày 24/12, nhà đàm phán Ukraine David Arakhamia cho biết Mỹ đã khởi động một cơ chế giám sát đặt tại Bộ Tư lệnh châu Âu của quân đội Mỹ (EUCOM), với đại diện của cơ quan tình báo quân sự Ukraine HUR và cơ quan tình báo quân sự Nga GRU cùng tham gia. Phía Mỹ sẽ theo dõi tình hình và lập báo cáo tuân thủ nhiều lần mỗi ngày — một cấu trúc hiếm hoi đặt sĩ quan hai bên vào cùng một kênh báo cáo do Washington điều phối.",
+            "Không khí yên ắng ban đầu đến ngay sau một đợt tấn công dữ dội: không quân Ukraine cho biết Nga phóng 52 máy bay không người lái tấn công trong khoảng 18–23 giờ ngày 23/12, trước thời điểm ngừng bắn, nhưng không ghi nhận thêm đợt tập kích nào sau đó trong ngày 24/12. Các đợt không kích trước đó đã khiến ít nhất 20 người thiệt mạng theo các bản tin quốc tế. Tổng thống Ukraine Volodymyr Zelenskyy nói Kyiv đã đề xuất kéo dài các khoảng lặng 48 giờ thành một giai đoạn ngừng bắn liên tục suốt hai tuần lễ hội, đồng thời khẳng định Ukraine sẵn sàng tuân thủ nhưng sẽ đáp trả tương xứng nếu Nga vi phạm.",
+            "Đây là đợt đầu tiên trong ba đợt ngừng bắn lễ hội do Mỹ làm trung gian: tiếp theo là dịp Năm mới từ 30/12 đến 1/1 và Giáng sinh theo lịch cũ của Nga từ 5 đến 7/1, mỗi đợt 48 giờ. Giới quan sát lưu ý các lệnh ngừng bắn tạm thời trước đây đều bị phủ bóng bởi cáo buộc vi phạm từ cả hai phía, nên việc cơ chế EUCOM vận hành trơn tru qua ngày 25/12 hay không sẽ là phép thử cho hai đợt còn lại và cho bất kỳ thỏa thuận rộng hơn nào sau kỳ nghỉ lễ."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+              "ten": "The Kyiv Independent"
+            },
+            {
+              "link": "https://www.khaleejtimes.com/world/europe/christmas-truce-ukraine-russia-war",
+              "ten": "Khaleej Times"
+            }
+          ],
+          "tieuDe": "Ngừng bắn Giáng sinh 48 giờ ở Ukraine bắt đầu được Mỹ giám sát: sĩ quan tình báo Ukraine và Nga cùng báo cáo qua Bộ Tư lệnh châu Âu"
+        },
         {
           "baiViet": [
             "Đại hội đồng Liên Hợp Quốc ngày 23/12 đã thông qua bằng hình thức đồng thuận khuyến nghị của Hội đồng Bảo an, cử bà Catherine Pollard, quan chức cấp cao người Guyana, làm quyền Tổng thư ký từ 01/01 đến 28/02/2027. Bà Pollard, 66 tuổi, làm việc tại Liên Hợp Quốc từ năm 1989 và hiện là Phó Tổng thư ký phụ trách chiến lược quản lý, chính sách và tuân thủ, đồng thời quản lý ngân sách của tổ chức. Bà sẽ là người phụ nữ đầu tiên lãnh đạo Liên Hợp Quốc trong 81 năm lịch sử, dù chỉ trong vai trò tạm quyền, khi nhiệm kỳ 10 năm của Tổng thư ký António Guterres kết thúc ngày 31/12.",
@@ -32,50 +76,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Liên Hợp Quốc lần đầu từ năm 1961 không chọn được Tổng thư ký mới: Catherine Pollard làm quyền lãnh đạo hai tháng, trở thành người phụ nữ đầu tiên đứng đầu tổ chức"
-        },
-        {
-          "tieuDe": "Hezbollah chặn đường khắp Beirut và thung lũng Bekaa trong đợt biểu tình rộng nhất hơn ba tuần, giao thông tới sân bay gần như tê liệt",
-          "baiViet": [
-            "Ngày 23/12, người ủng hộ Hezbollah dựng rào chắn cháy, lốp xe và thùng rác trên nhiều tuyến chính ở thủ đô Beirut, các vùng ngoại ô phía đông và thung lũng Bekaa, trong đợt huy động được các nguồn an ninh mô tả là rộng nhất kể từ khi biểu tình hằng ngày bắt đầu hôm 1/12. Al Jazeera ghi nhận các điểm chặn phối hợp khiến cầu, cao tốc và đường vào sân bay quốc tế Beirut gần như tê liệt, hành khách phải kéo hành lý đi bộ; Reuters cho biết đường cũng bị chặn ở một số khu ngoại ô chủ yếu là người Kitô giáo.",
-            "Ngòi nổ là quyết định của nội các Lebanon chuyển vụ một nhóm bị cáo buộc buôn lậu chất nổ cho Hezbollah sang Hội đồng Tư pháp, tòa an ninh cao nhất của nước này. Hezbollah yêu cầu chính phủ được Mỹ hậu thuẫn rút lại quyết định ngày 1/12, đồng thời bỏ quyết định hồi tháng 3 cấm các hoạt động quân sự của tổ chức. Ngược lại, Tổng thống Joseph Aoun và Thủ tướng Nawaf Salam khẳng định sẽ không đảo ngược, vì mục tiêu của nhà nước là độc quyền vũ khí.",
-            "Đêm trước đợt chặn đường, một cây thông Giáng sinh ở Quảng trường Tử đạo tại Beirut bị đốt; ban tổ chức biểu tình phủ nhận liên quan và nói vụ việc xảy ra trước khi hoạt động ngày 23/12 bắt đầu. Diễn biến cho thấy tranh cãi về vũ khí của Hezbollah đã chuyển từ nghị trường xuống đường phố đúng mùa lễ, đặt chính phủ Lebanon trước lựa chọn khó: nhượng bộ sẽ làm suy yếu chủ trương nhà nước kiểm soát vũ khí, còn giữ nguyên quyết định có nguy cơ kéo dài tê liệt giao thông và đối đầu chính trị."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/middle-east/hezbollah-steps-up-anti-government-protests-lebanon-2026-12-23/"
-            },
-            {
-              "ten": "Al Jazeera",
-              "link": "https://www.aljazeera.com/amp/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/world/middle-east/hezbollah-steps-up-anti-government-protests-in-lebanon?ref=latest"
-            }
-          ]
-        },
-        {
-          "baiViet": [
-            "Ít nhất 17 người thiệt mạng và 30 người bị thương trong vụ tấn công ngày 22/12 nhằm vào trại Ahfad Bilal ở khu Bani al-Harith, ngoại ô thủ đô Sanaa do Houthi kiểm soát. Cơ quan y tế do Houthi điều hành cho biết trong số nạn nhân có phụ nữ và trẻ em, đồng thời cảnh báo con số thương vong có thể tăng do nhiều người bị thương nặng và công tác tìm kiếm, nhận dạng vẫn đang tiếp diễn. Trại này là nơi sinh sống của cộng đồng Muhamasheen, nhóm người Yemen da đen thường chịu cảnh nghèo đói và phân biệt đối xử, trong những căn nhà tạm bằng tôn, bùn và bê tông giữa vùng đất trống ngoài thành phố.",
-            "Houthi cáo buộc máy bay Saudi Arabia thực hiện vụ tấn công. Ngược lại, người phát ngôn quân sự của chính phủ Yemen được quốc tế công nhận và Saudi Arabia hậu thuẫn nói lực lượng của họ phát hiện một tên lửa đạn đạo của Houthi phóng từ tỉnh Dhamar rồi rơi xuống Bani al-Harith. Reuters xác minh được vị trí bệnh viện Majli trong đoạn hình ảnh do truyền hình Al Masirah của Houthi công bố, nhưng không thể kiểm chứng độc lập nguồn gốc vụ tấn công, thời điểm quay video hay nguyên nhân tử vong của những người xuất hiện trong hình ảnh.",
-            "Vụ việc xảy ra khi giao tranh giữa Houthi và Saudi Arabia leo thang trở lại sau khi thỏa thuận ngừng bắn kéo dài bốn năm trong cuộc nội chiến Yemen sụp đổ hồi tháng 7, dẫn tới các đợt tấn công qua lại gần như hằng ngày. Truyền hình Al Masirah còn đưa tin một vụ tấn công khác ở Sanaa làm một người chết, trong khi phóng viên AFP ghi nhận dấu vết cháy đen trên một tòa nhà trong thành phố. Hai cáo buộc trái ngược cho thấy trách nhiệm về vụ Ahfad Bilal vẫn chưa được xác định bằng bằng chứng độc lập."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.dhakatribune.com/world/middle-east/428282/yemen%E2%80%99s-houthis-say-17-killed-in-saudi-strike-on",
-              "ten": "AFP qua Dhaka Tribune"
-            },
-            {
-              "link": "https://www.straitstimes.com/world/middle-east/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
-              "ten": "The Straits Times"
-            }
-          ],
-          "tieuDe": "Tấn công trại Ahfad Bilal ngoại ô Sanaa làm ít nhất 17 người chết, 30 người bị thương, Houthi và chính phủ Yemen được Saudi hậu thuẫn đổ lỗi cho nhau"
         }
       ]
     },
@@ -83,6 +83,46 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Canada ghi nhận thâm hụt ngân sách 10,97 tỷ CAD (tương đương 7,63 tỷ USD) trong bảy tháng đầu năm tài khóa 2026/27, thấp hơn rõ rệt so với mức 18,37 tỷ CAD cùng kỳ năm trước, Bộ Tài chính Canada công bố ngày 24/12. Nguyên nhân chính là thu ngân sách tăng nhanh hơn chi tiêu so với một năm trước. Riêng trong tháng 10, thâm hụt thu hẹp gần 80%, xuống còn 471 triệu CAD so với 2,28 tỷ CAD của tháng 10/2025 — một cải thiện đáng kể trong bức tranh tài khóa của nền kinh tế thuộc nhóm G7 này, dù số liệu bảy tháng chưa nói lên kết quả của cả năm tài khóa kết thúc vào cuối tháng 3/2027.",
+            "Thị trường tiền tệ phản ứng tích cực trong phiên giao dịch mỏng trước kỳ nghỉ Giáng sinh: đồng CAD tăng 0,2% lên 1,4345 CAD đổi một USD, có lúc chạm 1,4310 — mức mạnh nhất trong ngày kể từ 10/12. Lợi suất trái phiếu chính phủ Canada kỳ hạn 10 năm giảm một điểm cơ bản xuống 3,707%, tiếp nối đà lùi từ đỉnh hai tuần 3,755% hôm thứ Ba. Tuy vậy, tính chung cả năm 2026, đồng CAD vẫn trên đà giảm 4,3%, nằm ở nhóm giữa trong rổ tiền tệ G10, khi thuế quan của Mỹ đánh vào hàng hóa Canada và sức mạnh của kinh tế Mỹ tạo ra khoảng cách lãi suất rộng bất thường giữa hai nước.",
+            "Rủi ro phía trước vẫn hiện hữu: các nhà kinh tế tại TD Economics cảnh báo khả năng Mỹ áp thuế 50% lên ô tô và linh kiện ô tô Canada ngay đầu năm tới là mối đe dọa rõ ràng cho triển vọng kinh tế nước này. Với một nền kinh tế phụ thuộc lớn vào xuất khẩu sang Mỹ, việc thâm hụt thu hẹp nhờ thu tăng nhanh hơn chi là điểm tựa tài khóa quan trọng, nhưng nó không xóa được cú sốc thương mại nếu vòng thuế quan mới thực sự có hiệu lực trong những tháng đầu năm 2027."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/americas/canadas-budget-deficit-over-first-seven-months-202627-c1097-billion-2026-12-24/",
+              "ten": "Reuters (số liệu Bộ Tài chính Canada)"
+            },
+            {
+              "link": "https://www.reuters.com/markets/us/canadian-dollar-edges-higher-clawing-back-some-its-annual-decline-2026-12-24/",
+              "ten": "Reuters (thị trường tiền tệ)"
+            }
+          ],
+          "tieuDe": "Thâm hụt ngân sách Canada thu hẹp còn 10,97 tỷ CAD sau bảy tháng, đồng CAD lên cao nhất hai tuần nhưng vẫn trên đà mất 4,3% trong năm 2026"
+        },
+        {
+          "baiViet": [
+            "Số liệu tài khoản quốc gia do Văn phòng Nội các Nhật Bản công bố ngày 22/12 cho thấy GDP danh nghĩa năm 2025 của nước này đạt 4.490,9 tỷ USD, tăng 6,1% so với năm trước, giữ vững vị trí nền kinh tế lớn thứ tư thế giới sau Mỹ, Trung Quốc và Đức trong năm thứ ba liên tiếp. Tuy nhiên, vị thế ấy ngày càng mong manh: khoảng cách với Anh ở vị trí thứ năm đã thu hẹp từ khoảng 520 tỷ USD năm 2024 xuống còn khoảng 480 tỷ USD, và tỷ trọng của Nhật Bản trong GDP toàn cầu đứng yên ở mức thấp kỷ lục 3,8%.",
+            "Ở chỉ tiêu bình quân đầu người, GDP danh nghĩa của Nhật Bản đạt 36.414 USD, tăng 6,6%, xếp thứ 23 trong 38 nước thành viên OECD và lần đầu sau ba năm vượt Hàn Quốc — nhưng chỉ hơn đúng 6 USD so với mức 36.408 USD của nước láng giềng, một phần nhờ đồng won suy yếu. Các báo Hàn Quốc nhấn mạnh khoảng cách 6 USD này cho thấy thứ hạng bình quân đầu người giữa hai nước thực chất đang ngang nhau và rất nhạy với biến động tỷ giá.",
+            "Bức tranh dài hạn kém lạc quan hơn: Quỹ Tiền tệ Quốc tế hồi tháng 10 dự báo Nhật Bản sẽ rơi xuống vị trí thứ sáu thế giới vào năm 2027 khi bị cả Anh và Ấn Độ vượt qua. Với một nước G7 từng chiếm hơn 10% GDP toàn cầu vào năm 2005, số liệu mới nhất vừa là tin giữ hạng trong ngắn hạn, vừa là lời nhắc rằng đồng yên yếu và tăng trưởng chậm đang bào mòn dần trọng lượng kinh tế của Tokyo."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.nippon.com/en/articles/-/59409",
+              "ten": "Nippon.com (Jiji Press)"
+            },
+            {
+              "link": "https://www.ajupress.com/view/20261223135270353",
+              "ten": "Aju Press"
+            },
+            {
+              "link": "https://en.sedaily.com/world/2026/12/23/japan-edges-past-korea-in-per-capita-gdp-by-6",
+              "ten": "Seoul Economic Daily"
+            }
+          ],
+          "tieuDe": "Nhật Bản giữ vị trí kinh tế lớn thứ tư thế giới năm 2025 với GDP 4.490,9 tỷ USD, nhưng khoảng cách với Anh thu hẹp còn khoảng 480 tỷ USD"
+        },
         {
           "baiViet": [
             "Trung tướng Steve Boivin, Tư lệnh Bộ Tư lệnh Tác chiến Liên quân Canada, cho CBC News biết Mỹ đã loại quân đội Canada khỏi hai cuộc tập trận cấp thấp, và ông chỉ được phía Mỹ thông báo vào giữa tháng 12. Ông Boivin không nêu tên hai cuộc tập trận hay thời gian dự kiến, đồng thời cho biết cấp dưới đang yêu cầu Washington làm rõ quyết định được đưa ra ở cấp tham mưu hay cấp chỉ huy. Theo ông, cả hai sự kiện đều không có binh sĩ, khí tài, tàu hay máy bay Canada tham gia; Ottawa nhiều khả năng chỉ cử sĩ quan liên lạc, nên tác động thực tế 'rất tối thiểu'.",
@@ -104,50 +144,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Mỹ loại Canada khỏi hai cuộc tập trận cấp thấp: Ottawa nói tác động tối thiểu nhưng đây là dấu hiệu cụ thể đầu tiên của sức ép từ Lầu Năm Góc"
-        },
-        {
-          "tieuDe": "Nhật Bản nâng dự báo tăng trưởng năm tài khóa 2027 lên 1,4% nhờ cắt thuế thực phẩm và đầu tư doanh nghiệp, cao hơn hẳn dự báo tư nhân 0,94%",
-          "baiViet": [
-            "Chính phủ Nhật Bản ngày 23/12 nâng dự báo tăng trưởng GDP thực năm tài khóa 2027, bắt đầu từ tháng 4/2027, lên 1,4% từ mức 1,1% đưa ra hồi tháng 7; dự báo năm tài khóa hiện tại kết thúc tháng 3/2027 cũng được nâng từ 0,9% lên 1,0%. Con số 1,4% lạc quan hơn đáng kể so với mức 0,94% trong khảo sát kinh tế tư nhân của Trung tâm Nghiên cứu Kinh tế Nhật Bản, phản ánh kỳ vọng chính sách của chính phủ sẽ tạo lực đẩy lớn hơn giới phân tích tính toán.",
-            "Trụ cột của dự báo là kế hoạch giảm thuế tiêu dùng đối với thực phẩm và đồ uống từ 8% xuống 1% trong hai năm kể từ tháng 4/2027. Tokyo ước tính biện pháp này kéo lạm phát tiêu dùng xuống 1,5 điểm phần trăm trong năm tài khóa 2027, đưa lạm phát từ 2,3% năm nay xuống 1,2%, qua đó cải thiện lương thực và sức mua. Tiêu dùng tư nhân được dự báo tăng 1,5% sau mức chỉ 0,3% của năm hiện tại.",
-            "Chính phủ Thủ tướng Sanae Takaichi cũng kỳ vọng chi tiêu vốn của doanh nghiệp tăng 3,5% trong năm tài khóa 2027, từ 1,3% năm nay, nhờ ưu đãi đầu tư trong chiến lược tăng trưởng và phát triển vùng. Kyodo cho biết chính phủ sẽ cập nhật dự báo hằng quý và đánh giá chi tiết hơn, một phần để đáp lại lo ngại về sức khỏe tài khóa. Vì vậy, bài kiểm tra của dự báo mới không chỉ là tăng trưởng 1,4%, mà là liệu cắt thuế và đầu tư có đủ bù chi phí ngân sách hay không."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-2026-12-23/"
-            },
-            {
-              "ten": "Kyodo News",
-              "link": "https://english.kyodonews.net/articles/-/95407"
-            },
-            {
-              "ten": "Channel News Asia",
-              "link": "https://www.channelnewsasia.com/business/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-6733616"
-            }
-          ]
-        },
-        {
-          "baiViet": [
-            "Kinh tế Anh tăng trưởng 0,6% trong giai đoạn tháng 7–9/2026, thấp hơn mức ước tính ban đầu 0,7% nhưng vẫn cao hơn mức 0,5% của quý II. So với cùng kỳ năm trước, GDP tăng 1,8%, cũng bị điều chỉnh giảm từ 1,9%. Phần lớn các nhà kinh tế được Reuters khảo sát trước đó dự báo con số quý III sẽ được giữ nguyên, vì vậy mức hạ 0,1 điểm phần trăm tuy nhỏ vẫn đi ngược kỳ vọng chung và xuất hiện trong bối cảnh nhiều dấu hiệu cho thấy đà tăng trưởng đang chậm lại vào cuối năm.",
-            "Áp lực lên hộ gia đình là một điểm đáng chú ý trong số liệu mới. Thu nhập khả dụng bình quân đầu người trong quý III đi ngang, sau khi tăng 0,8% ở quý II. Trước đó, GDP tháng 10 không tăng và một khảo sát doanh nghiệp cũng cho thấy hoạt động kinh tế suy yếu, trong khi Ngân hàng Trung ương Anh tuần trước quyết định giữ nguyên lãi suất. Những dữ kiện này khiến triển vọng quý IV và năm tới thận trọng hơn, dù tăng trưởng quý III vẫn nhanh hơn quý trước.",
-            "Ở mặt tài khóa, chính phủ Anh vay 8,7 tỷ bảng trong tháng 11, thấp hơn dự báo trung vị 10,5 tỷ bảng của các nhà kinh tế và thấp hơn 0,6 tỷ bảng so với dự báo của Văn phòng Trách nhiệm Ngân sách. Tổng vay nợ trong tám tháng đầu năm tài chính đạt 117,1 tỷ bảng. Tuy nhiên, con số tháng 11 được hỗ trợ bởi việc đóng băng ngưỡng trả nợ vay sinh viên, yếu tố làm giảm vay nợ ghi nhận gần 6 tỷ bảng, trong khi chi phí lãi vay lên tới 8,1 tỷ bảng. Vì vậy, bức tranh ngân sách tốt hơn dự báo nhưng vẫn chịu sức ép lớn từ chi phí trả lãi."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.businesstimes.com.sg/international/uk-economic-growth-revised-down-q3-slowdown-signs-mount",
-              "ten": "Reuters qua The Business Times"
-            },
-            {
-              "link": "https://www.wsj.com/world/uk/u-k-government-cut-borrowing-in-november-b974437c",
-              "ten": "The Wall Street Journal"
-            },
-            {
-              "link": "https://www.lse.co.uk/news/uk-gdp-growth-revised-down-in-3rd-quarter-government-borrowing-drops-gpnky6qrzyk8cft.html",
-              "ten": "Alliance News qua London Stock Exchange"
-            }
-          ],
-          "tieuDe": "Kinh tế Anh tăng 0,6% trong quý III, thấp hơn ước tính đầu 0,7%, trong khi vay nợ chính phủ tháng 11 giảm còn 8,7 tỷ bảng"
         }
       ]
     },
@@ -155,6 +151,50 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Nội các Ấn Độ do Thủ tướng Narendra Modi chủ trì ngày 24/12 đã thông qua mẫu hiệp định đầu tư song phương (BIT) sửa đổi, một nguồn tin chính phủ cho Reuters biết, dù chi tiết chính thức chưa được công bố. Điểm thay đổi lớn nhất nằm ở cơ chế giải quyết tranh chấp: nhà đầu tư nước ngoài vẫn phải đưa tranh chấp ra tòa án trong nước trước, nhưng thời gian bắt buộc theo đuổi ở tòa nội địa trước khi được tìm tới trọng tài quốc tế rút từ năm năm theo mẫu năm 2015 xuống còn một năm. Song song, thời hạn bảo hộ đầu tư sau khi một hiệp định bị chấm dứt được đề xuất kéo dài từ năm năm lên mười năm, nhằm tăng độ chắc chắn cho nhà đầu tư trước các biện pháp bất lợi, trong khi tranh chấp về thuế vẫn nằm ngoài phạm vi hiệp định để bảo vệ chủ quyền thuế của Ấn Độ.",
+            "Động thái này diễn ra khi Ấn Độ tìm cách thu hút thêm vốn nước ngoài, nhất là từ các nước đối tác, trong bối cảnh dòng vốn đầu tư trực tiếp ròng còn yếu và dòng vốn cổ phiếu nước ngoài rút ra kéo dài hơn 30 tỷ USD trong hai năm 2025–2026, gây áp lực lên đồng rupee. Giới doanh nghiệp Ấn Độ cũng đã vận động cho cơ chế giải quyết tranh chấp nhanh hơn và điều kiện làm việc dễ dàng hơn cho doanh nghiệp nước ngoài để nước này cạnh tranh giành vốn toàn cầu. Các bản tin trong nước trước đó cho biết dự thảo còn mở rộng định nghĩa đầu tư từ dạng doanh nghiệp sang dạng tài sản, bao gồm cổ phần nắm giữ từ năm năm trở lên, kèm một số ngoại lệ như trợ cấp, biện pháp của chính quyền địa phương và cấp phép bắt buộc vì lý do y tế công cộng — những chi tiết này chưa được xác nhận trong văn bản vừa thông qua.",
+            "Mẫu BIT mới là khung để đàm phán với từng đối tác chứ chưa tự nó tạo ra cam kết pháp lý; hiệu quả thực tế phụ thuộc vào việc văn bản chính thức được công bố ra sao, đối tác nào đàm phán theo mẫu mới đầu tiên, và liệu thời gian chờ một năm có thực sự ý nghĩa nếu thủ tục tòa án trong nước vẫn chậm. Với các nền kinh tế G20 đang cạnh tranh thu hút vốn cho sản xuất và hạ tầng, bước đi của Ấn Độ cho thấy xu hướng cân bằng lại: giữ quyền tài phán trong nước nhưng rút ngắn con đường tới trọng tài quốc tế để không làm nhà đầu tư nản lòng."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/india/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-2026-12-24/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece",
+              "ten": "The Hindu BusinessLine"
+            },
+            {
+              "link": "https://economictimes.indiatimes.com/nri/invest/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-period-source-says/articleshow/137020588.cms",
+              "ten": "The Economic Times"
+            }
+          ],
+          "tieuDe": "Ấn Độ thông qua mẫu hiệp định đầu tư song phương mới: thời gian chờ ở tòa trong nước trước trọng tài quốc tế rút từ năm năm xuống một năm"
+        },
+        {
+          "baiViet": [
+            "Washington và Bắc Kinh đã thống nhất gia hạn đình chiến thương mại thêm sáu tháng, tới ngày 10/7/2027, thay vì để thỏa thuận hết hạn vào ngày 10/1 tới. Bộ trưởng Tài chính Mỹ Scott Bessent và Đại diện Thương mại Jamieson Greer công bố quyết định ngày 23/12, nói việc gia hạn giúp tránh xáo trộn không cần thiết cho kinh tế trong lúc Mỹ tăng tốc khôi phục các ngành công nghiệp trọng yếu. Ngày 24/12, Bộ Thương mại Trung Quốc xác nhận việc gia hạn và cho biết hai bên sẽ tiếp tục trao đổi mang tính xây dựng, đồng thời kêu gọi Washington ngừng các biện pháp mà Bắc Kinh cho là gây hại cho hợp tác song phương.",
+            "Thỏa thuận được gia hạn là thỏa thuận Busan đạt được năm 2025 nhằm đóng băng cuộc chiến thuế quan ăn miếng trả miếng từng đẩy thuế nhập khẩu hàng Trung Quốc vào Mỹ lên tới 145% và suýt làm thương mại song phương đình trệ. Việc gia hạn giữ nguyên trần thuế quan hiện tại và dòng chảy khoáng sản thiết yếu từ Trung Quốc sang Mỹ, sau khi hai nhà lãnh đạo Donald Trump và Tập Cận Bình rời hội nghị thượng đỉnh G20 ở Florida tuần trước mà chưa chốt được việc kéo dài thỏa thuận, khiến thị trường lo ngại đình chiến có thể bị để mặc hết hạn.",
+            "Phản ứng thị trường trong phiên đêm Giáng sinh khá tích cực: chứng khoán châu Á và châu Âu nhích lên, đồng nhân dân tệ giao dịch ngoài khơi tăng khoảng 0,3% — mức tăng trong ngày mạnh nhất trong tám tháng — trong khi cổ phiếu các nhà sản xuất đất hiếm ngoài Trung Quốc hạ nhiệt vì nguy cơ Bắc Kinh siết xuất khẩu để trả đũa tạm thời lắng xuống. Dù vậy, đây mới là một khoảng lặng sáu tháng: các tranh chấp về chip, đất hiếm và công nghệ lõi vẫn nguyên vẹn và sẽ quay lại bàn đàm phán trước tháng 7/2027."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.wamc.org/2026-12-24/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july",
+              "ten": "Associated Press (qua WAMC)"
+            },
+            {
+              "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+              "ten": "Nikkei Asia"
+            }
+          ],
+          "tieuDe": "Mỹ và Trung Quốc gia hạn đình chiến thương mại thêm sáu tháng tới 10/7/2027, tránh cú sốc thuế quan ngay đầu năm mới"
+        },
         {
           "baiViet": [
             "Chỉ số giá tiêu dùng IPCA-15 của Brazil tăng 0,67% trong tháng tính đến giữa tháng 12, mạnh hơn nhiều mức 0,22% của tháng trước và sát dự báo 0,66% của giới kinh tế, theo số liệu cơ quan thống kê IBGE công bố ngày 23/12. Tính theo 12 tháng, lạm phát đạt 5,08%, tăng từ 4,64% và là mức cao nhất kể từ tháng 9/2025, gần như khớp dự báo 5,07% trong khảo sát của Reuters. Đây là kỳ IPCA-15 cuối cùng của năm — chỉ số được coi là bản xem trước của lạm phát chính thức IPCA, với giá thu thập từ 17/11 đến 15/12; số liệu chính thức cả năm sẽ công bố ngày 12/01.",
@@ -176,46 +216,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Lạm phát Brazil vượt 5% lần đầu từ tháng 9/2025: IPCA-15 tăng 0,67% trong tháng, thực phẩm đóng góp gần một nửa, lãi suất Selic vẫn ở 13,75%"
-        },
-        {
-          "tieuDe": "Trung Quốc cân nhắc siết xuất khẩu đất hiếm, kể cả cấm hoàn toàn, để đáp trả dự luật chip của Mỹ; đình chiến thương mại hết hạn 10/01",
-          "baiViet": [
-            "Trung Quốc đang xem xét các hạn chế xuất khẩu đất hiếm rộng hơn nhiều, bao gồm khả năng cấm hoàn toàn, nhằm đáp trả đạo luật của Mỹ về quyền tiếp cận chip trí tuệ nhân tạo tiên tiến và thiết bị sản xuất chip, hai nguồn thạo tin nói với Reuters ngày 23/12. Bắc Kinh cũng cân nhắc mở rộng kiểm soát sang thiết bị sản xuất chip do nước ngoài chế tạo nhưng chứa đất hiếm Trung Quốc, động thái có thể tạo đòn bẩy lên nhà sản xuất bán dẫn trên toàn thế giới, kể cả tại Mỹ.",
-            "Quốc hội Mỹ hôm thứ Hai đã thông qua đạo luật gây sức ép lên đồng minh như Hà Lan và Nhật Bản siết bán thiết bị sản xuất chip cho Trung Quốc, nếu không sẽ đối mặt hạn chế đơn phương của Washington; Tổng thống Donald Trump chưa nói có ký hay không. Reuters chưa xác định được Bắc Kinh đã quyết định áp dụng biện pháp nào hay thị trường nào sẽ bị nhắm tới, trong khi Bộ Thương mại Trung Quốc hôm thứ Ba dọa biện pháp đối phó không nêu cụ thể và hiệp hội bán dẫn nước này kêu gọi trừng phạt công ty nước ngoài cổ súy hạn chế đơn phương.",
-            "Sức nặng của đe dọa nằm ở vị thế thống trị chuỗi cung ứng: Trung Quốc chiếm 91% sản lượng đất hiếm tinh luyện dùng cho nam châm và 94% sản lượng nam châm vĩnh cửu thiêu kết hiệu năng cao toàn cầu năm 2024 theo Cơ quan Năng lượng Quốc tế. Kiểm soát hiện tại mới yêu cầu giấy phép với 7 trong 17 nguyên tố đất hiếm, còn gói hạn chế rộng công bố tháng 10/2025 đang bị đình chỉ theo đình chiến thương mại với Washington và thời hạn đình chỉ hết vào 10/01, khi hai nước vẫn đang đàm phán gia hạn."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say"
-            },
-            {
-              "ten": "The Economic Times",
-              "link": "https://economictimes.indiatimes.com/news/international/world-news/china-weighs-wider-rare-earth-export-curbs-in-retaliation-for-us-chip-bill/articleshow/136975823.cms"
-            }
-          ]
-        },
-        {
-          "baiViet": [
-            "Ủy ban Cạnh tranh Ấn Độ sẽ xem xét cáo buộc Meta lạm dụng vị thế thống lĩnh khi chặn các trợ lý và tác nhân trí tuệ nhân tạo của bên thứ ba trên WhatsApp. Vụ việc bắt nguồn từ đơn khiếu nại mật dài 505 trang do tổ chức phi lợi nhuận Together We Fight Society nộp ngày 19/12. Theo đơn, các tác nhân AI đối thủ bị chặn khỏi nền tảng doanh nghiệp của WhatsApp vào ngày 14/12, rồi Meta ra mắt trợ lý AI Muse tại Ấn Độ chỉ hai ngày sau đó, ngày 16/12.",
-            "Ấn Độ là thị trường lớn nhất của WhatsApp với hơn 500 triệu người dùng, nên bên khiếu nại cho rằng Meta đang dùng mạng lưới nhắn tin này để tạo lợi thế cho Muse trong thị trường tác nhân AI đang hình thành. Tổ chức này đề nghị cơ quan cạnh tranh ra lệnh tạm thời khôi phục quyền truy cập cho các trợ lý đối thủ trong lúc xem xét vụ việc; nếu không, họ muốn Meta bị ngăn cung cấp hoặc quảng bá Muse trên WhatsApp tại Ấn Độ chừng nào các trợ lý bên thứ ba còn bị loại trừ. Ủy ban Cạnh tranh Ấn Độ đã xác nhận nhận đơn nhưng chưa yêu cầu bổ sung thông tin, và việc xem xét chưa đồng nghĩa cơ quan này kết luận Meta vi phạm luật cạnh tranh.",
-            "Chính sách của Meta cũng đang chịu sự giám sát chống độc quyền tại Liên minh châu Âu, Brazil và Anh. Tại Ấn Độ, các quan chức chính phủ dự kiến triệu tập lãnh đạo Meta để thảo luận về việc chặn tác nhân AI đối thủ. Meta không trả lời yêu cầu bình luận của Reuters về khiếu nại mới, trong khi Together We Fight Society trước đó cũng nộp một khiếu nại chống độc quyền liên quan tới Apple. Diễn biến tiếp theo sẽ phụ thuộc vào việc cơ quan cạnh tranh Ấn Độ có áp dụng biện pháp tạm thời hay chỉ tiến hành điều tra dài hạn."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-              "ten": "TechCrunch"
-            }
-          ],
-          "tieuDe": "Ấn Độ xem xét khiếu nại Meta chặn trợ lý AI đối thủ trên WhatsApp có hơn 500 triệu người dùng, hai ngày trước khi ra mắt Muse"
         }
       ]
     }
