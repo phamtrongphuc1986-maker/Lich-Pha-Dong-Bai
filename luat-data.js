@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "24/12/2026",
+  capNhat: "25/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -11406,6 +11406,162 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "GOV.UK — Đạo luật An toàn Trực tuyến 2023, mục An toàn trẻ em từ 25/07/2025",
             "link": "https://www.gov.uk/government/collections/online-safety-act"
+        }
+    ]
+},
+{
+    "id": "us-take-it-down-deepfake-2025",
+    "nuoc": "us",
+    "tieuDe": "Mỹ: đăng ảnh nhạy cảm deepfake không đồng ý — tới 2 năm tù, nền tảng phải gỡ trong 48 giờ",
+    "tomTat": "Đạo luật TAKE IT DOWN (Luật Công 119-12, ký ngày 19/05/2025) biến việc cố ý đăng ảnh/video nhạy cảm thật hoặc do AI ghép của người khác mà không có đồng ý thành tội liên bang: tối đa 2 năm tù nếu nạn nhân là người lớn, 3 năm nếu dưới 18 tuổi. Từ 19/05/2026, Ủy ban Thương mại Liên bang (FTC) thực thi nghĩa vụ nền tảng gỡ nội dung và các bản sao giống hệt đã biết trong 48 giờ kể từ yêu cầu hợp lệ, với mức phạt dân sự tới 53.088 USD cho mỗi vi phạm.",
+    "ngay": "25/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/960px-US_Capitol_west_side.JPG",
+    "muc": [
+        {
+            "h": "Luật mới nhắm vào cả ảnh thật lẫn ảnh AI ghép",
+            "p": [
+                "TAKE IT DOWN là viết tắt của Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act. Quốc hội Mỹ ghi nhận đạo luật này thành Luật Công số 119-12 ngày 19/05/2025. Luật sửa Điều 223 của Đạo luật Truyền thông 1934, cấm dùng dịch vụ máy tính tương tác để cố ý công bố hình ảnh nhạy cảm của một người có thể nhận diện được mà không có sự đồng ý của họ.",
+                "Điểm mới quan trọng là phạm vi không dừng ở ảnh thật bị lộ (thường gọi là 'revenge porn'). Luật bao phủ cả 'bản giả kỹ thuật số' (digital forgery) — ảnh hoặc video nhạy cảm được tạo hay chỉnh sửa bằng phần mềm, ứng dụng hoặc trí tuệ nhân tạo tới mức người xem bình thường khó phân biệt với hình thật. Nói cách khác, lấy ảnh chân dung mặc quần áo của một người rồi dùng công cụ 'cởi đồ' bằng AI để ghép thành ảnh khỏa thân và đăng lên mạng cũng thuộc diện bị cấm, dù nạn nhân chưa từng chụp bức ảnh đó.",
+                "Luật định nghĩa đồng ý là sự cho phép rõ ràng, có ý thức và tự nguyện, không bị ép buộc, lừa dối hay cưỡng chế. Việc từng gửi ảnh riêng tư cho một người không đồng nghĩa cho phép người đó đăng công khai."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Young_girl_using_smartphone.jpg/960px-Young_girl_using_smartphone.jpg"
+        },
+        {
+            "h": "Hình phạt hình sự: 2 năm với nạn nhân người lớn, 3 năm nếu là trẻ em",
+            "p": [
+                "Theo toàn văn luật trên Congress.gov, hành vi công bố trái phép hình ảnh nhạy cảm của người lớn bị phạt tiền theo luật liên bang, tù tối đa 2 năm, hoặc cả hai. Nếu nạn nhân là người dưới 18 tuổi, mức tù tối đa tăng lên 3 năm. Tòa còn buộc người phạm tội bồi thường cho nạn nhân (restitution).",
+                "Không chỉ đăng thật mới phạm tội: đe dọa sẽ đăng hình ảnh nhạy cảm của người khác cũng bị cấm và chịu chế tài hình sự. Quy định này nhắm vào kiểu tống tiền quen thuộc — dọa tung ảnh để ép nạn nhân trả tiền, quay lại quan hệ hoặc làm theo yêu cầu khác. Luật vẫn chừa ngoại lệ cho việc tiết lộ thiện chí phục vụ thực thi pháp luật và các mục đích y tế, khoa học, giáo dục hợp pháp."
+            ]
+        },
+        {
+            "h": "Nền tảng có 48 giờ để gỡ, kể cả các bản sao giống hệt",
+            "p": [
+                "Phần thứ hai của luật đặt nghĩa vụ lên 'nền tảng thuộc diện điều chỉnh' — các trang web, ứng dụng công cộng chủ yếu là nơi người dùng đăng nội dung, gồm mạng xã hội, ứng dụng nhắn tin, chia sẻ ảnh/video và cả nền tảng trò chơi. Các nền tảng có một năm để lập quy trình tiếp nhận yêu cầu gỡ bỏ; hạn chót là 19/05/2026.",
+                "Khi nhận được yêu cầu hợp lệ từ nạn nhân hoặc người được ủy quyền, nền tảng phải gỡ nội dung càng sớm càng tốt và không muộn hơn 48 giờ, đồng thời nỗ lực hợp lý để tìm và gỡ các bản sao giống hệt đã biết — nạn nhân không phải tự đi báo từng bản sao. FTC, cơ quan thực thi phần nghĩa vụ này, cho biết vi phạm bị coi là vi phạm quy tắc của FTC và có thể bị phạt dân sự tới 53.088 USD cho mỗi vi phạm. FTC cũng mở trang TakeItDown.ftc.gov để nạn nhân khiếu nại khi nền tảng không gỡ đúng hạn."
+            ]
+        },
+        {
+            "h": "Người Việt ở Mỹ hoặc có tài khoản trên nền tảng Mỹ cần nhớ gì?",
+            "p": [
+                "Thứ nhất, đừng chuyển tiếp ảnh nhạy cảm của người khác dù chỉ 'gửi cho vui' trong nhóm chat: hành vi cố ý công bố khi biết không có đồng ý và gây hại cho nạn nhân là tội liên bang, không còn chỉ là chuyện xử lý theo quy định cộng đồng của Facebook hay TikTok. Ảnh AI ghép cũng vậy.",
+                "Thứ hai, nếu là nạn nhân, hãy dùng đúng quy trình báo gỡ của nền tảng và lưu lại bằng chứng về thời điểm gửi yêu cầu; quá 48 giờ mà nội dung vẫn còn, có thể khiếu nại lên FTC qua TakeItDown.ftc.gov, đồng thời trình báo cơ quan thực thi pháp luật địa phương hoặc FBI. Bài viết chỉ mang tính thông tin tổng hợp từ Congress.gov và FTC, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Congress.gov — S.146, TAKE IT DOWN Act, thành Luật Công 119-12 ngày 19/05/2025",
+            "link": "https://www.congress.gov/bill/119th-congress/senate-bill/146"
+        },
+        {
+            "ten": "FTC — Bắt đầu thực thi TAKE IT DOWN Act: gỡ trong 48 giờ, phạt tới 53.088 USD/vi phạm (05/2026)",
+            "link": "https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act"
+        },
+        {
+            "ten": "FTC — Hướng dẫn tuân thủ TAKE IT DOWN Act cho nền tảng",
+            "link": "https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act"
+        }
+    ]
+},
+{
+    "id": "de-quoc-tich-5-nam-song-tich-2024",
+    "nuoc": "de",
+    "tieuDe": "Đức sửa luật quốc tịch: nhập tịch sau 5 năm, được giữ quốc tịch cũ — nhưng đường tắt 3 năm đã bị bỏ",
+    "tomTat": "Cải cách luật quốc tịch Đức có hiệu lực 27/06/2024 rút thời gian cư trú để nhập tịch từ 8 năm xuống 5 năm và cho phép song tịch nói chung, không còn bắt từ bỏ quốc tịch cũ theo luật Đức. Trẻ sinh tại Đức có cha hoặc mẹ cư trú hợp pháp 5 năm và có quyền cư trú vô thời hạn thì có quốc tịch Đức ngay khi sinh, không còn phải chọn một quốc tịch khi trưởng thành. Tuy nhiên, diện nhập tịch nhanh sau 3 năm cho người hội nhập đặc biệt đã bị bãi bỏ cuối tháng 10/2025: nay 5 năm là mức tối thiểu chung.",
+    "ngay": "25/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg",
+    "muc": [
+        {
+            "h": "Từ 8 năm xuống 5 năm, và song tịch thành nguyên tắc chung",
+            "p": [
+                "Luật hiện đại hóa quốc tịch của Đức có hiệu lực ngày 27/06/2024. Thay đổi được người Việt định cư tại Đức quan tâm nhất là thời gian cư trú hợp pháp, thường xuyên tại Đức để đủ điều kiện nhập tịch theo diện quyền đương nhiên giảm từ 8 năm xuống còn 5 năm.",
+                "Thay đổi thứ hai mang tính nguyên tắc: Đức bỏ nguyên tắc tránh đa quốc tịch. Người nhập tịch Đức được giữ quốc tịch trước đó theo luật Đức, thay vì phải từ bỏ như quy định cũ đối với đa số trường hợp ngoài EU. Cổng thông tin chính thức Make it in Germany của Chính phủ liên bang cũng lưu ý mặt còn lại: việc giữ được cả hai quốc tịch còn phụ thuộc luật của nước gốc có cho phép hay không — người Việt cần kiểm tra quy định phía Việt Nam và hỏi cơ quan có thẩm quyền trước khi quyết định, vì luật Đức cho phép không tự động có nghĩa phía còn lại cũng công nhận."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg/960px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg"
+        },
+        {
+            "h": "Đường tắt 3 năm đã bị bãi bỏ cuối tháng 10/2025",
+            "p": [
+                "Cải cách 2024 từng mở thêm diện nhập tịch sau chỉ 3 năm cư trú cho người có thành tích hội nhập đặc biệt. Chính phủ liên bang Đức sau đó sửa luật để bỏ diện này, với lý do nhập tịch phải gắn với hội nhập bền vững; bản sửa đổi có hiệu lực cuối tháng 10/2025. Từ đó, thời gian cư trú tối thiểu 5 năm áp dụng cho mọi hồ sơ theo diện thông thường.",
+                "Đây là điểm dễ gây hiểu lầm vì nhiều bài hướng dẫn cũ trên mạng vẫn ghi 'nhập tịch Đức sau 3 năm'. Ai đang tính mốc nộp hồ sơ cần tính theo mốc 5 năm hiện hành, trừ các diện riêng như vợ/chồng, con chưa thành niên đi cùng hồ sơ của người đủ điều kiện — các trường hợp này cơ quan nhập tịch xét theo quyền tùy nghi và có thể chưa đủ 5 năm."
+            ]
+        },
+        {
+            "h": "5 năm chưa đủ: tiếng Đức B1, bài kiểm tra nhập tịch, tự lo sinh kế",
+            "p": [
+                "Cư trú đủ 5 năm chỉ là một điều kiện. Theo Make it in Germany, người nộp đơn còn phải có quyền cư trú dài hạn (ví dụ giấy phép định cư hoặc giấy phép cư trú có thể dẫn tới quyền cư trú vĩnh viễn), chứng minh tiếng Đức tối thiểu trình độ B1 cả nói và viết, và đậu bài kiểm tra nhập tịch về hệ thống pháp luật, xã hội và đời sống Đức (bài 'Cuộc sống ở Đức' cũng được chấp nhận). Chính phủ liên bang nhấn mạnh thêm yêu cầu tự lo được sinh kế và cam kết với Luật Cơ bản (Hiến pháp Đức).",
+                "Lệ phí nhập tịch hiện hành được cổng thông tin chính thức nêu là 255 euro mỗi người; trẻ chưa thành niên không có thu nhập riêng, nộp kèm hồ sơ cha mẹ, là 51 euro mỗi cháu. Hồ sơ nộp tại cơ quan nhập tịch có thẩm quyền nơi cư trú."
+            ]
+        },
+        {
+            "h": "Trẻ sinh tại Đức: cha hoặc mẹ ở đủ 5 năm là con có quốc tịch Đức",
+            "p": [
+                "Với trẻ sinh tại Đức có cha mẹ đều là người nước ngoài, cải cách 2024 giảm điều kiện của cha hoặc mẹ từ 8 năm xuống 5 năm cư trú hợp pháp, thường xuyên, đồng thời phải có quyền cư trú vô thời hạn tại thời điểm con sinh (ví dụ giấy phép định cư). Đủ hai điều kiện này, trẻ có quốc tịch Đức ngay khi sinh, bên cạnh quốc tịch theo cha mẹ nếu luật nước gốc quy định như vậy.",
+                "Quan trọng không kém, Đức bãi bỏ nghĩa vụ lựa chọn (Optionspflicht) từng buộc nhiều thanh niên sinh tại Đức phải chọn một trong hai quốc tịch khi trưởng thành. Nay các em được giữ cả hai theo luật Đức. Bài viết tổng hợp từ Chính phủ liên bang Đức và cổng Make it in Germany, chỉ mang tính thông tin, không thay thế tư vấn pháp lý cho từng hồ sơ."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Chính phủ liên bang Đức — Quy định mới về nhập tịch: bỏ diện 3 năm, giữ mốc 5 năm",
+            "link": "https://www.bundesregierung.de/breg-en/news/federal-cabinet-naturalisation-2351972"
+        },
+        {
+            "ten": "Make it in Germany (cổng chính thức của Chính phủ Đức) — Điều kiện nhập tịch, B1, lệ phí 255 euro, song tịch",
+            "link": "https://www.make-it-in-germany.com/en/arriving-living/long-term/naturalisation"
+        }
+    ]
+},
+{
+    "id": "my-an-toan-truc-tuyen-tuoi-16-2026",
+    "nuoc": "my",
+    "tieuDe": "Malaysia: Luật An toàn Trực tuyến 2025 — nền tảng phạt tới 10 triệu ringgit, mạng xã hội siết tuổi 16",
+    "tomTat": "Luật An toàn Trực tuyến 2025 của Malaysia (Đạo luật 866) có hiệu lực từ 01/01/2026, đặt nghĩa vụ an toàn lên các nhà cung cấp dịch vụ được cấp phép thay vì để nền tảng tự quản như trước: giảm nguy cơ người dùng tiếp xúc nội dung có hại, bảo vệ trẻ em, có cơ chế báo cáo và kế hoạch an toàn trực tuyến. Vi phạm các nghĩa vụ cốt lõi có thể bị phạt tài chính tới 10 triệu ringgit; không tuân thủ chỉ đạo của Ủy ban Truyền thông và Đa phương tiện Malaysia (MCMC) bị phạt tới 1 triệu ringgit cộng tối đa 100.000 ringgit mỗi ngày vi phạm tiếp diễn sau khi bị kết án. Từ 01/06/2026, Bộ quy tắc Bảo vệ Trẻ em yêu cầu xác minh tuổi, tối thiểu 16 tuổi mới được đăng ký tài khoản mạng xã hội thuộc diện cấp phép.",
+    "ngay": "25/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kuala_Lumpur_Malaysia_Skyline-03.jpg/960px-Kuala_Lumpur_Malaysia_Skyline-03.jpg",
+    "muc": [
+        {
+            "h": "Hết thời nền tảng tự quản: luật áp cho nhà cung cấp được cấp phép",
+            "p": [
+                "Đạo luật 866 có hiệu lực ngày 01/01/2026 với mục tiêu tăng cường an toàn trực tuyến bằng cách điều chỉnh nội dung có hại và quy định nghĩa vụ của nhà cung cấp dịch vụ ứng dụng, dịch vụ ứng dụng nội dung và dịch vụ mạng. Cơ quan thực thi là MCMC.",
+                "Luật đi kèm khung cấp phép đã áp dụng từ 01/01/2025: nhà cung cấp dịch vụ nhắn tin trực tuyến và mạng xã hội có từ 8 triệu người dùng trở lên tại Malaysia phải đăng ký giấy phép nhà cung cấp dịch vụ ứng dụng loại C theo Đạo luật Truyền thông và Đa phương tiện 1998. Phạm vi của Luật An toàn Trực tuyến loại trừ tính năng nhắn tin riêng tư — điểm này vừa bảo vệ quyền riêng tư, vừa là khoảng trống được tranh luận vì nhiều hành vi lừa đảo, quấy rối diễn ra trong tin nhắn kín."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2016_Kuala_Lumpur%2C_Petronas_Towers_%2821%29.jpg/960px-2016_Kuala_Lumpur%2C_Petronas_Towers_%2821%29.jpg"
+        },
+        {
+            "h": "Nền tảng phải làm gì: giảm nội dung có hại, bảo vệ trẻ, nhận báo cáo",
+            "p": [
+                "Phần III của luật (Điều 13–20) đặt các nghĩa vụ cốt lõi: thực hiện biện pháp giảm nguy cơ người dùng tiếp xúc nội dung có hại (Điều 13) nhưng không được hạn chế biểu đạt một cách vô lý hay không tương xứng; công bố hướng dẫn rõ ràng về biện pháp an toàn và điều khoản sử dụng; có cơ chế để người dùng báo cáo nội dung có hại (Điều 16) và kênh hỗ trợ người dùng dễ tiếp cận; bảo vệ an toàn cho người dùng là trẻ em — luật định nghĩa trẻ em là người dưới 18 tuổi (Điều 18); và lập Kế hoạch An toàn Trực tuyến (Điều 20).",
+                "'Nội dung có hại' trong phụ lục của luật gồm nhiều nhóm, trong đó có tài liệu lạm dụng tình dục trẻ em, lừa đảo tài chính, nội dung khiêu dâm, quấy rối gây sợ hãi, kích động bạo lực hoặc khủng bố và nội dung liên quan ma túy nguy hiểm. Với người Việt lao động, học tập tại Malaysia, nhóm lừa đảo tài chính là đáng chú ý nhất: đây là loại nội dung được luật xếp vào diện ưu tiên xử lý."
+            ]
+        },
+        {
+            "h": "Tuổi 16 cho mạng xã hội từ 01/06/2026",
+            "p": [
+                "Ngày 01/06/2026, hai bộ quy tắc dưới luật bắt đầu có hiệu lực: Bộ quy tắc Bảo vệ Trẻ em và Bộ quy tắc Giảm thiểu Rủi ro. Theo thông báo của MCMC, nhà cung cấp mạng xã hội được cấp phép phải triển khai xác minh tuổi với độ tuổi tối thiểu 16: từ 01/06/2026 chỉ người từ 16 tuổi trở lên mới được đăng ký tài khoản và dùng các tính năng phù hợp lứa tuổi. MCMC nêu đích danh các dịch vụ thuộc diện này gồm Facebook, Instagram, TikTok và YouTube.",
+                "Với tài khoản đã có, xác minh tuổi triển khai dần trong tối đa 6 tháng; người dùng hiện hữu bị xác định dưới 16 tuổi được cho 1 tháng để tải xuống hoặc chuyển dữ liệu, gồm ảnh và video, trước khi bị hạn chế hay đình chỉ tài khoản. MCMC cũng nói rõ hành động thực thi nhắm vào nhà cung cấp dịch vụ, không nhắm vào cha mẹ hay người giám hộ. Gia đình người Việt có con học tại Malaysia nên chuẩn bị tinh thần tài khoản của trẻ dưới 16 sẽ bị yêu cầu xác minh tuổi và có thể bị khóa sau thời gian chuyển tiếp."
+            ]
+        },
+        {
+            "h": "Chế tài: 10 triệu ringgit cho nghĩa vụ cốt lõi, 1 triệu cho việc phớt lờ chỉ đạo",
+            "p": [
+                "Khung phạt của Đạo luật 866 có hai tầng. Vi phạm bất kỳ nghĩa vụ nào thuộc Phần III — giảm nội dung có hại, bảo vệ trẻ, cơ chế báo cáo, kế hoạch an toàn — có thể bị MCMC áp phạt tài chính tối đa 10 triệu ringgit, thu hồi như một khoản nợ dân sự (Điều 39). Riêng việc không tuân thủ chỉ đạo bằng văn bản của MCMC bị phạt tiền tối đa 1 triệu ringgit, cộng thêm tối đa 100.000 ringgit cho mỗi ngày vi phạm còn tiếp diễn sau khi bị kết án (Điều 30).",
+                "Nói cách khác, Malaysia chọn đánh vào nền tảng thay vì người dùng cuối: trẻ dưới 16 và phụ huynh không bị phạt vì tài khoản của trẻ, nhưng nền tảng để trẻ đăng ký tự do hoặc chậm xử lý nội dung lừa đảo, lạm dụng trẻ em thì đối mặt khoản phạt hàng triệu ringgit. Bài viết tổng hợp từ MCMC và văn bản Đạo luật 866, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "MCMC — Bộ quy tắc Bảo vệ Trẻ em: xác minh tuổi tối thiểu 16 bắt đầu từ 01/06/2026 (thông cáo 01/06/2026)",
+            "link": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/MEDIA-STATEMENT_CHILD_PROTECTION_CODE_AGE_VERIFICATION_20260601_1303HRS.pdf"
+        },
+        {
+            "ten": "MCMC — Hỏi đáp Bộ quy tắc Bảo vệ Trẻ em dưới Luật An toàn Trực tuyến 2025 (Đạo luật 866), phạt tới 10 triệu ringgit",
+            "link": "https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/FAQ-CHILD-PROTECTION-CODE-EN_1.pdf"
+        },
+        {
+            "ten": "MCMC — Ủy ban An toàn Trực tuyến theo Đạo luật 866, hiệu lực 01/01/2026",
+            "link": "https://mcmc.gov.my/en/onsa/information-hub/online-safety-committee"
         }
     ]
 }
