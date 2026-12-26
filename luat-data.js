@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "25/12/2026",
+  capNhat: "26/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -11562,6 +11562,166 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "MCMC — Ủy ban An toàn Trực tuyến theo Đạo luật 866, hiệu lực 01/01/2026",
             "link": "https://mcmc.gov.my/en/onsa/information-hub/online-safety-committee"
+        }
+    ]
+}
+,
+{
+    "id": "fr-luat-chong-buon-ma-tuy-2025",
+    "nuoc": "fr",
+    "tieuDe": "Pháp: Luật chống buôn ma túy 2025 — viện công tố quốc gia mới, trùm ma túy vào khu giam an ninh cao",
+    "tomTat": "Luật số 2025-532 ngày 13/06/2025 nhằm đưa Pháp thoát khỏi 'bẫy buôn ma túy' không chỉ tăng hình phạt mà dựng cả một bộ máy mới: Viện công tố quốc gia chống tội phạm có tổ chức (Pnaco) đi vào hoạt động từ 05/01/2026, khu giam giữ đặc biệt cách ly các đầu sỏ, đóng cửa hành chính các cơ sở kinh doanh bị nghi rửa tiền ma túy, đóng băng tài sản theo thủ tục hành chính và mở rộng chế độ giảm án cho người hợp tác khai báo. Đây là đạo luật chống tội phạm có tổ chức tham vọng nhất của Pháp trong nhiều năm.",
+    "ngay": "26/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Palais_Justice_Paris.jpg/960px-Palais_Justice_Paris.jpg",
+    "muc": [
+        {
+            "h": "Từ báo cáo Thượng viện 2024 tới đạo luật 13/06/2025",
+            "p": [
+                "Đạo luật ra đời từ ủy ban điều tra của Thượng viện Pháp về tác động của buôn bán ma túy, công bố báo cáo ngày 14/05/2024 với cảnh báo Pháp đang ở 'điểm gãy' vì bạo lực ma túy và lượng cocaine từ Nam Mỹ tràn vào châu Âu tăng kỷ lục. Quốc hội Pháp thông qua dứt điểm văn bản cuối tháng 04/2025; Tổng thống ban hành Luật số 2025-532 ngày 13/06/2025, kèm luật tổ chức số 2025-531 cùng ngày quy định địa vị công tố viên đứng đầu cơ quan truy tố mới.",
+                "Triết lý của luật là đánh vào 'phần ngọn của phổ' — các mạng lưới điều hành từ xa, rửa tiền và điều khiển đàn em ngay cả khi đang ở tù — thay vì chỉ dọn các điểm bán lẻ ngoài đường. Luật vì thế chạm cùng lúc vào tổ chức điều tra, truy tố, tài chính, nhà tù và cả các nền tảng số bị dùng để tuyển 'chân gỗ' canh gác điểm bán."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg"
+        },
+        {
+            "h": "Pnaco: viện công tố quốc gia chống tội phạm có tổ chức từ 05/01/2026",
+            "p": [
+                "Điểm nhấn thể chế là Viện công tố quốc gia chống tội phạm có tổ chức (parquet national anti-criminalité organisée, viết tắt Pnaco), dựng theo mẫu Viện công tố tài chính và Viện công tố chống khủng bố của Pháp. Pnaco xử lý các vụ tội phạm có tổ chức phức tạp, nghiêm trọng nhất trên phạm vi cả nước và điều phối hoạt động của các tòa án liên vùng chuyên trách; cơ quan này chính thức đi vào hoạt động ngày 05/01/2026.",
+                "Song song, luật quy định lập một cơ quan đầu mối điều phối liên bộ chống tội phạm có tổ chức — chính phủ mô tả như một 'bộ tham mưu' kiểu chống khủng bố — và mở rộng quyền của cơ quan tình báo tài chính Tracfin cùng hải quan trong thu thập thông tin. Các kỹ thuật điều tra đặc biệt cũng được tăng cường, gồm cơ chế 'biên bản riêng' để một số thông tin về kỹ thuật điều tra không nằm trong hồ sơ vụ án, dưới sự kiểm soát của cơ quan tư pháp; đây là điểm gây tranh cãi nhất về quyền bào chữa."
+            ]
+        },
+        {
+            "h": "Đánh vào ví tiền: đóng cửa cơ sở rửa tiền, đóng băng tài sản, cấm 'máy trộn' crypto",
+            "p": [
+                "Về tài chính, tỉnh trưởng được quyền đóng cửa tạm thời các cơ sở kinh doanh bị nghi rửa tiền ma túy hoặc tổ chức giao dịch ma túy — ví dụ quán ăn nhanh, tiệm tạp hóa mở đêm, tiệm giặt là, thậm chí cơ sở của hiệp hội. Hội đồng Hiến pháp Pháp lưu ý việc đóng cửa cơ sở hiệp hội, nơi họp hay nơi thờ tự phải 'thật sự cần thiết, phù hợp và tương xứng'; thị trưởng địa phương phải được thông báo về các quyết định đóng cửa.",
+                "Luật còn lập thủ tục đóng băng tài sản của kẻ buôn ma túy theo đường hành chính, theo mẫu chống khủng bố; mở rộng nghĩa vụ cảnh giác và báo cáo giao dịch đáng ngờ cho Tracfin sang người bán, cho thuê xe sang, du thuyền, máy bay phản lực, người môi giới bất động sản và chủ đầu tư; cấm thanh toán tiền mặt khi thuê xe. Suy đoán rửa tiền được áp cho giao dịch dùng 'máy trộn' tài sản mã hóa nhằm xóa dấu vết nguồn tiền, và các nhà cung cấp dịch vụ tài sản số không được dùng các công cụ trộn này nữa."
+            ]
+        },
+        {
+            "h": "Khu giam QLCO cách ly đầu sỏ và chế độ người hợp tác khai báo",
+            "p": [
+                "Trong nhà tù, luật cho phép lập các 'khu chống tội phạm có tổ chức' (quartiers de lutte contre la criminalité organisée, QLCO) — chế độ giam an ninh cao lấy cảm hứng từ mô hình chống mafia của Ý, nhằm ngăn các đầu sỏ tiếp tục điều hành mạng lưới từ sau song sắt. Thượng viện Pháp cho biết quyết định đưa một phạm nhân vào khu này có thời hạn tối đa 1 năm, thay vì 2 năm như dự thảo ban đầu của hạ viện.",
+                "Ở chiều ngược lại, luật mở rộng chế độ 'người hối cải hợp tác' (repentis): người khai báo giúp ngăn chặn tội phạm, xác định đồng phạm hoặc tránh lặp lại hành vi có thể được miễn hoặc giảm mạnh hình phạt. Chẳng hạn với tội giết người, hình phạt tù có thể giảm hai phần ba; nếu mức án phải đối mặt là tù chung thân thì giảm xuống 15 năm tù. Luật cũng tạo tội danh mới về việc thuộc một tổ chức tội phạm theo mẫu Ý, và nhắm vào việc tuyển mộ 'chân gỗ', người canh gác qua mạng xã hội. Bài viết tổng hợp từ Légifrance, Thượng viện Pháp và Vie publique, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Légifrance — Luật số 2025-532 ngày 13/06/2025 nhằm đưa Pháp thoát khỏi bẫy buôn ma túy (toàn văn)",
+            "link": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051734851"
+        },
+        {
+            "ten": "Vie publique — Luật ngày 13/06/2025: Pnaco hoạt động từ 05/01/2026, đóng cửa cơ sở rửa tiền, đóng băng tài sản",
+            "link": "https://www.vie-publique.fr/loi/297230-loi-du-13-juin-2025-visant-sortir-la-france-du-piege-du-narcotrafic"
+        },
+        {
+            "ten": "Thượng viện Pháp — nội dung luật chống buôn ma túy: QLCO tối đa 1 năm, tội thuộc tổ chức tội phạm, chế độ người hợp tác",
+            "link": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-sortir-la-france-du-piege-du-narcotrafic.html"
+        }
+    ]
+},
+{
+    "id": "ca-trom-xe-bao-luc-to-chuc-2024",
+    "nuoc": "ca",
+    "tieuDe": "Canada: trộm xe có bạo lực hoặc cho băng đảng — tối đa 14 năm tù, giữ thiết bị bẻ khóa xe cũng thành tội",
+    "tomTat": "Từ năm 2024, Bộ luật Hình sự Canada có thêm các tội danh riêng nhắm vào nạn trộm xe có tổ chức: trộm xe có dùng, đe dọa hoặc mưu toan dùng bạo lực, hoặc trộm xe vì lợi ích của tổ chức tội phạm, đều bị tối đa 14 năm tù; tàng trữ hay phân phối thiết bị điện tử dùng để trộm xe (thiết bị chuyển tiếp tín hiệu chìa khóa, máy sao chép mã) bị tối đa 10 năm; rửa tiền cho tổ chức tội phạm tối đa 14 năm. Lôi kéo người dưới 18 tuổi phạm tội trở thành tình tiết tăng nặng khi tuyên án.",
+    "ngay": "26/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Toronto_-_ON_-_Toronto_Skyline2.jpg/960px-Toronto_-_ON_-_Toronto_Skyline2.jpg",
+    "muc": [
+        {
+            "h": "Bối cảnh: cứ 5 phút mất một chiếc xe",
+            "p": [
+                "Bộ Tư pháp Canada mô tả trộm xe là khủng hoảng quốc gia: trung bình cứ 5 phút lại có một chiếc xe bị trộm, kèm theo bạo lực, cướp xe giữa đường và đột nhập nhà dân để lấy chìa khóa ngày càng tăng. Các sửa đổi được đưa vào Dự luật C-69, Đạo luật thực thi ngân sách 2024 số 1, nhận phê chuẩn hoàng gia vào tháng 06/2024, như một phần của kế hoạch hành động quốc gia chống trộm xe.",
+                "Tội trộm xe cơ giới sẵn có tại Điều 333.1 Bộ luật Hình sự vẫn giữ nguyên khung nền: truy tố theo thủ tục trọng tội tối đa 10 năm tù, và từ lần phạm tội thứ ba trở đi có mức tối thiểu 6 tháng tù; xử theo thủ tục rút gọn tối đa 2 năm trừ 1 ngày. Điểm mới của năm 2024 là tách riêng các dạng trộm xe nguy hiểm nhất thành tội danh nặng hơn hẳn."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Revelstoke_%28BC%2C_Canada%29%2C_Trans-Canada_Highway%2C_Blick_auf_die_Landschaft_--_2022_--_121835.jpg/960px-Revelstoke_%28BC%2C_Canada%29%2C_Trans-Canada_Highway%2C_Blick_auf_die_Landschaft_--_2022_--_121835.jpg"
+        },
+        {
+            "h": "Hai tội danh mới tối đa 14 năm: bạo lực và tổ chức tội phạm",
+            "p": [
+                "Khoản 333.1(3) mới quy định: trộm xe mà trong lúc phạm tội có dùng, đe dọa hoặc mưu toan dùng bạo lực với một người thì là trọng tội, tối đa 14 năm tù — đây chính là dạng cướp xe (carjacking) mà trước đây thường phải truy tố bằng tội cướp nói chung. Khoản 333.1(4) áp cùng mức tối đa 14 năm cho hành vi trộm xe vì lợi ích của tổ chức tội phạm, theo chỉ đạo của tổ chức đó hoặc liên kết với tổ chức đó.",
+                "Chính phủ Canada nói rõ mục đích là phát tín hiệu cho tòa án áp hình phạt nặng hơn để lên án các hành vi này, đồng thời cho cảnh sát và công tố viên công cụ buộc tội đúng bản chất vụ việc thay vì chỉ là 'trộm cắp' thông thường. Tổ chức tội phạm theo định nghĩa của Bộ luật Hình sự có thể gồm người ở trong hoặc ngoài Canada, và người xúi giục, giúp sức từ nước ngoài vẫn có thể bị truy cứu với tư cách đồng phạm."
+            ]
+        },
+        {
+            "h": "Thiết bị bẻ khóa xe: tàng trữ, phân phối tối đa 10 năm",
+            "p": [
+                "Luật tạo thêm hai tội danh về thiết bị điện tử phù hợp để trộm xe: tàng trữ thiết bị với mục đích trộm xe, và chế tạo, bán, nhập khẩu hay phân phối thiết bị khi biết nó sẽ được dùng để trộm xe. Mức phạt tối đa là 10 năm tù nếu truy tố trọng tội; nếu xử rút gọn thì tối đa 2 năm trừ 1 ngày và/hoặc phạt tiền tới 5.000 đô la Canada. Ví dụ điển hình là thiết bị tấn công chuyển tiếp (relay) bắt tín hiệu chìa khóa thông minh trong nhà rồi khuếch đại ra xe ngoài sân, hay máy 'bắt mã' sao chép mã mở khóa.",
+                "Bộ Tư pháp nhấn mạnh tội danh này đòi hỏi yếu tố ý định phạm tội: thợ khóa, gara hay người dùng hợp pháp sở hữu thiết bị tương tự mà không có ý định trộm xe thì không phạm tội. Song song, Canada sửa cả Đạo luật Vô tuyến điện để quản lý việc bán, phân phối và nhập khẩu các thiết bị vô tuyến dùng để trộm xe."
+            ]
+        },
+        {
+            "h": "Rửa tiền cho băng đảng 14 năm, lôi kéo trẻ em là tình tiết tăng nặng",
+            "p": [
+                "Tội rửa tiền thu được từ phạm tội vì lợi ích của tổ chức tội phạm, theo chỉ đạo của tổ chức đó hoặc liên kết với tổ chức đó, bị nâng mức tối đa lên 14 năm tù — cao hơn mức 10 năm của tội rửa tiền thông thường. Lý do là tiền bán xe trộm thường được dùng tài trợ ma túy, buôn người và súng, qua các mạng lưới rửa tiền chuyên nghiệp phục vụ băng đảng.",
+                "Luật cũng thêm tình tiết tăng nặng mới khi tuyên án: người trưởng thành lôi kéo hoặc sử dụng người dưới 18 tuổi vào việc phạm tội — không chỉ trộm xe mà mọi tội trong Bộ luật Hình sự — sẽ bị tòa cân nhắc nặng hơn, nhằm ngăn băng đảng dùng thanh thiếu niên làm 'chân gỗ'. Cảnh sát còn được mở rộng công cụ điều tra: lệnh nghe lén và lệnh lấy mẫu ADN áp dụng được cho các tội trộm xe mới. Theo số liệu Cục Bảo hiểm Canada được chính phủ dẫn, trộm xe toàn quốc giảm 19% trong nửa đầu năm 2024 so với cùng kỳ năm trước. Bài viết tổng hợp từ Bộ Tư pháp và Chính phủ Canada, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Bộ Tư pháp Canada — Hỏi đáp sửa đổi Bộ luật Hình sự về trộm xe trong Dự luật C-69 (14 năm, thiết bị 10 năm, rửa tiền 14 năm)",
+            "link": "https://www.justice.gc.ca/eng/trans/bm-mb/other-autre/c69/division35-section35.html"
+        },
+        {
+            "ten": "Bộ luật Hình sự Canada, Điều 333.1 — trộm xe cơ giới, khoản bạo lực và tổ chức tội phạm tối đa 14 năm",
+            "link": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-333.1.html"
+        },
+        {
+            "ten": "Chính phủ Canada — kế hoạch hành động quốc gia chống trộm xe và kết quả giảm 19% nửa đầu 2024",
+            "link": "https://www.canada.ca/en/public-safety-canada/news/2024/10/government-of-canada-national-action-plan-results-in-19-per-cent-decline-in-auto-theft.html"
+        }
+    ]
+},
+{
+    "id": "tw-siet-lua-dao-1-trieu-dai-te-2026",
+    "nuoc": "tw",
+    "tieuDe": "Đài Loan siết luật lừa đảo: chiếm đoạt từ 1 triệu Đài tệ đã 3–10 năm tù, lôi kéo trẻ em tăng án một nửa",
+    "tomTat": "Sửa đổi Đạo luật Phòng chống tác hại tội phạm lừa đảo của Đài Loan, được Viện Lập pháp thông qua ngày 30/12/2025, hạ ngưỡng 'lừa đảo giá trị lớn' từ 5 triệu xuống 1 triệu Đài tệ và chia khung phạt thành ba bậc: từ 1 triệu Đài tệ bị 3–10 năm tù, từ 10 triệu bị 5–12 năm, từ 100 triệu tối thiểu 7 năm, kèm phạt tiền tối đa lần lượt 30 triệu, 300 triệu và 500 triệu Đài tệ. Lôi kéo trẻ dưới 18 tuổi, người từ 80 tuổi hoặc người nước ngoài vào đường dây lừa đảo bị tăng án 50%; tự thú và bồi thường đủ trong 6 tháng mới được xét giảm hoặc miễn án.",
+    "ngay": "26/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Taipei_101_20130212_night.jpg/960px-Taipei_101_20130212_night.jpg",
+    "muc": [
+        {
+            "h": "Ngưỡng lừa đảo lớn hạ từ 5 triệu xuống 1 triệu Đài tệ",
+            "p": [
+                "Ngày 30/12/2025, Viện Lập pháp Đài Loan thông qua sửa đổi một phần Đạo luật Phòng chống tác hại tội phạm lừa đảo (詐欺犯罪危害防制條例) nhằm tăng hình phạt, chặn nhanh giao dịch gian lận và bảo vệ nạn nhân tốt hơn. Thay đổi được nhắc nhiều nhất là hạ ngưỡng chịu trách nhiệm hình sự tăng nặng từ 5 triệu Đài tệ xuống còn 1 triệu Đài tệ — tức nhiều vụ lừa đảo qua mạng, lừa đầu tư ở quy mô vừa nay rơi thẳng vào khung nặng.",
+                "Sửa đổi cũng cho phép cơ quan tư pháp, công tố và cảnh sát thông báo cho tổ chức tài chính cùng nhà cung cấp dịch vụ tài sản ảo đánh dấu các tài khoản ngân hàng, tài khoản thanh toán điện tử, thẻ tín dụng và tài khoản tiền mã hóa bị nghi liên quan lừa đảo, tạm dừng giao dịch liên quan để chặn dòng tiền trước khi bị tẩu tán."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg"
+        },
+        {
+            "h": "Ba bậc khung phạt theo số tiền chiếm đoạt (Điều 43)",
+            "p": [
+                "Điều 43 sau sửa đổi chia ba bậc theo số tiền nạn nhân giao nộp. Bậc một, từ 1 triệu Đài tệ: 3–10 năm tù, có thể phạt thêm tối đa 30 triệu Đài tệ. Bậc hai, từ 10 triệu Đài tệ: 5–12 năm tù, phạt thêm tối đa 300 triệu Đài tệ. Bậc ba, từ 100 triệu Đài tệ: tối thiểu 7 năm tù, phạt thêm tối đa 500 triệu Đài tệ. Các khung này áp cho tội lừa đảo tăng nặng theo Điều 339-4 Bộ luật Hình sự, chẳng hạn lừa đảo có tổ chức từ ba người trở lên hoặc giả danh cơ quan nhà nước.",
+                "Để so sánh, tội lừa đảo tăng nặng thông thường theo Điều 339-4 có khung 1–7 năm tù và phạt tối đa 1 triệu Đài tệ. Nghĩa là chỉ cần số tiền vượt 1 triệu Đài tệ, mức sàn đã nhảy lên 3 năm và trần phạt tiền tăng gấp 30 lần — thông điệp răn đe nhắm thẳng vào các đường dây lừa đảo qua mạng hoạt động xuyên biên giới, nơi nạn nhân thường mất số tiền quanh ngưỡng này."
+            ]
+        },
+        {
+            "h": "Lôi kéo trẻ em, người già, người nước ngoài: tăng án 50%",
+            "p": [
+                "Điều 44 quy định tăng án một nửa — tăng cả mức tối thiểu lẫn tối đa — nếu người phạm tội lừa đảo có tổ chức còn xúi giục, giúp đỡ hoặc lợi dụng người dưới 18 tuổi, người từ 80 tuổi trở lên hay người nước ngoài để phạm tội hoặc cùng phạm tội; hoặc dùng thiết bị đặt ngoài lãnh thổ Đài Loan để lừa người trong Đài Loan. Quy định này đáp lại thực tế các đường dây tuyển mộ thanh thiếu niên làm 'chân gỗ' rút tiền, người già và lao động nước ngoài đứng tên tài khoản.",
+                "Người khởi xướng, điều khiển hoặc chỉ huy tổ chức tội phạm lừa đảo bị 5–12 năm tù và phạt tối đa dưới 300 triệu Đài tệ. Doanh nghiệp, pháp nhân mà người đại diện, nhân viên phạm tội lừa đảo trong khi thi hành nhiệm vụ cũng bị phạt tiền, trừ khi chính doanh nghiệp là nạn nhân hoặc đã làm tròn trách nhiệm giám sát ngăn ngừa. Toàn bộ công cụ dùng để lừa đảo bị tịch thu bất kể thuộc sở hữu của ai."
+            ]
+        },
+        {
+            "h": "Tự thú phải bồi thường đủ trong 6 tháng; 'cấm xa xỉ' trước khi trả nạn nhân",
+            "p": [
+                "Chiều khoan hồng được siết chặt theo hướng 'trả tiền trước, xét giảm sau': người phạm tội tự thú và nộp đủ số tiền đã thỏa thuận với nạn nhân qua hòa giải hoặc dàn xếp trong vòng 6 tháng kể từ ngày tự thú thì có thể được giảm hoặc miễn hình phạt; nếu việc đó giúp lật mặt kẻ cầm đầu đường dây hoặc thu hồi toàn bộ tài sản chiếm đoạt của mọi nạn nhân thì có thể được miễn án. Người thành khẩn khai báo trong điều tra và suốt quá trình xét xử, bồi thường đủ trong 6 tháng từ lần khai đầu tiên, cũng có thể được giảm án.",
+                "Luật còn thêm điều khoản được gọi là 'cấm xa xỉ': khi chưa bồi thường đủ cho nạn nhân, tòa phải đặc biệt cân nhắc việc bị cáo mua sắm, thuê dùng đồ đắt tiền, đi phương tiện vượt mức sống thông thường, đầu tư lớn, lui tới nơi sang trọng, tặng cho tài sản giá trị hay chi tiêu hằng tháng vượt mức bình thường khi quyết định hình phạt. Về tha tù trước hạn, người chấp hành án lừa đảo phải thụ án trên hai phần ba (tái phạm thường xuyên là ba phần tư) và đã ở tù ít nhất 6 tháng mới được xét. Bài viết tổng hợp từ Bộ Ngoại giao, Bộ Tư pháp Đài Loan và Taiwan News, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Bộ Ngoại giao Đài Loan — Viện Lập pháp thông qua sửa đổi luật lừa đảo ngày 30/12/2025, ngưỡng 1 triệu Đài tệ",
+            "link": "https://nspp.mofa.gov.tw/nsppe/news.php?unit=381&post=279818"
+        },
+        {
+            "ten": "Bộ Tư pháp Đài Loan — Đạo luật Phòng chống tác hại tội phạm lừa đảo, Điều 43–50 (khung phạt, tăng án 50%, tự thú 6 tháng)",
+            "link": "https://law.moj.gov.tw/ENG/LawClass/LawParaDeatil.aspx?pcode=D0080226&bp=6"
+        },
+        {
+            "ten": "Taiwan News — sửa đổi tăng phạt lừa đảo: ba bậc 1/10/100 triệu Đài tệ, lôi kéo trẻ em, người trên 80, người nước ngoài",
+            "link": "https://www.taiwannews.com.tw/news/6273803"
         }
     ]
 }
