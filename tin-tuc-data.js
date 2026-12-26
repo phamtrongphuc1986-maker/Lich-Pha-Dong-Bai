@@ -5,12 +5,56 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Bảy 26/12/2026 — bản tin sáng",
+  "capNhat": "Chủ nhật 27/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Quân đội Chad cho biết một cuộc tấn công của Boko Haram nhằm vào đội tuần tra ở vùng hồ Chad, gần biên giới Niger, hôm 24/12 đã khiến 56 binh sĩ nước này thiệt mạng và 145 người bị thương, trong đó có 3 trường hợp nguy kịch. Giao tranh kéo dài khoảng 5 giờ, chỉ huy quân sự tại khu vực cũng bị thương. Đây được mô tả là một trong những vụ tấn công xuyên biên giới đẫm máu nhất gần đây của nhóm vũ trang có gốc tại Nigeria.",
+            "Phía Chad nói hơn 200 tay súng Boko Haram đã bị tiêu diệt, trong đó có 4 thủ lĩnh cấp cao, và 79 người khác bị thương; các con số này do quân đội Chad công bố và chưa được kiểm chứng độc lập. Ngày 26/12, Tổng thống Mahamat Idriss Deby tuyên bố nhóm tấn công đến từ Niger và đã rút trở lại nước này, đồng thời khẳng định lực lượng Chad đang truy đuổi và sẽ tiếp tục các chiến dịch truy quét.",
+            "Vụ việc làm dấy lên lo ngại về khoảng trống phối hợp an ninh quanh hồ Chad sau khi Niger tuyên bố rút khỏi lực lượng đặc nhiệm đa quốc gia được lập năm 2015 để chống Boko Haram và các nhóm vũ trang khác. Liên minh châu Phi kêu gọi một phản ứng khu vực mạnh mẽ, có phối hợp hơn, còn Tổng thống Pháp Emmanuel Macron lên án vụ tấn công và bày tỏ đoàn kết với Chad, trong bối cảnh Paris và N'Djamena gần đây nối lại hợp tác quân sự."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+              "ten": "The Straits Times (Reuters)"
+            },
+            {
+              "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+              "ten": "Al Jazeera"
+            },
+            {
+              "link": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+              "ten": "The Hindu (AP)"
+            }
+          ],
+          "tieuDe": "Boko Haram tấn công vùng hồ Chad, 56 binh sĩ Chad thiệt mạng"
+        },
+        {
+          "tieuDe": "Tên lửa lại dội xuống Kyiv chỉ ít lâu sau khi lệnh ngừng bắn Giáng sinh hết hạn",
+          "baiViet": [
+            "Chỉ khoảng một giờ sau khi thỏa thuận ngừng bắn 48 giờ dịp Giáng sinh hết hiệu lực lúc 23 giờ 01 ngày 25/12 theo giờ Kyiv, thủ đô Ukraine lại vang tiếng nổ. Thị trưởng Vitali Klitschko cho biết thành phố bị tấn công bằng tên lửa đạn đạo vào rạng sáng 26/12, kêu gọi người dân xuống hầm trú ẩn, trong khi một cơ sở hạ tầng bị trúng đòn khiến nguồn nước bị cắt ở toàn bộ bờ trái sông Dnipro và một phần bờ phải. Cơ quan khẩn cấp Ukraine ghi nhận một người thiệt mạng và 13 người phải nhập viện, một tòa nhà dân cư năm tầng ở quận Dnipro bị hư hại.",
+            "Không quân Ukraine cho biết từ khi lệnh ngừng bắn kết thúc tới sáng 26/12, Nga đã phóng tên lửa đạn đạo cùng 73 máy bay không người lái tấn công tầm xa nhằm vào Kyiv và một số khu vực như Zaporizhzhia, Donetsk, trong đó 56 chiếc drone bị bắn hạ. Bộ Quốc phòng Nga xác nhận đã đánh vào một nhà máy nhiệt điện kết hợp ở Kyiv với lý do cơ sở này cấp điện cho hoạt động sản xuất quân sự, đồng thời nói đã chặn 87 drone của Ukraine trên lãnh thổ Nga và bán đảo Crimea sau khi thỏa thuận hết hạn.",
+            "Đợt ngừng bắn do Mỹ làm trung gian là đợt đầu tiên trong ba đợt tạm dừng 48 giờ dự kiến cho mùa lễ, tiếp theo là dịp Năm mới và Giáng sinh Chính thống giáo đầu tháng 1. Trong hai ngày tạm lắng, các vụ tấn công quy mô lớn giảm rõ rệt dù hai bên vẫn cáo buộc nhau vi phạm, và Ukraine cùng các nước châu Âu từng kêu gọi kéo dài thỏa thuận nhưng Moscow từ chối. Việc giao tranh nối lại gần như ngay lập tức cho thấy các khoảng lặng ngắn ngủi chỉ mang tính nhân đạo tạm thời, chưa mở ra bước ngoặt cho một lệnh ngừng bắn bền vững."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+            },
+            {
+              "ten": "Associated Press (AP)",
+              "link": "https://www.khsu.org/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+            },
+            {
+              "ten": "AFP qua Times of Israel",
+              "link": "https://www.timesofisrael.com/russian-missiles-strike-kyiv-as-christmas-truce-ends/amp/"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Ít nhất 19 người đã thiệt mạng và 12 người khác bị thương trong vụ chen lấn xảy ra ngày 25/12 tại Calabar, thủ phủ bang Cross River ở miền nam Nigeria. Cảnh sát bang cho biết trong số nạn nhân tử vong có 15 phụ nữ, ba người đàn ông trưởng thành và một trẻ vị thành niên; những người bị thương được đưa tới bệnh viện điều trị. Tổ chức Ân xá Quốc tế đưa ra con số cao hơn, cho rằng 20 người đã chết.",
@@ -28,50 +72,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Chen lấn vì tin đồn phát gạo Giáng sinh ở Nigeria: ít nhất 19 người chết, 12 người bị thương"
-        },
-        {
-          "tieuDe": "Giáo hoàng Leo cảnh báo rủi ro AI trong bài giảng Giáng sinh: tiến bộ chỉ tốt khi lấy con người làm thước đo",
-          "baiViet": [
-            "Trong thánh lễ Giáng sinh sáng 25/12 tại Vương cung thánh đường Thánh Phêrô, Giáo hoàng Leo đưa trí tuệ nhân tạo thành trục chính của bài giảng, cảnh báo những thách thức từ AI đang ngày càng phức tạp và cấp bách. Trước hàng nghìn tín hữu, vị giáo hoàng đầu tiên sinh tại Mỹ nói hình ảnh Hài nhi sinh trong máng cỏ cho thấy Thiên Chúa không đề cao thành công hay hiệu quả thị trường, mà đề cao chính con người — một tạo vật mong manh, cần được chăm sóc và vì thế tự do khỏi mọi logic quyền lực và vụ lợi.",
-            "Ngài phê phán xu hướng đặt đời sống con người dưới lợi ích kinh tế và khát vọng quyền lực, đồng thời nói rõ không bác bỏ công nghệ: tiến bộ kỹ thuật chỉ tích cực khi đặt con người làm tiêu chí phát triển. Đây không phải lần đầu Giáo hoàng Leo nêu vấn đề này — ngài đã nói công khai về AI ngay từ ngày thứ ba tại vị, cách đây 19 tháng, và đặt mối lo về AI ở trung tâm triều đại của mình. Bài giảng ngày Giáng sinh vì thế nối tiếp thánh lễ đêm 24/12, nơi ngài kêu gọi đoàn kết mà không nêu tên cuộc xung đột nào, trong lúc lệnh ngừng bắn Giáng sinh 48 giờ giữa Nga và Ukraine do Mỹ làm trung gian phần lớn vẫn được giữ và dự kiến hết hạn tối 25/12.",
-            "Điểm đáng chú ý là bài giảng không gắn kèm văn kiện hay đề xuất quản lý cụ thể nào, cũng không nêu tên công ty hay chính phủ nào. Sức nặng của thông điệp nằm ở khung đạo đức mà Vatican muốn đặt ra cho cuộc tranh luận toàn cầu về AI: hiệu quả và lợi nhuận không tự chúng là thước đo, và một công nghệ càng mạnh càng phải trả lời câu hỏi nó phục vụ ai. Với khoảng 1,4 tỷ tín hữu Công giáo, lời kêu gọi này tiếp tục định vị Giáo hoàng Leo như một tiếng nói phê phán hướng đi của giới lãnh đạo và giới công nghệ, sau nhiều lần ngài kêu gọi chấm dứt các cuộc xung đột ở Ukraine, Iran và Gaza."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
-            },
-            {
-              "ten": "The Straits Times (Reuters)",
-              "link": "https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon"
-            },
-            {
-              "ten": "i24NEWS (AP)",
-              "link": "https://www.i24news.tv/en/news/international/artc-pope-leo-warns-of-ai-risks-in-christmas-sermon-decries-pursuit-of-power-over-human-life"
-            }
-          ]
-        },
-        {
-          "baiViet": [
-            "Trong thánh lễ đêm Giáng sinh tối 24/12 tại Vương cung thánh đường Thánh Phêrô, Giáo hoàng Leo than phiền về những 'sợi chỉ rối ren' của tình hình thế giới và so sánh căng thẳng địa chính trị hiện nay với giai đoạn đỉnh điểm của Chiến tranh Lạnh những năm 1960. Hàng nghìn người dự lễ bên trong thánh đường, trong khi hàng nghìn người khác theo dõi qua màn hình ở Quảng trường Thánh Phêrô trong đêm đông lạnh ở Rome; trước thánh lễ, ngài ra chào đám đông bằng nhiều ngôn ngữ. Đây là mùa Giáng sinh thứ hai của vị giáo hoàng đầu tiên sinh tại Mỹ, người đứng đầu khoảng 1,4 tỷ tín hữu Công giáo trên toàn thế giới.",
-            "Bài giảng không nêu tên bất kỳ cuộc xung đột nào, nhưng Giáo hoàng Leo trích lại thông điệp Giáng sinh năm 1964 của Giáo hoàng Phaolô VI — văn kiện mà ngài nói được đưa ra vào thời điểm 'không kém phần phức tạp' so với hiện nay. Ngài cũng nhắc tới nhiều khoảnh khắc nhân loại bất lực trước những vết thương do chính sai lầm, bất công và dối trá của mình gây ra. Thông điệp cốt lõi được ngài gói trong một chuẩn mực sống: chia sẻ với người khác, với con đường của đời sống nằm ở bác ái, khiêm nhường và hiến dâng. Trong 19 tháng tại vị, Giáo hoàng Leo nhiều lần chỉ trích hướng đi của giới lãnh đạo toàn cầu và kêu gọi chấm dứt các cuộc xung đột ở Ukraine, Iran và Gaza, nên sự im lặng có chủ ý về tên từng cuộc chiến trong đêm Giáng sinh càng khiến lời kêu gọi đoàn kết mang tính phổ quát hơn.",
-            "Theo lịch phụng vụ của Tòa Thánh, sáng 25/12 Giáo hoàng Leo chủ sự thánh lễ Giáng sinh lúc 10 giờ giờ Rome và đến trưa đọc thông điệp cùng ban phép lành 'Urbi et Orbi' — gửi tới thành Rome và toàn thế giới — từ ban công trung tâm của Vương cung thánh đường Thánh Phêrô. Đây là một trong hai dịp mỗi năm giáo hoàng đọc thông điệp này, và giới quan sát chờ xem liệu ngài có nêu đích danh các cuộc xung đột đang diễn ra hay tiếp tục giữ giọng điệu kêu gọi hòa bình chung như trong đêm Giáng sinh."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/pope-leo-christmas-eve-appeals-unity-complicated-world-2026-12-24/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.vaticanreport.com/flash/215321af-5e44-4195-bb99-db93b39b6cfc?lang=en",
-              "ten": "Vatican Report (lịch phụng vụ Tòa Thánh)"
-            },
-            {
-              "link": "https://eurovisionnews.ebu.ch/news-event/religion-(planned)/59739",
-              "ten": "Eurovision News (EBU)"
-            }
-          ],
-          "tieuDe": "Giáo hoàng Leo kêu gọi đoàn kết trong thánh lễ đêm Giáng sinh: thế giới hôm nay 'không kém phần phức tạp' so với đỉnh điểm Chiến tranh Lạnh"
         }
       ]
     },
@@ -79,6 +79,50 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Một tàu chiến của Hải quân Mỹ, USS Hershel “Woody” Williams, đã được hành khách trên tàu du lịch MS Volendam ghi hình ngày 24/12 ở vị trí cách Playa Covarrubias, bờ bắc miền đông Cuba, khoảng 12 km, với trực thăng trên boong. Reuters đã xác thực đoạn video và danh tính con tàu bằng dữ liệu theo dõi hàng hải cùng hình ảnh lưu trữ. Sự xuất hiện này diễn ra giữa lúc quân đội Mỹ tiến hành một loạt diễn tập trên biển và đổ bộ ở Caribe, trong đó có khu vực gần căn cứ Guantanamo.",
+            "Cùng ngày, Tổng thống Donald Trump nói với NBC News rằng ông sẽ quyết định trong “vài tuần tới” liệu có cần tiến hành hoạt động quân sự chống Cuba hay không, đồng thời khẳng định đảo quốc này không được sở hữu vũ khí tấn công đe dọa nước Mỹ. Ông cho biết Ngoại trưởng Marco Rubio đã trao đổi nhiều với phía Cuba, nhưng thừa nhận chưa rõ hành động quân sự có dẫn tới thay đổi lãnh đạo ở Havana hay không. Washington hiện chưa công bố quyết định cho phép tấn công.",
+            "Havana đã cập nhật kế hoạch phòng thủ và tăng cường chuẩn bị quân sự; Tổng thống Miguel Diaz-Canel tuyên bố Cuba đạt mức sẵn sàng chiến đấu cao nhưng vẫn cần nâng cao hơn nữa. Trong khi một số nghị sĩ Mỹ cảnh báo hành động quân sự khi chưa chứng minh được mối đe dọa cận kề và chưa có phê chuẩn của Quốc hội sẽ gây tranh cãi pháp lý, Trung Quốc và Liên Hợp Quốc kêu gọi Washington kiềm chế, giải quyết bất đồng bằng con đường hòa bình."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.aljazeera.com/amp/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+              "ten": "Al Jazeera"
+            },
+            {
+              "link": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+              "ten": "The Hindu (Reuters)"
+            },
+            {
+              "link": "https://www.nst.com.my/amp/world/world/2026/12/1606123/trump-weighs-cuba-military-action-havana-warns-hell-earth",
+              "ten": "New Straits Times (AFP)"
+            }
+          ],
+          "tieuDe": "Tàu chiến Mỹ xuất hiện gần Cuba khi ông Trump cân nhắc hành động quân sự"
+        },
+        {
+          "tieuDe": "Nhật Bản tăng 57% chi phí đóng quân của Mỹ, lên mức kỷ lục 1,66 nghìn tỷ yên trong 5 năm",
+          "baiViet": [
+            "Chính phủ Nhật Bản ngày 25/12 thông báo sẽ chi tổng cộng 1,66 nghìn tỷ yên, tương đương hơn 10 tỷ USD, cho lực lượng Mỹ đồn trú tại nước này trong giai đoạn 5 năm tài khóa 2027-2031. Con số này tăng 57% so với mức khoảng 1,06 nghìn tỷ yên của thỏa thuận hiện tại, đưa chi phí bình quân lên khoảng 332 tỷ yên mỗi năm, trong bối cảnh Washington gây sức ép để các đồng minh gánh thêm chi phí quốc phòng. Thỏa thuận mới dự kiến có hiệu lực từ 1/4/2027 sau khi Quốc hội Nhật Bản thảo luận đầu năm tới.",
+            "Khoản hỗ trợ nước chủ nhà của Tokyo bao gồm lương cho nhân viên Nhật Bản làm việc tại các căn cứ Mỹ, tiền điện nước, bảo trì, cùng 391,4 tỷ yên tăng khả năng chống chịu của căn cứ khi bị tấn công và các khoản cho huấn luyện, di dời hoạt động tập trận nhằm giảm gánh nặng cho Okinawa. Ngoài ra, Nhật Bản sẽ chi tối đa 225 tỷ yên xây tòa nhà trụ sở mới cho Lực lượng Mỹ tại Nhật Bản trong giai đoạn 2030-2034, hướng tới phối hợp chặt hơn với Bộ Chỉ huy Tác chiến Liên hợp của Lực lượng Phòng vệ Nhật Bản.",
+            "Ngoại trưởng Toshimitsu Motegi nhấn mạnh việc duy trì hiện diện quân sự ổn định của Mỹ và tăng năng lực răn đe của liên minh Nhật - Mỹ là thiết yếu khi môi trường an ninh khu vực ngày càng phức tạp. Quyết định được đưa ra cùng ngày nội các Nhật Bản thông qua ngân sách kỷ lục cho năm tài khóa tới, cho thấy Tokyo sẵn sàng chi mạnh hơn cho quốc phòng, dù phía Mỹ ban đầu từng đề xuất mức đóng góp cao hơn nhiều, có lúc tới 3 nghìn tỷ yên."
+          ],
+          "nguon": [
+            {
+              "ten": "Kyodo News",
+              "link": "https://english.kyodonews.net/articles/-/95583"
+            },
+            {
+              "ten": "The Japan Times",
+              "link": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/"
+            },
+            {
+              "ten": "Nikkei Asia (Kyodo)",
+              "link": "https://asia.nikkei.com/politics/defense/japan-raises-u.s.-troop-support-to-record-10bn-over-five-years"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Nội các Nhật Bản ngày 25/12 đã phê duyệt dự thảo ngân sách cho năm tài chính 2027, bắt đầu từ tháng 4 tới, với tổng chi tài khoản chung lên tới 151,66 nghìn tỷ yên, tương đương khoảng 937 tỷ USD. Đây là năm thứ ba liên tiếp ngân sách ban đầu của Nhật Bản lập kỷ lục mới, tăng 24% so với năm tài chính hiện tại và cao hơn gần 30 nghìn tỷ yên, mức tăng theo năm lớn nhất từ trước tới nay. Đây cũng là ngân sách thường niên đầu tiên do chính quyền Thủ tướng Sanae Takaichi xây dựng trọn vẹn kể từ khi lên nắm quyền, theo định hướng tài khóa được bà gọi là có trách nhiệm nhưng chủ động.",
@@ -100,46 +144,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Nhật Bản thông qua dự thảo ngân sách kỷ lục 151,7 nghìn tỷ yên, chi quốc phòng tăng gần 50%"
-        },
-        {
-          "tieuDe": "Lạm phát lõi Tokyo tăng 3,1% trong tháng 12, cao nhất một năm rưỡi: Ngân hàng Nhật Bản thêm lý do tăng lãi suất",
-          "baiViet": [
-            "Chỉ số giá tiêu dùng lõi của Tokyo — không tính thực phẩm tươi sống nhưng gồm nhiên liệu — tăng 3,1% trong tháng 12 so với cùng kỳ năm trước, số liệu Bộ Nội vụ Nhật Bản công bố ngày 25/12 cho thấy. Mức tăng nhanh hơn tháng 11 (2,8–2,9% tùy bản điều chỉnh của từng nguồn) và là tốc độ nhanh nhất kể từ tháng 6/2025, dù vẫn thấp hơn một chút so với dự báo trung vị 3,2% của giới phân tích. Đây là tháng thứ tư liên tiếp lạm phát lõi thủ đô vượt mục tiêu 2% của Ngân hàng Nhật Bản (BOJ), và số liệu Tokyo thường đi trước số liệu toàn quốc vài tuần nên được coi là chỉ báo sớm.",
-            "Động lực chính là năng lượng: chi phí năng lượng tăng 12,9% so với cùng kỳ do xung đột kéo dài ở Trung Đông và việc rút dần trợ cấp của chính phủ, riêng giá điện tăng khoảng 11,6%. Chỉ số loại trừ cả thực phẩm tươi sống lẫn nhiên liệu — thước đo lạm phát nền mà BOJ theo dõi sát — tăng 2,6%, nhích lên từ 2,5% của tháng 11, cho thấy áp lực giá không chỉ đến từ năng lượng. Giá thực phẩm không tính hàng tươi giữ mức tăng 3,1%, trong khi giá gạo giảm khoảng 34%, cùng nhịp với tháng trước. BOJ cũng lưu ý thước đo riêng loại trừ tác động của các biện pháp tạm thời của chính phủ đã tăng 3,8% trong tháng 11, nhanh nhất ba năm.",
-            "BOJ vừa nâng lãi suất chính sách lên 1,5% hôm 18/12 — lần tăng thứ ba trong năm và là mức cao nhất 31 năm, nhịp tăng dày hơn hẳn mức khoảng hai lần mỗi năm của 2024–2025. Thống đốc Kazuo Ueda khẳng định sẵn sàng đưa lãi suất về mức trung tính với nền kinh tế, và giới quan sát BOJ phần lớn kỳ vọng lần tăng tiếp theo vào tháng 3/2027. Số liệu Tokyo sẽ là một trong các yếu tố BOJ cân nhắc tại cuộc họp 21–22/01/2027; số liệu giá toàn quốc tháng 12 dự kiến công bố ngày 22/01, đúng ngày cuộc họp kết thúc."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
-            },
-            {
-              "ten": "The Japan Times",
-              "link": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/"
-            },
-            {
-              "ten": "Channel NewsAsia (Reuters)",
-              "link": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606"
-            }
-          ]
-        },
-        {
-          "baiViet": [
-            "Canada ghi nhận thâm hụt ngân sách 10,97 tỷ CAD (tương đương 7,63 tỷ USD) trong bảy tháng đầu năm tài khóa 2026/27, thấp hơn rõ rệt so với mức 18,37 tỷ CAD cùng kỳ năm trước, Bộ Tài chính Canada công bố ngày 24/12. Nguyên nhân chính là thu ngân sách tăng nhanh hơn chi tiêu so với một năm trước. Riêng trong tháng 10, thâm hụt thu hẹp gần 80%, xuống còn 471 triệu CAD so với 2,28 tỷ CAD của tháng 10/2025 — một cải thiện đáng kể trong bức tranh tài khóa của nền kinh tế thuộc nhóm G7 này, dù số liệu bảy tháng chưa nói lên kết quả của cả năm tài khóa kết thúc vào cuối tháng 3/2027.",
-            "Thị trường tiền tệ phản ứng tích cực trong phiên giao dịch mỏng trước kỳ nghỉ Giáng sinh: đồng CAD tăng 0,2% lên 1,4345 CAD đổi một USD, có lúc chạm 1,4310 — mức mạnh nhất trong ngày kể từ 10/12. Lợi suất trái phiếu chính phủ Canada kỳ hạn 10 năm giảm một điểm cơ bản xuống 3,707%, tiếp nối đà lùi từ đỉnh hai tuần 3,755% hôm thứ Ba. Tuy vậy, tính chung cả năm 2026, đồng CAD vẫn trên đà giảm 4,3%, nằm ở nhóm giữa trong rổ tiền tệ G10, khi thuế quan của Mỹ đánh vào hàng hóa Canada và sức mạnh của kinh tế Mỹ tạo ra khoảng cách lãi suất rộng bất thường giữa hai nước.",
-            "Rủi ro phía trước vẫn hiện hữu: các nhà kinh tế tại TD Economics cảnh báo khả năng Mỹ áp thuế 50% lên ô tô và linh kiện ô tô Canada ngay đầu năm tới là mối đe dọa rõ ràng cho triển vọng kinh tế nước này. Với một nền kinh tế phụ thuộc lớn vào xuất khẩu sang Mỹ, việc thâm hụt thu hẹp nhờ thu tăng nhanh hơn chi là điểm tựa tài khóa quan trọng, nhưng nó không xóa được cú sốc thương mại nếu vòng thuế quan mới thực sự có hiệu lực trong những tháng đầu năm 2027."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/americas/canadas-budget-deficit-over-first-seven-months-202627-c1097-billion-2026-12-24/",
-              "ten": "Reuters (số liệu Bộ Tài chính Canada)"
-            },
-            {
-              "link": "https://www.reuters.com/markets/us/canadian-dollar-edges-higher-clawing-back-some-its-annual-decline-2026-12-24/",
-              "ten": "Reuters (thị trường tiền tệ)"
-            }
-          ],
-          "tieuDe": "Thâm hụt ngân sách Canada thu hẹp còn 10,97 tỷ CAD sau bảy tháng, đồng CAD lên cao nhất hai tuần nhưng vẫn trên đà mất 4,3% trong năm 2026"
         }
       ]
     },
@@ -147,6 +151,50 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Một vụ hỏa hoạn bùng phát khoảng 19h24 ngày 25/12 tại viện dưỡng lão Lirios do Campo ở Porto Belo, thành phố ven biển thuộc bang Santa Catarina, miền nam Brazil, đã khiến ít nhất 14 người thiệt mạng. Lực lượng cứu hỏa cho biết 7 người được cứu sống và đưa tới bệnh viện, trong khi một quan chức địa phương nói tổng cộng 8 người bị thương. Nhiều cư dân trong cơ sở có khả năng vận động hạn chế, khiến việc sơ tán gặp khó khăn khi lửa lan nhanh.",
+            "Kiểm tra ban đầu cho thấy cơ sở có giấy chứng nhận an toàn và vận hành còn hiệu lực. Tuy vậy, tòa nhà khoảng 240 m2 tuy xây bằng gạch nhưng có phần hoàn thiện bằng gỗ, trần PVC dễ chảy khi gặp nhiệt và các bình oxy phục vụ trị liệu; giới chức cứu hỏa nhận định oxy có thể làm đám cháy bùng phát nhanh hơn. Nguyên nhân cụ thể vẫn đang được điều tra giám định, bao gồm khả năng có trách nhiệm liên quan.",
+            "Porto Belo, nơi có khoảng 32.000 dân, tuyên bố để tang 7 ngày. Tổng thống Luiz Inacio Lula da Silva bày tỏ chia sẻ với gia đình các nạn nhân, yêu cầu hỗ trợ y tế cho địa phương và kêu gọi kiểm tra các viện dưỡng lão trên cả nước để bảo đảm tuân thủ tiêu chuẩn an toàn, đồng thời cam kết tăng cường giám sát khi cơ quan phụ trách người cao tuổi được thành lập chính thức."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+              "ten": "South China Morning Post"
+            },
+            {
+              "link": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+              "ten": "The Hindu"
+            },
+            {
+              "link": "https://netscape.compuserve.com/news/story/0001/20261226/ad2f2e9953d775243decacb362e5e9c8",
+              "ten": "AP"
+            }
+          ],
+          "tieuDe": "Cháy viện dưỡng lão ở Brazil đêm Giáng sinh, ít nhất 14 người thiệt mạng"
+        },
+        {
+          "tieuDe": "Hàn Quốc khởi động đóng tàu ngầm hạt nhân, đàm phán nhập nhiên liệu urani từ Mỹ",
+          "baiViet": [
+            "Tổng thống Hàn Quốc Lee Jae Myung ngày 26/12 tuyên bố nước này đã bắt đầu quá trình đóng tàu ngầm chạy bằng năng lượng hạt nhân bằng công nghệ trong nước, hiện đang bảo đảm ngân sách và khởi động thiết kế chi tiết. Phát biểu được đưa ra sau cuộc họp thứ ba của tổ công tác liên ngành về dự án, với mục tiêu chính thức triển khai thiết kế chi tiết và giai đoạn đóng tàu từ năm 2027. Seoul dự kiến hạ thủy chiếc đầu tiên vào giữa những năm 2030 và đưa vào biên chế sau cuối thập niên đó.",
+            "Điểm then chốt còn lại là nhiên liệu: theo thỏa thuận hạt nhân song phương, Hàn Quốc phải nhập urani làm giàu từ Mỹ để vận hành lò phản ứng trên tàu. Ông Lee cho biết thỏa thuận đạt được với Tổng thống Mỹ Donald Trump tại Gyeongju tháng 10/2025 đã cho phép dùng vật liệu hạt nhân cho tàu ngầm, và hai bên đang thảo luận thủ tục nhập nhiên liệu, đồng thời Seoul tham vấn Cơ quan Năng lượng Nguyên tử Quốc tế và trình Quốc hội dự luật liên quan. Hai nhà lãnh đạo cũng đã trao đổi lại vấn đề này khi gặp nhau tại Florida ngày 18/12.",
+            "Dự án tàu ngầm tấn công mang vũ khí thông thường nhưng chạy bằng năng lượng hạt nhân được Seoul công bố hồi tháng 5 nhằm tăng cường phòng thủ hải quân trước Triều Tiên, nước cũng đang phát triển tàu ngầm hạt nhân và tên lửa đạn đạo phóng từ tàu ngầm. Với vị thế cường quốc đóng tàu toàn cầu, Hàn Quốc khẳng định đủ khả năng tự chế tạo thân tàu và hệ thống, song tiến độ cuối cùng vẫn phụ thuộc vào việc bảo đảm nguồn nhiên liệu và các thủ tục pháp lý với Washington."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/"
+            },
+            {
+              "ten": "Yonhap News Agency",
+              "link": "https://en.yna.co.kr/view/AEN20261226001400315?section=national/defense"
+            },
+            {
+              "ten": "The Korea Times",
+              "link": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Ít nhất 8 công nhân, tất cả đều đến từ bang Assam lân cận, đã thiệt mạng trong vụ nổ tại một mỏ than khai thác trái phép kiểu hang chuột ở huyện East Jaintia Hills, bang Meghalaya, đông bắc Ấn Độ, vào chiều tối 24/12, đúng đêm Giáng sinh. Con số này cao hơn thông tin ban đầu ít nhất 5 người chết được truyền thông địa phương dẫn lại; thi thể 5 nạn nhân từ huyện Darrang và 3 nạn nhân từ khu vực Bilasipara thuộc huyện Dhubri đã được đưa về quê nhà trong ngày 25/12 để khám nghiệm. Nhiều công nhân khác được cho là vẫn còn mắc kẹt trong mỏ, song chính quyền Meghalaya chưa công bố con số thương vong chính thức.",
@@ -168,50 +216,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Nổ mỏ than trái phép ở Meghalaya, Ấn Độ: ít nhất 8 công nhân chết, nhiều người nghi còn mắc kẹt"
-        },
-        {
-          "tieuDe": "Ông Trump nói sẽ ký luật siết chip AI với Trung Quốc, Bắc Kinh cảnh báo đáp trả dù đình chiến thương mại vừa được gia hạn",
-          "baiViet": [
-            "Tổng thống Mỹ Donald Trump ngày 24/12 tuyên bố sẽ ký thành luật dự luật được Quốc hội thông qua nhất trí nhằm siết chặt quyền tiếp cận chip AI tiên tiến của Mỹ đối với Trung Quốc, khép lại nhiều ngày ông tỏ ra do dự và từng gợi ý khả năng phủ quyết. Ông nói với NBC News rằng dự luật có thể gây nhiều vấn đề nhưng ông sẽ ký, không phủ quyết; tối cùng ngày tại Mar-a-Lago, ông nhắc lại sẽ đọc văn bản trước Giáng sinh rồi ký, đồng thời nhấn mạnh nhiều chi tiết thuộc quyền quyết định của tổng thống: Mỹ cần giữ các chip tinh hoa nhất, còn các chip tiêu chuẩn hơn thì muốn bán khắp thế giới. Dự luật được Thượng viện thông qua ngày 20/12, Hạ viện ngày 21/12 và hạn chót để ông quyết định là 01/01/2027.",
-            "Văn bản luật cấm bán các chip AI mạnh nhất cho các đối thủ nước ngoài — gồm Trung Quốc, Cuba, Iran, Nga và Triều Tiên — tăng quyền của Quốc hội đối với giấy phép xuất khẩu chip tiên tiến, buộc doanh nghiệp gắn cơ chế theo dõi vị trí để chống buôn lậu chip, và yêu cầu các đồng minh như Hà Lan, Nhật Bản siết xuất khẩu thiết bị chế tạo chip sang Trung Quốc. Hệ quả thương mại vượt ra ngoài Nvidia, hãng chip AI đang bị soi xét trong quan hệ với Trung Quốc, tới AMD, Broadcom và ASML. Trước đó, ông Trump từng nói với Wall Street Journal rằng dự luật có thể làm cổ phiếu giảm mạnh, gây hại ngành chip Mỹ và cả nông nghiệp Mỹ nếu Bắc Kinh giảm mua nông sản.",
-            "Bắc Kinh phản ứng cứng rắn: Bộ Ngoại giao Trung Quốc ngày 25/12 nói việc ký luật sẽ làm tổn hại nghiêm trọng quan hệ song phương, là bước đi chệch khỏi đồng thuận giữa ông Trump và Chủ tịch Tập Cận Bình, đồng thời kêu gọi Washington ngừng chính trị hóa và vũ khí hóa vấn đề thương mại, công nghệ. Căng thẳng này bùng lên ngay sau khi hai nước gia hạn đình chiến thương mại thêm sáu tháng tới tháng 7/2027 — thỏa thuận từng đưa thuế quan hai chiều từ đỉnh 145% xuống thấp hơn, đổi lấy việc Trung Quốc nới kiểm soát xuất khẩu đất hiếm và nối lại mua nông sản Mỹ. Quan chức cấp cao của chính quyền Trump nói dự luật chip không phải yếu tố trong việc gia hạn và đình chiến không bao gồm kiểm soát xuất khẩu, nhưng giới quan sát cảnh báo Bắc Kinh có thể đáp trả bằng đất hiếm, đe dọa chính sự ổn định mà đình chiến vừa mua được."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
-            },
-            {
-              "ten": "Associated Press",
-              "link": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/?outputType=apps"
-            },
-            {
-              "ten": "The Straits Times (Reuters)",
-              "link": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
-            }
-          ]
-        },
-        {
-          "baiViet": [
-            "Nội các Ấn Độ do Thủ tướng Narendra Modi chủ trì ngày 24/12 đã thông qua mẫu hiệp định đầu tư song phương (BIT) sửa đổi, một nguồn tin chính phủ cho Reuters biết, dù chi tiết chính thức chưa được công bố. Điểm thay đổi lớn nhất nằm ở cơ chế giải quyết tranh chấp: nhà đầu tư nước ngoài vẫn phải đưa tranh chấp ra tòa án trong nước trước, nhưng thời gian bắt buộc theo đuổi ở tòa nội địa trước khi được tìm tới trọng tài quốc tế rút từ năm năm theo mẫu năm 2015 xuống còn một năm. Song song, thời hạn bảo hộ đầu tư sau khi một hiệp định bị chấm dứt được đề xuất kéo dài từ năm năm lên mười năm, nhằm tăng độ chắc chắn cho nhà đầu tư trước các biện pháp bất lợi, trong khi tranh chấp về thuế vẫn nằm ngoài phạm vi hiệp định để bảo vệ chủ quyền thuế của Ấn Độ.",
-            "Động thái này diễn ra khi Ấn Độ tìm cách thu hút thêm vốn nước ngoài, nhất là từ các nước đối tác, trong bối cảnh dòng vốn đầu tư trực tiếp ròng còn yếu và dòng vốn cổ phiếu nước ngoài rút ra kéo dài hơn 30 tỷ USD trong hai năm 2025–2026, gây áp lực lên đồng rupee. Giới doanh nghiệp Ấn Độ cũng đã vận động cho cơ chế giải quyết tranh chấp nhanh hơn và điều kiện làm việc dễ dàng hơn cho doanh nghiệp nước ngoài để nước này cạnh tranh giành vốn toàn cầu. Các bản tin trong nước trước đó cho biết dự thảo còn mở rộng định nghĩa đầu tư từ dạng doanh nghiệp sang dạng tài sản, bao gồm cổ phần nắm giữ từ năm năm trở lên, kèm một số ngoại lệ như trợ cấp, biện pháp của chính quyền địa phương và cấp phép bắt buộc vì lý do y tế công cộng — những chi tiết này chưa được xác nhận trong văn bản vừa thông qua.",
-            "Mẫu BIT mới là khung để đàm phán với từng đối tác chứ chưa tự nó tạo ra cam kết pháp lý; hiệu quả thực tế phụ thuộc vào việc văn bản chính thức được công bố ra sao, đối tác nào đàm phán theo mẫu mới đầu tiên, và liệu thời gian chờ một năm có thực sự ý nghĩa nếu thủ tục tòa án trong nước vẫn chậm. Với các nền kinh tế G20 đang cạnh tranh thu hút vốn cho sản xuất và hạ tầng, bước đi của Ấn Độ cho thấy xu hướng cân bằng lại: giữ quyền tài phán trong nước nhưng rút ngắn con đường tới trọng tài quốc tế để không làm nhà đầu tư nản lòng."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/india/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-2026-12-24/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece",
-              "ten": "The Hindu BusinessLine"
-            },
-            {
-              "link": "https://economictimes.indiatimes.com/nri/invest/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-period-source-says/articleshow/137020588.cms",
-              "ten": "The Economic Times"
-            }
-          ],
-          "tieuDe": "Ấn Độ thông qua mẫu hiệp định đầu tư song phương mới: thời gian chờ ở tòa trong nước trước trọng tài quốc tế rút từ năm năm xuống một năm"
         }
       ]
     }
