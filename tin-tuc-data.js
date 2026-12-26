@@ -5,12 +5,52 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Sáu 25/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Bảy 26/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ít nhất 19 người đã thiệt mạng và 12 người khác bị thương trong vụ chen lấn xảy ra ngày 25/12 tại Calabar, thủ phủ bang Cross River ở miền nam Nigeria. Cảnh sát bang cho biết trong số nạn nhân tử vong có 15 phụ nữ, ba người đàn ông trưởng thành và một trẻ vị thành niên; những người bị thương được đưa tới bệnh viện điều trị. Tổ chức Ân xá Quốc tế đưa ra con số cao hơn, cho rằng 20 người đã chết.",
+            "Nguyên nhân trực tiếp vẫn còn những điểm chưa thống nhất. Cảnh sát nói thông tin về một đợt phát gạo dịp Giáng sinh đã lan truyền khiến đông người kéo đến chờ nhận thực phẩm, nhưng khẳng định thực tế không có hoạt động phát gạo nào diễn ra tại thời điểm xảy ra thảm kịch và cơ quan chức năng chưa xác định được yếu tố châm ngòi cho cảnh hỗn loạn. Trong khi đó, một số bản tin khác cho biết đám đông xếp hàng chờ phần quà do một thượng nghị sĩ tài trợ, người từng tổ chức các đợt phát quà tương tự trong những năm trước và hiện đang bị cảnh sát mời làm việc để làm rõ vụ việc.",
+            "Thảm kịch ở Calabar một lần nữa phơi bày sức ép mưu sinh tại quốc gia đông dân nhất châu Phi, nơi Quỹ Tiền tệ Quốc tế ước tính 63% dân số sống dưới ngưỡng nghèo. Các cải cách bỏ trợ cấp nhiên liệu và thả nổi đồng naira dưới thời Tổng thống Bola Tinubu được đánh giá là cần thiết về dài hạn nhưng đã đẩy chi phí sinh hoạt tăng mạnh; lạm phát thực phẩm tại Nigeria vẫn ở mức 17,94% trong tháng 11, dù đã giảm so với mức kỷ lục 40,87% năm 2024. Ân xá Quốc tế cho biết từ năm 2023 đến nay đã có ít nhất 180 người chết trong các vụ chen lấn liên quan tới phát thực phẩm ở Nigeria, trong đó riêng tháng 12/2024 có 32 trẻ em thiệt mạng tại bang Anambra và thủ đô Abuja, cùng 35 trẻ em khác chết trong vụ chen lấn tại một hội chợ Giáng sinh ở Ibadan."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+              "ten": "The Straits Times (AFP)"
+            }
+          ],
+          "tieuDe": "Chen lấn vì tin đồn phát gạo Giáng sinh ở Nigeria: ít nhất 19 người chết, 12 người bị thương"
+        },
+        {
+          "tieuDe": "Giáo hoàng Leo cảnh báo rủi ro AI trong bài giảng Giáng sinh: tiến bộ chỉ tốt khi lấy con người làm thước đo",
+          "baiViet": [
+            "Trong thánh lễ Giáng sinh sáng 25/12 tại Vương cung thánh đường Thánh Phêrô, Giáo hoàng Leo đưa trí tuệ nhân tạo thành trục chính của bài giảng, cảnh báo những thách thức từ AI đang ngày càng phức tạp và cấp bách. Trước hàng nghìn tín hữu, vị giáo hoàng đầu tiên sinh tại Mỹ nói hình ảnh Hài nhi sinh trong máng cỏ cho thấy Thiên Chúa không đề cao thành công hay hiệu quả thị trường, mà đề cao chính con người — một tạo vật mong manh, cần được chăm sóc và vì thế tự do khỏi mọi logic quyền lực và vụ lợi.",
+            "Ngài phê phán xu hướng đặt đời sống con người dưới lợi ích kinh tế và khát vọng quyền lực, đồng thời nói rõ không bác bỏ công nghệ: tiến bộ kỹ thuật chỉ tích cực khi đặt con người làm tiêu chí phát triển. Đây không phải lần đầu Giáo hoàng Leo nêu vấn đề này — ngài đã nói công khai về AI ngay từ ngày thứ ba tại vị, cách đây 19 tháng, và đặt mối lo về AI ở trung tâm triều đại của mình. Bài giảng ngày Giáng sinh vì thế nối tiếp thánh lễ đêm 24/12, nơi ngài kêu gọi đoàn kết mà không nêu tên cuộc xung đột nào, trong lúc lệnh ngừng bắn Giáng sinh 48 giờ giữa Nga và Ukraine do Mỹ làm trung gian phần lớn vẫn được giữ và dự kiến hết hạn tối 25/12.",
+            "Điểm đáng chú ý là bài giảng không gắn kèm văn kiện hay đề xuất quản lý cụ thể nào, cũng không nêu tên công ty hay chính phủ nào. Sức nặng của thông điệp nằm ở khung đạo đức mà Vatican muốn đặt ra cho cuộc tranh luận toàn cầu về AI: hiệu quả và lợi nhuận không tự chúng là thước đo, và một công nghệ càng mạnh càng phải trả lời câu hỏi nó phục vụ ai. Với khoảng 1,4 tỷ tín hữu Công giáo, lời kêu gọi này tiếp tục định vị Giáo hoàng Leo như một tiếng nói phê phán hướng đi của giới lãnh đạo và giới công nghệ, sau nhiều lần ngài kêu gọi chấm dứt các cuộc xung đột ở Ukraine, Iran và Gaza."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/"
+            },
+            {
+              "ten": "The Straits Times (Reuters)",
+              "link": "https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon"
+            },
+            {
+              "ten": "i24NEWS (AP)",
+              "link": "https://www.i24news.tv/en/news/international/artc-pope-leo-warns-of-ai-risks-in-christmas-sermon-decries-pursuit-of-power-over-human-life"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Trong thánh lễ đêm Giáng sinh tối 24/12 tại Vương cung thánh đường Thánh Phêrô, Giáo hoàng Leo than phiền về những 'sợi chỉ rối ren' của tình hình thế giới và so sánh căng thẳng địa chính trị hiện nay với giai đoạn đỉnh điểm của Chiến tranh Lạnh những năm 1960. Hàng nghìn người dự lễ bên trong thánh đường, trong khi hàng nghìn người khác theo dõi qua màn hình ở Quảng trường Thánh Phêrô trong đêm đông lạnh ở Rome; trước thánh lễ, ngài ra chào đám đông bằng nhiều ngôn ngữ. Đây là mùa Giáng sinh thứ hai của vị giáo hoàng đầu tiên sinh tại Mỹ, người đứng đầu khoảng 1,4 tỷ tín hữu Công giáo trên toàn thế giới.",
@@ -32,50 +72,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Giáo hoàng Leo kêu gọi đoàn kết trong thánh lễ đêm Giáng sinh: thế giới hôm nay 'không kém phần phức tạp' so với đỉnh điểm Chiến tranh Lạnh"
-        },
-        {
-          "baiViet": [
-            "Lệnh ngừng bắn Giáng sinh kéo dài 48 giờ giữa Ukraine và Nga đã có hiệu lực từ 23 giờ 01 phút giờ Kyiv ngày 23/12 và dự kiến kết thúc cùng giờ ngày 25/12. Ngày 24/12, nhà đàm phán Ukraine David Arakhamia cho biết Mỹ đã khởi động một cơ chế giám sát đặt tại Bộ Tư lệnh châu Âu của quân đội Mỹ (EUCOM), với đại diện của cơ quan tình báo quân sự Ukraine HUR và cơ quan tình báo quân sự Nga GRU cùng tham gia. Phía Mỹ sẽ theo dõi tình hình và lập báo cáo tuân thủ nhiều lần mỗi ngày — một cấu trúc hiếm hoi đặt sĩ quan hai bên vào cùng một kênh báo cáo do Washington điều phối.",
-            "Không khí yên ắng ban đầu đến ngay sau một đợt tấn công dữ dội: không quân Ukraine cho biết Nga phóng 52 máy bay không người lái tấn công trong khoảng 18–23 giờ ngày 23/12, trước thời điểm ngừng bắn, nhưng không ghi nhận thêm đợt tập kích nào sau đó trong ngày 24/12. Các đợt không kích trước đó đã khiến ít nhất 20 người thiệt mạng theo các bản tin quốc tế. Tổng thống Ukraine Volodymyr Zelenskyy nói Kyiv đã đề xuất kéo dài các khoảng lặng 48 giờ thành một giai đoạn ngừng bắn liên tục suốt hai tuần lễ hội, đồng thời khẳng định Ukraine sẵn sàng tuân thủ nhưng sẽ đáp trả tương xứng nếu Nga vi phạm.",
-            "Đây là đợt đầu tiên trong ba đợt ngừng bắn lễ hội do Mỹ làm trung gian: tiếp theo là dịp Năm mới từ 30/12 đến 1/1 và Giáng sinh theo lịch cũ của Nga từ 5 đến 7/1, mỗi đợt 48 giờ. Giới quan sát lưu ý các lệnh ngừng bắn tạm thời trước đây đều bị phủ bóng bởi cáo buộc vi phạm từ cả hai phía, nên việc cơ chế EUCOM vận hành trơn tru qua ngày 25/12 hay không sẽ là phép thử cho hai đợt còn lại và cho bất kỳ thỏa thuận rộng hơn nào sau kỳ nghỉ lễ."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
-              "ten": "The Kyiv Independent"
-            },
-            {
-              "link": "https://www.khaleejtimes.com/world/europe/christmas-truce-ukraine-russia-war",
-              "ten": "Khaleej Times"
-            }
-          ],
-          "tieuDe": "Ngừng bắn Giáng sinh 48 giờ ở Ukraine bắt đầu được Mỹ giám sát: sĩ quan tình báo Ukraine và Nga cùng báo cáo qua Bộ Tư lệnh châu Âu"
-        },
-        {
-          "baiViet": [
-            "Đại hội đồng Liên Hợp Quốc ngày 23/12 đã thông qua bằng hình thức đồng thuận khuyến nghị của Hội đồng Bảo an, cử bà Catherine Pollard, quan chức cấp cao người Guyana, làm quyền Tổng thư ký từ 01/01 đến 28/02/2027. Bà Pollard, 66 tuổi, làm việc tại Liên Hợp Quốc từ năm 1989 và hiện là Phó Tổng thư ký phụ trách chiến lược quản lý, chính sách và tuân thủ, đồng thời quản lý ngân sách của tổ chức. Bà sẽ là người phụ nữ đầu tiên lãnh đạo Liên Hợp Quốc trong 81 năm lịch sử, dù chỉ trong vai trò tạm quyền, khi nhiệm kỳ 10 năm của Tổng thư ký António Guterres kết thúc ngày 31/12.",
-            "Giải pháp tạm quyền xuất hiện sau 11 vòng bỏ phiếu thăm dò kín từ tháng 7 mà Hội đồng Bảo an không thống nhất được người kế nhiệm: không ứng viên nào trong bảy người vào vòng cuối giành được sự ủng hộ của cả năm nước thường trực có quyền phủ quyết là Anh, Trung Quốc, Pháp, Nga và Mỹ. Theo CNN, Anh phản đối nhà ngoại giao UAE Lana Nusseibeh, còn Nga phản đối cựu Phó Tổng thống Costa Rica Rebeca Grynspan — người duy nhất thường xuyên đạt tối thiểu chín phiếu cần thiết. Đây là lần đầu tiên kể từ năm 1961, khi Tổng thư ký Dag Hammarskjöld thiệt mạng trong tai nạn máy bay, Hội đồng Bảo an không chọn được lãnh đạo mới; Hiến chương Liên Hợp Quốc cũng không quy định cách xử lý khoảng trống lãnh đạo.",
-            "Nghị quyết của Hội đồng Bảo an nêu rõ bà Pollard không được coi là ứng viên cho ghế Tổng thư ký chính thức, và theo đại sứ Pakistan tại Liên Hợp Quốc, bà sẽ xử lý công việc thường ngày trong khi các quyết định dài hạn chờ người kế nhiệm. Các nước Mỹ Latinh và Caribe yêu cầu giữ truyền thống luân phiên khu vực, vì bốn trong bảy ứng viên vòng cuối đến từ khu vực này. Tuy nhiên, chuyên gia Richard Gowan của Nhóm Khủng hoảng Quốc tế cảnh báo kỳ vọng Hội đồng Bảo an phá được bế tắc chỉ trong hai tháng đầu năm 2027 là 'rõ ràng lạc quan', trong bối cảnh tổ chức đang bị cắt ngân sách mạnh từ Mỹ và bị gạt ra ngoài nỗ lực hòa giải ở nhiều cuộc chiến lớn."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/un-appoints-senior-insider-temporary-caretaker-after-deadlock-2026-12-23/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.cnn.com/2026/12/23/world/un-secretary-general-caretaker-named-intl?cid=external-feeds_iluminar_meta",
-              "ten": "CNN"
-            },
-            {
-              "link": "https://www.arabnews.com/world/catherine-pollard-sworn-in-as-un-interim-leader-3017574",
-              "ten": "Arab News"
-            }
-          ],
-          "tieuDe": "Liên Hợp Quốc lần đầu từ năm 1961 không chọn được Tổng thư ký mới: Catherine Pollard làm quyền lãnh đạo hai tháng, trở thành người phụ nữ đầu tiên đứng đầu tổ chức"
         }
       ]
     },
@@ -83,6 +79,50 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Nội các Nhật Bản ngày 25/12 đã phê duyệt dự thảo ngân sách cho năm tài chính 2027, bắt đầu từ tháng 4 tới, với tổng chi tài khoản chung lên tới 151,66 nghìn tỷ yên, tương đương khoảng 937 tỷ USD. Đây là năm thứ ba liên tiếp ngân sách ban đầu của Nhật Bản lập kỷ lục mới, tăng 24% so với năm tài chính hiện tại và cao hơn gần 30 nghìn tỷ yên, mức tăng theo năm lớn nhất từ trước tới nay. Đây cũng là ngân sách thường niên đầu tiên do chính quyền Thủ tướng Sanae Takaichi xây dựng trọn vẹn kể từ khi lên nắm quyền, theo định hướng tài khóa được bà gọi là có trách nhiệm nhưng chủ động.",
+            "Hai khoản chi lớn nhất đều lập kỷ lục mới: an sinh xã hội khoảng 40,8 nghìn tỷ yên và chi liên quan tới quốc phòng khoảng 13,3–13,4 nghìn tỷ yên, tăng gần 50% trong bối cảnh Tokyo đẩy mạnh tăng cường năng lực quân sự, bao gồm các hình thái tác chiến mới gắn với trí tuệ nhân tạo và máy bay không người lái. Cùng ngày, chính phủ cũng thông qua ngân sách bổ sung lần thứ hai cho năm tài chính 2026 trị giá 14,1 nghìn tỷ yên, dành cho trợ cấp xăng dầu và khắc phục thiên tai, nâng tổng chi của hai gói lên 165,8 nghìn tỷ yên.",
+            "Để trang trải kế hoạch chi tiêu, Tokyo dự báo thu thuế đạt kỷ lục 99,76 nghìn tỷ yên nhờ lợi nhuận doanh nghiệp mạnh và lạm phát, đồng thời giữ phát hành trái phiếu mới ở mức 39,5 nghìn tỷ yên, quanh ngưỡng 40 nghìn tỷ yên mà Thủ tướng Takaichi cam kết. Tuy vậy, giới quan sát vẫn đặt câu hỏi về tính bền vững tài khóa, nhất là khi nguồn bù đắp ổn định cho kế hoạch giảm thuế tiêu dùng đối với thực phẩm và đồ uống từ tháng 4/2027, dự kiến làm giảm thu khoảng 2 nghìn tỷ yên, chưa được xác định rõ. Dự thảo sẽ được trình lên kỳ họp thường lệ của Quốc hội Nhật Bản vào đầu năm tới với mục tiêu thông qua trước cuối tháng 3."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.nhk.or.jp/nhkworld/news/20261225de97318/",
+              "ten": "NHK World-Japan"
+            },
+            {
+              "link": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
+              "ten": "The Japan Times"
+            },
+            {
+              "link": "https://english.kyodonews.net/articles/-/95558",
+              "ten": "Kyodo News"
+            }
+          ],
+          "tieuDe": "Nhật Bản thông qua dự thảo ngân sách kỷ lục 151,7 nghìn tỷ yên, chi quốc phòng tăng gần 50%"
+        },
+        {
+          "tieuDe": "Lạm phát lõi Tokyo tăng 3,1% trong tháng 12, cao nhất một năm rưỡi: Ngân hàng Nhật Bản thêm lý do tăng lãi suất",
+          "baiViet": [
+            "Chỉ số giá tiêu dùng lõi của Tokyo — không tính thực phẩm tươi sống nhưng gồm nhiên liệu — tăng 3,1% trong tháng 12 so với cùng kỳ năm trước, số liệu Bộ Nội vụ Nhật Bản công bố ngày 25/12 cho thấy. Mức tăng nhanh hơn tháng 11 (2,8–2,9% tùy bản điều chỉnh của từng nguồn) và là tốc độ nhanh nhất kể từ tháng 6/2025, dù vẫn thấp hơn một chút so với dự báo trung vị 3,2% của giới phân tích. Đây là tháng thứ tư liên tiếp lạm phát lõi thủ đô vượt mục tiêu 2% của Ngân hàng Nhật Bản (BOJ), và số liệu Tokyo thường đi trước số liệu toàn quốc vài tuần nên được coi là chỉ báo sớm.",
+            "Động lực chính là năng lượng: chi phí năng lượng tăng 12,9% so với cùng kỳ do xung đột kéo dài ở Trung Đông và việc rút dần trợ cấp của chính phủ, riêng giá điện tăng khoảng 11,6%. Chỉ số loại trừ cả thực phẩm tươi sống lẫn nhiên liệu — thước đo lạm phát nền mà BOJ theo dõi sát — tăng 2,6%, nhích lên từ 2,5% của tháng 11, cho thấy áp lực giá không chỉ đến từ năng lượng. Giá thực phẩm không tính hàng tươi giữ mức tăng 3,1%, trong khi giá gạo giảm khoảng 34%, cùng nhịp với tháng trước. BOJ cũng lưu ý thước đo riêng loại trừ tác động của các biện pháp tạm thời của chính phủ đã tăng 3,8% trong tháng 11, nhanh nhất ba năm.",
+            "BOJ vừa nâng lãi suất chính sách lên 1,5% hôm 18/12 — lần tăng thứ ba trong năm và là mức cao nhất 31 năm, nhịp tăng dày hơn hẳn mức khoảng hai lần mỗi năm của 2024–2025. Thống đốc Kazuo Ueda khẳng định sẵn sàng đưa lãi suất về mức trung tính với nền kinh tế, và giới quan sát BOJ phần lớn kỳ vọng lần tăng tiếp theo vào tháng 3/2027. Số liệu Tokyo sẽ là một trong các yếu tố BOJ cân nhắc tại cuộc họp 21–22/01/2027; số liệu giá toàn quốc tháng 12 dự kiến công bố ngày 22/01, đúng ngày cuộc họp kết thúc."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+            },
+            {
+              "ten": "The Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/"
+            },
+            {
+              "ten": "Channel NewsAsia (Reuters)",
+              "link": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Canada ghi nhận thâm hụt ngân sách 10,97 tỷ CAD (tương đương 7,63 tỷ USD) trong bảy tháng đầu năm tài khóa 2026/27, thấp hơn rõ rệt so với mức 18,37 tỷ CAD cùng kỳ năm trước, Bộ Tài chính Canada công bố ngày 24/12. Nguyên nhân chính là thu ngân sách tăng nhanh hơn chi tiêu so với một năm trước. Riêng trong tháng 10, thâm hụt thu hẹp gần 80%, xuống còn 471 triệu CAD so với 2,28 tỷ CAD của tháng 10/2025 — một cải thiện đáng kể trong bức tranh tài khóa của nền kinh tế thuộc nhóm G7 này, dù số liệu bảy tháng chưa nói lên kết quả của cả năm tài khóa kết thúc vào cuối tháng 3/2027.",
@@ -100,50 +140,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Thâm hụt ngân sách Canada thu hẹp còn 10,97 tỷ CAD sau bảy tháng, đồng CAD lên cao nhất hai tuần nhưng vẫn trên đà mất 4,3% trong năm 2026"
-        },
-        {
-          "baiViet": [
-            "Số liệu tài khoản quốc gia do Văn phòng Nội các Nhật Bản công bố ngày 22/12 cho thấy GDP danh nghĩa năm 2025 của nước này đạt 4.490,9 tỷ USD, tăng 6,1% so với năm trước, giữ vững vị trí nền kinh tế lớn thứ tư thế giới sau Mỹ, Trung Quốc và Đức trong năm thứ ba liên tiếp. Tuy nhiên, vị thế ấy ngày càng mong manh: khoảng cách với Anh ở vị trí thứ năm đã thu hẹp từ khoảng 520 tỷ USD năm 2024 xuống còn khoảng 480 tỷ USD, và tỷ trọng của Nhật Bản trong GDP toàn cầu đứng yên ở mức thấp kỷ lục 3,8%.",
-            "Ở chỉ tiêu bình quân đầu người, GDP danh nghĩa của Nhật Bản đạt 36.414 USD, tăng 6,6%, xếp thứ 23 trong 38 nước thành viên OECD và lần đầu sau ba năm vượt Hàn Quốc — nhưng chỉ hơn đúng 6 USD so với mức 36.408 USD của nước láng giềng, một phần nhờ đồng won suy yếu. Các báo Hàn Quốc nhấn mạnh khoảng cách 6 USD này cho thấy thứ hạng bình quân đầu người giữa hai nước thực chất đang ngang nhau và rất nhạy với biến động tỷ giá.",
-            "Bức tranh dài hạn kém lạc quan hơn: Quỹ Tiền tệ Quốc tế hồi tháng 10 dự báo Nhật Bản sẽ rơi xuống vị trí thứ sáu thế giới vào năm 2027 khi bị cả Anh và Ấn Độ vượt qua. Với một nước G7 từng chiếm hơn 10% GDP toàn cầu vào năm 2005, số liệu mới nhất vừa là tin giữ hạng trong ngắn hạn, vừa là lời nhắc rằng đồng yên yếu và tăng trưởng chậm đang bào mòn dần trọng lượng kinh tế của Tokyo."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.nippon.com/en/articles/-/59409",
-              "ten": "Nippon.com (Jiji Press)"
-            },
-            {
-              "link": "https://www.ajupress.com/view/20261223135270353",
-              "ten": "Aju Press"
-            },
-            {
-              "link": "https://en.sedaily.com/world/2026/12/23/japan-edges-past-korea-in-per-capita-gdp-by-6",
-              "ten": "Seoul Economic Daily"
-            }
-          ],
-          "tieuDe": "Nhật Bản giữ vị trí kinh tế lớn thứ tư thế giới năm 2025 với GDP 4.490,9 tỷ USD, nhưng khoảng cách với Anh thu hẹp còn khoảng 480 tỷ USD"
-        },
-        {
-          "baiViet": [
-            "Trung tướng Steve Boivin, Tư lệnh Bộ Tư lệnh Tác chiến Liên quân Canada, cho CBC News biết Mỹ đã loại quân đội Canada khỏi hai cuộc tập trận cấp thấp, và ông chỉ được phía Mỹ thông báo vào giữa tháng 12. Ông Boivin không nêu tên hai cuộc tập trận hay thời gian dự kiến, đồng thời cho biết cấp dưới đang yêu cầu Washington làm rõ quyết định được đưa ra ở cấp tham mưu hay cấp chỉ huy. Theo ông, cả hai sự kiện đều không có binh sĩ, khí tài, tàu hay máy bay Canada tham gia; Ottawa nhiều khả năng chỉ cử sĩ quan liên lạc, nên tác động thực tế 'rất tối thiểu'.",
-            "Người phát ngôn Lầu Năm Góc Sean Parnell nói với Reuters rằng Mỹ đang thực hiện các bước để bảo đảm hoạt động hợp tác với Canada phục vụ 'mục tiêu quốc phòng cụ thể của Mỹ' và hướng tới quan hệ quốc phòng được làm mới. Ông khẳng định động thái này không ảnh hưởng hợp tác tình báo quốc phòng, công việc chung tại NATO hay Bộ Tư lệnh Phòng không Bắc Mỹ NORAD — cơ quan chung Mỹ–Canada giám sát và bảo vệ không phận Bắc Mỹ. Bộ Quốc phòng Canada không bình luận khi được Reuters hỏi.",
-            "Dù quy mô nhỏ, đây là trường hợp loại trừ đầu tiên được xác nhận sau khi truyền thông Mỹ đưa tin về các văn bản nội bộ của Lầu Năm Góc phác thảo kế hoạch gạt lực lượng Canada khỏi một số cuộc tập trận và diễn tập chiến tranh do Mỹ tổ chức, giữa lúc Washington chỉ trích cam kết chi tiêu quốc phòng của Ottawa. Bộ trưởng Quốc phòng Canada David McGuinty cho biết ông chưa trao đổi với Bộ trưởng Chiến tranh Mỹ Pete Hegseth kể từ khi giới chức quốc phòng Mỹ bắt đầu chỉ trích vào tháng trước. Ông Boivin nhấn mạnh quan hệ quân sự song phương vẫn 'cực kỳ vững chắc', nhưng việc hai đồng minh G7 và NATO phải giải thích công khai về quyền tham dự tập trận cho thấy rạn nứt đã vượt khỏi phạm vi phát biểu."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/americas/us-excludes-canadian-military-two-exercises-general-tells-cbc-news-2026-12-23/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://terramonitor.org/article/6374/pentagon-bars-canada-from-2-low-level-military-exercises-general-says",
-              "ten": "CBC News (qua TerraMonitor)"
-            },
-            {
-              "link": "https://www.cnbctv18.com/world/us-excludes-canadian-military-from-two-exercises-general-tells-cbc-news-20059881.htm",
-              "ten": "CNBC-TV18"
-            }
-          ],
-          "tieuDe": "Mỹ loại Canada khỏi hai cuộc tập trận cấp thấp: Ottawa nói tác động tối thiểu nhưng đây là dấu hiệu cụ thể đầu tiên của sức ép từ Lầu Năm Góc"
         }
       ]
     },
@@ -151,6 +147,50 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Ít nhất 8 công nhân, tất cả đều đến từ bang Assam lân cận, đã thiệt mạng trong vụ nổ tại một mỏ than khai thác trái phép kiểu hang chuột ở huyện East Jaintia Hills, bang Meghalaya, đông bắc Ấn Độ, vào chiều tối 24/12, đúng đêm Giáng sinh. Con số này cao hơn thông tin ban đầu ít nhất 5 người chết được truyền thông địa phương dẫn lại; thi thể 5 nạn nhân từ huyện Darrang và 3 nạn nhân từ khu vực Bilasipara thuộc huyện Dhubri đã được đưa về quê nhà trong ngày 25/12 để khám nghiệm. Nhiều công nhân khác được cho là vẫn còn mắc kẹt trong mỏ, song chính quyền Meghalaya chưa công bố con số thương vong chính thức.",
+            "Vụ nổ xảy ra gần làng Thangsko, tại khu vực hẻo lánh chỉ cách thị trấn huyện Khliehriat khoảng 30 km nhưng phải mất tới 2 giờ 30 phút di chuyển bằng xe hai cầu qua đường rừng. Người dân địa phương cho biết khoảng 50 thợ mỏ đang làm việc tại đây khi tai nạn xảy ra, trong đó có khoảng 15 người từ vùng Cachar của Assam. Chính quyền huyện xác nhận đã có vụ nổ, cho biết lực lượng ứng phó thảm họa quốc gia và bang sẽ triển khai tìm kiếm từ ngày 26/12, đồng thời truy tìm chủ đất, các đối tượng vận hành mỏ và người giám sát công nhân. Mỏ hang chuột là kiểu khai thác bằng các đường hầm ngang cao và rộng tối đa khoảng 1,2 mét, nối từ một giếng hẹp sâu hơn 90 mét, buộc thợ mỏ phải bò trong hầm và dùng cuốc đào than.",
+            "Đây là vụ nổ thứ hai tại mỏ than trái phép cùng khu vực của Meghalaya trong năm nay, sau vụ việc ngày 5/2 khiến ít nhất 33 người chết, và diễn ra chỉ 12 ngày sau vụ nổ mỏ Chinakuri ở bang Tây Bengal làm 42 thợ mỏ thiệt mạng. Theo người dân, mức lương ngày lên tới 3.000 rupee đã thu hút lao động từ các gia đình nghèo ở Assam tới những mỏ nguy hiểm ở Meghalaya, bất chấp rủi ro. Vụ việc một lần nữa làm dấy lên lo ngại về an toàn lao động và tình trạng khai thác than trái phép vẫn tiếp diễn, với các tổ chức nhân quyền kêu gọi mở cuộc điều tra độc lập ở cấp trung ương."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/india/least-five-workers-killed-coal-mine-explosion-indias-meghalaya-local-media-2026-12-25/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
+              "ten": "The Hindu"
+            },
+            {
+              "link": "https://www.newindianexpress.com/amp/story/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast",
+              "ten": "The New Indian Express"
+            }
+          ],
+          "tieuDe": "Nổ mỏ than trái phép ở Meghalaya, Ấn Độ: ít nhất 8 công nhân chết, nhiều người nghi còn mắc kẹt"
+        },
+        {
+          "tieuDe": "Ông Trump nói sẽ ký luật siết chip AI với Trung Quốc, Bắc Kinh cảnh báo đáp trả dù đình chiến thương mại vừa được gia hạn",
+          "baiViet": [
+            "Tổng thống Mỹ Donald Trump ngày 24/12 tuyên bố sẽ ký thành luật dự luật được Quốc hội thông qua nhất trí nhằm siết chặt quyền tiếp cận chip AI tiên tiến của Mỹ đối với Trung Quốc, khép lại nhiều ngày ông tỏ ra do dự và từng gợi ý khả năng phủ quyết. Ông nói với NBC News rằng dự luật có thể gây nhiều vấn đề nhưng ông sẽ ký, không phủ quyết; tối cùng ngày tại Mar-a-Lago, ông nhắc lại sẽ đọc văn bản trước Giáng sinh rồi ký, đồng thời nhấn mạnh nhiều chi tiết thuộc quyền quyết định của tổng thống: Mỹ cần giữ các chip tinh hoa nhất, còn các chip tiêu chuẩn hơn thì muốn bán khắp thế giới. Dự luật được Thượng viện thông qua ngày 20/12, Hạ viện ngày 21/12 và hạn chót để ông quyết định là 01/01/2027.",
+            "Văn bản luật cấm bán các chip AI mạnh nhất cho các đối thủ nước ngoài — gồm Trung Quốc, Cuba, Iran, Nga và Triều Tiên — tăng quyền của Quốc hội đối với giấy phép xuất khẩu chip tiên tiến, buộc doanh nghiệp gắn cơ chế theo dõi vị trí để chống buôn lậu chip, và yêu cầu các đồng minh như Hà Lan, Nhật Bản siết xuất khẩu thiết bị chế tạo chip sang Trung Quốc. Hệ quả thương mại vượt ra ngoài Nvidia, hãng chip AI đang bị soi xét trong quan hệ với Trung Quốc, tới AMD, Broadcom và ASML. Trước đó, ông Trump từng nói với Wall Street Journal rằng dự luật có thể làm cổ phiếu giảm mạnh, gây hại ngành chip Mỹ và cả nông nghiệp Mỹ nếu Bắc Kinh giảm mua nông sản.",
+            "Bắc Kinh phản ứng cứng rắn: Bộ Ngoại giao Trung Quốc ngày 25/12 nói việc ký luật sẽ làm tổn hại nghiêm trọng quan hệ song phương, là bước đi chệch khỏi đồng thuận giữa ông Trump và Chủ tịch Tập Cận Bình, đồng thời kêu gọi Washington ngừng chính trị hóa và vũ khí hóa vấn đề thương mại, công nghệ. Căng thẳng này bùng lên ngay sau khi hai nước gia hạn đình chiến thương mại thêm sáu tháng tới tháng 7/2027 — thỏa thuận từng đưa thuế quan hai chiều từ đỉnh 145% xuống thấp hơn, đổi lấy việc Trung Quốc nới kiểm soát xuất khẩu đất hiếm và nối lại mua nông sản Mỹ. Quan chức cấp cao của chính quyền Trump nói dự luật chip không phải yếu tố trong việc gia hạn và đình chiến không bao gồm kiểm soát xuất khẩu, nhưng giới quan sát cảnh báo Bắc Kinh có thể đáp trả bằng đất hiếm, đe dọa chính sự ổn định mà đình chiến vừa mua được."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+            },
+            {
+              "ten": "Associated Press",
+              "link": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/?outputType=apps"
+            },
+            {
+              "ten": "The Straits Times (Reuters)",
+              "link": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Nội các Ấn Độ do Thủ tướng Narendra Modi chủ trì ngày 24/12 đã thông qua mẫu hiệp định đầu tư song phương (BIT) sửa đổi, một nguồn tin chính phủ cho Reuters biết, dù chi tiết chính thức chưa được công bố. Điểm thay đổi lớn nhất nằm ở cơ chế giải quyết tranh chấp: nhà đầu tư nước ngoài vẫn phải đưa tranh chấp ra tòa án trong nước trước, nhưng thời gian bắt buộc theo đuổi ở tòa nội địa trước khi được tìm tới trọng tài quốc tế rút từ năm năm theo mẫu năm 2015 xuống còn một năm. Song song, thời hạn bảo hộ đầu tư sau khi một hiệp định bị chấm dứt được đề xuất kéo dài từ năm năm lên mười năm, nhằm tăng độ chắc chắn cho nhà đầu tư trước các biện pháp bất lợi, trong khi tranh chấp về thuế vẫn nằm ngoài phạm vi hiệp định để bảo vệ chủ quyền thuế của Ấn Độ.",
@@ -172,50 +212,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ấn Độ thông qua mẫu hiệp định đầu tư song phương mới: thời gian chờ ở tòa trong nước trước trọng tài quốc tế rút từ năm năm xuống một năm"
-        },
-        {
-          "baiViet": [
-            "Washington và Bắc Kinh đã thống nhất gia hạn đình chiến thương mại thêm sáu tháng, tới ngày 10/7/2027, thay vì để thỏa thuận hết hạn vào ngày 10/1 tới. Bộ trưởng Tài chính Mỹ Scott Bessent và Đại diện Thương mại Jamieson Greer công bố quyết định ngày 23/12, nói việc gia hạn giúp tránh xáo trộn không cần thiết cho kinh tế trong lúc Mỹ tăng tốc khôi phục các ngành công nghiệp trọng yếu. Ngày 24/12, Bộ Thương mại Trung Quốc xác nhận việc gia hạn và cho biết hai bên sẽ tiếp tục trao đổi mang tính xây dựng, đồng thời kêu gọi Washington ngừng các biện pháp mà Bắc Kinh cho là gây hại cho hợp tác song phương.",
-            "Thỏa thuận được gia hạn là thỏa thuận Busan đạt được năm 2025 nhằm đóng băng cuộc chiến thuế quan ăn miếng trả miếng từng đẩy thuế nhập khẩu hàng Trung Quốc vào Mỹ lên tới 145% và suýt làm thương mại song phương đình trệ. Việc gia hạn giữ nguyên trần thuế quan hiện tại và dòng chảy khoáng sản thiết yếu từ Trung Quốc sang Mỹ, sau khi hai nhà lãnh đạo Donald Trump và Tập Cận Bình rời hội nghị thượng đỉnh G20 ở Florida tuần trước mà chưa chốt được việc kéo dài thỏa thuận, khiến thị trường lo ngại đình chiến có thể bị để mặc hết hạn.",
-            "Phản ứng thị trường trong phiên đêm Giáng sinh khá tích cực: chứng khoán châu Á và châu Âu nhích lên, đồng nhân dân tệ giao dịch ngoài khơi tăng khoảng 0,3% — mức tăng trong ngày mạnh nhất trong tám tháng — trong khi cổ phiếu các nhà sản xuất đất hiếm ngoài Trung Quốc hạ nhiệt vì nguy cơ Bắc Kinh siết xuất khẩu để trả đũa tạm thời lắng xuống. Dù vậy, đây mới là một khoảng lặng sáu tháng: các tranh chấp về chip, đất hiếm và công nghệ lõi vẫn nguyên vẹn và sẽ quay lại bàn đàm phán trước tháng 7/2027."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.wamc.org/2026-12-24/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july",
-              "ten": "Associated Press (qua WAMC)"
-            },
-            {
-              "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
-              "ten": "Nikkei Asia"
-            }
-          ],
-          "tieuDe": "Mỹ và Trung Quốc gia hạn đình chiến thương mại thêm sáu tháng tới 10/7/2027, tránh cú sốc thuế quan ngay đầu năm mới"
-        },
-        {
-          "baiViet": [
-            "Chỉ số giá tiêu dùng IPCA-15 của Brazil tăng 0,67% trong tháng tính đến giữa tháng 12, mạnh hơn nhiều mức 0,22% của tháng trước và sát dự báo 0,66% của giới kinh tế, theo số liệu cơ quan thống kê IBGE công bố ngày 23/12. Tính theo 12 tháng, lạm phát đạt 5,08%, tăng từ 4,64% và là mức cao nhất kể từ tháng 9/2025, gần như khớp dự báo 5,07% trong khảo sát của Reuters. Đây là kỳ IPCA-15 cuối cùng của năm — chỉ số được coi là bản xem trước của lạm phát chính thức IPCA, với giá thu thập từ 17/11 đến 15/12; số liệu chính thức cả năm sẽ công bố ngày 12/01.",
-            "Động lực chính đến từ thực phẩm và đồ uống, tăng 1,34% trong tháng và đóng góp 0,30 điểm phần trăm — gần một nửa mức tăng chung. Tám trong chín nhóm hàng hóa, dịch vụ được khảo sát đều tăng giá, trong đó thực phẩm, giao thông và nhà ở là ba nhóm kéo chỉ số đi lên mạnh nhất. Đáng chú ý, trung bình năm thước đo lạm phát lõi mà ngân hàng trung ương theo dõi tăng 0,46%, gấp ba lần mức 0,15% của tháng 11, cho thấy áp lực giá không chỉ nằm ở các mặt hàng biến động mạnh như vé máy bay, cà chua hay thịt.",
-            "Mức 5,08% vượt trần 4,5% trong khung mục tiêu lạm phát 3% cộng trừ 1,5 điểm phần trăm của Ngân hàng Trung ương Brazil, dù IPCA-15 không phải chỉ số chính thức để đánh giá mục tiêu. Ngân hàng trung ương đã giữ lãi suất cơ bản Selic ở 13,75% trong cuộc họp thứ hai liên tiếp hồi tháng 12 và không đưa ra định hướng cho bước đi tiếp theo. Khảo sát Focus mới nhất cho thấy thị trường dự báo lạm phát năm 2026 ở 5,20% và năm 2027 ở 5,38%, nghĩa là nền kinh tế lớn nhất Mỹ Latinh nhiều khả năng bước vào năm mới với lạm phát vẫn trên trần mục tiêu và dư địa nới lỏng tiền tệ bị thu hẹp."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/americas/brazil-annual-inflation-tops-5-mid-december-food-prices-climb-2026-12-23/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://pensemercado.com/en/news/ipca-15-sobe-067-em-dezembro-e-encerra-2026-em-508-acima-da-meta-3104df",
-              "ten": "Pense Mercado"
-            },
-            {
-              "link": "https://wisewallet.eu/news/brazil-ipca-15-december-2026-inflation-5-08-percent-food-airfares-selic-13-75",
-              "ten": "WiseWallet.eu"
-            }
-          ],
-          "tieuDe": "Lạm phát Brazil vượt 5% lần đầu từ tháng 9/2025: IPCA-15 tăng 0,67% trong tháng, thực phẩm đóng góp gần một nửa, lãi suất Selic vẫn ở 13,75%"
         }
       ]
     }
