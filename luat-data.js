@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "26/12/2026",
+  capNhat: "27/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -11722,6 +11722,173 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "Taiwan News — sửa đổi tăng phạt lừa đảo: ba bậc 1/10/100 triệu Đài tệ, lôi kéo trẻ em, người trên 80, người nước ngoài",
             "link": "https://www.taiwannews.com.tw/news/6273803"
+        }
+    ]
+},
+{
+    "id": "nz-cam-bieu-tuong-bang-dang-2024",
+    "nuoc": "nz",
+    "tieuDe": "New Zealand cấm trưng biểu tượng băng đảng nơi công cộng: mặc áo có 'patch' phạt tới 5.000 đô la, tái phạm lần ba cấm cả giữ trong nhà",
+    "tomTat": "Đạo luật Băng đảng 2024 (Gangs Act 2024) hiệu lực từ 21/11/2024 cấm trưng bày biểu tượng của 35 băng đảng nơi công cộng, phạt tới 6 tháng tù hoặc 5.000 đô la New Zealand và tịch thu vật mang biểu tượng. Cảnh sát còn được giải tán nhóm từ 3 thành viên, tòa được cấm các đối tượng băng đảng liên lạc với nhau trong 3 năm — vi phạm lệnh cấm liên lạc tới 5 năm tù.",
+    "ngay": "27/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Auckland_Skyline_as_seen_from_Devonport_100128_2.jpg/960px-Auckland_Skyline_as_seen_from_Devonport_100128_2.jpg",
+    "muc": [
+        {
+            "h": "Luật nhắm vào 'patch': 35 băng đảng trong danh sách, hình xăm được miễn",
+            "p": [
+                "Đạo luật Băng đảng 2024 (Gangs Act 2024, Đạo luật công số 36/2024) được phê chuẩn ngày 23/09/2024 và có hiệu lực từ 21/11/2024. Mục đích ghi ngay trong Điều 3 là giảm khả năng hoạt động và gây sợ hãi, đe dọa, quấy rối công chúng của các băng đảng bằng ba công cụ: cấm trưng biểu tượng nơi công cộng, cho cảnh sát giải tán các cuộc tụ tập, và cho tòa ra lệnh cấm liên lạc giữa các đối tượng băng đảng xác định.",
+                "Danh sách áp dụng gồm 35 băng đảng nêu trong phụ lục của luật. 'Biểu tượng băng đảng' là dấu hiệu, ký hiệu hoặc hình ảnh thường dùng để chỉ tư cách thành viên hay sự liên kết với băng đảng, kể cả khi in, gắn trên quần áo, mũ, xe cộ — chính là những miếng 'patch' lớn sau lưng áo da mà các băng mô tô ở New Zealand nổi tiếng. Hai thứ được loại trừ rõ ràng: hình xăm (kể cả xăm mặt mang biểu tượng băng đảng) và việc mặc quần áo cùng màu băng đảng. Nơi công cộng gồm cả xe đang ở nơi công cộng, nhưng không gồm không gian trên mạng."
+            ]
+        },
+        {
+            "h": "Trưng biểu tượng nơi công cộng: tới 6 tháng tù hoặc 5.000 đô la, vật bị tịch thu",
+            "p": [
+                "Điều 7 quy định: người cố ý, không có lý do chính đáng, trưng bày biểu tượng băng đảng ở nơi công cộng thì phạm tội, bị phạt tù không quá 6 tháng hoặc phạt tiền không quá 5.000 đô la New Zealand. Nếu nhận tội hoặc bị kết án, vật mang biểu tượng bị tịch thu cho Nhà nước và có thể bị tiêu hủy theo lệnh tòa — chiếc áo, mũ hay tấm biển trên xe đều mất.",
+                "Luật chừa ngoại lệ cho các mục đích chính đáng như nghệ thuật, giáo dục, đưa tin báo chí, làm phim tài liệu hay thực thi pháp luật, với điều kiện việc trưng bày là hợp lý trong hoàn cảnh đó. Nói cách khác, nhà báo quay cảnh băng đảng hay bảo tàng trưng bày hiện vật không bị coi là phạm tội, nhưng thành viên mặc áo patch đi siêu thị thì có."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Beehive%2C_Wellington%2C_New_Zealand_%2897%29.JPG/960px-Beehive%2C_Wellington%2C_New_Zealand_%2897%29.JPG"
+        },
+        {
+            "h": "Tái phạm lần ba trong 5 năm: lệnh cấm 5 năm, cấm cả giữ biểu tượng trong nhà riêng",
+            "p": [
+                "Điểm gây tranh cãi nhất nằm ở Điều 9: nếu một người bị kết án trưng biểu tượng lần thứ ba trở lên, với hai lần kết án trước trong vòng 5 năm, tòa bắt buộc phải ra 'lệnh cấm biểu tượng băng đảng' kéo dài 5 năm. Lệnh này đi xa hơn lệnh cấm nơi công cộng: người bị lệnh không được sở hữu hay kiểm soát biểu tượng băng đảng ngay cả trong nhà riêng, và biểu tượng cũng không được hiện diện tại nơi ở thường xuyên của họ.",
+                "Cố ý vi phạm lệnh cấm này bị phạt tù không quá 1 năm. Đây là điều khoản được bổ sung muộn trong quá trình lập pháp và bị giới luật sư phê phán là xâm nhập vào đời sống riêng tư, vì trên lý thuyết khách tới nhà mặc áo có biểu tượng cũng có thể khiến chủ nhà vi phạm lệnh."
+            ]
+        },
+        {
+            "h": "Giải tán nhóm 3 người trở lên và lệnh cấm liên lạc 3 năm",
+            "p": [
+                "Công cụ thứ hai là thông báo giải tán: khi có căn cứ hợp lý để nghi ngờ từ 3 thành viên băng đảng trở lên đang tụ tập nơi công cộng và việc giải tán là cần thiết để tránh quấy rối, cảnh sát có thể yêu cầu họ rời đi ngay và không tụ tập với nhau nơi công cộng trong 7 ngày. Vi phạm thông báo giải tán cũng bị phạt tới 6 tháng tù hoặc 5.000 đô la New Zealand.",
+                "Công cụ thứ ba nặng hơn: tòa án quận có thể ra lệnh cấm liên lạc (non-consorting order) trong 3 năm đối với các đối tượng băng đảng xác định, cấm họ giao du hay liên lạc với nhau. Biết mà vi phạm lệnh, không có lý do chính đáng, bị phạt tù không quá 5 năm hoặc phạt tiền không quá 15.000 đô la New Zealand. Ngoài ra, tư cách thành viên băng đảng còn là tình tiết tăng nặng khi tuyên án các tội khác."
+            ]
+        },
+        {
+            "h": "Thực thi từ phút thứ ba: 38 cáo buộc, thu 62 vật trong tuần đầu",
+            "p": [
+                "Luật được thực thi ngay từ nửa đêm 21/11/2024: chỉ 3 phút sau khi có hiệu lực, cảnh sát đã chặn một chiếc xe ở Hastings trưng biển Mongrel Mob lớn trên bảng điều khiển; người lái xe 51 tuổi bị triệu tập ra tòa và tấm biển bị tịch thu. Ngày đầu tiên có 6 người bị bắt và 5 người bị triệu tập, phần lớn vì trưng biểu tượng.",
+                "Hết tuần đầu, cảnh sát cho biết đã đưa 38 cáo buộc và thu giữ 62 vật mang biểu tượng, trong đó có 16 miếng patch. Người Việt sinh sống, du lịch hay du học ở New Zealand cần lưu ý thực tế này: chỉ cần mặc, đội hoặc để trên xe vật in biểu tượng của một trong 35 băng đảng trong danh sách ở nơi công cộng là đã có thể bị bắt và tịch thu, dù bản thân không phải thành viên. Bài viết tổng hợp từ toàn văn Gangs Act 2024, cảnh sát New Zealand và hãng tin AP, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Gangs Act 2024 (Đạo luật công 36/2024) — toàn văn chính thức, Điều 3, 7, 9, 19, 25",
+            "link": "https://classic.legislation.govt.nz/act/public/2024/0036/latest/whole.html"
+        },
+        {
+            "ten": "Cảnh sát New Zealand — tờ thông tin Gangs Act 2024: 35 băng đảng, giải tán 7 ngày, cấm liên lạc 3 năm",
+            "link": "https://www.police.govt.nz/sites/default/files/publications/gangs-act-information-sheet.pdf"
+        },
+        {
+            "ten": "1News — ngày đầu thực thi lệnh cấm patch: 6 người bị bắt, 5 người bị triệu tập",
+            "link": "https://www.1news.co.nz/2024/11/22/gang-patch-ban-police-reveal-action-taken-on-day-one/"
+        }
+    ]
+},
+{
+    "id": "it-quoc-tich-huyet-thong-2-doi-2025",
+    "nuoc": "it",
+    "tieuDe": "Ý siết quốc tịch theo huyết thống: chỉ còn con và cháu, chắt của người Ý di cư không còn được công nhận tự động",
+    "tomTat": "Từ cải cách 2025 (Sắc lệnh 36/2025, chuyển thành Luật 74/2025), người sinh ở nước ngoài và có quốc tịch khác bị coi là chưa từng có quốc tịch Ý, trừ khi có cha/mẹ hoặc ông/bà chỉ mang quốc tịch Ý, cha/mẹ từng cư trú ở Ý 2 năm liên tục trước khi con sinh, hoặc hồ sơ đã nộp trước 23:59 ngày 27/03/2025. Tòa Hiến pháp Ý năm 2026 đã giữ nguyên luật này.",
+    "ngay": "27/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Colosseum_in_Rome-April_2007-1-_copie_2B.jpg/960px-Colosseum_in_Rome-April_2007-1-_copie_2B.jpg",
+    "muc": [
+        {
+            "h": "Trước 2025: huyết thống Ý truyền không giới hạn số đời",
+            "p": [
+                "Hơn một thế kỷ, Ý áp dụng nguyên tắc ius sanguinis (quốc tịch theo huyết thống) gần như không giới hạn: hậu duệ của người Ý di cư từ thế kỷ 19 sang Argentina, Brazil, Hoa Kỳ... vẫn có thể xin công nhận quốc tịch Ý nếu chứng minh được chuỗi truyền huyết thống không đứt đoạn bằng giấy khai sinh, kết hôn, tử tuất của từng đời. Chắt, chít của người di cư vẫn đủ điều kiện, và quốc tịch Ý đồng nghĩa hộ chiếu Liên minh châu Âu.",
+                "Chính phủ Ý cho rằng cơ chế này bị lạm dụng thành 'thương mại hóa hộ chiếu Ý'. Bộ Ngoại giao Ý nêu số liệu khi ban hành cải cách: số vụ kiện về quốc tịch đang chờ xử vượt 60.000 vụ; số người được công nhận quốc tịch tại Argentina tăng từ khoảng 20.000 người năm 2023 lên 30.000 người năm 2024, tại Brazil từ hơn 14.000 người năm 2022 lên 20.000 người năm 2023."
+            ]
+        },
+        {
+            "h": "Điều 3-bis mới: sinh ở nước ngoài, có quốc tịch khác thì 'coi như chưa từng có quốc tịch Ý'",
+            "p": [
+                "Ngày 28/03/2025, Hội đồng Bộ trưởng ban hành Sắc lệnh 36/2025 có hiệu lực ngay, sau đó Quốc hội chuyển thành Luật 74 ngày 23/05/2025, hiệu lực từ 24/05/2025. Luật thêm Điều 3-bis vào Luật Quốc tịch 91/1992 với nguyên tắc rất mạnh: người sinh ở nước ngoài — kể cả sinh trước khi luật mới có hiệu lực — và đang có một quốc tịch khác thì bị coi là chưa từng có quốc tịch Ý, trừ khi thuộc một trong các ngoại lệ luật định.",
+                "Cách diễn đạt này quan trọng: luật không 'tước' quốc tịch của người đã được công nhận, mà dựng một rào cản ngay từ đầu đối với việcquốc tịch theo huyết thống ở nước ngoài. Người sinh tại Ý và người chỉ có duy nhất quốc tịch Ý không bị điều khoản này chi phối."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Passaportoitaliano2006.jpg/960px-Passaportoitaliano2006.jpg"
+        },
+        {
+            "h": "Ba ngoại lệ còn lại: hồ sơ kịp hạn 27/03/2025, cha/mẹ–ông/bà chỉ có quốc tịch Ý, cha/mẹ sống ở Ý 2 năm",
+            "p": [
+                "Ngoại lệ thứ nhất là chuyển tiếp: hồ sơ xin công nhận quốc tịch kèm đủ giấy tờ đã nộp cho cơ quan lãnh sự hoặc thị trưởng có thẩm quyền, lịch hẹn lãnh sự đã được xác nhận, hoặc đơn kiện đã nộp tòa — tất cả không muộn hơn 23:59 giờ Rome ngày 27/03/2025 — vẫn xét theo luật cũ, không giới hạn số đời.",
+                "Ngoại lệ thứ hai, cũng là giới hạn hai đời trong thực tế: người xin có tổ tiên bậc một hoặc bậc hai (cha/mẹ hoặc ông/bà) đang chỉ mang quốc tịch Ý, hoặc khi qua đời chỉ mang quốc tịch Ý. Lưu ý văn bản luật viết 'chỉ mang quốc tịch Ý' chứ không đơn thuần là 'sinh tại Ý' như cách báo chí thường tóm tắt: nếu ông/bà đã nhập quốc tịch nước khác và giữ song tịch, điều kiện này có thể không còn thỏa mãn. Chỉ có cụ (bậc ba) là người Ý thì không còn đủ.",
+                "Ngoại lệ thứ ba: cha/mẹ (kể cả cha/mẹ nuôi) đã cư trú hợp pháp ở Ý ít nhất 2 năm liên tục sau khi có quốc tịch Ý và trước khi con sinh ra hoặc được nhận nuôi. Đây là đường cho các gia đình người Ý ở nước ngoài vẫn duy trì gắn bó thực tế với Ý."
+            ]
+        },
+        {
+            "h": "Tòa Hiến pháp giữ luật năm 2026, nhưng câu hỏi gửi Tòa Công lý EU vẫn đang chờ",
+            "p": [
+                "Cải cách bị kiện ra tòa vì tính hồi tố: nó áp dụng cả cho người sinh trước tháng 3/2025. Tòa Hiến pháp Ý, trong phán quyết số 63/2026 công bố 30/04/2026, đã bác các câu hỏi hiến pháp từ Tòa Turin — một phần không có căn cứ, một phần không thể thụ lý — nên giới hạn hai đời vẫn đứng vững.",
+                "Tuy vậy câu chuyện chưa khép lại: ngày 23/07/2026, Tòa Hiến pháp ra lệnh số 147/2026 gửi câu hỏi sang Tòa Công lý Liên minh châu Âu về tính tương thích của Điều 3-bis với pháp luật quốc tịch EU. Trong lúc chờ phán quyết ở Luxembourg, luật 2025 vẫn được áp dụng nguyên trạng. Người có gốc Ý cần kiểm tra kỹ hồ sơ của mình thuộc ngoại lệ nào trước khi nộp, vì nộp sai diện sẽ bị từ chối theo Điều 3-bis. Bài viết tổng hợp từ Normattiva, Bộ Ngoại giao Ý và các phân tích pháp lý, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Normattiva — Sắc lệnh 36/2025, Điều 3-bis Luật 91/1992 (toàn văn chính thức)",
+            "link": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2025-03-28;36!vig=2025-06-20"
+        },
+        {
+            "ten": "Bộ Ngoại giao Ý — Hội đồng Bộ trưởng thông qua sửa đổi luật quốc tịch ius sanguinis, giới hạn hai đời",
+            "link": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2025/03/il-consiglio-dei-ministri-approva-modifiche-alla-legge-sulla-cittadinanza-ius-sanguinis/"
+        },
+        {
+            "ten": "Đại sứ quán Ý tại Pretoria — Luật 74/2025 hiệu lực 24/05/2025 và nguyên văn Điều 3-bis",
+            "link": "https://ambpretoria.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-italiano/cittadinanza-e-adozione/"
+        }
+    ]
+},
+{
+    "id": "pl-cam-ban-ruou-ban-dem-2027",
+    "nuoc": "pl",
+    "tieuDe": "Ba Lan cấm bán rượu mang đi từ 22h đến 6h trên toàn quốc từ 01/06/2027, quảng cáo bia cũng bị cấm",
+    "tomTat": "Luật sửa đổi ngày 19/11/2026, được Tổng thống ký 11/12/2026 và công bố trên Công báo 15/12/2026 (số 1703), cấm bán rượu mang đi từ 22:00 đến 06:00 tại mọi cửa hàng và trạm xăng từ 01/06/2027; xã/phường có thể kéo dài thành 21:00–09:00. Quảng cáo, khuyến mãi rượu kể cả bia bị cấm rộng, phạt 30.000–1.000.000 złoty.",
+    "ngay": "27/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Castle_Square_%2822346p%29.jpg/960px-Castle_Square_%2822346p%29.jpg",
+    "muc": [
+        {
+            "h": "Từ quy định từng địa phương thành 'cấm bán ban đêm' toàn quốc",
+            "p": [
+                "Trước đây Ba Lan chỉ cho phép từng xã/phường tự ban hành giờ cấm bán rượu ban đêm trong khung 22:00–06:00, nên nơi cấm nơi không. Luật sửa đổi Luật Giáo dục tiết độ và chống nghiện rượu ngày 19/11/2026 thay đổi hẳn: Tổng thống Karol Nawrocki ký ngày 11/12/2026, luật công bố trên Công báo (Dziennik Ustaw) ngày 15/12/2026 số 1703, và phần lớn quy định có hiệu lực từ 01/06/2027.",
+                "Từ ngày đó, trên toàn Ba Lan cấm bán đồ uống có cồn để mang đi uống nơi khác trong khung 22:00–06:00. Lệnh cấm áp dụng cho cửa hàng tiện lợi mở 24 giờ, siêu thị và cả trạm xăng — đề xuất cấm hẳn bán rượu tại trạm xăng đã bị bác, nên trạm xăng chỉ bị giới hạn giờ như mọi điểm bán khác."
+            ]
+        },
+        {
+            "h": "Ngoại lệ hẹp: quán uống tại chỗ, khu vực hạn chế sân bay quốc tế; địa phương được siết thêm tới 21h–9h",
+            "p": [
+                "Lệnh cấm chỉ nhắm vào bán mang đi: quán bar, nhà hàng, khách sạn phục vụ uống tại chỗ vẫn theo quy định cũ. Khu phi thuế quan và khu vực hạn chế của sân bay quốc tế được miễn trừ. Ngược lại, hội đồng xã/phường được quyền mở rộng giờ cấm thêm khung 21:00–22:00 hoặc 06:00–09:00, tức nơi siết nhất có thể cấm bán mang đi từ 21:00 hôm trước đến 09:00 hôm sau — giờ giấc vì vậy có thể khác nhau giữa các địa phương và cần kiểm tra nghị quyết nơi mình ở.",
+                "Luật cũng cấm bán rượu trong cơ sở khám chữa bệnh, và người bán nếu nghi ngờ người mua chưa đủ 18 tuổi thì bắt buộc yêu cầu giấy tờ chứng minh tuổi, không có giấy tờ thì không được bán."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Beer_bottles_2018_G1.jpg/960px-Beer_bottles_2018_G1.jpg"
+        },
+        {
+            "h": "Quảng cáo và khuyến mãi: hết ngoại lệ cho bia, phạt tới 1 triệu złoty",
+            "p": [
+                "Thay đổi thứ hai lớn không kém: ngoại lệ lâu nay cho quảng cáo bia bị bãi bỏ, đưa bia vào lệnh cấm quảng cáo, khuyến mãi đồ uống có cồn nói chung — kể cả các chương trình kiểu 'mua 6 tặng 6', giảm giá, gói khuyến mãi, chương trình khách hàng thân thiết gắn với rượu. Ngoại lệ còn lại rất hẹp, như trong kho bán buôn, cửa hàng chuyên rượu, điểm uống tại chỗ và một số hình thức thông tin tài trợ thể thao cho đồ uống tới 18% cồn. Quảng cáo bia theo quy định cũ chỉ được duy trì chuyển tiếp tối đa đến 31/12/2027.",
+                "Mức phạt cho quảng cáo, khuyến mãi trái luật được nâng từ 10.000–500.000 złoty lên 30.000–1.000.000 złoty, hoặc hạn chế tự do, hoặc cả hai. Bao bì rượu dung tích tới 300 ml từ nay chỉ được làm bằng thủy tinh hoặc kim loại, không được thiết kế hấp dẫn người dưới 18 tuổi hay gắn việc uống rượu với thể thao, lái xe, thành công; rượu dạng không lỏng để uống cũng bị cấm bán."
+            ]
+        },
+        {
+            "h": "Bán rượu online lần đầu có khung riêng; phí giấy phép tăng gấp đôi từ 2028",
+            "p": [
+                "Luật lần đầu đặt khung cho bán rượu từ xa: chỉ điểm bán có giấy phép mới được bán online, phải xác minh tuổi và danh tính người mua bằng định danh điện tử quốc gia, giao hàng không sớm hơn 24 giờ sau khi đặt và chỉ giao tận tay người nhận. Điều này có nghĩa đặt rượu giao nhanh trong đêm để né giờ cấm sẽ không hợp lệ.",
+                "Về tiền bạc, phí giấy phép bán rượu cơ bản tăng gấp đôi từ 01/01/2028: từ 525 lên 1.050 złoty đối với bia và đồ uống tới 18% cồn, từ 2.100 lên 4.200 złoty đối với đồ uống trên 18% cồn. Một số quy định khác áp dụng muộn hơn theo lộ trình 18–24 tháng sau công bố. Người Việt ở Ba Lan — nhất là người mở cửa hàng tiện lợi, quán ăn — cần rà soát giờ bán, biển quảng cáo và chương trình khuyến mãi trước mốc 01/06/2027. Bài viết tổng hợp từ Công báo Ba Lan số 1703/2026 và các phân tích pháp lý Ba Lan, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Công báo Ba Lan (Dziennik Ustaw) 2026 số 1703 — Luật 19/11/2026, hiệu lực chính 01/06/2027 (tóm tắt văn bản đã công bố)",
+            "link": "https://cowzdrowiu.pl/aktualnosci/post/legislacyjny-przeglad-tygodnia-14122026-r-20122026-r"
+        },
+        {
+            "ten": "Legalis — quy định mới về bán, quảng cáo, khuyến mãi rượu: cấm 22:00–06:00, phạt 30.000–1.000.000 złoty",
+            "link": "https://legalis.pl/nowe-zasady-sprzedazy-reklamy-i-promocji-napojow-alkoholowych/"
+        },
+        {
+            "ten": "Medexpress (dẫn nguồn Prezydent.pl) — Tổng thống ký luật, cấm bán 22–6, nâng phạt, lộ trình 2027–2028",
+            "link": "https://www.medexpress.pl/ochrona-zdrowia/koniec-alkoholowych-promocji-i-nocnej-sprzedazy-prezydent-podpisal-ustawe/"
         }
     ]
 }
