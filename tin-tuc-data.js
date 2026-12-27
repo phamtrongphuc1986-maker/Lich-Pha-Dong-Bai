@@ -5,12 +5,34 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Chủ nhật 27/12/2026 — bản tin sáng",
+  "capNhat": "Chủ nhật 27/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "tieuDe": "Israel dội bom thung lũng Bekaa sau cảnh báo sơ tán đầu tiên từ tháng 9, Lebanon tố leo thang nguy hiểm",
+          "baiViet": [
+            "Ngày 27/12, Israel mở hai đợt không kích vào một tòa nhà ở làng Nabi Chit, phía đông thung lũng Bekaa của Lebanon — khu vực được coi là thành trì của Hezbollah. Trước khi đánh, quân đội Israel phát cảnh báo yêu cầu người dân trong tòa nhà bị đánh dấu và các nhà lân cận rời đi ít nhất 300 mét, nói mục tiêu nằm gần cơ sở của Hezbollah. Đây là cảnh báo sơ tán đầu tiên Israel đưa ra tại Lebanon kể từ đầu tháng 9, một chi tiết cho thấy Tel Aviv đang quay lại cách đánh có báo trước vào sâu trong lãnh thổ Lebanon thay vì chỉ tập kích bất ngờ ở biên giới phía nam. Cùng ngày, hơn 17 đợt không kích khác do 8 tiêm kích thực hiện đã trút xuống cao điểm Shaara ở miền đông Lebanon, theo các nguồn an ninh và nhân chứng.",
+            "Đợt đánh ở Bekaa diễn ra chỉ một ngày sau khi Israel tập kích khu Dahet al-Hoss ở phía nam Beirut, giết Bilal Abu Issa — còn được Israel gọi là Mohammad Ali Sharaf — người được xác định là tham mưu trưởng quân sự của Hezbollah và bị cáo buộc đang chỉ huy việc khôi phục năng lực quân sự của lực lượng này. Hezbollah xác nhận chỉ huy của mình đã thiệt mạng; phía Lebanon cho biết vụ đánh phía nam thủ đô còn làm 3 người chết, trong đó có một phụ nữ, và 2 người bị thương gồm một trẻ em cùng mẹ của em. Bekaa vốn đã nhiều lần bị Israel nhắm tới, kể cả hồi đầu tháng này khi quân đội Israel tuyên bố đánh vào hạ tầng ngầm của Hezbollah tại đây, nên loạt bom ngày 27/12 được nhìn như bước nối dài của chiến dịch bào mòn kho vũ khí và mạng lưới hậu cần của nhóm vũ trang thân Iran.",
+            "Tổng thống Lebanon Joseph Aoun gọi các đợt không kích cuối tuần là leo thang nguy hiểm, vi phạm trắng trợn chủ quyền và toàn vẹn lãnh thổ Lebanon, đồng thời phá vỡ các thỏa thuận và cam kết quốc tế liên quan. Ông cũng coi vụ đánh phía nam Beirut là vi phạm mới đối với khuôn khổ thỏa thuận đạt được dưới bảo trợ của Mỹ hồi tháng 6 nhằm chấm dứt giao tranh, giải giáp Hezbollah và để Israel rút dần. Việc Israel vẫn không kích đều đặn bất chấp thỏa thuận ngừng bắn, nay lại mở rộng tới cảnh báo sơ tán và đánh hàng loạt ở Bekaa, khiến nguy cơ vòng xoáy đáp trả tăng rõ rệt và đặt Beirut vào thế khó: vừa phải phản đối vi phạm chủ quyền, vừa chịu sức ép thực thi cam kết tước vũ khí của Hezbollah mà Israel dùng làm lý do tiếp tục ra đòn."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+            },
+            {
+              "ten": "Al Jazeera",
+              "link": "https://www.aljazeera.com/amp/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://www.straitstimes.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say?ref=latest"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Quân đội Chad cho biết một cuộc tấn công của Boko Haram nhằm vào đội tuần tra ở vùng hồ Chad, gần biên giới Niger, hôm 24/12 đã khiến 56 binh sĩ nước này thiệt mạng và 145 người bị thương, trong đó có 3 trường hợp nguy kịch. Giao tranh kéo dài khoảng 5 giờ, chỉ huy quân sự tại khu vực cũng bị thương. Đây được mô tả là một trong những vụ tấn công xuyên biên giới đẫm máu nhất gần đây của nhóm vũ trang có gốc tại Nigeria.",
@@ -54,24 +76,6 @@ window.TIN_TUC = {
               "link": "https://www.timesofisrael.com/russian-missiles-strike-kyiv-as-christmas-truce-ends/amp/"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Ít nhất 19 người đã thiệt mạng và 12 người khác bị thương trong vụ chen lấn xảy ra ngày 25/12 tại Calabar, thủ phủ bang Cross River ở miền nam Nigeria. Cảnh sát bang cho biết trong số nạn nhân tử vong có 15 phụ nữ, ba người đàn ông trưởng thành và một trẻ vị thành niên; những người bị thương được đưa tới bệnh viện điều trị. Tổ chức Ân xá Quốc tế đưa ra con số cao hơn, cho rằng 20 người đã chết.",
-            "Nguyên nhân trực tiếp vẫn còn những điểm chưa thống nhất. Cảnh sát nói thông tin về một đợt phát gạo dịp Giáng sinh đã lan truyền khiến đông người kéo đến chờ nhận thực phẩm, nhưng khẳng định thực tế không có hoạt động phát gạo nào diễn ra tại thời điểm xảy ra thảm kịch và cơ quan chức năng chưa xác định được yếu tố châm ngòi cho cảnh hỗn loạn. Trong khi đó, một số bản tin khác cho biết đám đông xếp hàng chờ phần quà do một thượng nghị sĩ tài trợ, người từng tổ chức các đợt phát quà tương tự trong những năm trước và hiện đang bị cảnh sát mời làm việc để làm rõ vụ việc.",
-            "Thảm kịch ở Calabar một lần nữa phơi bày sức ép mưu sinh tại quốc gia đông dân nhất châu Phi, nơi Quỹ Tiền tệ Quốc tế ước tính 63% dân số sống dưới ngưỡng nghèo. Các cải cách bỏ trợ cấp nhiên liệu và thả nổi đồng naira dưới thời Tổng thống Bola Tinubu được đánh giá là cần thiết về dài hạn nhưng đã đẩy chi phí sinh hoạt tăng mạnh; lạm phát thực phẩm tại Nigeria vẫn ở mức 17,94% trong tháng 11, dù đã giảm so với mức kỷ lục 40,87% năm 2024. Ân xá Quốc tế cho biết từ năm 2023 đến nay đã có ít nhất 180 người chết trong các vụ chen lấn liên quan tới phát thực phẩm ở Nigeria, trong đó riêng tháng 12/2024 có 32 trẻ em thiệt mạng tại bang Anambra và thủ đô Abuja, cùng 35 trẻ em khác chết trong vụ chen lấn tại một hội chợ Giáng sinh ở Ibadan."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
-              "ten": "The Straits Times (AFP)"
-            }
-          ],
-          "tieuDe": "Chen lấn vì tin đồn phát gạo Giáng sinh ở Nigeria: ít nhất 19 người chết, 12 người bị thương"
         }
       ]
     },
@@ -79,6 +83,28 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "tieuDe": "Anh thúc châu Âu mở khóa 223 tỷ bảng tài sản Nga đóng băng trong G7 để cấp vốn cho Ukraine",
+          "baiViet": [
+            "Thủ tướng Anh Andy Burnham ngày 27/12 gia tăng sức ép lên các đồng minh châu Âu, đề nghị tìm cách để Ukraine tiếp cận toàn bộ giá trị tài sản nhà nước Nga đang bị đóng băng trong các nước G7, ước tính 223 tỷ bảng Anh. Trong bài viết trên tờ Sunday Times, ông gọi nguồn tiền này là yếu tố có thể thay đổi cục diện chiến tranh và cho rằng việc mở khóa có thể góp phần chấm dứt xung đột trước Giáng sinh năm sau. London đồng thời xác nhận đang cùng Liên minh châu Âu bàn một vòng vay mới theo cơ chế cũ — cho Ukraine vay trước, rồi lấy lợi nhuận phát sinh từ tài sản Nga bị phong tỏa để trả nợ — và đang xem xét tham gia vòng hai của chương trình này.",
+            "Cơ chế đang vận hành là chương trình vay Tăng tốc Doanh thu Bất thường (ERA) do G7 khởi xướng năm 2024, quy mô khoảng 50 tỷ USD, trong đó phần của Anh là 2,26 tỷ bảng và đã giải ngân đủ; Kyiv đã dùng một phần khoản vay của London để mua tên lửa phòng không từ các công ty quốc phòng Anh. Điểm khác biệt của đề xuất mới là Burnham muốn đi xa hơn lợi nhuận: chạm vào cả phần vốn gốc. Khoảng 210 tỷ euro tài sản Nga bị đóng băng nằm trong EU, phần lớn giữ tại Euroclear ở Bỉ, và một nỗ lực trước đây nhằm sử dụng số tiền này đã đổ vỡ vì lo ngại trách nhiệm pháp lý dồn lên ngân hàng Bỉ nắm giữ phần lớn tài sản. Ông thừa nhận thách thức là có thật, việc này không thể xong trong một đêm, nhưng khẳng định Anh quyết tâm cùng các nước láng giềng châu Âu tìm phương án sáng tạo để vượt qua rào cản kỹ thuật và pháp lý.",
+            "Lời kêu gọi được đưa ra trong bối cảnh London đánh giá Nga chỉ chiếm thêm 0,3% lãnh thổ Ukraine trong năm 2026 với tổn thất khoảng 50.000 quân mỗi tháng, trong khi nhu cầu tài chính quốc phòng của Kyiv ngày càng lớn. Anh cam kết duy trì 3 tỷ bảng viện trợ quân sự mỗi năm, triển khai gói hỗ trợ bổ sung hơn 10 tỷ bảng đã công bố và chuyển giao tên lửa Storm Shadow như đã hứa. Nếu các nước G7 và EU thống nhất được cách dùng cả vốn gốc, Ukraine sẽ có nguồn tài chính dài hạn không phụ thuộc hoàn toàn vào ngân sách thường niên của từng đồng minh; ngược lại, bất đồng về rủi ro pháp lý và nguy cơ Nga trả đũa tài chính vẫn là nút thắt khiến đề xuất của London phải chờ sự đồng thuận của châu Âu trong năm 2027."
+          ],
+          "nguon": [
+            {
+              "ten": "The Times / The Sunday Times",
+              "link": "https://www.thetimes.com/uk/defence/article/andy-burnham-frozen-russian-assets-release-33lsh37rx"
+            },
+            {
+              "ten": "The Sunday Times (bài viết của Thủ tướng Andy Burnham)",
+              "link": "https://www.thetimes.com/uk/defence/article/andy-burnham-frozen-russia-assets-ukraine-war-tv72lktx6"
+            },
+            {
+              "ten": "Kyiv Post",
+              "link": "https://www.kyivpost.com/post/94040"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Một tàu chiến của Hải quân Mỹ, USS Hershel “Woody” Williams, đã được hành khách trên tàu du lịch MS Volendam ghi hình ngày 24/12 ở vị trí cách Playa Covarrubias, bờ bắc miền đông Cuba, khoảng 12 km, với trực thăng trên boong. Reuters đã xác thực đoạn video và danh tính con tàu bằng dữ liệu theo dõi hàng hải cùng hình ảnh lưu trữ. Sự xuất hiện này diễn ra giữa lúc quân đội Mỹ tiến hành một loạt diễn tập trên biển và đổ bộ ở Caribe, trong đó có khu vực gần căn cứ Guantanamo.",
@@ -122,28 +148,6 @@ window.TIN_TUC = {
               "link": "https://asia.nikkei.com/politics/defense/japan-raises-u.s.-troop-support-to-record-10bn-over-five-years"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Nội các Nhật Bản ngày 25/12 đã phê duyệt dự thảo ngân sách cho năm tài chính 2027, bắt đầu từ tháng 4 tới, với tổng chi tài khoản chung lên tới 151,66 nghìn tỷ yên, tương đương khoảng 937 tỷ USD. Đây là năm thứ ba liên tiếp ngân sách ban đầu của Nhật Bản lập kỷ lục mới, tăng 24% so với năm tài chính hiện tại và cao hơn gần 30 nghìn tỷ yên, mức tăng theo năm lớn nhất từ trước tới nay. Đây cũng là ngân sách thường niên đầu tiên do chính quyền Thủ tướng Sanae Takaichi xây dựng trọn vẹn kể từ khi lên nắm quyền, theo định hướng tài khóa được bà gọi là có trách nhiệm nhưng chủ động.",
-            "Hai khoản chi lớn nhất đều lập kỷ lục mới: an sinh xã hội khoảng 40,8 nghìn tỷ yên và chi liên quan tới quốc phòng khoảng 13,3–13,4 nghìn tỷ yên, tăng gần 50% trong bối cảnh Tokyo đẩy mạnh tăng cường năng lực quân sự, bao gồm các hình thái tác chiến mới gắn với trí tuệ nhân tạo và máy bay không người lái. Cùng ngày, chính phủ cũng thông qua ngân sách bổ sung lần thứ hai cho năm tài chính 2026 trị giá 14,1 nghìn tỷ yên, dành cho trợ cấp xăng dầu và khắc phục thiên tai, nâng tổng chi của hai gói lên 165,8 nghìn tỷ yên.",
-            "Để trang trải kế hoạch chi tiêu, Tokyo dự báo thu thuế đạt kỷ lục 99,76 nghìn tỷ yên nhờ lợi nhuận doanh nghiệp mạnh và lạm phát, đồng thời giữ phát hành trái phiếu mới ở mức 39,5 nghìn tỷ yên, quanh ngưỡng 40 nghìn tỷ yên mà Thủ tướng Takaichi cam kết. Tuy vậy, giới quan sát vẫn đặt câu hỏi về tính bền vững tài khóa, nhất là khi nguồn bù đắp ổn định cho kế hoạch giảm thuế tiêu dùng đối với thực phẩm và đồ uống từ tháng 4/2027, dự kiến làm giảm thu khoảng 2 nghìn tỷ yên, chưa được xác định rõ. Dự thảo sẽ được trình lên kỳ họp thường lệ của Quốc hội Nhật Bản vào đầu năm tới với mục tiêu thông qua trước cuối tháng 3."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.nhk.or.jp/nhkworld/news/20261225de97318/",
-              "ten": "NHK World-Japan"
-            },
-            {
-              "link": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
-              "ten": "The Japan Times"
-            },
-            {
-              "link": "https://english.kyodonews.net/articles/-/95558",
-              "ten": "Kyodo News"
-            }
-          ],
-          "tieuDe": "Nhật Bản thông qua dự thảo ngân sách kỷ lục 151,7 nghìn tỷ yên, chi quốc phòng tăng gần 50%"
         }
       ]
     },
@@ -151,6 +155,28 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "tieuDe": "Tổng thống Brazil Lula trở lại Davos sau 20 năm, mang thông điệp đa phương và bài toán đầu tư",
+          "baiViet": [
+            "Tổng thống Brazil Luiz Inacio Lula da Silva ngày 26/12 cho biết ông sẽ dự hội nghị thường niên của Diễn đàn Kinh tế Thế giới tại Davos, Thụy Sĩ, lần đầu tiên sau hai thập kỷ. Lần gần nhất ông có mặt ở Davos là năm 2007; kế hoạch tham dự năm 2010 từng bị hủy vì lý do sức khỏe. Trong buổi phát sóng trực tiếp, ông nói mình trở lại để trình bày những gì đang diễn ra trên thế giới, tác động của chiến tranh lên người nghèo, sự thiếu vắng vai trò lãnh đạo điều phối nỗ lực hòa bình, cùng tình hình của Brazil. Theo một nguồn tin am hiểu kế hoạch, thông điệp trọng tâm chuyến đi sẽ là bảo vệ chủ nghĩa đa phương trong lúc trật tự thương mại và an ninh toàn cầu nhiều biến động.",
+            "Chuyến đi diễn ra ngay trước khi ông Lula bước vào nhiệm kỳ thứ tư không liên tiếp vào tháng 1 tới, và không chỉ mang màu sắc đối ngoại. Ông thừa nhận chưa hoàn toàn hài lòng với tình hình kinh tế trong nước, đặt mục tiêu nâng tỷ lệ đầu tư của Brazil lên ít nhất 21% GDP so với mức 16% hiện nay để thúc đẩy tăng trưởng. Bối cảnh phía sau khá nặng: kinh tế Brazil co lại 0,4% trong quý III/2026, lần suy giảm theo quý đầu tiên kể từ năm 2021 theo số liệu chính thức mới nhất, khiến giới đầu tư quốc tế tại Davos trở thành khán giả quan trọng nếu Brasília muốn kéo vốn cho hạ tầng, công nghiệp và chuyển đổi năng lượng.",
+            "Với một nước G20 như Brazil, sự hiện diện của ông Lula ở Davos sau 20 năm vừa là tín hiệu chính trị vừa là phép thử kinh tế. Về chính trị, ông muốn khẳng định tiếng nói của các nền kinh tế mới nổi trong các vấn đề chiến tranh, hòa bình và cải cách quản trị toàn cầu, thay vì để chương trình nghị sự do các nước giàu chi phối. Về kinh tế, cam kết nâng đầu tư từ 16% lên 21% GDP sẽ bị soi kỹ bởi chính các nhà đầu tư mà ông đến vận động: họ sẽ hỏi Brazil lấy nguồn lực ở đâu, kỷ luật tài khóa ra sao và tăng trưởng có quay lại bền vững sau cú chững quý III hay không. Davos vì thế không chỉ là sân khấu trở lại của một nhà lãnh đạo kỳ cựu, mà còn là nơi Brazil phải chứng minh câu chuyện tăng trưởng của mình trước thị trường toàn cầu."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/"
+            },
+            {
+              "ten": "South China Morning Post",
+              "link": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism"
+            },
+            {
+              "ten": "Arab News",
+              "link": "https://www.arabnews.com/world/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-3017863"
+            }
+          ]
+        },
         {
           "baiViet": [
             "Một vụ hỏa hoạn bùng phát khoảng 19h24 ngày 25/12 tại viện dưỡng lão Lirios do Campo ở Porto Belo, thành phố ven biển thuộc bang Santa Catarina, miền nam Brazil, đã khiến ít nhất 14 người thiệt mạng. Lực lượng cứu hỏa cho biết 7 người được cứu sống và đưa tới bệnh viện, trong khi một quan chức địa phương nói tổng cộng 8 người bị thương. Nhiều cư dân trong cơ sở có khả năng vận động hạn chế, khiến việc sơ tán gặp khó khăn khi lửa lan nhanh.",
@@ -194,28 +220,6 @@ window.TIN_TUC = {
               "link": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Ít nhất 8 công nhân, tất cả đều đến từ bang Assam lân cận, đã thiệt mạng trong vụ nổ tại một mỏ than khai thác trái phép kiểu hang chuột ở huyện East Jaintia Hills, bang Meghalaya, đông bắc Ấn Độ, vào chiều tối 24/12, đúng đêm Giáng sinh. Con số này cao hơn thông tin ban đầu ít nhất 5 người chết được truyền thông địa phương dẫn lại; thi thể 5 nạn nhân từ huyện Darrang và 3 nạn nhân từ khu vực Bilasipara thuộc huyện Dhubri đã được đưa về quê nhà trong ngày 25/12 để khám nghiệm. Nhiều công nhân khác được cho là vẫn còn mắc kẹt trong mỏ, song chính quyền Meghalaya chưa công bố con số thương vong chính thức.",
-            "Vụ nổ xảy ra gần làng Thangsko, tại khu vực hẻo lánh chỉ cách thị trấn huyện Khliehriat khoảng 30 km nhưng phải mất tới 2 giờ 30 phút di chuyển bằng xe hai cầu qua đường rừng. Người dân địa phương cho biết khoảng 50 thợ mỏ đang làm việc tại đây khi tai nạn xảy ra, trong đó có khoảng 15 người từ vùng Cachar của Assam. Chính quyền huyện xác nhận đã có vụ nổ, cho biết lực lượng ứng phó thảm họa quốc gia và bang sẽ triển khai tìm kiếm từ ngày 26/12, đồng thời truy tìm chủ đất, các đối tượng vận hành mỏ và người giám sát công nhân. Mỏ hang chuột là kiểu khai thác bằng các đường hầm ngang cao và rộng tối đa khoảng 1,2 mét, nối từ một giếng hẹp sâu hơn 90 mét, buộc thợ mỏ phải bò trong hầm và dùng cuốc đào than.",
-            "Đây là vụ nổ thứ hai tại mỏ than trái phép cùng khu vực của Meghalaya trong năm nay, sau vụ việc ngày 5/2 khiến ít nhất 33 người chết, và diễn ra chỉ 12 ngày sau vụ nổ mỏ Chinakuri ở bang Tây Bengal làm 42 thợ mỏ thiệt mạng. Theo người dân, mức lương ngày lên tới 3.000 rupee đã thu hút lao động từ các gia đình nghèo ở Assam tới những mỏ nguy hiểm ở Meghalaya, bất chấp rủi ro. Vụ việc một lần nữa làm dấy lên lo ngại về an toàn lao động và tình trạng khai thác than trái phép vẫn tiếp diễn, với các tổ chức nhân quyền kêu gọi mở cuộc điều tra độc lập ở cấp trung ương."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/india/least-five-workers-killed-coal-mine-explosion-indias-meghalaya-local-media-2026-12-25/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-              "ten": "The Hindu"
-            },
-            {
-              "link": "https://www.newindianexpress.com/amp/story/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast",
-              "ten": "The New Indian Express"
-            }
-          ],
-          "tieuDe": "Nổ mỏ than trái phép ở Meghalaya, Ấn Độ: ít nhất 8 công nhân chết, nhiều người nghi còn mắc kẹt"
         }
       ]
     }
