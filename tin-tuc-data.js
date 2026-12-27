@@ -5,12 +5,34 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Chủ nhật 27/12/2026 — bản tin chiều",
+  "capNhat": "Thứ Hai 28/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 27/12, một bức thư bí mật của chính quyền Tổng thống Donald Trump gửi Iran đầu tháng này được tiết lộ, cho thấy Washington đang tìm cách phá thế bế tắc ngoại giao bằng tiếp xúc trực tiếp thay vì qua trung gian. Theo nội dung được Axios dẫn lại, Phó Tổng thống JD Vance và Bộ trưởng Tài chính Scott Bessent ký tên trong thông điệp đề ngày 5/12, nói Mỹ sẽ không còn trao đổi qua các bên trung gian nữa và hai nước cần liên lạc trực tiếp trong vòng vài ngày nếu muốn tránh leo thang, thoát khỏi trạng thái hiện nay là không hòa bình cũng chẳng chiến tranh. Bức thư khẳng định ông Trump đã ủy quyền cho hai ông đại diện cho lập trường thống nhất của chính phủ Mỹ, Washington đã có kế hoạch thúc đẩy đàm phán và sẵn sàng trình bày thẳng với nhà đàm phán Iran, nhưng cũng nói rõ Tehran sẽ không được nới lỏng ngay các biện pháp trừng phạt hay phong tỏa. Phía Mỹ còn yêu cầu Iran chỉ định rõ ai sẽ đại diện cho lập trường thống nhất của nước này khi hồi đáp.",
+            "Một quan chức cấp cao Iran xác nhận với Reuters rằng Washington đã gửi đề nghị đàm phán trực tiếp từ ba tuần trước, trong thư có kèm một số WhatsApp để phía Iran liên lạc thẳng, nhưng Tehran tới nay chưa trả lời. Hãng tin Fars của Iran cũng xác nhận thư được chuyển qua ba đầu mối trung gian và cho rằng Iran đã phớt lờ đề nghị này. Bức thư được soạn sau hai cuộc gặp tại Nhà Trắng ngày 3/12: một với quan chức cấp cao Qatar và Các Tiểu vương quốc Arab Thống nhất về kênh liên lạc với Tehran, một với doanh nhân gốc Ấn Độ Gaurav Srivastava, người được Nhà Trắng xác nhận từng làm kênh liên lạc không chính thức với Iran. Một số bên trung gian, trong đó có Qatar, được cho là dè dặt và không muốn chuyển bức thư, khiến tới nay vẫn chưa rõ thư tới tay Tehran bằng đường nào. Nhà Trắng, văn phòng phó tổng thống và Bộ Tài chính Mỹ chưa bình luận về thông tin này.",
+            "Đề nghị được đưa ra khi Washington và Tehran vẫn bất đồng sâu sắc về chương trình hạt nhân của Iran và các bảo đảm an ninh, trong lúc nguy cơ giao tranh bùng lại vẫn treo trên eo biển Hormuz, tuyến vận chuyển dầu mỏ sống còn của thế giới. Ông Trump nói sẽ quyết định các bước tiếp theo trong năm mới, đồng thời cho biết sau cuộc gặp Thủ tướng Israel Gadi Eisenkot tuần trước rằng Mỹ chưa có kế hoạch hành động quân sự ngay với Iran. Cùng ngày 27/12, người đứng đầu Tổ chức Năng lượng Nguyên tử Iran Mohammad Eslami tuyên bố hoạt động hạt nhân của nước này vẫn tiếp tục mạnh hơn trước, không đàm phán với bất kỳ bên nào về việc chuyển urani làm giàu ra nước ngoài và lãnh đạo tối cao chưa cho phép đàm phán với Mỹ về chương trình hạt nhân. Sự im lặng của Tehran trước bức thư, cộng với lập trường cứng rắn đó, cho thấy khoảng cách giữa hai bên vẫn rất lớn dù Washington đã chủ động mở kênh trực tiếp."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.jpost.com/middle-east/article-919520",
+              "ten": "The Jerusalem Post (dẫn Axios)"
+            },
+            {
+              "link": "https://www.arabnews.com/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-3017909",
+              "ten": "Arab News"
+            }
+          ],
+          "tieuDe": "Mỹ gửi thư đề nghị đàm phán trực tiếp với Iran kèm số WhatsApp, Tehran chưa hồi đáp"
+        },
         {
           "tieuDe": "Israel dội bom thung lũng Bekaa sau cảnh báo sơ tán đầu tiên từ tháng 9, Lebanon tố leo thang nguy hiểm",
           "baiViet": [
@@ -54,28 +76,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Boko Haram tấn công vùng hồ Chad, 56 binh sĩ Chad thiệt mạng"
-        },
-        {
-          "tieuDe": "Tên lửa lại dội xuống Kyiv chỉ ít lâu sau khi lệnh ngừng bắn Giáng sinh hết hạn",
-          "baiViet": [
-            "Chỉ khoảng một giờ sau khi thỏa thuận ngừng bắn 48 giờ dịp Giáng sinh hết hiệu lực lúc 23 giờ 01 ngày 25/12 theo giờ Kyiv, thủ đô Ukraine lại vang tiếng nổ. Thị trưởng Vitali Klitschko cho biết thành phố bị tấn công bằng tên lửa đạn đạo vào rạng sáng 26/12, kêu gọi người dân xuống hầm trú ẩn, trong khi một cơ sở hạ tầng bị trúng đòn khiến nguồn nước bị cắt ở toàn bộ bờ trái sông Dnipro và một phần bờ phải. Cơ quan khẩn cấp Ukraine ghi nhận một người thiệt mạng và 13 người phải nhập viện, một tòa nhà dân cư năm tầng ở quận Dnipro bị hư hại.",
-            "Không quân Ukraine cho biết từ khi lệnh ngừng bắn kết thúc tới sáng 26/12, Nga đã phóng tên lửa đạn đạo cùng 73 máy bay không người lái tấn công tầm xa nhằm vào Kyiv và một số khu vực như Zaporizhzhia, Donetsk, trong đó 56 chiếc drone bị bắn hạ. Bộ Quốc phòng Nga xác nhận đã đánh vào một nhà máy nhiệt điện kết hợp ở Kyiv với lý do cơ sở này cấp điện cho hoạt động sản xuất quân sự, đồng thời nói đã chặn 87 drone của Ukraine trên lãnh thổ Nga và bán đảo Crimea sau khi thỏa thuận hết hạn.",
-            "Đợt ngừng bắn do Mỹ làm trung gian là đợt đầu tiên trong ba đợt tạm dừng 48 giờ dự kiến cho mùa lễ, tiếp theo là dịp Năm mới và Giáng sinh Chính thống giáo đầu tháng 1. Trong hai ngày tạm lắng, các vụ tấn công quy mô lớn giảm rõ rệt dù hai bên vẫn cáo buộc nhau vi phạm, và Ukraine cùng các nước châu Âu từng kêu gọi kéo dài thỏa thuận nhưng Moscow từ chối. Việc giao tranh nối lại gần như ngay lập tức cho thấy các khoảng lặng ngắn ngủi chỉ mang tính nhân đạo tạm thời, chưa mở ra bước ngoặt cho một lệnh ngừng bắn bền vững."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
-            },
-            {
-              "ten": "Associated Press (AP)",
-              "link": "https://www.khsu.org/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-            },
-            {
-              "ten": "AFP qua Times of Israel",
-              "link": "https://www.timesofisrael.com/russian-missiles-strike-kyiv-as-christmas-truce-ends/amp/"
-            }
-          ]
         }
       ]
     },
@@ -83,6 +83,28 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Nhật Bản khép lại năm 2026 với một con số gây choáng về an ninh dữ liệu: hơn 630 triệu hồ sơ cá nhân có thể đã bị lộ do các vụ truy cập trái phép vào hệ thống của doanh nghiệp và tổ chức trong nước, gấp 19 lần mức khoảng 33 triệu hồ sơ của năm trước. Khảo sát của công ty an ninh mạng Macnica, công bố ngày 27/12, thống kê 642 vụ việc được công khai từ tháng 1 tới ngày 14/12, trong đó rò rỉ đã được xác nhận hoặc bị nghi ngờ, với tổng số hồ sơ bị ảnh hưởng lên tới 637,92 triệu. Nạn nhân trải rộng từ các tập đoàn công nghệ thông tin, tài chính lớn tới doanh nghiệp vừa và nhỏ cùng chính quyền địa phương. Chỉ riêng vài vụ trong hai tháng cuối năm đã cho thấy quy mô: công ty phân tích dữ liệu Plaid thông báo dữ liệu của 2.200 khách hàng có thể bị lộ, nhà bán lẻ thời trang trực tuyến Zozo dùng nền tảng của Plaid xác nhận khoảng 29,24 triệu hồ sơ cá nhân bị rò rỉ, còn nhà cung cấp dịch vụ gửi thư điện tử Arara cho biết khoảng 82 triệu hồ sơ của 369 khách hàng, gồm cả địa chỉ email, đã bị lộ.",
+            "Đà tăng không diễn ra đều mà bùng lên dữ dội từ mùa thu. Số liệu Macnica công bố đầu tháng 12 cho thấy lượng hồ sơ có thể bị lộ là khoảng 78 triệu trong tháng 9, vọt lên 310 triệu trong tháng 10 rồi 114 triệu trong tháng 11, trong khi số vụ việc được báo cáo tăng từ 37 vụ tháng 9 lên 176 vụ tháng 10 và 210 vụ tháng 11. Nhiều vụ tấn công nhắm vào hệ thống của các nhà thầu phụ thay vì doanh nghiệp chính, và giới chuyên gia cho rằng phần lớn các đợt tấn công có sử dụng trí tuệ nhân tạo, giúp tin tặc rà tìm lỗ hổng trên diện rộng nhanh và rẻ hơn, chuyển từ đánh có mục tiêu sang tấn công tràn lan. Một phần dữ liệu bị đánh cắp được cho là đã bị rao bán trên mạng tối hoặc dùng cho các chiêu lừa đảo qua email, chẳng hạn thư giả mạo khách sạn gửi tới khách từng đặt phòng.",
+            "Ngay cả hệ thống công cũng không đứng ngoài làn sóng này. Ngày 25/12, chính phủ Nhật Bản cho biết dữ liệu cá nhân của khoảng 300.000 người có thể đã bị lộ sau vụ tấn công vào Mynaportal, cổng dịch vụ trực tuyến dùng để khai thuế và làm thủ tục hành chính của hàng triệu người. Phần lớn dữ liệu bị lộ là tên và địa chỉ, nhưng khoảng 9.000 số định danh cá nhân cùng 11.000 số tài khoản ngân hàng cũng có thể đã bị xâm phạm, trên tổng số khoảng 87 triệu người đăng ký hệ thống; cổng này đã phải ngừng hoạt động gần một tuần và dự kiến khôi phục trong tháng 1. Chuyên gia của Macnica gọi năm 2026 là bước ngoặt quan trọng nhất trong lịch sử an ninh mạng, cảnh báo thiệt hại sẽ còn tăng trong năm 2027 vì doanh nghiệp không kịp thích ứng với thủ đoạn tấn công thay đổi quá nhanh, đồng thời khuyến nghị giảm tối đa số hệ thống phơi ra internet và dùng chính AI để phát hiện, xử lý rủi ro."
+          ],
+          "nguon": [
+            {
+              "link": "https://english.kyodonews.net/articles/-/95715",
+              "ten": "Kyodo News"
+            },
+            {
+              "link": "https://www.nhk.or.jp/nhkworld/news/20261204de86455/",
+              "ten": "NHK World-Japan"
+            },
+            {
+              "link": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026",
+              "ten": "Channel NewsAsia (CNA)"
+            }
+          ],
+          "tieuDe": "Nhật Bản có thể đã lộ hơn 637 triệu hồ sơ cá nhân trong năm 2026, gấp 19 lần năm trước"
+        },
         {
           "tieuDe": "Anh thúc châu Âu mở khóa 223 tỷ bảng tài sản Nga đóng băng trong G7 để cấp vốn cho Ukraine",
           "baiViet": [
@@ -126,28 +148,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Tàu chiến Mỹ xuất hiện gần Cuba khi ông Trump cân nhắc hành động quân sự"
-        },
-        {
-          "tieuDe": "Nhật Bản tăng 57% chi phí đóng quân của Mỹ, lên mức kỷ lục 1,66 nghìn tỷ yên trong 5 năm",
-          "baiViet": [
-            "Chính phủ Nhật Bản ngày 25/12 thông báo sẽ chi tổng cộng 1,66 nghìn tỷ yên, tương đương hơn 10 tỷ USD, cho lực lượng Mỹ đồn trú tại nước này trong giai đoạn 5 năm tài khóa 2027-2031. Con số này tăng 57% so với mức khoảng 1,06 nghìn tỷ yên của thỏa thuận hiện tại, đưa chi phí bình quân lên khoảng 332 tỷ yên mỗi năm, trong bối cảnh Washington gây sức ép để các đồng minh gánh thêm chi phí quốc phòng. Thỏa thuận mới dự kiến có hiệu lực từ 1/4/2027 sau khi Quốc hội Nhật Bản thảo luận đầu năm tới.",
-            "Khoản hỗ trợ nước chủ nhà của Tokyo bao gồm lương cho nhân viên Nhật Bản làm việc tại các căn cứ Mỹ, tiền điện nước, bảo trì, cùng 391,4 tỷ yên tăng khả năng chống chịu của căn cứ khi bị tấn công và các khoản cho huấn luyện, di dời hoạt động tập trận nhằm giảm gánh nặng cho Okinawa. Ngoài ra, Nhật Bản sẽ chi tối đa 225 tỷ yên xây tòa nhà trụ sở mới cho Lực lượng Mỹ tại Nhật Bản trong giai đoạn 2030-2034, hướng tới phối hợp chặt hơn với Bộ Chỉ huy Tác chiến Liên hợp của Lực lượng Phòng vệ Nhật Bản.",
-            "Ngoại trưởng Toshimitsu Motegi nhấn mạnh việc duy trì hiện diện quân sự ổn định của Mỹ và tăng năng lực răn đe của liên minh Nhật - Mỹ là thiết yếu khi môi trường an ninh khu vực ngày càng phức tạp. Quyết định được đưa ra cùng ngày nội các Nhật Bản thông qua ngân sách kỷ lục cho năm tài khóa tới, cho thấy Tokyo sẵn sàng chi mạnh hơn cho quốc phòng, dù phía Mỹ ban đầu từng đề xuất mức đóng góp cao hơn nhiều, có lúc tới 3 nghìn tỷ yên."
-          ],
-          "nguon": [
-            {
-              "ten": "Kyodo News",
-              "link": "https://english.kyodonews.net/articles/-/95583"
-            },
-            {
-              "ten": "The Japan Times",
-              "link": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/"
-            },
-            {
-              "ten": "Nikkei Asia (Kyodo)",
-              "link": "https://asia.nikkei.com/politics/defense/japan-raises-u.s.-troop-support-to-record-10bn-over-five-years"
-            }
-          ]
         }
       ]
     },
@@ -155,6 +155,28 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Bộ Thương mại Trung Quốc ngày 27/12 thông báo đã hoàn thành đúng hạn hai cuộc điều tra về các rào cản thương mại của Mỹ và đã đi tới kết luận cuối cùng theo quy định pháp luật, nhưng chưa công bố nội dung mà chỉ nói sẽ thông báo vào thời điểm thích hợp. Cuộc điều tra thứ nhất xem xét các biện pháp của Washington mà Bắc Kinh cho là phá vỡ chuỗi công nghiệp và chuỗi cung ứng toàn cầu, cuộc thứ hai nhắm vào những hành động bị coi là cản trở thương mại sản phẩm xanh. Người phát ngôn bộ này khẳng định cả hai cuộc điều tra được tiến hành công bằng, khách quan và minh bạch theo Luật Ngoại thương cùng các quy định về điều tra rào cản thương mại nước ngoài của Trung Quốc. Việc giữ kín kết luận khiến bước đi tiếp theo của Bắc Kinh, từ biện pháp đáp trả tới việc dùng kết quả làm đòn bẩy đàm phán, vẫn là ẩn số.",
+            "Hai cuộc điều tra được mở ngày 27/3 năm nay như một động thái đáp trả tương xứng sau khi Washington khởi động hai cuộc điều tra theo Mục 301 nhắm vào Trung Quốc trong cùng tháng. Phía Mỹ khi đó mở một cuộc điều tra về tình trạng dư thừa năng lực công nghiệp đối với 16 nền kinh tế, trong đó có Trung Quốc, và một cuộc điều tra khác liên quan tới cáo buộc không ngăn chặn hiệu quả hàng hóa sản xuất bằng lao động cưỡng bức, bao trùm tới 60 nền kinh tế. Bắc Kinh ban đầu dự kiến kết thúc điều tra trong sáu tháng, nhưng tới ngày 27/9 đã gia hạn thêm ba tháng, đẩy hạn chót tới đúng ngày 27/12. Như vậy, hai bên đã dành gần trọn năm 2026 để dựng hồ sơ pháp lý chống lại các biện pháp thương mại của nhau, song song với các vòng đàm phán giảm căng thẳng.",
+            "Thời điểm công bố rất đáng chú ý: chỉ vài ngày trước, hai nền kinh tế lớn nhất thế giới vừa gia hạn thỏa thuận đình chiến thương mại thêm sáu tháng, tới ngày 10/7. Thỏa thuận này giúp hạ nhiệt nguy cơ áp thuế mới ngay lập tức, nhưng không xóa được rủi ro xung đột mới về công nghệ và thuế quan, nhất là khi Bắc Kinh đang cân nhắc đáp trả đạo luật mới của Mỹ nhằm hạn chế quyền tiếp cận chip trí tuệ nhân tạo tiên tiến của Trung Quốc. Trong bối cảnh đó, việc Trung Quốc tuyên bố đã có kết luận cuối cùng nhưng chưa tung ra được giới quan sát nhìn như một cách giữ lá bài trong tay: Bắc Kinh vừa chứng tỏ sẵn sàng đáp trả bằng công cụ pháp lý của mình, vừa tránh làm đổ vỡ đình chiến ngay trước thềm năm mới. Thị trường và các đối tác thương mại vì thế sẽ phải chờ xem kết luận được công bố khi nào, và liệu nó có đi kèm biện pháp trừng phạt cụ thể hay không."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://global.chinadaily.com.cn/a/202612/27/WS6b30f5cbe4b03ebf851a497c.html",
+              "ten": "China Daily"
+            },
+            {
+              "link": "https://www.businesstimes.com.sg/international/china-completes-us-trade-barrier-probes-holds-back-findings",
+              "ten": "The Business Times (Singapore)"
+            }
+          ],
+          "tieuDe": "Trung Quốc kết thúc hai cuộc điều tra rào cản thương mại của Mỹ nhưng chưa công bố kết luận"
+        },
         {
           "tieuDe": "Tổng thống Brazil Lula trở lại Davos sau 20 năm, mang thông điệp đa phương và bài toán đầu tư",
           "baiViet": [
@@ -198,28 +220,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Cháy viện dưỡng lão ở Brazil đêm Giáng sinh, ít nhất 14 người thiệt mạng"
-        },
-        {
-          "tieuDe": "Hàn Quốc khởi động đóng tàu ngầm hạt nhân, đàm phán nhập nhiên liệu urani từ Mỹ",
-          "baiViet": [
-            "Tổng thống Hàn Quốc Lee Jae Myung ngày 26/12 tuyên bố nước này đã bắt đầu quá trình đóng tàu ngầm chạy bằng năng lượng hạt nhân bằng công nghệ trong nước, hiện đang bảo đảm ngân sách và khởi động thiết kế chi tiết. Phát biểu được đưa ra sau cuộc họp thứ ba của tổ công tác liên ngành về dự án, với mục tiêu chính thức triển khai thiết kế chi tiết và giai đoạn đóng tàu từ năm 2027. Seoul dự kiến hạ thủy chiếc đầu tiên vào giữa những năm 2030 và đưa vào biên chế sau cuối thập niên đó.",
-            "Điểm then chốt còn lại là nhiên liệu: theo thỏa thuận hạt nhân song phương, Hàn Quốc phải nhập urani làm giàu từ Mỹ để vận hành lò phản ứng trên tàu. Ông Lee cho biết thỏa thuận đạt được với Tổng thống Mỹ Donald Trump tại Gyeongju tháng 10/2025 đã cho phép dùng vật liệu hạt nhân cho tàu ngầm, và hai bên đang thảo luận thủ tục nhập nhiên liệu, đồng thời Seoul tham vấn Cơ quan Năng lượng Nguyên tử Quốc tế và trình Quốc hội dự luật liên quan. Hai nhà lãnh đạo cũng đã trao đổi lại vấn đề này khi gặp nhau tại Florida ngày 18/12.",
-            "Dự án tàu ngầm tấn công mang vũ khí thông thường nhưng chạy bằng năng lượng hạt nhân được Seoul công bố hồi tháng 5 nhằm tăng cường phòng thủ hải quân trước Triều Tiên, nước cũng đang phát triển tàu ngầm hạt nhân và tên lửa đạn đạo phóng từ tàu ngầm. Với vị thế cường quốc đóng tàu toàn cầu, Hàn Quốc khẳng định đủ khả năng tự chế tạo thân tàu và hệ thống, song tiến độ cuối cùng vẫn phụ thuộc vào việc bảo đảm nguồn nhiên liệu và các thủ tục pháp lý với Washington."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/"
-            },
-            {
-              "ten": "Yonhap News Agency",
-              "link": "https://en.yna.co.kr/view/AEN20261226001400315?section=national/defense"
-            },
-            {
-              "ten": "The Korea Times",
-              "link": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue"
-            }
-          ]
         }
       ]
     }
