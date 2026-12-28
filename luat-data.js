@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "27/12/2026",
+  capNhat: "28/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -11889,6 +11889,168 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "Medexpress (dẫn nguồn Prezydent.pl) — Tổng thống ký luật, cấm bán 22–6, nâng phạt, lộ trình 2027–2028",
             "link": "https://www.medexpress.pl/ochrona-zdrowia/koniec-alkoholowych-promocji-i-nocnej-sprzedazy-prezydent-podpisal-ustawe/"
+        }
+    ]
+},
+{
+    "id": "kh-tuoc-quoc-tich-phan-quoc-2025",
+    "nuoc": "kh",
+    "tieuDe": "Campuchia: từ 05/09/2025, phản quốc hoặc cấu kết nước ngoài có thể bị tước cả quốc tịch gốc",
+    "tomTat": "Chỉ trong chưa đầy ba tháng, Campuchia sửa Điều 33 Hiến pháp rồi sửa Luật Quốc tịch (ký 05/09/2025, hiệu lực ngay) để cho phép tước quốc tịch — kể cả quốc tịch gốc — của người từ 18 tuổi bị coi là phản quốc, cấu kết với nước ngoài hoặc gây hại an ninh quốc gia, nếu người đó có hoặc có thể có quốc tịch khác. Tính đến tháng 11/2025, chính phủ nói chưa tước quốc tịch của ai.",
+    "ngay": "28/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Royal_Palace%2C_Phnom_Penh_Cambodia_1.jpg/960px-Royal_Palace%2C_Phnom_Penh_Cambodia_1.jpg",
+    "muc": [
+        {
+            "h": "Từ điều cấm trong Hiến pháp thành luật tước quốc tịch trong chưa đầy ba tháng",
+            "p": [
+                "Trước năm 2025, Điều 33 Hiến pháp Campuchia cấm tước quốc tịch của công dân. Ngày 27/06/2025, Chủ tịch Thượng viện Hun Sen — cựu Thủ tướng — tuyên bố đã chỉ đạo Bộ trưởng Tư pháp nghiên cứu việc tước quốc tịch những người 'đứng về phía nước ngoài để hại đất nước'. Hội đồng Hiến pháp phê duyệt sửa đổi ngày 02/07/2025, Quốc hội thông qua nhất trí ngày 11/07/2025, Thượng viện tán thành ngày 15/07/2025 và Nhà vua ký ban hành cuối tháng 7/2025: Điều 33 mới ghi việc có, mất và tước quốc tịch Khmer do luật quy định.",
+                "Luật thi hành đi rất nhanh: Quốc hội thông qua sửa đổi Luật Quốc tịch ngày 25/08/2025 với 120/120 nghị sĩ có mặt bỏ phiếu thuận, Thượng viện thông qua ngày 01/09/2025, và ngày 05/09/2025 ông Hun Sen — với tư cách quyền nguyên thủ quốc gia trong lúc Nhà vua sang Trung Quốc chữa bệnh — ký ban hành (Sắc lệnh hoàng gia số 0925/030), luật có hiệu lực ngay khi ký. Văn bản sửa 7 điều (1, 7, 16, 27, 28, 29 và 34) của Luật Quốc tịch 2018, trong đó Điều 29 hoàn toàn mới là điều khoản tước quốc tịch."
+            ]
+        },
+        {
+            "h": "Điều 29 mới: những căn cứ nào bị tước, điều kiện nào bảo vệ người chỉ có một quốc tịch",
+            "p": [
+                "Theo Điều 29, quốc tịch Campuchia có thể bị tước khi người đó: phạm tội phản quốc hoặc cấu kết với người nước ngoài gây hại lợi ích cốt lõi của Vương quốc Campuchia; có hành vi gây hại chủ quyền, toàn vẹn lãnh thổ hoặc an ninh quốc gia; bị kết án trọng tội hoặc khinh tội liên quan đến xúc phạm Nhà vua, ảnh hưởng an ninh quốc gia hoặc khủng bố; tự nguyện gia nhập quân đội nước ngoài hoặc làm quan chức nước ngoài; hoặc có được quốc tịch Campuchia bằng gian lận, thông tin sai sự thật. Luật áp dụng cho công dân sống trong nước lẫn ở nước ngoài, gồm cả người nhập tịch và người song tịch.",
+                "Với quốc tịch gốc (sinh ra đã là người Campuchia), luật đặt hai điều kiện: người bị tước phải từ 18 tuổi trở lên và phải đang có quốc tịch khác, hoặc có căn cứ tin cậy là có thể có quốc tịch hay sự bảo hộ của nước ngoài. Việc tước thực hiện bằng sắc lệnh hoàng gia theo đề nghị của một ủy ban quốc gia lập bằng nghị định phụ; nghị định hướng dẫn thi hành Luật Quốc tịch được công bố ngày 22/01/2026. Cùng đợt sửa đổi, người có quốc tịch qua hôn nhân hoặc nhập tịch phải tuyên thệ trước Tòa án Tối cao trước khi được cấp căn cước, hộ chiếu, và người có quốc tịch khác được tự nguyện từ bỏ quốc tịch Campuchia, kể cả từ bỏ theo hộ gia đình.",
+                "Điểm gây tranh cãi nhất nằm ở cụm 'có thể có quốc tịch khác': các tổ chức xã hội dân sự Campuchia cho rằng chỉ cần cơ quan chức năng 'tin' người đó xin được quốc tịch nước ngoài là đủ, nên trên thực tế vẫn có thể tạo ra người vô quốc tịch."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/20171126_Angkor_Wat_4712_DxO.jpg/960px-20171126_Angkor_Wat_4712_DxO.jpg"
+        },
+        {
+            "h": "Chính phủ nói 'chỉ kẻ phản quốc', giới nhân quyền cảnh báo nguy cơ vô quốc tịch",
+            "p": [
+                "Bộ trưởng Nội vụ Sar Sokha trấn an rằng luật 'chỉ áp dụng cho kẻ phản quốc', người phát ngôn Bộ Nội vụ Touch Sokhak nói rõ công dân Campuchia và lao động ở nước ngoài bình thường không bị tước, chỉ người cấu kết với bên ngoài gây hại lợi ích quốc gia trong lúc xung đột mới thuộc diện này — bối cảnh lúc đó là căng thẳng biên giới với Thái Lan. Ông Hun Sen lập luận 9 trong 10 nước ASEAN đã có luật tước quốc tịch tương tự, Campuchia là ngoại lệ duy nhất (đây là phát biểu của ông trước Thượng viện).",
+                "Ngược lại, Human Rights Watch và liên minh khoảng 50 tổ chức phi chính phủ Campuchia cảnh báo các thuật ngữ như 'phản quốc', 'cấu kết với nước ngoài', 'gây hại an ninh quốc gia' quá mơ hồ, dễ bị dùng để nhắm vào nhà hoạt động, nhà báo, chính trị gia đối lập; mất quốc tịch đồng nghĩa mất nền tảng của quyền sở hữu đất, khám chữa bệnh, học hành, kết hôn, làm việc hợp pháp và đi lại. Tháng 11/2025, ông Hun Sen xác nhận Campuchia chưa tước quốc tịch của bất kỳ ai, đồng thời cảnh báo luật có thể được áp dụng với người xúc phạm, làm nhụt chí quân đội hoặc phản quốc."
+            ]
+        },
+        {
+            "h": "Người Việt liên quan cần lưu ý điều gì",
+            "p": [
+                "Luật này chỉ tước quốc tịch Campuchia, không động tới quốc tịch Việt Nam. Nhóm cần để ý là người Việt đã nhập tịch Campuchia, người song tịch Việt – Campuchia sinh sống, làm ăn tại Campuchia: nếu bị kết án về các tội nêu ở Điều 29, họ có thể mất quốc tịch Campuchia bằng sắc lệnh hoàng gia, và việc còn quốc tịch Việt Nam chính là điều kiện khiến việc tước quốc tịch gốc khả thi theo luật. Bài viết tổng hợp từ Human Rights Watch, Khmer Times, CamboJA News và bản tin pháp lý Andersen tại Campuchia, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Human Rights Watch (01/09/2025) — Quốc hội thông qua 25/08/2025, sửa Điều 33 Hiến pháp, nguy cơ vô quốc tịch",
+            "link": "https://text.hrw.org/news/2025/09/01/cambodia-revised-law-endangers-citizenship"
+        },
+        {
+            "ten": "Khmer Times (08/09/2025) — luật ký thứ Sáu 05/09/2025, hiệu lực ngay, sửa các Điều 1, 7, 16, 27, 28, 29, 34",
+            "link": "https://www.khmertimeskh.com/501752774/citizenship-law-amendments-come-into-force/"
+        },
+        {
+            "ten": "CamboJA News (08/09/2025) — căn cứ tước quốc tịch Điều 29, điều kiện từ 18 tuổi và có quốc tịch khác",
+            "link": "https://cambojanews.com/enforcement-of-nationality-law-to-strip-khmer-citizenship-in-effect-now/"
+        },
+        {
+            "ten": "Andersen Campuchia, bản tin pháp lý 09/2025 — Sắc lệnh hoàng gia 0925/030 ngày 05/09/2025, tuyên thệ trước Tòa án Tối cao",
+            "link": "https://kh.Andersen.com/wp-content/uploads/2025/02/September-2025-Andersen-in-Cambodia-Legislative-Developments-Digest.pdf"
+        }
+    ]
+},
+{
+    "id": "ph-cam-pogo-ra12312-2025",
+    "nuoc": "ph",
+    "tieuDe": "Philippines cấm hẳn POGO bằng luật RA 12312: tổ chức cá cược offshore 6–12 năm tù, người nước ngoài trục xuất vĩnh viễn",
+    "tomTat": "Đạo luật Chống POGO 2025 (Republic Act 12312, ký 23/10/2025) biến lệnh cấm hành chính thành luật: mọi giấy phép cá cược offshore bị thu hồi vĩnh viễn, visa và giấy phép lao động của người làm cho POGO bị hủy, tuyển người cho POGO bị coi là buôn người. Vi phạm bị phạt 6–8 năm tù lần đầu, tới 10 năm 1 ngày–12 năm và 30–50 triệu peso lần thứ ba; người nước ngoài mãn hạn tù bị trục xuất và cấm nhập cảnh vĩnh viễn.",
+    "ngay": "28/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_25-26_HDR.jpg/960px-Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_25-26_HDR.jpg",
+    "muc": [
+        {
+            "h": "Từ tuyên bố cấm trong diễn văn 2024 thành đạo luật 2025",
+            "p": [
+                "POGO là các công ty cá cược trực tuyến đặt tại Philippines nhưng chỉ phục vụ người chơi ở nước ngoài, từng được cấp phép và đóng thuế theo Đạo luật 11590 năm 2021. Trong diễn văn Thông điệp Quốc gia năm 2024, Tổng thống Ferdinand Marcos Jr. ra lệnh chấm dứt hoạt động POGO, cáo buộc ngành này đã trượt sang lừa đảo tài chính, rửa tiền, mại dâm, buôn người, bắt cóc, tra tấn, thậm chí giết người; lệnh hành pháp sau đó yêu cầu mọi POGO dừng hoạt động trước 31/12/2024.",
+                "Đạo luật Chống POGO 2025 (Republic Act No. 12312) được Thượng viện thông qua ngày 09/06/2025, Hạ viện chấp thuận ngày 11/06/2025 và Tổng thống ký ngày 23/10/2025, bãi bỏ luôn Đạo luật 11590 về thuế POGO. Luật có hiệu lực 15 ngày sau khi công bố trên Công báo hoặc báo phát hành toàn quốc (bản đăng báo Manila Bulletin ngày 29/10/2025), và quy định hướng dẫn phải ban hành trong 60 ngày nhưng thiếu hướng dẫn không cản trở việc thi hành ngay."
+            ]
+        },
+        {
+            "h": "Cấm toàn diện: vận hành, nhận cược, cho thuê nhà, tuyển người đều là tội",
+            "p": [
+                "Điều 4 cấm mọi hình thức: thành lập, vận hành cá cược offshore tại Philippines (kể cả trong khu kinh tế đặc biệt, cảng tự do); nhận cược; làm nhà cung cấp nội dung hoặc dịch vụ cho POGO; lập 'hub' POGO; đưa vào, sử dụng hay tàng trữ thiết bị cá cược POGO. Hành vi tiếp tay cũng bị cấm: lập công ty để che giấu hoạt động, cấp giấy tờ tùy thân, hộ chiếu, giấy phép giả; cho thuê nhà, tòa nhà, phương tiện, hệ thống máy tính, nền tảng số cho POGO; đưa đón người không có giấy tờ đi lại hợp lệ ra vào nước này để phục vụ hoạt động bị cấm.",
+                "Điều 5 thu hồi vĩnh viễn mọi giấy phép POGO do PAGCOR, các ban quản lý khu kinh tế đặc biệt, TIEZA, cảng tự do đã cấp, đồng thời tước luôn quyền cấp phép mới của các cơ quan này; công ty có mục đích kinh doanh thuộc hành vi bị cấm phải sửa điều lệ trong 30 ngày kể từ ngày luật hiệu lực, nếu không giấy đăng ký bị coi như thu hồi. Điều 6 hủy vĩnh viễn giấy phép lao động người nước ngoài (AEP) và visa của người làm cho POGO, cấm cấp mới, người bị hủy visa bị trục xuất về nước nơi sinh hoặc nước mang quốc tịch — nhưng việc truy tố tội phạm đã gây ra được ưu tiên trước trục xuất. Vi phạm luật này là 'hành vi bất hợp pháp' nguồn của tội rửa tiền (Điều 8), còn tuyển, thuê, vận chuyển, chứa chấp người cho POGO bị cấm và bị xử như buôn người theo Đạo luật 10364 (Điều 9). Thuế và phí còn nợ tới ngày đóng cửa vẫn phải nộp, cơ quan thuế BIR vẫn kiểm tra truy thu (Điều 7)."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Poker_chips_2.jpg/960px-Poker_chips_2.jpg"
+        },
+        {
+            "h": "Khung phạt Điều 13: 6–12 năm tù, không án treo, tịch thu cả tòa nhà",
+            "p": [
+                "Vi phạm lần đầu: 6–8 năm tù và phạt 300.000–15 triệu peso; lần thứ hai: 8 năm 1 ngày–10 năm tù và phạt 15–30 triệu peso; lần thứ ba: 10 năm 1 ngày–12 năm tù và phạt 30–50 triệu peso, mức cụ thể do tòa quyết định. (Bản chép toàn văn trên trang Cục Tham khảo Lập pháp Thượng viện bị thiếu cụm '300.000 peso' ở lần đầu; đài truyền hình nhà nước PTV và báo Philippine Star đều ghi khung 300.000–15 triệu peso.) Nếu thủ phạm là pháp nhân, hình phạt áp lên người phụ trách như chủ tịch, tổng giám đốc, người hưởng lợi; công chức vi phạm chịu mức phạt tối đa, bị cách chức, cấm vĩnh viễn giữ chức vụ nhà nước và mất toàn bộ lương hưu.",
+                "Người nước ngoài phạm tội, sau khi mãn hạn tù sẽ bị trục xuất ngay và cấm nhập cảnh Philippines vĩnh viễn. Người bị kết án theo luật này không được hưởng án treo. Tòa nhà, cơ sở, thiết bị và tiền thu từ hoạt động POGO bị tịch thu cho nhà nước, thiết bị cá cược bị tiêu hủy; tài sản dùng vào hành vi bị cấm còn có thể bị tịch thu dân sự ngay cả khi chưa có vụ án hình sự, theo thủ tục của Tòa án Tối cao."
+            ]
+        },
+        {
+            "h": "Vì sao Philippines quyết cấm hẳn, và người lao động được xử lý ra sao",
+            "p": [
+                "Lý do chính thức là POGO gắn với lừa đảo mạng, rửa tiền và buôn người: thượng nghị sĩ Risa Hontiveros nhắc các vụ trẻ em bị ép bán dâm cho nhân viên POGO và các 'hub lừa đảo' gắn với cựu thị trưởng Bamban (Tarlac) Alice Guo đã bị cách chức. Luật lập Ủy ban Giám sát Hành chính do Ủy ban Chống Tội phạm có Tổ chức của Tổng thống (PAOCC) chủ trì cùng Bộ Tư pháp, Bộ Công nghệ Thông tin và Truyền thông, Bộ Nội vụ và Chính quyền địa phương, phải báo cáo Quốc hội hằng năm. Lao động Philippines bị mất việc vì lệnh cấm được Bộ Lao động (DOLE) hỗ trợ đào tạo lại, chuyển việc theo Điều 10. Bài viết tổng hợp từ toàn văn RA 12312, Philippine Star và PTV News, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Thượng viện Philippines, Cục Tham khảo Lập pháp — toàn văn Republic Act 12312 ký 23/10/2025 (Điều 4–15)",
+            "link": "https://ldr.senate.gov.ph/legislative-issuance/republic-act-no-12312"
+        },
+        {
+            "ten": "Philippine Star (30/10/2025) — Tổng thống ký luật cấm POGO, khung phạt 300.000–15 triệu peso lần đầu",
+            "link": "https://www.philstar.com/headlines/2025/10/30/2483535/marcos-signs-law-banning-pogos"
+        },
+        {
+            "ten": "PTV News (truyền hình nhà nước Philippines) — RA 12312 bãi bỏ RA 11590, khung phạt từng lần vi phạm",
+            "link": "https://ptvnews.ph/pbbm-signs-pogo-ban-into-law/"
+        }
+    ]
+},
+{
+    "id": "in-cam-game-online-tien-that-2026",
+    "nuoc": "in",
+    "tieuDe": "Ấn Độ cấm game online tiền thật từ 01/05/2026: tổ chức tới 3 năm tù, tái phạm 3–5 năm, người chơi không bị phạt",
+    "tomTat": "Đạo luật Khuyến khích và Quản lý Game Online 2025 (Đạo luật số 32/2025, phê chuẩn 22/08/2025, hiệu lực 01/05/2026) cấm mọi game online có tiền cược bất kể kỹ năng hay may rủi — gồm fantasy thể thao, poker, rummy ăn tiền — cùng quảng cáo và thanh toán cho chúng. Tổ chức hoặc xử lý tiền: tới 3 năm tù và/hoặc phạt tới 1 crore rupee; tái phạm 3–5 năm tù. Esports và game xã hội được phép, người chơi không bị phạt.",
+    "ngay": "28/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Taj-Mahal.jpg/960px-Taj-Mahal.jpg",
+    "muc": [
+        {
+            "h": "Thông qua trong ba ngày, tám tháng sau mới hiệu lực",
+            "p": [
+                "Dự luật được Hạ viện (Lok Sabha) thông qua ngay ngày trình 20/08/2025, Thượng viện (Rajya Sabha) thông qua 21/08/2025 và Tổng thống Droupadi Murmu phê chuẩn 22/08/2025 thành Đạo luật Khuyến khích và Quản lý Game Online 2025 (Đạo luật số 32/2025). Luật không hiệu lực ngay: ngày 22/04/2026 chính phủ thông báo Quy tắc Game Online 2026, lập Cơ quan Quản lý Game Online Ấn Độ trực thuộc Bộ Điện tử và Công nghệ Thông tin (MeitY), và ấn định 01/05/2026 là ngày cả đạo luật lẫn quy tắc có hiệu lực.",
+                "Lý do chính phủ đưa ra là quy mô thiệt hại: Bộ trưởng Điện tử và Công nghệ Thông tin Ashwini Vaishnaw nói trước Quốc hội khoảng 45 crore (450 triệu) người bị ảnh hưởng bởi game online tiền thật và đã mất hơn 20.000 crore rupee (200 tỷ rupee) — đây là con số chính phủ nêu khi trình dự luật."
+            ]
+        },
+        {
+            "h": "Cấm gì, cho phép gì: tiền cược là ranh giới, kỹ năng không cứu được",
+            "p": [
+                "Đạo luật chia game online thành ba nhóm: esports, game xã hội online và game tiền online. Điều 5 cấm cung cấp, hỗ trợ, xúi giục cung cấp game tiền online — tức game người chơi đóng phí, nạp tiền hay đặt cược với kỳ vọng thắng tiền — bất kể game dựa trên kỹ năng, may rủi hay cả hai. Điều này đưa fantasy thể thao ăn tiền, poker, rummy ăn tiền, cá cược và xổ số online vào cùng diện cấm, chấm dứt tranh luận 'game kỹ năng thì được phép' từng tồn tại nhiều năm. Điều 6 cấm làm hoặc gây ra quảng cáo game tiền online trên mọi phương tiện; Điều 7 cấm ngân hàng, tổ chức tài chính và mọi trung gian thanh toán xử lý giao dịch cho dịch vụ game tiền online.",
+                "Ngược lại, esports và game xã hội online (không tiền cược) được luật khuyến khích, do Cơ quan Quản lý Game Online phân loại, công nhận và đăng ký. Quan trọng với người dùng thường: đạo luật không có hình phạt cho người chỉ chơi game; hình phạt nhắm vào bên tổ chức, quảng cáo và xử lý dòng tiền."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Two_poker_cards_and_poker_chips_20170611.jpg/960px-Two_poker_cards_and_poker_chips_20170611.jpg"
+        },
+        {
+            "h": "Khung phạt Điều 9: bắt không cần lệnh, bảo lãnh không phải quyền",
+            "p": [
+                "Cung cấp game tiền online (vi phạm Điều 5) hoặc xử lý thanh toán cho nó (vi phạm Điều 7): tới 3 năm tù, hoặc phạt tới 1 crore rupee (10 triệu rupee), hoặc cả hai; đây là tội cảnh sát được bắt không cần lệnh tòa và bảo lãnh không phải quyền đương nhiên mà do tòa quyết định. Quảng cáo game tiền online (vi phạm Điều 6): tới 2 năm tù, hoặc phạt tới 50 lakh rupee (5 triệu rupee), hoặc cả hai.",
+                "Tái phạm bị nâng khung rõ rệt: cung cấp hoặc xử lý tiền lần thứ hai trở đi bị 3–5 năm tù và phạt 1–2 crore rupee; quảng cáo tái phạm bị 2–3 năm tù và phạt 50 lakh–1 crore rupee. Không tuân thủ chỉ đạo của chính phủ trung ương hoặc Cơ quan Quản lý bị phạt dân sự tới 10 lakh rupee (1 triệu rupee), kèm đình chỉ hoặc hủy đăng ký. Cơ quan Quản lý còn duy trì danh sách game tiền online, tiếp nhận khiếu nại và ban hành chỉ đạo với kho ứng dụng, nhà cung cấp internet, ngân hàng, mạng xã hội."
+            ]
+        },
+        {
+            "h": "Ngành fantasy sụp đổ trong 24 giờ, vụ kiện Tòa Tối cao chưa ngã ngũ",
+            "p": [
+                "Ngay trong 24 giờ sau khi Quốc hội thông qua, Dream11, My11Circle, Zupee, WinZO đồng loạt dừng dịch vụ tiền thật; Dream11 — nền tảng fantasy cricket lớn nhất Ấn Độ — phải chấm dứt tài trợ áo đấu đội tuyển cricket Ấn Độ (hợp đồng được báo chí Ấn Độ nêu khoảng 358 crore rupee) và sau đó chuyển hẳn sang nội dung thể thao, game xã hội miễn phí. Giới trong ngành cảnh báo người chơi có thể chuyển sang nền tảng offshore không phép.",
+                "Đạo luật đang bị kiện tại Tòa án Tối cao Ấn Độ (vụ Head Digital Works kiện Liên bang Ấn Độ, vụ chuyển giao TC(C) số 133/2025); tính đến cuối tháng 12/2026 chưa có phán quyết và lệnh cấm vẫn đang hiệu lực. Bài viết tổng hợp từ Taxmann, The Week và Economic Times (dẫn Reuters/PTI), chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Taxmann — Đạo luật Game Online 2025 hiệu lực 01/05/2026, Điều 5–9, khung phạt và vụ kiện Tòa Tối cao",
+            "link": "https://www.taxmann.com/post/blog/online-gaming-act-2025"
+        },
+        {
+            "ten": "The Week (30/08/2025) — thông qua 20–22/08/2025, 45 crore người bị ảnh hưởng, Dream11 dừng game tiền",
+            "link": "https://www.theweek.in/theweek/business/2025/08/30/real-money-gaming-impact-india.html"
+        },
+        {
+            "ten": "Economic Times (dẫn PTI/Reuters) — Dream11 bỏ fantasy tiền thật, chấm dứt tài trợ cricket",
+            "link": "https://economictimes.indiatimes.com/industry/media/entertainment/dream11-completes-pivot-from-fantasy-sports-to-global-sports-engagement-platform-drops-all-real-money-contests/articleshow/133562420.cms"
         }
     ]
 }
