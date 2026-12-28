@@ -5,12 +5,36 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Hai 28/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Hai 28/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Cuộc gặp giữa Tổng thống Mỹ Donald Trump và Tổng thống Ukraine Volodymyr Zelensky tại Mar-a-Lago, Florida, ngày Chủ nhật 27/12 khép lại mà tới sáng thứ Hai 28/12 vẫn chưa có thông báo về một văn bản được ký hay một thỏa thuận đã chốt. Trước cuộc gặp, ông Zelensky cho biết khung hòa bình 20 điểm — được rút gọn từ bản dự thảo 28 điểm trước đó — đã hoàn thiện khoảng 90%, còn thỏa thuận bảo đảm an ninh riêng giữa Ukraine và Mỹ cũng gần xong. Mục tiêu Kyiv đặt ra ở Florida là rà soát lại các dự thảo, bàn các thỏa thuận kinh tế phục vụ tái thiết và thử xem hai bên đã đủ gần để ký hay chưa, nhưng chính ông Zelensky cũng không hứa chắc sẽ có lễ ký ngay trong ngày.",
+            "Phần còn lại chưa thống nhất được lại chính là hai vấn đề khó nhất của cuộc chiến. Thứ nhất là lãnh thổ ở Donbas: Moskva muốn Ukraine rút khỏi những phần thuộc tỉnh Donetsk mà quân Nga chưa chiếm được, trong khi Kyiv muốn giao tranh dừng lại tại các tuyến hiện tại, hoặc nếu lập vùng phi quân sự thì phía Nga cũng phải rút lui tương ứng. Thứ hai là tương lai nhà máy điện hạt nhân Zaporizhzhia, nhà máy điện hạt nhân lớn nhất châu Âu, đang nằm trên tuyến đầu dưới sự kiểm soát của Nga mà chưa rõ bên nào sẽ vận hành sau một thỏa thuận. Ông Zelensky từng nói sẵn sàng đưa kế hoạch ra trưng cầu dân ý tại Ukraine nếu Nga đồng ý ngừng bắn trước, nhưng Nga không có mặt tại bàn đàm phán ở Florida nên mọi văn bản Mỹ–Ukraine vẫn cần câu trả lời từ Moskva.",
+            "Câu trả lời đầu tiên từ phía Nga sau cuộc gặp mang giọng điệu cứng rắn. Ngày 28/12, Ngoại trưởng Nga Sergei Lavrov nói với hãng tin nhà nước TASS rằng Moskva sẽ không đồng ý một lệnh ngừng bắn lâu dài với Ukraine, vì cho rằng Kyiv muốn khoảng lặng đó để tập hợp lại và khôi phục năng lực quân sự. Phát biểu này đáp lại đề xuất của ông Zelensky tuần trước về việc kéo dài đợt ngừng bắn 48 giờ đầu tiên trong kỳ nghỉ lễ thành hai tuần liên tục tới ngày 8/1, thay vì để giao tranh bùng lại giữa các đợt tạm dừng ngắn. Nga hiện chỉ cam kết ba đợt ngừng bắn ngắn quanh lễ Giáng sinh phương Tây, năm mới và Giáng sinh Chính thống giáo, trong đó đợt thứ hai dự kiến bắt đầu từ ngày 31/12.",
+            "Trong lúc ngoại giao chưa cho kết quả cụ thể, chiến sự trên thực địa vẫn tiếp diễn với cường độ cao ngay sau khi đợt ngừng bắn Giáng sinh đầu tiên hết hạn. Các quan chức Ukraine cho biết các đợt tấn công của Nga trong ngày Chủ nhật 27/12 đã khiến nhiều người thiệt mạng ở Donetsk, Kharkiv, Kyiv, Mykolaiv và một số tỉnh khác; số liệu giữa các hãng tin còn chênh nhau theo thời điểm cập nhật, từ 7–9 người theo các bản tin Reuters tới 12 người theo tổng hợp của Associated Press. Ông Zelensky nói Nga đã phóng hơn 1.750 máy bay không người lái tấn công và gần 1.000 bom dẫn đường chỉ trong một tuần, khoảng thời gian bao gồm cả 48 giờ ngừng bắn. Kyiv cũng tuyên bố đã đánh trúng một nhà máy linh kiện điện tử ở tỉnh Bryansk của Nga bằng các tên lửa do Ukraine tự sản xuất, trong khi phía Nga cho biết các cuộc tấn công của Ukraine làm bị thương một số người trong khu vực.",
+            "Sang ngày 28/12, các cuộc tấn công bằng máy bay không người lái tiếp tục ở miền nam nước Nga, với khoảng hai chục chiếc bị bắn hạ quanh Rostov-on-Don làm 6 người bị thương, và thêm 3 người phải tìm đến hỗ trợ y tế sau một vụ tấn công ở Nevinnomyssk thuộc vùng Stavropol, theo lời các thống đốc địa phương được Reuters dẫn lại. Reuters cho biết chưa thể kiểm chứng độc lập ngay các báo cáo này, và cả Nga lẫn Ukraine đều phủ nhận việc cố ý nhắm vào dân thường. Bức tranh tổng thể sau Florida vì thế vẫn là một khung hòa bình được mô tả là gần hoàn thiện trên giấy, nhưng hai nút thắt Donbas và Zaporizhzhia chưa được tháo, Moskva bác bỏ ngừng bắn lâu dài, và tiếng súng chỉ tạm lắng theo lịch nghỉ lễ chứ chưa dừng hẳn."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.reuters.com/world/ukrainian-drone-strikes-injure-9-southern-russia-officials-say-2026-12-28/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+              "ten": "South China Morning Post (dẫn Associated Press)"
+            }
+          ],
+          "tieuDe": "Sau cuộc gặp Trump–Zelensky ở Florida chưa có văn bản ký, Nga tuyên bố không chấp nhận ngừng bắn lâu dài"
+        },
         {
           "baiViet": [
             "Ngày 27/12, một bức thư bí mật của chính quyền Tổng thống Donald Trump gửi Iran đầu tháng này được tiết lộ, cho thấy Washington đang tìm cách phá thế bế tắc ngoại giao bằng tiếp xúc trực tiếp thay vì qua trung gian. Theo nội dung được Axios dẫn lại, Phó Tổng thống JD Vance và Bộ trưởng Tài chính Scott Bessent ký tên trong thông điệp đề ngày 5/12, nói Mỹ sẽ không còn trao đổi qua các bên trung gian nữa và hai nước cần liên lạc trực tiếp trong vòng vài ngày nếu muốn tránh leo thang, thoát khỏi trạng thái hiện nay là không hòa bình cũng chẳng chiến tranh. Bức thư khẳng định ông Trump đã ủy quyền cho hai ông đại diện cho lập trường thống nhất của chính phủ Mỹ, Washington đã có kế hoạch thúc đẩy đàm phán và sẵn sàng trình bày thẳng với nhà đàm phán Iran, nhưng cũng nói rõ Tehran sẽ không được nới lỏng ngay các biện pháp trừng phạt hay phong tỏa. Phía Mỹ còn yêu cầu Iran chỉ định rõ ai sẽ đại diện cho lập trường thống nhất của nước này khi hồi đáp.",
@@ -54,28 +78,6 @@ window.TIN_TUC = {
               "link": "https://www.straitstimes.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say?ref=latest"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Quân đội Chad cho biết một cuộc tấn công của Boko Haram nhằm vào đội tuần tra ở vùng hồ Chad, gần biên giới Niger, hôm 24/12 đã khiến 56 binh sĩ nước này thiệt mạng và 145 người bị thương, trong đó có 3 trường hợp nguy kịch. Giao tranh kéo dài khoảng 5 giờ, chỉ huy quân sự tại khu vực cũng bị thương. Đây được mô tả là một trong những vụ tấn công xuyên biên giới đẫm máu nhất gần đây của nhóm vũ trang có gốc tại Nigeria.",
-            "Phía Chad nói hơn 200 tay súng Boko Haram đã bị tiêu diệt, trong đó có 4 thủ lĩnh cấp cao, và 79 người khác bị thương; các con số này do quân đội Chad công bố và chưa được kiểm chứng độc lập. Ngày 26/12, Tổng thống Mahamat Idriss Deby tuyên bố nhóm tấn công đến từ Niger và đã rút trở lại nước này, đồng thời khẳng định lực lượng Chad đang truy đuổi và sẽ tiếp tục các chiến dịch truy quét.",
-            "Vụ việc làm dấy lên lo ngại về khoảng trống phối hợp an ninh quanh hồ Chad sau khi Niger tuyên bố rút khỏi lực lượng đặc nhiệm đa quốc gia được lập năm 2015 để chống Boko Haram và các nhóm vũ trang khác. Liên minh châu Phi kêu gọi một phản ứng khu vực mạnh mẽ, có phối hợp hơn, còn Tổng thống Pháp Emmanuel Macron lên án vụ tấn công và bày tỏ đoàn kết với Chad, trong bối cảnh Paris và N'Djamena gần đây nối lại hợp tác quân sự."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-              "ten": "The Straits Times (Reuters)"
-            },
-            {
-              "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-              "ten": "Al Jazeera"
-            },
-            {
-              "link": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-              "ten": "The Hindu (AP)"
-            }
-          ],
-          "tieuDe": "Boko Haram tấn công vùng hồ Chad, 56 binh sĩ Chad thiệt mạng"
         }
       ]
     },
@@ -83,6 +85,30 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Sáng thứ Hai 28/12, Nhật Bản đã thi hành án tử hình đối với hai tử tù, trong đó có Satoshi Uematsu, 36 tuổi, người từng đâm chết 19 cư dân tại nhà chăm sóc Tsukui Yamayuri En dành cho người khuyết tật trí tuệ ở Sagamihara, tỉnh Kanagawa, vào tháng 7/2016 và làm 26 người khác bị thương. Đây là một trong những vụ giết người hàng loạt đẫm máu nhất trong lịch sử Nhật Bản thời hậu chiến. Uematsu bị giam tại Trại tạm giam Tokyo, bản án tử hình của y được Tòa án quận Yokohama tuyên năm 2020 và trở thành chung thẩm sau khi chính y rút đơn kháng cáo mà các luật sư đã nộp thay.",
+            "Người thứ hai bị xử tử cùng ngày tại một trại giam ở Hiroshima là Shozo Nishiyama, 73 tuổi. Năm 1992, trong thời gian được thả có điều kiện sau một bản án trước đó về tội giết người cướp tài sản, Nishiyama đã giết một phụ nữ ngoài 80 tuổi sống một mình ở tỉnh Hiroshima rồi lấy đi sổ ngân hàng và tài sản của nạn nhân. Bộ trưởng Tư pháp Takashi Yamashita mô tả vụ án này là đặc biệt ác độc, thực hiện cùng đồng phạm vì những lý do ích kỷ gắn với khoản nợ cờ bạc lớn. Bản án tử hình của Nishiyama đã chung thẩm từ năm 2007, tức gần hai thập kỷ trước ngày thi hành án.",
+            "Tại cuộc họp báo công bố các vụ xử tử, Bộ trưởng Yamashita gọi vụ thảm sát năm 2016 là tội ác nghiêm trọng làm chấn động xã hội, nhấn mạnh nỗi đau và sợ hãi của các nạn nhân bị tước đi mạng sống đột ngột, cũng như nỗi đau của những gia đình đã gửi gắm người thân cho cơ sở chăm sóc. Giám đốc nhà chăm sóc Tsukui Yamayuri En, ông Kiyomitsu Nagai, bày tỏ tiếc nuối rằng Uematsu tới cuối đời vẫn giữ những quan điểm lệch lạc về người khuyết tật — y từng tuyên bố tại tòa rằng những người khuyết tật không thể giao tiếp tạo ra bất hạnh cho xã hội — và chưa bao giờ xin lỗi nạn nhân hay gia đình họ. Các luật sư của Uematsu trước đây lập luận y không đủ năng lực chịu trách nhiệm hình sự do rối loạn tâm thần, nhưng lập luận này không được tòa chấp nhận.",
+            "Về mặt thủ tục, Uematsu đã nhiều lần xin tái thẩm sau khi bản án chung thẩm, dù y thừa nhận hành vi tại phiên tòa. Tòa án quận Yokohama bác đơn vào tháng 2 năm nay vì không có chứng cứ mới, Tòa án Tối cao cũng bác bỏ, và đầu tháng 11 y nộp đơn xin tái thẩm lần thứ ba mà không kèm chứng cứ mới. Đây là đợt thi hành án tử hình đầu tiên tại Nhật Bản kể từ tháng 8 và là đợt thứ hai dưới chính quyền Thủ tướng Sanae Takaichi kể từ khi bà nhậm chức năm 2025; đợt trước là vụ treo cổ một người bị kết án giết 5 người trong vụ phóng hỏa tiệm pachinko ở Osaka năm 2009. Sau ngày 28/12, Nhật Bản còn 97 tử tù đang chờ thi hành án.",
+            "Vụ việc một lần nữa làm nổi bật vị thế đặc biệt của Nhật Bản trong nhóm G7: cùng với Mỹ, đây là hai nước thành viên duy nhất còn duy trì án tử hình. Dư luận trong nước vẫn ủng hộ mạnh hình phạt này — một khảo sát của chính phủ năm 2024 cho thấy 83% người được hỏi coi án tử hình là không thể tránh khỏi — nhưng Liên đoàn Luật sư Nhật Bản ngày 28/12 đã ra tuyên bố phản đối mạnh mẽ, kêu gọi đình chỉ mọi vụ thi hành án và sớm có biện pháp lập pháp bãi bỏ án tử hình. Giới phê bình cũng lâu nay chỉ trích tính thiếu minh bạch của hệ thống, khi tử tù thường chỉ được thông báo vào buổi sáng ngày thi hành án và Bộ Tư pháp mới bắt đầu công bố danh tính người bị xử tử từ năm 2007, trong khi luật quy định án phải được thi hành trong vòng sáu tháng sau khi chung thẩm nhưng trên thực tế nhiều người chờ đợi hàng năm, thậm chí hàng thập kỷ trong biệt giam."
+          ],
+          "nguon": [
+            {
+              "link": "https://english.kyodonews.net/articles/-/95747",
+              "ten": "Kyodo News"
+            },
+            {
+              "link": "https://www3.nhk.or.jp/nhkworld/news/20261228de98918/",
+              "ten": "NHK World-Japan"
+            },
+            {
+              "link": "https://www.straitstimes.com/asia/east-asia/japan-hangs-two-death-row-inmates-media-reports",
+              "ten": "The Straits Times (dẫn AFP)"
+            }
+          ],
+          "tieuDe": "Nhật Bản xử tử hai tử tù, trong đó có hung thủ thảm sát 19 người tại nhà chăm sóc năm 2016"
+        },
         {
           "baiViet": [
             "Nhật Bản khép lại năm 2026 với một con số gây choáng về an ninh dữ liệu: hơn 630 triệu hồ sơ cá nhân có thể đã bị lộ do các vụ truy cập trái phép vào hệ thống của doanh nghiệp và tổ chức trong nước, gấp 19 lần mức khoảng 33 triệu hồ sơ của năm trước. Khảo sát của công ty an ninh mạng Macnica, công bố ngày 27/12, thống kê 642 vụ việc được công khai từ tháng 1 tới ngày 14/12, trong đó rò rỉ đã được xác nhận hoặc bị nghi ngờ, với tổng số hồ sơ bị ảnh hưởng lên tới 637,92 triệu. Nạn nhân trải rộng từ các tập đoàn công nghệ thông tin, tài chính lớn tới doanh nghiệp vừa và nhỏ cùng chính quyền địa phương. Chỉ riêng vài vụ trong hai tháng cuối năm đã cho thấy quy mô: công ty phân tích dữ liệu Plaid thông báo dữ liệu của 2.200 khách hàng có thể bị lộ, nhà bán lẻ thời trang trực tuyến Zozo dùng nền tảng của Plaid xác nhận khoảng 29,24 triệu hồ sơ cá nhân bị rò rỉ, còn nhà cung cấp dịch vụ gửi thư điện tử Arara cho biết khoảng 82 triệu hồ sơ của 369 khách hàng, gồm cả địa chỉ email, đã bị lộ.",
@@ -126,28 +152,6 @@ window.TIN_TUC = {
               "link": "https://www.kyivpost.com/post/94040"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Một tàu chiến của Hải quân Mỹ, USS Hershel “Woody” Williams, đã được hành khách trên tàu du lịch MS Volendam ghi hình ngày 24/12 ở vị trí cách Playa Covarrubias, bờ bắc miền đông Cuba, khoảng 12 km, với trực thăng trên boong. Reuters đã xác thực đoạn video và danh tính con tàu bằng dữ liệu theo dõi hàng hải cùng hình ảnh lưu trữ. Sự xuất hiện này diễn ra giữa lúc quân đội Mỹ tiến hành một loạt diễn tập trên biển và đổ bộ ở Caribe, trong đó có khu vực gần căn cứ Guantanamo.",
-            "Cùng ngày, Tổng thống Donald Trump nói với NBC News rằng ông sẽ quyết định trong “vài tuần tới” liệu có cần tiến hành hoạt động quân sự chống Cuba hay không, đồng thời khẳng định đảo quốc này không được sở hữu vũ khí tấn công đe dọa nước Mỹ. Ông cho biết Ngoại trưởng Marco Rubio đã trao đổi nhiều với phía Cuba, nhưng thừa nhận chưa rõ hành động quân sự có dẫn tới thay đổi lãnh đạo ở Havana hay không. Washington hiện chưa công bố quyết định cho phép tấn công.",
-            "Havana đã cập nhật kế hoạch phòng thủ và tăng cường chuẩn bị quân sự; Tổng thống Miguel Diaz-Canel tuyên bố Cuba đạt mức sẵn sàng chiến đấu cao nhưng vẫn cần nâng cao hơn nữa. Trong khi một số nghị sĩ Mỹ cảnh báo hành động quân sự khi chưa chứng minh được mối đe dọa cận kề và chưa có phê chuẩn của Quốc hội sẽ gây tranh cãi pháp lý, Trung Quốc và Liên Hợp Quốc kêu gọi Washington kiềm chế, giải quyết bất đồng bằng con đường hòa bình."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.aljazeera.com/amp/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-              "ten": "Al Jazeera"
-            },
-            {
-              "link": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
-              "ten": "The Hindu (Reuters)"
-            },
-            {
-              "link": "https://www.nst.com.my/amp/world/world/2026/12/1606123/trump-weighs-cuba-military-action-havana-warns-hell-earth",
-              "ten": "New Straits Times (AFP)"
-            }
-          ],
-          "tieuDe": "Tàu chiến Mỹ xuất hiện gần Cuba khi ông Trump cân nhắc hành động quân sự"
         }
       ]
     },
@@ -155,6 +159,30 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 28/12, một nghị sĩ Hàn Quốc tiết lộ tin tặc đã xâm nhập được vào hệ thống đám mây của Samsung Electronics thông qua một nhà cung cấp bên ngoài, làm lộ thông tin cá nhân của nhân viên thuộc bộ phận Device Solutions — mảng kinh doanh bán dẫn của tập đoàn. Theo nghị sĩ Kim Hyung-yun, người dẫn thông tin từ cơ quan an ninh mạng của chính phủ, kẻ tấn công đánh cắp chứng chỉ bảo mật dành cho hệ thống Samsung từ phía nhà cung cấp rồi dùng chính chứng chỉ đó để vượt qua các lớp bảo vệ của tập đoàn lớn, lấy đi hơn 1.600 số điện thoại cùng tên của 145 nhân viên. Ông Kim nhận xét tin tặc ngày càng nhắm vào các doanh nghiệp làm ăn với các tập đoàn lớn để né tránh hàng rào an ninh chặt chẽ hơn của chính các tập đoàn.",
+            "Báo chí Hàn Quốc cho biết chi tiết cụ thể hơn về quy mô vụ việc: tổng cộng 1.625 hồ sơ thông tin cá nhân bị lộ, gồm 975 số điện thoại di động — trong đó 145 số đi kèm tên người dùng — và 642 số điện thoại cơ quan. Kẻ xâm nhập truy cập vào hệ thống đám mây Microsoft mà Samsung dùng cho công việc trong khoảng thời gian từ ngày 6 tới ngày 8/12 và trích xuất các tệp chứa thông tin liên lạc của nhân viên. Điểm đáng chú ý là không có thông tin nào liên quan tới công nghệ bán dẫn nằm trong số dữ liệu bị lấy đi, theo các nguồn tin trong ngành được dẫn lại, dù Device Solutions chính là bộ phận nắm giữ các bí quyết chip nhớ và bán dẫn cốt lõi của Samsung.",
+            "Diễn biến ứng phó của Samsung cũng được làm rõ theo trình tự thời gian: tập đoàn phát hiện sự cố vào ngày 9/12, báo cáo lên Ủy ban Bảo vệ Thông tin Cá nhân vào ngày 11/12, và cơ quan này mở cuộc điều tra từ ngày 23/12 để xác định chính xác hoàn cảnh cũng như quy mô vụ rò rỉ. Samsung cho biết đã thay thế chứng chỉ bị lợi dụng, chặn truy cập từ bên ngoài, siết chặt quy định quản lý theo hướng khóa riêng tư cần cho việc truy cập phải được tạo và lưu trữ nội bộ, đồng thời kiểm toán bảo mật và đào tạo lại cho nhà cung cấp liên quan. Người phát ngôn của hãng nói sự cố bắt nguồn từ vụ tấn công vào đối tác bên ngoài và tập đoàn đang chờ kết quả điều tra của Cơ quan Internet và An ninh Hàn Quốc (KISA).",
+            "Vụ việc gây chú ý đặc biệt vì Samsung được coi là doanh nghiệp chi tiêu cho an ninh mạng lớn nhất Hàn Quốc, vậy mà vẫn không ngăn được một cuộc tấn công đi qua mắt xích nhà cung cấp, như nghị sĩ Kim chỉ ra. Đây là minh họa điển hình cho rủi ro chuỗi cung ứng trong an ninh mạng: hệ thống của tập đoàn có thể được bảo vệ nhiều lớp, nhưng chỉ một chứng chỉ bị đánh cắp ở đối tác nhỏ hơn cũng đủ mở cánh cửa vào bên trong. Với nhân viên bị lộ số điện thoại kèm tên, nguy cơ tiếp theo thường là các cuộc gọi, tin nhắn lừa đảo mạo danh nhắm đúng người, nên việc thông báo và cảnh báo sớm cho những người bị ảnh hưởng là khâu quan trọng không kém việc vá lỗ hổng kỹ thuật.",
+            "Bối cảnh rộng hơn là Hàn Quốc đang đối mặt với làn sóng tấn công mạng gia tăng nhằm vào doanh nghiệp, tổ chức tài chính, viễn thông và cơ quan công quyền trong năm nay, tới mức chính phủ nước này đã lên kế hoạch tăng nặng hình phạt đối với tội phạm mạng và triển khai trí tuệ nhân tạo để đối phó các cuộc tấn công ngày càng tinh vi. Vụ Samsung, được công bố ngay trong những ngày cuối năm 2026, nhiều khả năng sẽ trở thành ví dụ được nhắc tới nhiều trong các cuộc tranh luận về trách nhiệm bảo mật của nhà cung cấp và nghĩa vụ giám sát của các tập đoàn lớn đối với đối tác của mình. Kết quả điều tra chính thức của Ủy ban Bảo vệ Thông tin Cá nhân và KISA sẽ quyết định liệu Samsung có phải chịu chế tài hành chính hay không, cũng như quy mô rò rỉ cuối cùng có dừng ở con số 1.625 hồ sơ hay còn lớn hơn."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://biz.chosun.com/en/en-it/2026/12/28/HGX327E73FFK7JOB2YKKYPG37E/",
+              "ten": "Chosun Biz (Hàn Quốc)"
+            },
+            {
+              "link": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says",
+              "ten": "The Business Times (Singapore)"
+            }
+          ],
+          "tieuDe": "Tin tặc xâm nhập hệ thống Samsung qua nhà cung cấp, lộ hơn 1.600 số điện thoại nhân viên tại Hàn Quốc"
+        },
         {
           "baiViet": [
             "Bộ Thương mại Trung Quốc ngày 27/12 thông báo đã hoàn thành đúng hạn hai cuộc điều tra về các rào cản thương mại của Mỹ và đã đi tới kết luận cuối cùng theo quy định pháp luật, nhưng chưa công bố nội dung mà chỉ nói sẽ thông báo vào thời điểm thích hợp. Cuộc điều tra thứ nhất xem xét các biện pháp của Washington mà Bắc Kinh cho là phá vỡ chuỗi công nghiệp và chuỗi cung ứng toàn cầu, cuộc thứ hai nhắm vào những hành động bị coi là cản trở thương mại sản phẩm xanh. Người phát ngôn bộ này khẳng định cả hai cuộc điều tra được tiến hành công bằng, khách quan và minh bạch theo Luật Ngoại thương cùng các quy định về điều tra rào cản thương mại nước ngoài của Trung Quốc. Việc giữ kín kết luận khiến bước đi tiếp theo của Bắc Kinh, từ biện pháp đáp trả tới việc dùng kết quả làm đòn bẩy đàm phán, vẫn là ẩn số.",
@@ -198,28 +226,6 @@ window.TIN_TUC = {
               "link": "https://www.arabnews.com/world/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-3017863"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Một vụ hỏa hoạn bùng phát khoảng 19h24 ngày 25/12 tại viện dưỡng lão Lirios do Campo ở Porto Belo, thành phố ven biển thuộc bang Santa Catarina, miền nam Brazil, đã khiến ít nhất 14 người thiệt mạng. Lực lượng cứu hỏa cho biết 7 người được cứu sống và đưa tới bệnh viện, trong khi một quan chức địa phương nói tổng cộng 8 người bị thương. Nhiều cư dân trong cơ sở có khả năng vận động hạn chế, khiến việc sơ tán gặp khó khăn khi lửa lan nhanh.",
-            "Kiểm tra ban đầu cho thấy cơ sở có giấy chứng nhận an toàn và vận hành còn hiệu lực. Tuy vậy, tòa nhà khoảng 240 m2 tuy xây bằng gạch nhưng có phần hoàn thiện bằng gỗ, trần PVC dễ chảy khi gặp nhiệt và các bình oxy phục vụ trị liệu; giới chức cứu hỏa nhận định oxy có thể làm đám cháy bùng phát nhanh hơn. Nguyên nhân cụ thể vẫn đang được điều tra giám định, bao gồm khả năng có trách nhiệm liên quan.",
-            "Porto Belo, nơi có khoảng 32.000 dân, tuyên bố để tang 7 ngày. Tổng thống Luiz Inacio Lula da Silva bày tỏ chia sẻ với gia đình các nạn nhân, yêu cầu hỗ trợ y tế cho địa phương và kêu gọi kiểm tra các viện dưỡng lão trên cả nước để bảo đảm tuân thủ tiêu chuẩn an toàn, đồng thời cam kết tăng cường giám sát khi cơ quan phụ trách người cao tuổi được thành lập chính thức."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-              "ten": "South China Morning Post"
-            },
-            {
-              "link": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-              "ten": "The Hindu"
-            },
-            {
-              "link": "https://netscape.compuserve.com/news/story/0001/20261226/ad2f2e9953d775243decacb362e5e9c8",
-              "ten": "AP"
-            }
-          ],
-          "tieuDe": "Cháy viện dưỡng lão ở Brazil đêm Giáng sinh, ít nhất 14 người thiệt mạng"
         }
       ]
     }
