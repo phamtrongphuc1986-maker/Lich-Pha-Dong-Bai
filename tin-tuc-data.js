@@ -5,12 +5,37 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Ba 29/12/2026 — bản tin chiều",
+  "capNhat": "Thứ Tư 30/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 30 và 31/12, Nga và Ukraine dự kiến trao đổi tổng cộng 1.400 tù binh chiến tranh, mỗi bên thả 700 người, tại Belarus. Đây là đợt cuối của thỏa thuận trao đổi khoảng 3.400 người — đợt trao đổi tù binh lớn nhất kể từ khi xung đột bùng nổ gần năm năm trước — đạt được sau các cuộc đàm phán ba bên ở Abu Dhabi hồi tháng 11 với vai trò trung gian của Mỹ. Tổng thống Mỹ Donald Trump, người công bố kế hoạch trên mạng xã hội hôm 29/12, nói những người được thả sẽ kịp trở về nhà trước thềm năm mới và kêu gọi hai bên tiến tới chấm dứt chiến tranh.",
+            "Phía Nga xác nhận tiến trình này nhưng nhấn mạnh khâu tổ chức không hề đơn giản. Trưởng đoàn đàm phán Nga Vladimir Medinsky cho biết việc trao đổi sẽ kéo dài trong hai ngày 30 và 31/12, đồng thời thừa nhận cả logistics lẫn việc thống nhất điều khoản với Kyiv đều phức tạp. Về phía Ukraine, ông Davyd Arakhamia, lãnh đạo khối cầm quyền tại quốc hội, cho biết đợt trao đổi bắt đầu từ ngày 30/12. Theo thỏa thuận Abu Dhabi, mỗi bên cam kết thả 1.702 người; trong đợt giữa tháng 12, Ukraine đã đón về 500 người ngày 15/12 và 502 người ngày 16/12, đồng thời bàn giao số tù binh Nga tương ứng.",
+            "Đợt trao đổi diễn ra song song với lệnh ngừng bắn 48 giờ dịp năm mới, bắt đầu lúc 0h01 ngày 31/12 giờ Moskva, tức 23h01 ngày 30/12 giờ Kyiv, và kéo dài tới tối 1/1/2027. Đây là đợt tạm dừng giao tranh thứ hai trong ba đợt ngừng bắn dịp lễ cuối năm do Mỹ làm trung gian, sau đợt Giáng sinh và trước đợt Giáng sinh Chính thống giáo ngày 7/1. Ông Trump nói ông kỳ vọng cả hai bên tuân thủ đầy đủ cam kết, dù đợt ngừng bắn Giáng sinh trước đó đã bị cả Moskva và Kyiv cáo buộc vi phạm lẫn nhau.",
+            "Không khí trước thềm ngừng bắn vẫn căng thẳng. Tổng thống Ukraine Volodymyr Zelensky cảnh báo Nga đang chuẩn bị một đợt tấn công tên lửa quy mô lớn vào các thành phố và cộng đồng của Ukraine ngay trước khi lệnh ngừng bắn năm mới có hiệu lực, trong khi Kyiv cũng cho biết đã đạt thỏa thuận với một số nước về việc cung cấp thêm tên lửa đánh chặn cho hệ thống phòng không. Những cảnh báo qua lại như vậy cho thấy các đợt tạm dừng giao tranh dịp lễ vẫn rất mong manh và phụ thuộc nhiều vào tính toán của từng bên trong từng giờ.",
+            "Về tổng thể, trao đổi tù binh là một trong số ít kết quả cụ thể hiếm hoi của nỗ lực hòa bình do Mỹ dẫn dắt, trong khi các vấn đề cốt lõi vẫn còn cách xa nhau. Hai bên vẫn bất đồng sâu sắc về lãnh thổ và các điều kiện chấm dứt chiến tranh, bất chấp sức ép từ Washington. Theo số liệu chính thức của cả hai phía, hơn 18.000 người Nga và Ukraine, gồm cả quân nhân lẫn dân thường, đã được đưa về từ nơi giam giữ kể từ tháng 2/2022 — con số cho thấy quy mô nhân đạo khổng lồ đằng sau mỗi đợt trao đổi, dù con đường tới một thỏa thuận hòa bình toàn diện vẫn chưa rõ ràng.",
+            "Với 1.400 gia đình sắp đoàn tụ trong hai ngày cuối năm, đợt trao đổi này mang ý nghĩa nhân đạo rõ rệt và là phép thử mới cho khả năng hai bên giữ được các cam kết tối thiểu với nhau. Việc lệnh ngừng bắn năm mới có được tôn trọng trọn vẹn 48 giờ hay không, cùng diễn biến đợt ngừng bắn ngày 7/1, sẽ cho thấy các thỏa thuận tạm thời kiểu này có thể trở thành nền cho đàm phán rộng hơn, hay chỉ là những khoảng lặng ngắn giữa một cuộc chiến chưa có hồi kết."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919708",
+              "ten": "The Jerusalem Post"
+            },
+            {
+              "link": "https://timesofindia.indiatimes.com/world/europe/now-lets-end-russia-ukraine-war-trump-announces-1400-prisoner-swap-during-new-year-ceasefire/articleshow/137146707.cms",
+              "ten": "The Times of India"
+            }
+          ],
+          "tieuDe": "Nga và Ukraine trao đổi 1.400 tù binh trong hai ngày cuối năm, kèm ngừng bắn 48 giờ dịp năm mới"
+        },
         {
           "baiViet": [
             "Ngày 29/12, một ngày sau khi chiến đấu cơ Mỹ ném bom các cơ sở quân sự ở Havana, trọng tâm tranh cãi đã chuyển từ diễn biến cuộc tấn công sang câu hỏi Washington có bằng chứng gì để biện minh cho hành động đó. Tổng thống Donald Trump khẳng định Cuba là mối đe dọa trực tiếp và mục tiêu bị đánh là nơi cất giữ máy bay không người lái cùng các loại vũ khí khác. Ngược lại, Tổng thống Cuba Miguel Diaz-Canel bác bỏ lập luận này, cho rằng đó là cái cớ bịa đặt cho hành động quân sự và khẳng định Havana không sở hữu vũ khí tấn công nhằm vào lãnh thổ Mỹ.",
@@ -60,30 +85,6 @@ window.TIN_TUC = {
               "link": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-struggles-to-clarify-his-cuba-strategy-doesn-t-rule-out-additional-strikes_6814975_4.html"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Cuộc gặp giữa Tổng thống Mỹ Donald Trump và Tổng thống Ukraine Volodymyr Zelensky tại Mar-a-Lago, Florida, ngày Chủ nhật 27/12 khép lại mà tới sáng thứ Hai 28/12 vẫn chưa có thông báo về một văn bản được ký hay một thỏa thuận đã chốt. Trước cuộc gặp, ông Zelensky cho biết khung hòa bình 20 điểm — được rút gọn từ bản dự thảo 28 điểm trước đó — đã hoàn thiện khoảng 90%, còn thỏa thuận bảo đảm an ninh riêng giữa Ukraine và Mỹ cũng gần xong. Mục tiêu Kyiv đặt ra ở Florida là rà soát lại các dự thảo, bàn các thỏa thuận kinh tế phục vụ tái thiết và thử xem hai bên đã đủ gần để ký hay chưa, nhưng chính ông Zelensky cũng không hứa chắc sẽ có lễ ký ngay trong ngày.",
-            "Phần còn lại chưa thống nhất được lại chính là hai vấn đề khó nhất của cuộc chiến. Thứ nhất là lãnh thổ ở Donbas: Moskva muốn Ukraine rút khỏi những phần thuộc tỉnh Donetsk mà quân Nga chưa chiếm được, trong khi Kyiv muốn giao tranh dừng lại tại các tuyến hiện tại, hoặc nếu lập vùng phi quân sự thì phía Nga cũng phải rút lui tương ứng. Thứ hai là tương lai nhà máy điện hạt nhân Zaporizhzhia, nhà máy điện hạt nhân lớn nhất châu Âu, đang nằm trên tuyến đầu dưới sự kiểm soát của Nga mà chưa rõ bên nào sẽ vận hành sau một thỏa thuận. Ông Zelensky từng nói sẵn sàng đưa kế hoạch ra trưng cầu dân ý tại Ukraine nếu Nga đồng ý ngừng bắn trước, nhưng Nga không có mặt tại bàn đàm phán ở Florida nên mọi văn bản Mỹ–Ukraine vẫn cần câu trả lời từ Moskva.",
-            "Câu trả lời đầu tiên từ phía Nga sau cuộc gặp mang giọng điệu cứng rắn. Ngày 28/12, Ngoại trưởng Nga Sergei Lavrov nói với hãng tin nhà nước TASS rằng Moskva sẽ không đồng ý một lệnh ngừng bắn lâu dài với Ukraine, vì cho rằng Kyiv muốn khoảng lặng đó để tập hợp lại và khôi phục năng lực quân sự. Phát biểu này đáp lại đề xuất của ông Zelensky tuần trước về việc kéo dài đợt ngừng bắn 48 giờ đầu tiên trong kỳ nghỉ lễ thành hai tuần liên tục tới ngày 8/1, thay vì để giao tranh bùng lại giữa các đợt tạm dừng ngắn. Nga hiện chỉ cam kết ba đợt ngừng bắn ngắn quanh lễ Giáng sinh phương Tây, năm mới và Giáng sinh Chính thống giáo, trong đó đợt thứ hai dự kiến bắt đầu từ ngày 31/12.",
-            "Trong lúc ngoại giao chưa cho kết quả cụ thể, chiến sự trên thực địa vẫn tiếp diễn với cường độ cao ngay sau khi đợt ngừng bắn Giáng sinh đầu tiên hết hạn. Các quan chức Ukraine cho biết các đợt tấn công của Nga trong ngày Chủ nhật 27/12 đã khiến nhiều người thiệt mạng ở Donetsk, Kharkiv, Kyiv, Mykolaiv và một số tỉnh khác; số liệu giữa các hãng tin còn chênh nhau theo thời điểm cập nhật, từ 7–9 người theo các bản tin Reuters tới 12 người theo tổng hợp của Associated Press. Ông Zelensky nói Nga đã phóng hơn 1.750 máy bay không người lái tấn công và gần 1.000 bom dẫn đường chỉ trong một tuần, khoảng thời gian bao gồm cả 48 giờ ngừng bắn. Kyiv cũng tuyên bố đã đánh trúng một nhà máy linh kiện điện tử ở tỉnh Bryansk của Nga bằng các tên lửa do Ukraine tự sản xuất, trong khi phía Nga cho biết các cuộc tấn công của Ukraine làm bị thương một số người trong khu vực.",
-            "Sang ngày 28/12, các cuộc tấn công bằng máy bay không người lái tiếp tục ở miền nam nước Nga, với khoảng hai chục chiếc bị bắn hạ quanh Rostov-on-Don làm 6 người bị thương, và thêm 3 người phải tìm đến hỗ trợ y tế sau một vụ tấn công ở Nevinnomyssk thuộc vùng Stavropol, theo lời các thống đốc địa phương được Reuters dẫn lại. Reuters cho biết chưa thể kiểm chứng độc lập ngay các báo cáo này, và cả Nga lẫn Ukraine đều phủ nhận việc cố ý nhắm vào dân thường. Bức tranh tổng thể sau Florida vì thế vẫn là một khung hòa bình được mô tả là gần hoàn thiện trên giấy, nhưng hai nút thắt Donbas và Zaporizhzhia chưa được tháo, Moskva bác bỏ ngừng bắn lâu dài, và tiếng súng chỉ tạm lắng theo lịch nghỉ lễ chứ chưa dừng hẳn."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.reuters.com/world/ukrainian-drone-strikes-injure-9-southern-russia-officials-say-2026-12-28/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-              "ten": "South China Morning Post (dẫn Associated Press)"
-            }
-          ],
-          "tieuDe": "Sau cuộc gặp Trump–Zelensky ở Florida chưa có văn bản ký, Nga tuyên bố không chấp nhận ngừng bắn lâu dài"
         }
       ]
     },
@@ -91,6 +92,31 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Tại phiên họp khẩn của Hội đồng Bảo an Liên Hợp Quốc ngày 29/12, Anh và Pháp — hai thành viên thường trực của hội đồng và là đồng minh NATO của Mỹ — đã công khai không ủng hộ các cuộc không kích của Washington vào Cuba, một động thái hiếm thấy trong quan hệ xuyên Đại Tây Dương. Cuộc họp được triệu tập sau khi máy bay Mỹ tấn công bốn kho chứa tại thủ đô Havana vào rạng sáng 28/12; Tổng thống Donald Trump bảo vệ hành động này, nói rằng một cơ sở quân sự và một xưởng đóng tàu hải quân đã bị đánh trúng vì Cuba là mối đe dọa trực tiếp đối với Mỹ.",
+            "Lập trường của Paris được đại diện Pháp tại Liên Hợp Quốc nêu rõ khi dẫn lại phát biểu của Tổng thống Emmanuel Macron, người lên án hành động quân sự của Mỹ chống Cuba là vi phạm luật pháp quốc tế. Phát biểu đó trước đó đã vấp phải phản ứng gay gắt từ ông Trump, người bác bỏ quyền lên tiếng của Pháp và bảo ông Macron nên tập trung vào các cuộc biểu tình đang làm rung chuyển nước Pháp. Việc Paris vẫn giữ nguyên quan điểm tại Hội đồng Bảo an cho thấy bất đồng lần này không chỉ là lời qua tiếng lại giữa hai nhà lãnh đạo.",
+            "Về phía London, Đại sứ Anh tại Liên Hợp Quốc Sarah MacIntosh nói Anh chưa thấy bằng chứng nào có thể biện minh theo luật pháp quốc tế cho hành động quân sự ngày 28/12, do đó không thể ủng hộ. Bà nhấn mạnh các vấn đề của Cuba sẽ không được giải quyết bằng biện pháp quân sự và Anh ủng hộ một con đường tiến về phía trước dựa trên đối thoại. Đây là cách diễn đạt thận trọng nhưng rõ ràng: một đồng minh thân cận nhất của Washington công khai đặt câu hỏi về cơ sở pháp lý của đòn tấn công.",
+            "Đại sứ Mỹ tại Liên Hợp Quốc Mike Waltz bảo vệ quyết định ném bom, cho rằng ông Trump hành động để bảo vệ quê hương nước Mỹ trước mối đe dọa quân sự tấn công đang gia tăng, chỉ cách bang Florida quê ông khoảng 90 dặm. Ông Waltz còn giơ bảng hình ảnh được cho là khí tài quân sự của Cuba trước các đại biểu và liệt kê hàng loạt nghị quyết của Liên Hợp Quốc kêu gọi Cuba thả tù nhân chính trị, bảo đảm các quyền tự do chính trị cơ bản mà Havana chưa thực thi. Đại sứ Cuba Ernesto Soberon Guzman đáp lại bằng lời lên án mạnh mẽ các cuộc không kích.",
+            "Tổng Thư ký Liên Hợp Quốc Antonio Guterres kêu gọi kiềm chế, đối thoại và tôn trọng Hiến chương Liên Hợp Quốc, đồng thời nhắc lại lời lên án các cuộc không kích. Ông Guterres, 77 tuổi, phát biểu chỉ ít ngày trước khi nhiệm kỳ mười năm của ông kết thúc vào cuối năm, trong bối cảnh hội đồng bế tắc về người kế nhiệm và Liên Hợp Quốc đang bị gạt ra ngoài các cuộc đàm phán hòa bình ở Iran và Ukraine, lại chịu cắt giảm tài trợ lớn từ Mỹ. Trung Quốc và Nga, hai nước truyền thống ủng hộ Cuba, cũng lên án các cuộc tấn công, kêu gọi chấm dứt hoạt động quân sự và chỉ trích lệnh phong tỏa kinh tế của Washington là nguyên nhân làm khủng hoảng nhân đạo ở Cuba trầm trọng thêm.",
+            "Cuộc tranh cãi tại Hội đồng Bảo an phản ánh căng thẳng ngày càng chồng chất trong khối xuyên Đại Tây Dương, từ cách ứng phó cuộc chiến ở Ukraine, đòn tấn công chung của Mỹ và Israel vào Iran, cho tới yêu sách trước đây của Washington về quyền sở hữu Greenland. Khi hai đồng minh thường trực của Mỹ cùng từ chối đứng sau một hành động quân sự của Washington ngay tại Liên Hợp Quốc, thông điệp gửi đi vượt xa phạm vi Cuba: liên minh phương Tây đang rạn nứt công khai về giới hạn của việc sử dụng vũ lực, và Washington sẽ phải đối mặt với sức ép ngày càng lớn phải đưa ra bằng chứng cho các quyết định quân sự của mình."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.jpost.com/international/article-919738",
+              "ten": "The Jerusalem Post"
+            },
+            {
+              "link": "https://www.lse.co.uk/news/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un-wuwdsjgd66nl436.html",
+              "ten": "LSE (dẫn Reuters)"
+            }
+          ],
+          "tieuDe": "Anh và Pháp công khai tách khỏi Mỹ tại Liên Hợp Quốc, từ chối ủng hộ đòn không kích Cuba"
+        },
         {
           "baiViet": [
             "Tối 28/12, Tổng thống Ukraine Volodymyr Zelensky cảnh báo Nga đang chuẩn bị một đợt tấn công quy mô lớn mới nhằm vào hạ tầng của Ukraine ngay trước giai đoạn ngừng bắn thứ hai trong ba đợt tạm dừng giao tranh dịp lễ cuối năm. Dẫn báo cáo tình báo, ông Zelensky nói Moskva đang tập hợp hàng chục tên lửa, khoảng 70 quả, với mục tiêu dự kiến là các cơ sở năng lượng, hạ tầng trọng yếu và hệ thống cấp nước. Ông đã yêu cầu các nhà đàm phán hàng đầu của Ukraine trao đổi ngay với phía Mỹ về nguy cơ này.",
@@ -140,30 +166,6 @@ window.TIN_TUC = {
               "link": "https://www.straitstimes.com/world/six-people-wounded-in-shooting-at-sikh-place-of-worship-in-california"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Sáng thứ Hai 28/12, Nhật Bản đã thi hành án tử hình đối với hai tử tù, trong đó có Satoshi Uematsu, 36 tuổi, người từng đâm chết 19 cư dân tại nhà chăm sóc Tsukui Yamayuri En dành cho người khuyết tật trí tuệ ở Sagamihara, tỉnh Kanagawa, vào tháng 7/2016 và làm 26 người khác bị thương. Đây là một trong những vụ giết người hàng loạt đẫm máu nhất trong lịch sử Nhật Bản thời hậu chiến. Uematsu bị giam tại Trại tạm giam Tokyo, bản án tử hình của y được Tòa án quận Yokohama tuyên năm 2020 và trở thành chung thẩm sau khi chính y rút đơn kháng cáo mà các luật sư đã nộp thay.",
-            "Người thứ hai bị xử tử cùng ngày tại một trại giam ở Hiroshima là Shozo Nishiyama, 73 tuổi. Năm 1992, trong thời gian được thả có điều kiện sau một bản án trước đó về tội giết người cướp tài sản, Nishiyama đã giết một phụ nữ ngoài 80 tuổi sống một mình ở tỉnh Hiroshima rồi lấy đi sổ ngân hàng và tài sản của nạn nhân. Bộ trưởng Tư pháp Takashi Yamashita mô tả vụ án này là đặc biệt ác độc, thực hiện cùng đồng phạm vì những lý do ích kỷ gắn với khoản nợ cờ bạc lớn. Bản án tử hình của Nishiyama đã chung thẩm từ năm 2007, tức gần hai thập kỷ trước ngày thi hành án.",
-            "Tại cuộc họp báo công bố các vụ xử tử, Bộ trưởng Yamashita gọi vụ thảm sát năm 2016 là tội ác nghiêm trọng làm chấn động xã hội, nhấn mạnh nỗi đau và sợ hãi của các nạn nhân bị tước đi mạng sống đột ngột, cũng như nỗi đau của những gia đình đã gửi gắm người thân cho cơ sở chăm sóc. Giám đốc nhà chăm sóc Tsukui Yamayuri En, ông Kiyomitsu Nagai, bày tỏ tiếc nuối rằng Uematsu tới cuối đời vẫn giữ những quan điểm lệch lạc về người khuyết tật — y từng tuyên bố tại tòa rằng những người khuyết tật không thể giao tiếp tạo ra bất hạnh cho xã hội — và chưa bao giờ xin lỗi nạn nhân hay gia đình họ. Các luật sư của Uematsu trước đây lập luận y không đủ năng lực chịu trách nhiệm hình sự do rối loạn tâm thần, nhưng lập luận này không được tòa chấp nhận.",
-            "Về mặt thủ tục, Uematsu đã nhiều lần xin tái thẩm sau khi bản án chung thẩm, dù y thừa nhận hành vi tại phiên tòa. Tòa án quận Yokohama bác đơn vào tháng 2 năm nay vì không có chứng cứ mới, Tòa án Tối cao cũng bác bỏ, và đầu tháng 11 y nộp đơn xin tái thẩm lần thứ ba mà không kèm chứng cứ mới. Đây là đợt thi hành án tử hình đầu tiên tại Nhật Bản kể từ tháng 8 và là đợt thứ hai dưới chính quyền Thủ tướng Sanae Takaichi kể từ khi bà nhậm chức năm 2025; đợt trước là vụ treo cổ một người bị kết án giết 5 người trong vụ phóng hỏa tiệm pachinko ở Osaka năm 2009. Sau ngày 28/12, Nhật Bản còn 97 tử tù đang chờ thi hành án.",
-            "Vụ việc một lần nữa làm nổi bật vị thế đặc biệt của Nhật Bản trong nhóm G7: cùng với Mỹ, đây là hai nước thành viên duy nhất còn duy trì án tử hình. Dư luận trong nước vẫn ủng hộ mạnh hình phạt này — một khảo sát của chính phủ năm 2024 cho thấy 83% người được hỏi coi án tử hình là không thể tránh khỏi — nhưng Liên đoàn Luật sư Nhật Bản ngày 28/12 đã ra tuyên bố phản đối mạnh mẽ, kêu gọi đình chỉ mọi vụ thi hành án và sớm có biện pháp lập pháp bãi bỏ án tử hình. Giới phê bình cũng lâu nay chỉ trích tính thiếu minh bạch của hệ thống, khi tử tù thường chỉ được thông báo vào buổi sáng ngày thi hành án và Bộ Tư pháp mới bắt đầu công bố danh tính người bị xử tử từ năm 2007, trong khi luật quy định án phải được thi hành trong vòng sáu tháng sau khi chung thẩm nhưng trên thực tế nhiều người chờ đợi hàng năm, thậm chí hàng thập kỷ trong biệt giam."
-          ],
-          "nguon": [
-            {
-              "link": "https://english.kyodonews.net/articles/-/95747",
-              "ten": "Kyodo News"
-            },
-            {
-              "link": "https://www3.nhk.or.jp/nhkworld/news/20261228de98918/",
-              "ten": "NHK World-Japan"
-            },
-            {
-              "link": "https://www.straitstimes.com/asia/east-asia/japan-hangs-two-death-row-inmates-media-reports",
-              "ten": "The Straits Times (dẫn AFP)"
-            }
-          ],
-          "tieuDe": "Nhật Bản xử tử hai tử tù, trong đó có hung thủ thảm sát 19 người tại nhà chăm sóc năm 2016"
         }
       ]
     },
@@ -171,6 +173,31 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Nhà lãnh đạo Triều Tiên Kim Jong Un tuyên bố ông vẫn có thiện cảm với Tổng thống Mỹ Donald Trump và hai nước không có lý do gì không thể hòa hợp, miễn là Washington tôn trọng vị thế hiện tại của Triều Tiên theo hiến pháp nước này và rút lại chính sách thù địch. Phát biểu được ông Kim đưa ra tại phiên họp Hội đồng Nhân dân Tối cao ngày 29/12 và được hãng thông tấn nhà nước KCNA đưa tin ngày 30/12, trong đó ông nói quan hệ cá nhân giữa ông và ông Trump vẫn rất tốt. Đây là tín hiệu cởi mở đáng chú ý nhất từ Bình Nhưỡng hướng về Washington trong những ngày cuối năm.",
+            "Ông Kim lập luận rằng ông Trump đã nhiều lần nhắc tới việc Triều Tiên sở hữu vũ khí hạt nhân và cho rằng Mỹ duy trì quan hệ tốt với một nước có năng lực hạt nhân đáng kể là điều tốt. Theo ông Kim, hai nước cùng sở hữu năng lực nguy hiểm và to lớn thì việc tránh đối đầu, tránh đọ sức và để lãnh đạo cấp cao giữ quan hệ tốt là điều không tệ. Giới quan sát Hàn Quốc đọc điều kiện về vị thế hiến định như một cách lặp lại yêu cầu được chấp nhận là quốc gia hạt nhân, đồng thời ông Kim khẳng định lập trường cứng rắn đối với Washington không thay đổi.",
+            "Bối cảnh của phát biểu là kỳ vọng về một cuộc gặp thượng đỉnh mới. Đầu tháng 12, ông Trump nói cuộc gặp với ông Kim sẽ được sắp xếp vào một thời điểm nào đó trong năm tới, dù chưa có ngày giờ hay địa điểm nào được công bố. Trước đó, ông Kim đã không tham dự hội nghị APEC tại Thâm Quyến hồi tháng 11, nơi từng được đồn đoán là dịp hai nhà lãnh đạo có thể chạm mặt. Việc Bình Nhưỡng chủ động nhắc lại thiện cảm cá nhân vào thời điểm này được xem là cách giữ cánh cửa đối thoại mở mà không nhượng bộ về nguyên tắc.",
+            "Tuy nhiên, thông điệp hòa hoãn dành cho ông Trump đi kèm lời lên án gay gắt hành động quân sự của Mỹ tại Cuba. Ông Kim cho rằng Washington một lần nữa vượt qua lằn ranh không được phép vượt trong quan hệ quốc tế, gọi đòn không kích Havana là hành vi xâm phạm chủ quyền mang tính xâm lược và man rợ, không thể dung thứ dưới bất kỳ lý do nào. Ông yêu cầu Mỹ rút lại việc sử dụng vũ lực bất hợp pháp chống Cuba cùng mọi hình thức cưỡng ép đơn phương, gồm trừng phạt và phong tỏa, đồng thời cho rằng vụ việc cho thấy chủ quyền và an ninh của một nước sẽ sụp đổ nếu nước đó không có sức mạnh tự vệ trước cường quyền. Truyền thông Hàn Quốc ghi nhận ông Kim coi đây là lần thứ ba trong năm Mỹ sử dụng vũ lực chống một quốc gia có chủ quyền, sau Venezuela và Iran.",
+            "Đối với Hàn Quốc — thành viên G20 và là bên còn lại của bán đảo — thái độ của ông Kim hoàn toàn ngược lại. Ông gọi Hàn Quốc là đối tượng phải loại trừ vô điều kiện, nói công trình củng cố biên giới phía nam nhằm cắt đứt mọi liên hệ vĩnh viễn và khi hoàn thành sẽ giảm nguy cơ xung đột. Ông cũng cảnh báo sẽ hành động tự vệ nếu phía Nam can thiệp. Sự tương phản này cho thấy Bình Nhưỡng đang tách bạch rõ hai kênh: để ngỏ khả năng làm việc với Washington ở cấp lãnh đạo, nhưng đóng sập mọi triển vọng hòa giải liên Triều.",
+            "Kèm theo thông điệp ngoại giao là lời nhắc về sức mạnh quân sự. Ông Kim cho biết trong năm nay Triều Tiên đã triển khai các hệ thống tên lửa đạn đạo liên lục địa cơ động và ngầm tại ba khu vực để đối phó các mối đe dọa mới, và các đơn vị tên lửa chiến lược mới thành lập sẽ bắt đầu nhiệm vụ trực chiến từ tháng 1. Bức tranh tổng thể vì thế là một Triều Tiên vừa chìa tay về phía ông Trump, vừa củng cố kho vũ khí hạt nhân và biên giới với Hàn Quốc — một thế cân bằng quen thuộc, trong đó thiện cảm cá nhân được dùng làm đòn bẩy, còn điều kiện tiên quyết vẫn là Washington phải chấp nhận thực tế hạt nhân của Bình Nhưỡng."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.thetimes.com/world/latin-america/article/cuba-un-us-strikes-attack-mike-waltz-s0s9wqwhg",
+              "ten": "The Times (Anh)"
+            },
+            {
+              "link": "https://clashreport.com/world/articles/kim-jong-un-sends-warm-message-to-trump-despite-cuba-strikes-se3v11yu6u",
+              "ten": "Clash Report (dẫn Yonhap)"
+            }
+          ],
+          "tieuDe": "Ông Kim Jong Un nói vẫn có thiện cảm với ông Trump, nhưng loại trừ hoàn toàn Hàn Quốc và lên án đòn đánh Cuba"
+        },
         {
           "baiViet": [
             "Trung Quốc ngày 28-29/12 tiếp tục lên tiếng phản đối đạo luật mới của Mỹ nhằm siết chặt quyền tiếp cận chip trí tuệ nhân tạo tiên tiến của Bắc Kinh, cảnh báo sẽ đáp trả quyết liệt nếu luật được thực thi đầy đủ. Người phát ngôn Bộ Ngoại giao Trung Quốc Mao Ninh cho rằng văn bản này đi ngược lại nhận thức chung giữa lãnh đạo hai nước và thỏa thuận kinh tế - thương mại song phương, đồng thời cáo buộc một số nghị sĩ Mỹ chính trị hóa và vũ khí hóa các vấn đề thương mại, công nghệ. Đại sứ quán Trung Quốc tại Washington cũng nhấn mạnh Bắc Kinh đã nhiều lần nói rõ lập trường phản đối và cho rằng không bên nào được lợi từ một động thái như vậy.",
@@ -220,30 +247,6 @@ window.TIN_TUC = {
               "link": "https://www.hurriyetdailynews.com/turkiye-starts-shipping-s-400s-to-indonesia-reports-say-230990"
             }
           ]
-        },
-        {
-          "baiViet": [
-            "Ngày 28/12, một nghị sĩ Hàn Quốc tiết lộ tin tặc đã xâm nhập được vào hệ thống đám mây của Samsung Electronics thông qua một nhà cung cấp bên ngoài, làm lộ thông tin cá nhân của nhân viên thuộc bộ phận Device Solutions — mảng kinh doanh bán dẫn của tập đoàn. Theo nghị sĩ Kim Hyung-yun, người dẫn thông tin từ cơ quan an ninh mạng của chính phủ, kẻ tấn công đánh cắp chứng chỉ bảo mật dành cho hệ thống Samsung từ phía nhà cung cấp rồi dùng chính chứng chỉ đó để vượt qua các lớp bảo vệ của tập đoàn lớn, lấy đi hơn 1.600 số điện thoại cùng tên của 145 nhân viên. Ông Kim nhận xét tin tặc ngày càng nhắm vào các doanh nghiệp làm ăn với các tập đoàn lớn để né tránh hàng rào an ninh chặt chẽ hơn của chính các tập đoàn.",
-            "Báo chí Hàn Quốc cho biết chi tiết cụ thể hơn về quy mô vụ việc: tổng cộng 1.625 hồ sơ thông tin cá nhân bị lộ, gồm 975 số điện thoại di động — trong đó 145 số đi kèm tên người dùng — và 642 số điện thoại cơ quan. Kẻ xâm nhập truy cập vào hệ thống đám mây Microsoft mà Samsung dùng cho công việc trong khoảng thời gian từ ngày 6 tới ngày 8/12 và trích xuất các tệp chứa thông tin liên lạc của nhân viên. Điểm đáng chú ý là không có thông tin nào liên quan tới công nghệ bán dẫn nằm trong số dữ liệu bị lấy đi, theo các nguồn tin trong ngành được dẫn lại, dù Device Solutions chính là bộ phận nắm giữ các bí quyết chip nhớ và bán dẫn cốt lõi của Samsung.",
-            "Diễn biến ứng phó của Samsung cũng được làm rõ theo trình tự thời gian: tập đoàn phát hiện sự cố vào ngày 9/12, báo cáo lên Ủy ban Bảo vệ Thông tin Cá nhân vào ngày 11/12, và cơ quan này mở cuộc điều tra từ ngày 23/12 để xác định chính xác hoàn cảnh cũng như quy mô vụ rò rỉ. Samsung cho biết đã thay thế chứng chỉ bị lợi dụng, chặn truy cập từ bên ngoài, siết chặt quy định quản lý theo hướng khóa riêng tư cần cho việc truy cập phải được tạo và lưu trữ nội bộ, đồng thời kiểm toán bảo mật và đào tạo lại cho nhà cung cấp liên quan. Người phát ngôn của hãng nói sự cố bắt nguồn từ vụ tấn công vào đối tác bên ngoài và tập đoàn đang chờ kết quả điều tra của Cơ quan Internet và An ninh Hàn Quốc (KISA).",
-            "Vụ việc gây chú ý đặc biệt vì Samsung được coi là doanh nghiệp chi tiêu cho an ninh mạng lớn nhất Hàn Quốc, vậy mà vẫn không ngăn được một cuộc tấn công đi qua mắt xích nhà cung cấp, như nghị sĩ Kim chỉ ra. Đây là minh họa điển hình cho rủi ro chuỗi cung ứng trong an ninh mạng: hệ thống của tập đoàn có thể được bảo vệ nhiều lớp, nhưng chỉ một chứng chỉ bị đánh cắp ở đối tác nhỏ hơn cũng đủ mở cánh cửa vào bên trong. Với nhân viên bị lộ số điện thoại kèm tên, nguy cơ tiếp theo thường là các cuộc gọi, tin nhắn lừa đảo mạo danh nhắm đúng người, nên việc thông báo và cảnh báo sớm cho những người bị ảnh hưởng là khâu quan trọng không kém việc vá lỗ hổng kỹ thuật.",
-            "Bối cảnh rộng hơn là Hàn Quốc đang đối mặt với làn sóng tấn công mạng gia tăng nhằm vào doanh nghiệp, tổ chức tài chính, viễn thông và cơ quan công quyền trong năm nay, tới mức chính phủ nước này đã lên kế hoạch tăng nặng hình phạt đối với tội phạm mạng và triển khai trí tuệ nhân tạo để đối phó các cuộc tấn công ngày càng tinh vi. Vụ Samsung, được công bố ngay trong những ngày cuối năm 2026, nhiều khả năng sẽ trở thành ví dụ được nhắc tới nhiều trong các cuộc tranh luận về trách nhiệm bảo mật của nhà cung cấp và nghĩa vụ giám sát của các tập đoàn lớn đối với đối tác của mình. Kết quả điều tra chính thức của Ủy ban Bảo vệ Thông tin Cá nhân và KISA sẽ quyết định liệu Samsung có phải chịu chế tài hành chính hay không, cũng như quy mô rò rỉ cuối cùng có dừng ở con số 1.625 hồ sơ hay còn lớn hơn."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://biz.chosun.com/en/en-it/2026/12/28/HGX327E73FFK7JOB2YKKYPG37E/",
-              "ten": "Chosun Biz (Hàn Quốc)"
-            },
-            {
-              "link": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says",
-              "ten": "The Business Times (Singapore)"
-            }
-          ],
-          "tieuDe": "Tin tặc xâm nhập hệ thống Samsung qua nhà cung cấp, lộ hơn 1.600 số điện thoại nhân viên tại Hàn Quốc"
         }
       ]
     }
