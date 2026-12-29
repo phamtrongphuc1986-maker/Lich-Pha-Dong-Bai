@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "28/12/2026",
+  capNhat: "29/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -12051,6 +12051,183 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "Economic Times (dẫn PTI/Reuters) — Dream11 bỏ fantasy tiền thật, chấm dứt tài trợ cricket",
             "link": "https://economictimes.indiatimes.com/industry/media/entertainment/dream11-completes-pivot-from-fantasy-sports-to-global-sports-engagement-platform-drops-all-real-money-contests/articleshow/133562420.cms"
+        }
+    ]
+},
+{
+    "id": "id-luat-tni-quan-nhan-chuc-vu-dan-su-2025",
+    "nuoc": "id",
+    "tieuDe": "Indonesia sửa Luật TNI 2025: quân nhân tại ngũ được giữ chức dân sự ở 14 lĩnh vực, tướng 4 sao phục vụ tới 63 tuổi",
+    "tomTat": "Luật số 3/2025 của Indonesia mở rộng số lĩnh vực quân nhân tại ngũ được bổ nhiệm chức dân sự từ 10 lên 14, thêm nhiệm vụ chống đe dọa mạng và bảo vệ công dân ở nước ngoài, nâng tuổi nghỉ hưu của tướng lĩnh. Cuối tháng 12/2026, Tòa Hiến pháp bác đơn kiện đòi cấm quân nhân giữ chức trong cơ quan nhà nước nhưng yêu cầu ban hành luật riêng giới hạn triển khai quân đội ngoài chiến tranh.",
+    "ngay": "29/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Kostrad_soldiers.jpg/960px-Kostrad_soldiers.jpg",
+    "muc": [
+        {
+            "h": "Thông qua nhất trí, ký ban hành sau 6 ngày",
+            "p": [
+                "Ngày 20/03/2025, Hạ viện Indonesia (DPR) thông qua dự luật sửa đổi Luật Lực lượng Vũ trang (TNI) số 34/2004 tại phiên toàn thể với biểu quyết nhất trí, cả 8 đảng trong quốc hội ủng hộ. Ngày 26/03/2025, Tổng thống Prabowo Subianto ký ban hành thành Luật số 3/2025, công bố trên Công báo số 35 năm 2025 và có hiệu lực ngay ngày công bố.",
+                "Luật sửa các Điều 3, 7, 8, 9, 10, 47 và 53 của luật cũ. Ba trục gây tranh cãi nhất là Điều 7 về nhiệm vụ quân sự ngoài chiến tranh, Điều 47 về chức vụ dân sự cho quân nhân tại ngũ và Điều 53 về tuổi nghỉ hưu. Theo Điều 3 mới, khi triển khai lực lượng quân sự TNI thuộc quyền Tổng thống, còn chính sách, chiến lược quốc phòng và hỗ trợ hành chính cho hoạch định chiến lược nằm trong cơ chế điều phối của Bộ Quốc phòng. Chủ tịch DPR Puan Maharani khẳng định quân nhân vẫn bị cấm làm chính trị và kinh doanh."
+            ]
+        },
+        {
+            "h": "Từ 10 lên 14 lĩnh vực được giữ chức dân sự mà không cần từ ngũ",
+            "p": [
+                "Điều 47 mở rộng từ 10 lên 14 bộ, cơ quan, lĩnh vực mà quân nhân tại ngũ được bổ nhiệm chức vụ dân sự mà không phải từ ngũ hoặc nghỉ hưu trước. Danh sách trong văn bản chính thức gồm: điều phối chính trị và an ninh quốc gia; quốc phòng (kể cả Hội đồng Quốc phòng Quốc gia); văn phòng tổng thống và văn phòng quân sự của tổng thống; tình báo quốc gia; không gian mạng và/hoặc mật mã quốc gia; Viện Bền vững Quốc gia; tìm kiếm cứu nạn; phòng chống ma túy quốc gia; quản lý biên giới; ứng phó thảm họa; chống khủng bố; an ninh biển; Viện Kiểm sát (giới hạn ở chức vụ thuộc lĩnh vực tội phạm quân sự); và Tòa án Tối cao.",
+                "Các đầu mối mới được báo chí nêu nổi bật là cơ quan quản lý biên giới, ứng phó thảm họa, chống khủng bố, an ninh biển và Viện Kiểm sát. Ngoài 14 lĩnh vực trên, Điều 47 khoản 2 vẫn bắt buộc quân nhân từ ngũ hoặc nghỉ hưu trước khi giữ chức dân sự khác. Việc bổ nhiệm theo đề nghị của thủ trưởng bộ, cơ quan tiếp nhận, nhưng phát triển sự nghiệp của quân nhân vẫn do Tư lệnh TNI phụ trách phối hợp với thủ trưởng cơ quan dân sự — chính điểm này đang bị kiện tiếp trong năm 2026."
+            ]
+        },
+        {
+            "h": "Thêm nhiệm vụ mạng và bảo vệ công dân ở nước ngoài",
+            "p": [
+                "Danh mục nhiệm vụ quân sự ngoài chiến tranh tại Điều 7 tăng từ 14 lên 16 nhiệm vụ. Hai nhiệm vụ mới là hỗ trợ ứng phó đe dọa phòng thủ không gian mạng, và hỗ trợ bảo vệ, cứu hộ công dân cùng lợi ích quốc gia ở nước ngoài. Các nhiệm vụ cũ vẫn gồm chống ly khai vũ trang, nổi dậy vũ trang, khủng bố, bảo vệ biên giới và đối tượng trọng yếu quốc gia, gìn giữ hòa bình, bảo vệ tổng thống, hỗ trợ chính quyền địa phương, hỗ trợ cảnh sát giữ an ninh trật tự, ứng phó thiên tai, tìm kiếm cứu nạn, chống cướp biển và buôn lậu.",
+                "Việc triển khai các nhiệm vụ ngoài chiến tranh được quy định chi tiết bằng nghị định chính phủ hoặc quy định của tổng thống, trừ nhiệm vụ hỗ trợ cảnh sát. Điều 8, 9, 10 viết lại nhiệm vụ của Lục quân, Hải quân, Không quân theo từng quân chủng. Luật sửa đổi không đặt khung phạt tiền hay tù mới; từ ngữ về hình sự chỉ xuất hiện trong phần giải thích về chức vụ tại Viện Kiểm sát thuộc lĩnh vực tội phạm quân sự."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Super_Garuda_Shield_25_CYBEREX_%289288052%29.jpg/960px-Super_Garuda_Shield_25_CYBEREX_%289288052%29.jpg"
+        },
+        {
+            "h": "Tuổi nghỉ hưu: hạ sĩ quan, binh sĩ 55 tuổi, tướng 4 sao 63 tuổi",
+            "p": [
+                "Điều 53 nâng tuổi nghỉ hưu của hạ sĩ quan và binh sĩ từ 53 lên 55 tuổi; sĩ quan tới cấp đại tá giữ nguyên 58 tuổi. Tướng 1 sao nghỉ ở 60 tuổi, 2 sao ở 61, 3 sao ở 62, còn tướng 4 sao ở 63 tuổi và có thể được Tổng thống gia hạn tối đa 2 lần, mỗi lần 1 năm — trước đây mọi cấp tướng đều nghỉ ở 58 tuổi.",
+                "Có điều khoản chuyển tiếp theo tuổi tại thời điểm luật có hiệu lực, ví dụ hạ sĩ quan, binh sĩ đang 52 tuổi thì trần là 53, đang 51 tuổi thì trần 54, chưa tới 51 tuổi mới áp trần 55, nên không phải ai cũng nhảy thẳng lên trần mới. Sĩ quan đã tới tuổi hưu đủ điều kiện có thể được tuyển làm sĩ quan thành phần dự bị để động viên khi cần."
+            ]
+        },
+        {
+            "h": "Biểu tình, kiện tụng và phán quyết cuối năm 2026",
+            "p": [
+                "Ngày thông qua luật, hàng trăm sinh viên và nhà hoạt động biểu tình trước tòa nhà quốc hội ở Jakarta; biểu tình còn diễn ra ở Bandung, Semarang, Surakarta, Surabaya, Yogyakarta và Makassar. Giới xã hội dân sự chỉ trích quá trình thảo luận tại khách sạn Fairmont Jakarta ngày 14–15/03/2025 là kín và vội, lo ngại quay lại “chức năng kép” của quân đội thời Suharto; Human Rights Watch cho rằng việc vội thông qua làm suy yếu cam kết nhân quyền và trách nhiệm giải trình.",
+                "Ngày 17/09/2025, Tòa Hiến pháp bác đơn kiện về thủ tục ban hành với tỉ lệ 5–4. Ngày 22/12/2026, tòa tiếp tục bác yêu cầu cấm quân nhân tại ngũ giữ chức trong các cơ quan nhà nước, gọi lập luận của nguyên đơn là không có căn cứ pháp lý và giữ nguyên danh sách 14 lĩnh vực; đồng thời tòa yêu cầu quốc hội và chính phủ ban hành luật riêng xác định rõ phạm vi, giới hạn triển khai quân đội ngoài chiến tranh để bảo đảm trách nhiệm giải trình. Một vụ kiện khác về quyền phát triển sự nghiệp của quân nhân ở cơ quan dân sự vẫn đang chờ xử cuối năm 2026. Bài viết tổng hợp từ văn bản luật chính thức của Indonesia, DPR và báo chí quốc tế, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Chính phủ Indonesia (peraturan.go.id) — toàn văn Luật số 3/2025 sửa đổi Luật TNI 34/2004",
+            "link": "https://peraturan.go.id/files/uu-3-2025.pdf"
+        },
+        {
+            "ten": "JDIH DPR RI — Chủ tịch DPR khẳng định quân nhân vẫn cấm kinh doanh, làm chính trị; 10 lên 14 cơ quan, nhiệm vụ ngoài chiến tranh 14 lên 16",
+            "link": "https://jdih.dpr.go.id/berita/detail/id/55025/t/Ketua+DPR+Tegaskan+Prajurit+Tetap+Tak+Boleh+Bisnis+dan+Berpolitik"
+        },
+        {
+            "ten": "Al Jazeera (AFP, 20/03/2025) — Indonesia thông qua luật mở rộng vai trò quân đội trong chính quyền",
+            "link": "https://www.aljazeera.com/news/2025/3/20/indonesia-passes-law-allowing-greater-military-role-in-government"
+        },
+        {
+            "ten": "CNA (AFP, 22/12/2026) — Tòa Hiến pháp Indonesia giữ nguyên việc quân nhân giữ chức trong cơ quan nhà nước",
+            "link": "https://www.channelnewsasia.com/asia/indonesia-court-okays-military-officials-in-government-jobs-6731766"
+        }
+    ]
+},
+{
+    "id": "cn-luat-xu-phat-tri-an-2026",
+    "nuoc": "cn",
+    "tieuDe": "Trung Quốc sửa Luật Xử phạt quản lý trị an từ 01/01/2026: ném vật từ trên cao, bay drone trái phép, gian lận thi cử đều bị giam giữ hành chính",
+    "tomTat": "Bản sửa đổi toàn diện đầu tiên sau gần 20 năm của Luật Xử phạt quản lý trị an Trung Quốc có hiệu lực 01/01/2026: thêm hơn 30 loại hành vi bị xử phạt như ném vật từ nhà cao tầng, điều khiển drone trái quy định, gian lận thi cử, quấy rối đeo bám; người 14–18 tuổi vi phạm nghiêm trọng có thể bị giam giữ hành chính; hồ sơ vi phạm trị an được niêm phong, không công khai.",
+    "ngay": "29/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Beijing_China_Tiananmen-Square-01.jpg/1280px-Beijing_China_Tiananmen-Square-01.jpg",
+    "muc": [
+        {
+            "h": "Sửa đổi lớn đầu tiên sau gần 20 năm",
+            "p": [
+                "Luật Xử phạt quản lý trị an của Trung Quốc được thông qua năm 2005, hiệu lực từ 01/03/2006, chỉ sửa một số điều năm 2012. Bản sửa đổi toàn diện được Ủy ban Thường vụ Quốc hội khóa XIV thông qua ngày 27/06/2025, ban hành theo Lệnh Chủ tịch nước số 49 và có hiệu lực từ 01/01/2026. Luật tăng từ 119 lên 144 điều, thêm 28 điều, bãi bỏ 3 điều, sửa 96 điều; trên nền 152 loại hành vi vi phạm của luật cũ, bổ sung hơn 30 loại hành vi mới và sửa điều kiện cấu thành của hơn 20 loại hành vi hiện có.",
+                "Hình thức xử phạt chính vẫn gồm cảnh cáo, phạt tiền, giam giữ hành chính và thu hồi giấy phép do cơ quan công an cấp; người nước ngoài còn có thể bị buộc rời khỏi Trung Quốc trong thời hạn hoặc bị trục xuất. Giam giữ hành chính cho một hành vi thông thường tối đa 15 ngày; một người phạm nhiều hành vi thì quyết định xử phạt riêng nhưng thi hành gộp, tổng thời gian giam không quá 20 ngày."
+            ]
+        },
+        {
+            "h": "Ném vật từ trên cao, drone, chó dữ, tiếng ồn",
+            "p": [
+                "Ném đồ vật từ nhà cao tầng hoặc vị trí cao khác gây nguy hiểm cho người, tài sản hoặc an toàn công cộng bị giam giữ tối đa 5 ngày hoặc phạt tối đa 1.000 nhân dân tệ; tình tiết nghiêm trọng giam 10–15 ngày, có thể phạt thêm tối đa 1.000 nhân dân tệ. Bay thiết bị bay không người lái dân dụng trái quy định quản lý vùng trời, tình tiết tương đối nghiêm trọng bị giam 5–10 ngày; dùng thiết bị bay để vượt biên trái phép bị giam 10–15 ngày.",
+                "Nuôi động vật gây rối đời sống người khác bị cảnh cáo, không sửa chữa hoặc để động vật đe dọa người khác phạt tối đa 1.000 nhân dân tệ; bán hoặc nuôi trái quy định động vật nguy hiểm như chó dữ, để gây thương tích có thể bị giam tới 5 ngày, tình tiết tương đối nghiêm trọng giam 5–10 ngày. Tiếng ồn sinh hoạt phải qua khuyên ngăn, hòa giải hoặc xử lý của tổ chức cơ sở trước; nếu vẫn tiếp tục gây rối, bị giam tối đa 5 ngày hoặc phạt tối đa 1.000 nhân dân tệ, tình tiết nghiêm trọng giam 5–10 ngày."
+            ]
+        },
+        {
+            "h": "Gian lận thi cử, đeo bám, đa cấp, thông tin cá nhân",
+            "p": [
+                "Gian lận trong kỳ thi cấp quốc gia — tổ chức gian lận, cung cấp thiết bị gian lận, bán đề thi hoặc đáp án, thi hộ hoặc nhờ thi hộ — bị phạt 1–5 lần khoản thu nhập trái phép; không có thu nhập trái phép hoặc thu nhập dưới 1.000 nhân dân tệ thì phạt 1.000–3.000 nhân dân tệ, tình tiết tương đối nghiêm trọng giam 5–15 ngày. Tổ chức, cầm đầu đa cấp trái phép bị giam 10–15 ngày; bán, cung cấp, đánh cắp hoặc thu thập trái phép thông tin cá nhân bị giam 10–15 ngày, tình tiết nhẹ hơn tối đa 5 ngày.",
+                "Quấy rối, đeo bám, theo dõi người khác bị giam tối đa 5 ngày hoặc phạt tối đa 1.000 nhân dân tệ, tình tiết tương đối nghiêm trọng giam 5–10 ngày; cơ quan công an còn có thể ra lệnh cấm tiếp xúc nạn nhân, vi phạm lệnh cấm bị giam 5–10 ngày. Xúc phạm anh hùng, liệt sĩ hoặc tuyên truyền, ca ngợi chiến tranh xâm lược bị giam 5–10 ngày hoặc phạt 1.000–3.000 nhân dân tệ. Bắt nạt học sinh bị xử phạt theo luật này và Luật Phòng ngừa tội phạm vị thành niên; trường biết vụ bắt nạt nghiêm trọng mà không báo cáo, xử lý đúng quy định sẽ bị yêu cầu khắc phục."
+            ],
+            "anh": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Police_in_the_Forbidden_City.jpg"
+        },
+        {
+            "h": "Người 14–18 tuổi có thể bị giam nếu vi phạm nghiêm trọng",
+            "p": [
+                "Tuổi chịu trách nhiệm không thay đổi: người 14 đến dưới 18 tuổi được giảm nhẹ, dưới 14 tuổi không bị xử phạt nhưng người giám hộ phải quản lý, giáo dục nghiêm khắc. Điểm mới nằm ở khâu thi hành: trước đây không thi hành giam giữ đối với người 14 đến dưới 16 tuổi, người 16 đến dưới 18 tuổi vi phạm lần đầu, người trên 70 tuổi và phụ nữ mang thai hoặc đang cho con dưới 1 tuổi bú. Luật mới tạo ngoại lệ: ba nhóm đầu vẫn có thể bị giam nếu hành vi nghiêm trọng, ảnh hưởng xấu; riêng người 14 đến dưới 16 tuổi và người trên 70 tuổi cũng có thể bị giam nếu vi phạm từ hai lần trở lên trong một năm.",
+                "Đây là khả năng “có thể”, không phải bắt buộc giam mọi trường hợp. Khi hỏi cung người dưới 18 tuổi phải thông báo cha mẹ hoặc người giám hộ có mặt; nếu trẻ có khả năng bị giam theo ngoại lệ mới, cơ quan công an phải thông báo quyền yêu cầu điều trần và điều trần không công khai. Trẻ được miễn xử phạt hoặc miễn thi hành giam vì tuổi vẫn phải chịu biện pháp giáo dục cải tạo theo Luật Phòng ngừa tội phạm vị thành niên."
+            ]
+        },
+        {
+            "h": "Niêm phong hồ sơ, phòng vệ chính đáng, mức phạt tiền tăng",
+            "p": [
+                "Điều 136 quy định hồ sơ vi phạm quản lý trị an phải được niêm phong lưu giữ, không cung cấp cho tổ chức, cá nhân hoặc công khai, trừ khi cơ quan nhà nước cần để xử lý vụ việc hoặc tổ chức được tra cứu theo quy định của Nhà nước. Mục đích là tránh hồ sơ vi phạm nhẹ ảnh hưởng lâu dài đến việc làm, học tập, nhập ngũ và tránh hệ quả lan sang người thân; niêm phong không đồng nghĩa xóa hồ sơ khỏi hệ thống nội bộ.",
+                "Luật lần đầu ghi rõ cơ chế phòng vệ: hành vi ngăn chặn xâm phạm trái pháp luật đang diễn ra, dù gây thiệt hại, không phải vi phạm và không bị xử phạt; nếu rõ ràng vượt quá giới hạn cần thiết và gây thiệt hại đáng kể thì vẫn bị xử phạt nhưng phải giảm nhẹ, tình tiết tương đối nhẹ thì không xử phạt. Trần phạt tiền chung 5.000 nhân dân tệ được giữ nguyên, nhưng các mức trần cũ nâng khoảng gấp đôi, ví dụ 200 lên 500, 500 lên 1.000, 3.000 lên 5.000 nhân dân tệ; thời gian tính tái phạm tăng nặng kéo dài từ 6 tháng lên 1 năm. Bài viết tổng hợp từ Quốc hội, Tân Hoa Xã và cổng thông tin cơ quan nhà nước Trung Quốc, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Quốc hội Trung Quốc (NPC, 30/06/2025) — thông qua Luật Xử phạt quản lý trị an sửa đổi",
+            "link": "http://en.npc.gov.cn.cdurl.cn/2025-06/30/c_1104099.htm"
+        },
+        {
+            "ten": "Tân Hoa Xã qua Viện Kiểm sát Nhân dân Tối cao Trung Quốc (27/06/2025) — bảo vệ và xử lý người vị thành niên trong luật mới",
+            "link": "https://en.spp.gov.cn/2025-06/27/c_1104123.htm"
+        },
+        {
+            "ten": "Cổng thông tin cơ quan nhà nước Trung Quốc — giải thích sửa đổi: số điều, hành vi mới, mức phạt, niêm phong hồ sơ",
+            "link": "https://kjj.ankang.gov.cn/Content-2888886.html"
+        }
+    ]
+},
+{
+    "id": "ae-luat-chong-rua-tien-2025",
+    "nuoc": "ae",
+    "tieuDe": "UAE ban hành luật chống rửa tiền mới 2025: rửa tiền 1–10 năm tù, phạt tới 5 triệu dirham, tài sản ảo ẩn danh bị tội hóa",
+    "tomTat": "Sắc lệnh-Luật Liên bang số 10/2025 của UAE về chống rửa tiền, tài trợ khủng bố và tài trợ phổ biến vũ khí hủy diệt hàng loạt có hiệu lực 14/10/2025: rửa tiền bị 1–10 năm tù kèm phạt 100.000–5.000.000 dirham, pháp nhân phạt tới 100 triệu dirham, tài sản ảo ẩn danh bị cấm, tiền nghi phạm tội bị đóng băng tối đa 30 ngày không cần báo trước.",
+    "ngay": "29/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/1280px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+    "muc": [
+        {
+            "h": "Hiệu lực 14/10/2025, thay luật năm 2018",
+            "p": [
+                "Sắc lệnh-Luật Liên bang số 10/2025 về chống rửa tiền, chống tài trợ khủng bố và tài trợ phổ biến vũ khí hủy diệt hàng loạt được ban hành ngày 30/09/2025 tại Abu Dhabi, đăng Công báo số 808 cùng ngày và có hiệu lực 14/10/2025, hai tuần sau đăng Công báo. Luật bãi bỏ Sắc lệnh-Luật Liên bang số 20/2018; quy định hướng dẫn cũ còn hiệu lực nếu không trái luật mới cho tới khi bị thay thế. Nghị định hướng dẫn thi hành của Nội các số 134/2025 ban hành 29/10/2025, hiệu lực 14/12/2025.",
+                "UAE từng bị Lực lượng Đặc nhiệm Tài chính quốc tế (FATF) đưa vào diện giám sát tăng cường, thường gọi là danh sách xám, từ tháng 3/2022 và được gỡ ngày 23/02/2024; Liên minh châu Âu gỡ UAE khỏi danh sách nước thứ ba rủi ro cao từ 05/08/2025. Luật mới ban hành sau quyết định của EU và trước đợt đánh giá tương hỗ của FATF dự kiến năm 2026, củng cố cam kết theo 40 Khuyến nghị của FATF."
+            ]
+        },
+        {
+            "h": "Tài trợ phổ biến vũ khí và tài sản ảo thành tội độc lập",
+            "p": [
+                "Lần đầu tiên, tài trợ phổ biến vũ khí hủy diệt hàng loạt thành tội độc lập trong luật liên bang: cấp, thu thập hoặc đưa tiền biết sẽ dùng cho chế tạo, sở hữu, mua, phát triển, sản xuất, bán, cung cấp, xuất khẩu, trung chuyển, môi giới, vận chuyển, chuyển giao, lưu trữ hoặc sử dụng vũ khí hủy diệt hàng loạt, phương tiện mang phóng, vật liệu liên quan, kể cả công nghệ và hàng hóa lưỡng dụng — trừ trường hợp được phép theo luật UAE hoặc điều ước UAE là thành viên.",
+                "Rửa tiền được định nghĩa bao gồm thực hiện qua hệ thống số, tài sản ảo hoặc công nghệ mã hóa; nhà cung cấp dịch vụ tài sản ảo chịu cùng nghĩa vụ như tổ chức tài chính. Quảng bá, bán, cung cấp dịch vụ hoặc giao dịch tài sản ảo ẩn danh tuyệt đối, ngăn cơ quan chức năng truy vết giao dịch hay bên tham gia, bị tù tối thiểu 3 tháng và/hoặc phạt tối thiểu 50.000 dirham. Cho người khác hưởng lợi từ tài khoản ngân hàng hay tài khoản tài sản ảo của mình khi biết hoặc có đủ căn cứ tin sẽ bị lạm dụng cũng là tội."
+            ]
+        },
+        {
+            "h": "Khung phạt: cá nhân tới 10 năm tù, pháp nhân tới 100 triệu dirham",
+            "p": [
+                "Rửa tiền đối với cá nhân bị 1–10 năm tù, đồng thời phạt 100.000–5.000.000 dirham hoặc bằng giá trị tài sản phạm tội nếu cao hơn. Trường hợp tăng nặng như lạm dụng chức vụ, qua tổ chức phi lợi nhuận, nhóm tội phạm có tổ chức hoặc tái phạm bị tù có thời hạn và phạt 1.000.000–10.000.000 dirham hoặc gấp đôi giá trị tài sản phạm tội nếu cao hơn. Tài trợ khủng bố bị chung thân hoặc tù tối thiểu 10 năm, phạt 1.000.000–10.000.000 dirham; tài trợ phổ biến vũ khí bị tù có thời hạn và cùng khung phạt tiền đó.",
+                "Pháp nhân mà đại diện, giám đốc hoặc đại lý phạm một trong ba tội trên nhân danh hoặc vì lợi ích pháp nhân bị phạt 5.000.000–100.000.000 dirham — trần cũ là 50 triệu — hoặc bằng giá trị tài sản phạm tội nếu cao hơn; tài trợ khủng bố, tài trợ phổ biến vũ khí còn bị bắt buộc giải thể và đóng cửa cơ sở. Không báo cáo giao dịch đáng ngờ do cố ý hoặc sơ suất nghiêm trọng bị phạt 100.000–1.000.000 dirham kèm khả năng tù; tiết lộ, cảnh báo đối tượng đang bị xem xét bị phạt tối thiểu 50.000 dirham. Mưu toan phạm ba tội chính bị phạt như tội hoàn thành; truy cứu, hình phạt và vụ kiện dân sự liên quan không hết thời hiệu, người nước ngoài bị án tù vì rửa tiền bắt buộc bị trục xuất."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Skyline_of_Abu_Dhabi_at_sunset.jpg/1280px-Skyline_of_Abu_Dhabi_at_sunset.jpg"
+        },
+        {
+            "h": "Đóng băng tiền 30 ngày, tịch thu bắt buộc, thi hành lệnh nước ngoài",
+            "p": [
+                "Đơn vị Tình báo Tài chính (FIU), đơn vị độc lập trong Ngân hàng Trung ương UAE, là đầu mối duy nhất nhận báo cáo giao dịch đáng ngờ, báo cáo không chậm trễ bất kể giá trị giao dịch. Trưởng FIU được, không cần báo trước, dừng tạm thời giao dịch nghi liên quan tối đa 10 ngày làm việc và đóng băng tiền tối đa 30 ngày — trước đây là 7 ngày — và Tổng công tố viên hoặc người được ủy quyền có thể gia hạn. Khiếu nại quyết định đóng băng được tòa hình sự quyết trong 14 ngày làm việc, quyết định là cuối cùng; khiếu nại mới chỉ sau 3 tháng nếu bị bác, trừ lý do nghiêm trọng.",
+                "Khi tội được chứng minh, tòa bắt buộc tịch thu tài sản phạm tội; nếu tài sản đã trộn với tiền hợp pháp, không thu giữ được hoặc thuộc quyền bên thứ ba ngay tình thì tịch thu tiền của người phạm tội tương đương giá trị. Bản án, lệnh nước ngoài về biện pháp tạm thời hoặc tịch thu tài sản phạm tội liên quan tội nguồn hay rửa tiền có thể thi hành tại UAE mà không cần điều tra trong nước. Cơ quan giám sát còn được phạt hành chính 10.000–5.000.000 dirham mỗi vi phạm, kèm cảnh cáo, cấm hành nghề, đình chỉ hoạt động, thu hồi giấy phép và công bố hình phạt. Bài viết tổng hợp từ cổng văn bản pháp luật của Chính phủ UAE, toàn văn tiếng Anh chính thức và phân tích của DLA Piper, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Cổng văn bản pháp luật UAE (uaelegislation.gov.ae) — Sắc lệnh-Luật Liên bang số 10/2025, ngày ban hành, hiệu lực, Công báo 808",
+            "link": "https://uaelegislation.gov.ae/en/legislations/3314"
+        },
+        {
+            "ten": "Sở Kinh tế và Du lịch Dubai (dubaidet.gov.ae) — toàn văn tiếng Anh chính thức của luật, 42 điều",
+            "link": "https://www.dubaidet.gov.ae/-/media/Files/invest-in-dubai/corporate-legislation-docs/anti-money-laundering-crimes-legislation/en/federal-decree-law-no-10-of-2025-antimoney-laundering-counter-financing-en"
+        },
+        {
+            "ten": "DLA Piper (20/10/2025) — UAE ban hành luật chống rửa tiền mới, thay đổi so với luật 2018, bối cảnh FATF/EU",
+            "link": "https://www.dlapiper.com/en/insights/publications/2025/10/uae-issues-new-aml-law"
         }
     ]
 }
