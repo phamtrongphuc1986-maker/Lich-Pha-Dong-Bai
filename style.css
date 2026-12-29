@@ -51,6 +51,33 @@ body {
 .theChuyen .gioLon { font-size: clamp(34px, 11vw, 46px); font-weight: bold; margin: 4px 0; font-variant-numeric: tabular-nums; }
 .theChuyen .conLai { font-size: clamp(13px, 3.8vw, 15px); color: #ffe9a8; }
 
+/* Chu chay karaoke thong bao bang gia ve moi: xanh la tuoi, chay phai sang trai lien tuc */
+.chuChayGiaVe {
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 2px 0;
+  padding: 4px 0;
+}
+.chuChayTrack {
+  display: inline-flex;
+  width: max-content;
+  animation: chuChayGiaVe 14s linear infinite;
+  will-change: transform;
+}
+.chuChayTrack span {
+  color: #00b140;
+  font-size: clamp(16px, 4.6vw, 20px);
+  font-weight: bold;
+  padding-right: 48px;
+}
+@keyframes chuChayGiaVe {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chuChayTrack { animation: none; }
+}
+
 table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
 th, td { padding: 7px 6px; border-bottom: 1px solid #e2eef5; text-align: left; }
 th { color: #075985; }

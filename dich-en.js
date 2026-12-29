@@ -39,6 +39,7 @@
     "Vịnh Lan Hạ – Vịnh Hạ Long": "Lan Ha Bay – Ha Long Bay",
     "Chạm vào ô để mở tiện ích — các thẻ bên dưới chạm vào tiêu đề để thu gọn/mở ra.": "Tap a tile to open a utility — tap a card title below to collapse or expand it.",
     "⛴️ Chuyến tiếp theo": "⛴️ Next Ferry",
+    "Thông Báo Bảng Giá Vé Mới Bắt đầu thực hiện từ mùng 1 tháng 1 2027": "Notice: New Ferry Fare Table Takes Effect from 1 January 2027",
     "Chuyến đầu tiên ngày mai": "First ferry tomorrow",
     "Chuyến đầu ngày": "First departure of the day",
     "Đồng Bài → Cái Viềng": "Dong Bai → Cai Vieng",
