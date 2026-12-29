@@ -45,58 +45,6 @@ var thongBaoLeTet = [
 ];
 
 // ===== GIA VE =====
-// Nguon: Bang gia dich vu pha Ben Dong Bai - Cai Vieng (anh user gui 28/10/2026).
-// Gia da bao gom thue VAT 8%. Can cu: Thong tu 45/2024/TT-BTC ngay 01/7/2024 va
-// Quyet dinh 3701/QD-UBND TP Hai Phong ngay 12/9/2025.
-var bangGiaVe2026 = [
-  { nhom: "I. Giá dịch vụ chung",
-    ghiChu: "Áp dụng cho mọi hành khách, gồm khách du lịch và người ngoài Đặc Khu Cát Hải. Giá xe tính theo xe, không kể khách ngồi trên xe.",
-    muc: [
-    { loaiXe: "Hành khách đi bộ", gia: "13.000đ/người" },
-    { loaiXe: "Hành khách đi xe đạp", gia: "11.880đ/người" },
-    { loaiXe: "Xe đạp thồ các loại", gia: "11.880đ/người" },
-    { loaiXe: "Hành khách đi xe máy", gia: "43.200đ/xe" },
-    { loaiXe: "Xe ô tô dưới 9 chỗ ngồi (không kể người ngồi trên xe)", gia: "190.080đ/xe" },
-    { loaiXe: "Xe ô tô khách từ 9 đến dưới 24 chỗ (không kể khách)", gia: "210.600đ/xe" },
-    { loaiXe: "Xe ô tô khách từ 24 đến dưới 32 chỗ (không kể khách)", gia: "240.840đ/xe" },
-    { loaiXe: "Xe ô tô khách từ 32 chỗ ngồi trở lên (không kể khách)", gia: "329.400đ/xe" },
-    { loaiXe: "Xe ô tô tải dưới 1 tấn có hàng", gia: "210.600đ/xe" },
-    { loaiXe: "Xe ô tô tải dưới 1 tấn không hàng", gia: "138.240đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 1 tấn đến dưới 3 tấn có hàng", gia: "403.920đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 1 tấn đến dưới 3 tấn không hàng", gia: "240.840đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 03 tấn đến dưới 05 tấn có hàng", gia: "490.320đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 03 tấn đến dưới 05 tấn không hàng", gia: "363.960đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 05 tấn đến dưới 10 tấn có hàng", gia: "759.240đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 05 tấn đến dưới 10 tấn không hàng", gia: "451.440đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 10 tấn đến dưới 13 tấn có hàng", gia: "932.040đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 10 tấn đến dưới 13 tấn không hàng", gia: "498.960đ/xe" },
-    { loaiXe: "Hàng hoá qua phà từ 61kg trở lên", gia: "19.440đ/tạ" },
-    { loaiXe: "Xe ô tô tải từ 13 tấn đến dưới 16 tấn có hàng", gia: "1.395.360đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 13 tấn đến dưới 16 tấn không hàng", gia: "686.880đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 16 tấn đến dưới 30 tấn có hàng", gia: "1.524.960đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 16 tấn đến dưới 30 tấn không hàng", gia: "738.720đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 30 tấn đến dưới 40 tấn có hàng", gia: "1.258.200đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 30 tấn đến dưới 40 tấn không hàng", gia: "813.240đ/xe" },
-    { loaiXe: "Xe ô tô tải từ 40 tấn đến dưới 47 tấn không hàng", gia: "886.680đ/xe" },
-    { loaiXe: "Xe trộn bê tông (khối lượng toàn bộ đến 25 tấn) có bê tông", gia: "992.520đ/xe" },
-    { loaiXe: "Xe trộn bê tông (khối lượng toàn bộ đến 25 tấn) không có bê tông", gia: "776.520đ/xe" },
-    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container đến 20Feet có hàng", gia: "1.467.720đ/xe" },
-    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container đến 20Feet không hàng", gia: "727.920đ/xe" },
-    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container trên 20Feet (khối lượng toàn bộ của tổ hợp xe đến 47 tấn) có hàng", gia: "1.939.680đ/xe" },
-    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container trên 20Feet (khối lượng toàn bộ của tổ hợp xe đến 47 tấn) không có hàng", gia: "1.198.800đ/xe" }
-  ]},
-  { nhom: "II. Áp dụng đối với người dân Đặc Khu Cát Hải",
-    ghiChu: "Nhóm người dân Đặc Khu Cát Hải, TP. Hải Phòng được giảm giá (còn một nửa giá chung). Đơn vị tính theo bảng giá niêm yết tại bến.",
-    muc: [
-    { loaiXe: "Hành khách đi bộ", gia: "6.500đ/xe" },
-    { loaiXe: "Hành khách đi xe đạp", gia: "5.940đ/xe" },
-    { loaiXe: "Xe đạp thồ các loại", gia: "5.940đ/xe" },
-    { loaiXe: "Hành khách đi xe máy", gia: "21.600đ/xe" },
-    { loaiXe: "Xe ô tô dưới 9 chỗ ngồi (không kể người ngồi trên xe)", gia: "95.040đ/xe" }
-  ]}
-];
-
-
 // Bang gia 2027: anh thong bao cua Cong ty (Phuc gui 29/12/2026).
 // Can cu Quyet dinh 5005/QD-UBND TP Hai Phong ngay 22/11/2026 va Phu luc gia
 // dich vu qua pha nam 2027 cua Hop dong 01/5005/HDKT ngay 29/12/2026.
@@ -150,18 +98,10 @@ var bangGiaVe2027 = [
   ]}
 ];
 
-function daDenGia2027() {
-  var n = new Date();
-  return n.getFullYear() > 2027 || (n.getFullYear() === 2027);
-}
 function cacBangGiaHienThi() {
-  if (daDenGia2027()) return [{ tieuDe: "Bảng giá áp dụng từ 01/01/2027 đến hết 31/12/2027", bang: bangGiaVe2027 }];
-  return [
-    { tieuDe: "Bảng giá hiện tại — áp dụng đến hết 31/12/2026", bang: bangGiaVe2026 },
-    { tieuDe: "Bảng giá mới — bắt đầu áp dụng từ 01/01/2027 đến hết 31/12/2027", bang: bangGiaVe2027 }
-  ];
+  return [{ tieuDe: "Bảng giá áp dụng từ 01/01/2027 đến hết 31/12/2027", bang: bangGiaVe2027 }];
 }
-var bangGiaVe = daDenGia2027() ? bangGiaVe2027 : bangGiaVe2026;
+var bangGiaVe = bangGiaVe2027;
 
 // ===== THAT LAC DO (them dong moi khi co tin tim do) =====
 var tinThatLac = [
@@ -495,9 +435,7 @@ function veGiaVe() {
   el.innerHTML = html;
   var ghi = document.getElementById("ghiChuGiaVe");
   if (ghi) {
-    ghi.textContent = daDenGia2027()
-      ? "Bảng giá áp dụng từ ngày 01/01/2027 đến hết ngày 31/12/2027. Căn cứ: Quyết định số 5005/QĐ-UBND ngày 22/11/2026 của Ủy ban nhân dân thành phố Hải Phòng và Phụ lục giá dịch vụ qua phà năm 2027 của Hợp đồng số 01/5005/HĐKT ngày 29/12/2026. Thời gian thực hiện lịch chạy thay đổi từ ngày 01/01/2027 đến hết ngày 25/4/2027."
-      : "Bảng giá hiện tại áp dụng đến hết ngày 31/12/2026 (đã bao gồm thuế VAT 8%; căn cứ Thông tư số 45/2024/TT-BTC ngày 01/7/2024 và Quyết định số 3701/QĐ-UBND ngày 12/9/2025). Từ ngày 01/01/2027 áp dụng bảng giá mới ở trên đến hết ngày 31/12/2027, căn cứ Quyết định số 5005/QĐ-UBND ngày 22/11/2026 của Ủy ban nhân dân thành phố Hải Phòng và Phụ lục giá dịch vụ qua phà năm 2027 của Hợp đồng số 01/5005/HĐKT ngày 29/12/2026. Thời gian thực hiện lịch chạy thay đổi từ ngày 01/01/2027 đến hết ngày 25/4/2027.";
+    ghi.textContent = "Bảng giá áp dụng từ ngày 01/01/2027 đến hết ngày 31/12/2027. Căn cứ: Quyết định số 5005/QĐ-UBND ngày 22/11/2026 của Ủy ban nhân dân thành phố Hải Phòng và Phụ lục giá dịch vụ qua phà năm 2027 của Hợp đồng số 01/5005/HĐKT ngày 29/12/2026. Thời gian thực hiện lịch chạy thay đổi từ ngày 01/01/2027 đến hết ngày 25/4/2027.";
   }
 }
 
