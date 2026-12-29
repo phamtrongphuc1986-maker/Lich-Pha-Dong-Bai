@@ -20,6 +20,7 @@
     "👁️ Lượt xem": "👁️ Views",
     "Tổng số": "Total",
     "Hôm nay": "Today",
+    "🟢 Đang online": "🟢 Online now",
     "📍 Xem theo vị trí của tôi": "📍 Use my location",
     "📍 Đang lấy vị trí…": "📍 Locating…",
     "Thiết bị không hỗ trợ định vị.": "Geolocation is not supported by this device.",

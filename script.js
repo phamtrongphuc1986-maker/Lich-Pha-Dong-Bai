@@ -658,6 +658,25 @@ function demLuotXem() {
       if (elNgay && typeof j.homNay === "number") elNgay.textContent = j.homNay.toLocaleString("vi-VN");
     })
     .catch(function () { /* khong tai duoc thi giu nguyen dau — */ });
+  // Nguoi dang online that: heartbeat 15 giay, ma phien trong sessionStorage (F5 khong tang gia), may chu tu xoa sau 45 giay khong heartbeat
+  var sid = "";
+  try {
+    sid = sessionStorage.getItem("pha_sid") || "";
+    if (!sid) { sid = "s" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); sessionStorage.setItem("pha_sid", sid); }
+  } catch (e) { sid = "s" + Date.now().toString(36); }
+  function nhipOnline() {
+    if (document.hidden) return;
+    fetch("https://gia.hialo.vn/dang-online?sid=" + encodeURIComponent(sid))
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var el = document.getElementById("dangOnline");
+        if (el && typeof j.dangOnline === "number") el.textContent = j.dangOnline.toLocaleString("vi-VN") + " người";
+      })
+      .catch(function () {});
+  }
+  nhipOnline();
+  setInterval(nhipOnline, 15000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) nhipOnline(); });
 }
 
 // ===== THUY TRIEU NHIEU TRAM (du lieu tu tram gia.hialo.vn/thuy-trieu?tram=...) =====
