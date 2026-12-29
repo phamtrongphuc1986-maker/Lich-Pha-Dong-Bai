@@ -5,12 +5,37 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Ba 29/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Ba 29/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 29/12, một ngày sau khi chiến đấu cơ Mỹ ném bom các cơ sở quân sự ở Havana, trọng tâm tranh cãi đã chuyển từ diễn biến cuộc tấn công sang câu hỏi Washington có bằng chứng gì để biện minh cho hành động đó. Tổng thống Donald Trump khẳng định Cuba là mối đe dọa trực tiếp và mục tiêu bị đánh là nơi cất giữ máy bay không người lái cùng các loại vũ khí khác. Ngược lại, Tổng thống Cuba Miguel Diaz-Canel bác bỏ lập luận này, cho rằng đó là cái cớ bịa đặt cho hành động quân sự và khẳng định Havana không sở hữu vũ khí tấn công nhằm vào lãnh thổ Mỹ.",
+            "Điểm khiến sức ép lên Nhà Trắng tăng thêm là thông tin từ hai quan chức Mỹ am hiểu tình báo: giới tình báo nước này gần đây có theo dõi chương trình máy bay không người lái của quân đội Cuba và nỗ lực mua linh kiện từ nước ngoài, nhưng dữ liệu hiện có không cho thấy Cuba đủ khả năng tấn công Mỹ bằng phương tiện đó, đồng thời công nghệ của họ được đánh giá đã lạc hậu. Các nghị sĩ Dân chủ và một số chuyên gia độc lập vì thế yêu cầu chính quyền công khai cơ sở đánh giá mối đe dọa, trong khi lãnh đạo phe Dân chủ tại Hạ viện Hakeem Jeffries cho biết sẽ thúc đẩy một nghị quyết về quyền chiến tranh nhằm ngăn các hành động thù địch tiếp theo chống Cuba khi Quốc hội khóa mới bắt đầu làm việc.",
+            "Ở chiều ngược lại, chính quyền Trump vẫn để ngỏ khả năng dùng thêm sức mạnh. Đại sứ Mỹ tại Liên Hợp Quốc Mike Waltz nói mọi lựa chọn còn trên bàn và Washington quyết tâm nhìn thấy một Cuba tự do dưới nhiệm kỳ của ông Trump. Bản thân ông Trump cũng không loại trừ việc đi xa hơn nếu Havana không làm theo yêu cầu của Mỹ, dù chưa nêu rõ mục tiêu cuối cùng của các cuộc tiếp xúc sắp tới hay liệu ông có chấp nhận ông Diaz-Canel tiếp tục cầm quyền hay không. Ngoại trưởng Marco Rubio, nhân vật chủ chốt trong chính sách Cuba của Washington, cho rằng chính phủ hiện tại ở Havana là không thể chấp nhận và người dân Cuba cần được tự chọn lãnh đạo trong tương lai.",
+            "Kênh ngoại giao vì thế xuất hiện trong thế rất mong manh và còn mâu thuẫn về thông tin. Ông Trump nói ông Rubio dự kiến trao đổi với các quan chức cấp cao của Cuba trong ngày 29/12, nhưng Ngoại trưởng Cuba Bruno Rodriguez lại phủ nhận dứt khoát rằng đang có cuộc đàm phán nào, đồng thời Havana tuyên bố cắt quan hệ ngoại giao với Washington. Trước đám đông ủng hộ ngoài Đại sứ quán Mỹ, ông Diaz-Canel tuyên bố Cuba sẽ không đầu hàng, song cũng nhấn mạnh nước này sẽ không bao giờ tấn công Mỹ — một tín hiệu vừa cứng rắn về chủ quyền, vừa để lại khoảng trống cho việc hạ nhiệt nếu hai bên thực sự ngồi lại với nhau.",
+            "Phản ứng bên ngoài Mỹ ngày càng đồng loạt theo hướng yêu cầu dừng leo thang. Trong một tuyên bố chung hiếm thấy, Brazil, Canada và Mexico — ba nền kinh tế lớn nhất châu Mỹ sau Mỹ — kêu gọi Washington không tiến hành thêm hành động quân sự, tôn trọng chủ quyền và quyền tự quyết của Cuba, đồng thời tạo không gian cho ngoại giao. Ngoại trưởng Trung Quốc Vương Nghị phản đối việc sử dụng vũ lực tùy tiện và lên án vi phạm luật pháp quốc tế, còn Thủ tướng Australia Anthony Albanese nói Canberra không ủng hộ leo thang quân sự và khó có thể lập luận rằng chủ quyền Mỹ bị đe dọa bởi một nước yếu hơn nhiều như Cuba.",
+            "Bức tranh trong ngày 29/12 vì vậy là một cuộc khủng hoảng chưa có lối ra rõ ràng: Washington vừa đe dọa thêm đòn quân sự, vừa nhắc tới tiếp xúc với Havana; Cuba vừa phủ nhận đàm phán, vừa khẳng định không tấn công Mỹ; còn các đồng minh và đối tác của Mỹ tập trung yêu cầu bằng chứng, kiềm chế và đối thoại. Việc ông Rubio có thực sự nói chuyện được với phía Cuba hay không, cùng cách Nhà Trắng trả lời yêu cầu công khai cơ sở tình báo, sẽ là hai phép thử đầu tiên cho thấy khủng hoảng này đi về phía đàm phán hay leo thang tiếp."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.straitstimes.com/world/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps",
+              "ten": "The Straits Times"
+            },
+            {
+              "link": "https://www.thedailystar.net/news/world/news/cuban-leaders-vow-no-surrender-after-us-bombing-4372441",
+              "ten": "The Daily Star (dẫn AFP)"
+            }
+          ],
+          "tieuDe": "Sau không kích Havana, Washington chịu sức ép đưa bằng chứng còn Brazil, Canada, Mexico cùng kêu gọi kiềm chế"
+        },
         {
           "tieuDe": "Mỹ không kích Havana, Cuba yêu cầu họp khẩn Hội đồng Bảo an và làn sóng lên án lan rộng",
           "baiViet": [
@@ -59,28 +84,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Sau cuộc gặp Trump–Zelensky ở Florida chưa có văn bản ký, Nga tuyên bố không chấp nhận ngừng bắn lâu dài"
-        },
-        {
-          "baiViet": [
-            "Ngày 27/12, một bức thư bí mật của chính quyền Tổng thống Donald Trump gửi Iran đầu tháng này được tiết lộ, cho thấy Washington đang tìm cách phá thế bế tắc ngoại giao bằng tiếp xúc trực tiếp thay vì qua trung gian. Theo nội dung được Axios dẫn lại, Phó Tổng thống JD Vance và Bộ trưởng Tài chính Scott Bessent ký tên trong thông điệp đề ngày 5/12, nói Mỹ sẽ không còn trao đổi qua các bên trung gian nữa và hai nước cần liên lạc trực tiếp trong vòng vài ngày nếu muốn tránh leo thang, thoát khỏi trạng thái hiện nay là không hòa bình cũng chẳng chiến tranh. Bức thư khẳng định ông Trump đã ủy quyền cho hai ông đại diện cho lập trường thống nhất của chính phủ Mỹ, Washington đã có kế hoạch thúc đẩy đàm phán và sẵn sàng trình bày thẳng với nhà đàm phán Iran, nhưng cũng nói rõ Tehran sẽ không được nới lỏng ngay các biện pháp trừng phạt hay phong tỏa. Phía Mỹ còn yêu cầu Iran chỉ định rõ ai sẽ đại diện cho lập trường thống nhất của nước này khi hồi đáp.",
-            "Một quan chức cấp cao Iran xác nhận với Reuters rằng Washington đã gửi đề nghị đàm phán trực tiếp từ ba tuần trước, trong thư có kèm một số WhatsApp để phía Iran liên lạc thẳng, nhưng Tehran tới nay chưa trả lời. Hãng tin Fars của Iran cũng xác nhận thư được chuyển qua ba đầu mối trung gian và cho rằng Iran đã phớt lờ đề nghị này. Bức thư được soạn sau hai cuộc gặp tại Nhà Trắng ngày 3/12: một với quan chức cấp cao Qatar và Các Tiểu vương quốc Arab Thống nhất về kênh liên lạc với Tehran, một với doanh nhân gốc Ấn Độ Gaurav Srivastava, người được Nhà Trắng xác nhận từng làm kênh liên lạc không chính thức với Iran. Một số bên trung gian, trong đó có Qatar, được cho là dè dặt và không muốn chuyển bức thư, khiến tới nay vẫn chưa rõ thư tới tay Tehran bằng đường nào. Nhà Trắng, văn phòng phó tổng thống và Bộ Tài chính Mỹ chưa bình luận về thông tin này.",
-            "Đề nghị được đưa ra khi Washington và Tehran vẫn bất đồng sâu sắc về chương trình hạt nhân của Iran và các bảo đảm an ninh, trong lúc nguy cơ giao tranh bùng lại vẫn treo trên eo biển Hormuz, tuyến vận chuyển dầu mỏ sống còn của thế giới. Ông Trump nói sẽ quyết định các bước tiếp theo trong năm mới, đồng thời cho biết sau cuộc gặp Thủ tướng Israel Gadi Eisenkot tuần trước rằng Mỹ chưa có kế hoạch hành động quân sự ngay với Iran. Cùng ngày 27/12, người đứng đầu Tổ chức Năng lượng Nguyên tử Iran Mohammad Eslami tuyên bố hoạt động hạt nhân của nước này vẫn tiếp tục mạnh hơn trước, không đàm phán với bất kỳ bên nào về việc chuyển urani làm giàu ra nước ngoài và lãnh đạo tối cao chưa cho phép đàm phán với Mỹ về chương trình hạt nhân. Sự im lặng của Tehran trước bức thư, cộng với lập trường cứng rắn đó, cho thấy khoảng cách giữa hai bên vẫn rất lớn dù Washington đã chủ động mở kênh trực tiếp."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.jpost.com/middle-east/article-919520",
-              "ten": "The Jerusalem Post (dẫn Axios)"
-            },
-            {
-              "link": "https://www.arabnews.com/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-3017909",
-              "ten": "Arab News"
-            }
-          ],
-          "tieuDe": "Mỹ gửi thư đề nghị đàm phán trực tiếp với Iran kèm số WhatsApp, Tehran chưa hồi đáp"
         }
       ]
     },
@@ -88,6 +91,31 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Tối 28/12, Tổng thống Ukraine Volodymyr Zelensky cảnh báo Nga đang chuẩn bị một đợt tấn công quy mô lớn mới nhằm vào hạ tầng của Ukraine ngay trước giai đoạn ngừng bắn thứ hai trong ba đợt tạm dừng giao tranh dịp lễ cuối năm. Dẫn báo cáo tình báo, ông Zelensky nói Moskva đang tập hợp hàng chục tên lửa, khoảng 70 quả, với mục tiêu dự kiến là các cơ sở năng lượng, hạ tầng trọng yếu và hệ thống cấp nước. Ông đã yêu cầu các nhà đàm phán hàng đầu của Ukraine trao đổi ngay với phía Mỹ về nguy cơ này.",
+            "Cảnh báo được đưa ra trong khoảng lặng rất ngắn giữa các đợt ngừng bắn. Đợt đầu tiên quanh lễ Giáng sinh phương Tây đã kết thúc, đợt thứ hai gắn với dịp năm mới và đợt thứ ba dự kiến quanh Giáng sinh Chính thống giáo ngày 7/1. Trong đợt ngừng bắn đầu, hai bên vẫn ghi nhận giao tranh và tấn công bằng máy bay không người lái gần tiền tuyến, dù không bên nào báo cáo các đòn đánh tầm xa vào thành phố ở xa mặt trận. Theo Kyiv, việc Nga chuẩn bị một đợt tập kích lớn ngay trước đợt tạm dừng tiếp theo cho thấy Moskva muốn người dân Ukraine không cảm nhận được sự yên ổn thực sự nào trong kỳ nghỉ lễ.",
+            "Thực tế trên mặt đất những ngày qua cũng cho thấy giao tranh chưa hề lắng xuống. Ngày 28/12, các máy bay không người lái phản lực của Nga đánh trúng hai ô tô dân sự đang di chuyển ở thị trấn Barvinkove, tỉnh Kharkiv, làm bốn người thiệt mạng gồm ba người đàn ông và một phụ nữ, đồng thời gây hư hại nhà dân xung quanh. Cùng ngày, một đợt tấn công khác ở tỉnh Sumy, gần biên giới phía bắc với Nga, khiến ba người chết tại thị trấn Shostka cách biên giới khoảng 40 km; lực lượng cứu hộ kéo được bốn người còn sống khỏi đống đổ nát, còn các nạn nhân thiệt mạng gồm một phụ nữ 52 tuổi và hai người đàn ông 34 và 48 tuổi, theo chính quyền địa phương.",
+            "Các vụ việc ở Kharkiv và Sumy nối tiếp vụ tấn công vào nhà dân ở Zaporizhzhia đêm 27 rạng sáng 28/12 khiến ba người thiệt mạng. Cả Ukraine và Nga đều tuyên bố không nhắm vào dân thường, nhưng các cơ quan công tố và chính quyền địa phương Ukraine đang điều tra những vụ việc mới nhất như các cuộc tấn công vào mục tiêu dân sự. Máy bay không người lái phản lực được cho là khó bị phòng không Ukraine đánh chặn hơn loại thông thường, làm tăng thêm lo ngại nếu chúng được dùng phối hợp với tên lửa trong một đợt tập kích lớn vào lưới điện và hệ thống cấp nước giữa mùa đông.",
+            "Một khó khăn nữa được ông Zelensky nêu công khai là nguồn cung tên lửa đánh chặn từ Mỹ đang chậm lại. Ông nói Ukraine có bằng chứng việc giao các tên lửa phòng không theo kế hoạch bị trì hoãn, đặc biệt là gói lớn tên lửa cho hệ thống NASAMS đã được hứa và thống nhất nhưng vẫn chưa tới nơi. Nếu cảnh báo về khoảng 70 tên lửa là chính xác, sự chậm trễ này sẽ trực tiếp ảnh hưởng khả năng bảo vệ các nhà máy điện, trạm cấp nước và hạ tầng đô thị trong những ngày giáp năm mới, thời điểm nhu cầu sưởi ấm và điện sinh hoạt ở mức cao.",
+            "Giữa bức tranh u ám đó vẫn có một tín hiệu nhân đạo đáng chú ý: Kyiv và Moskva đã thống nhất danh sách trao đổi tù binh theo tỉ lệ 700 đổi 700, dự kiến diễn ra ngày 30/12 để những người được thả kịp về nhà đón năm mới. Tuy nhiên, thỏa thuận trao đổi này không làm thay đổi cục diện quân sự trước mắt. Câu hỏi lớn nhất trong những ngày tới là liệu đợt ngừng bắn năm mới có thực sự bắt đầu trong yên tĩnh, hay sẽ bị phủ bóng bởi một đợt tấn công hạ tầng quy mô lớn như Kyiv cảnh báo, trong lúc kho tên lửa đánh chặn của Ukraine đang vơi đi vì nguồn cung chậm trễ."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.reuters.com/world/russian-jet-powered-drones-kill-four-ukraines-kharkiv-region-prosecutors-say-2026-12-28/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.letemps.ch/en/world/live-war-against-ukraine-russian-strikes-killed-at-least-three-people-in-the-north-east",
+              "ten": "Le Temps (Thụy Sĩ)"
+            }
+          ],
+          "tieuDe": "Ukraine cảnh báo Nga chuẩn bị khoảng 70 tên lửa đánh hạ tầng trước ngừng bắn năm mới, trong lúc drone tiếp tục gây chết người"
+        },
         {
           "tieuDe": "Xả súng tại đền Sikh ở California khiến một người chết, năm người bị thương",
           "baiViet": [
@@ -136,28 +164,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Nhật Bản xử tử hai tử tù, trong đó có hung thủ thảm sát 19 người tại nhà chăm sóc năm 2016"
-        },
-        {
-          "baiViet": [
-            "Nhật Bản khép lại năm 2026 với một con số gây choáng về an ninh dữ liệu: hơn 630 triệu hồ sơ cá nhân có thể đã bị lộ do các vụ truy cập trái phép vào hệ thống của doanh nghiệp và tổ chức trong nước, gấp 19 lần mức khoảng 33 triệu hồ sơ của năm trước. Khảo sát của công ty an ninh mạng Macnica, công bố ngày 27/12, thống kê 642 vụ việc được công khai từ tháng 1 tới ngày 14/12, trong đó rò rỉ đã được xác nhận hoặc bị nghi ngờ, với tổng số hồ sơ bị ảnh hưởng lên tới 637,92 triệu. Nạn nhân trải rộng từ các tập đoàn công nghệ thông tin, tài chính lớn tới doanh nghiệp vừa và nhỏ cùng chính quyền địa phương. Chỉ riêng vài vụ trong hai tháng cuối năm đã cho thấy quy mô: công ty phân tích dữ liệu Plaid thông báo dữ liệu của 2.200 khách hàng có thể bị lộ, nhà bán lẻ thời trang trực tuyến Zozo dùng nền tảng của Plaid xác nhận khoảng 29,24 triệu hồ sơ cá nhân bị rò rỉ, còn nhà cung cấp dịch vụ gửi thư điện tử Arara cho biết khoảng 82 triệu hồ sơ của 369 khách hàng, gồm cả địa chỉ email, đã bị lộ.",
-            "Đà tăng không diễn ra đều mà bùng lên dữ dội từ mùa thu. Số liệu Macnica công bố đầu tháng 12 cho thấy lượng hồ sơ có thể bị lộ là khoảng 78 triệu trong tháng 9, vọt lên 310 triệu trong tháng 10 rồi 114 triệu trong tháng 11, trong khi số vụ việc được báo cáo tăng từ 37 vụ tháng 9 lên 176 vụ tháng 10 và 210 vụ tháng 11. Nhiều vụ tấn công nhắm vào hệ thống của các nhà thầu phụ thay vì doanh nghiệp chính, và giới chuyên gia cho rằng phần lớn các đợt tấn công có sử dụng trí tuệ nhân tạo, giúp tin tặc rà tìm lỗ hổng trên diện rộng nhanh và rẻ hơn, chuyển từ đánh có mục tiêu sang tấn công tràn lan. Một phần dữ liệu bị đánh cắp được cho là đã bị rao bán trên mạng tối hoặc dùng cho các chiêu lừa đảo qua email, chẳng hạn thư giả mạo khách sạn gửi tới khách từng đặt phòng.",
-            "Ngay cả hệ thống công cũng không đứng ngoài làn sóng này. Ngày 25/12, chính phủ Nhật Bản cho biết dữ liệu cá nhân của khoảng 300.000 người có thể đã bị lộ sau vụ tấn công vào Mynaportal, cổng dịch vụ trực tuyến dùng để khai thuế và làm thủ tục hành chính của hàng triệu người. Phần lớn dữ liệu bị lộ là tên và địa chỉ, nhưng khoảng 9.000 số định danh cá nhân cùng 11.000 số tài khoản ngân hàng cũng có thể đã bị xâm phạm, trên tổng số khoảng 87 triệu người đăng ký hệ thống; cổng này đã phải ngừng hoạt động gần một tuần và dự kiến khôi phục trong tháng 1. Chuyên gia của Macnica gọi năm 2026 là bước ngoặt quan trọng nhất trong lịch sử an ninh mạng, cảnh báo thiệt hại sẽ còn tăng trong năm 2027 vì doanh nghiệp không kịp thích ứng với thủ đoạn tấn công thay đổi quá nhanh, đồng thời khuyến nghị giảm tối đa số hệ thống phơi ra internet và dùng chính AI để phát hiện, xử lý rủi ro."
-          ],
-          "nguon": [
-            {
-              "link": "https://english.kyodonews.net/articles/-/95715",
-              "ten": "Kyodo News"
-            },
-            {
-              "link": "https://www.nhk.or.jp/nhkworld/news/20261204de86455/",
-              "ten": "NHK World-Japan"
-            },
-            {
-              "link": "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026",
-              "ten": "Channel NewsAsia (CNA)"
-            }
-          ],
-          "tieuDe": "Nhật Bản có thể đã lộ hơn 637 triệu hồ sơ cá nhân trong năm 2026, gấp 19 lần năm trước"
         }
       ]
     },
@@ -165,6 +171,31 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Trung Quốc ngày 28-29/12 tiếp tục lên tiếng phản đối đạo luật mới của Mỹ nhằm siết chặt quyền tiếp cận chip trí tuệ nhân tạo tiên tiến của Bắc Kinh, cảnh báo sẽ đáp trả quyết liệt nếu luật được thực thi đầy đủ. Người phát ngôn Bộ Ngoại giao Trung Quốc Mao Ninh cho rằng văn bản này đi ngược lại nhận thức chung giữa lãnh đạo hai nước và thỏa thuận kinh tế - thương mại song phương, đồng thời cáo buộc một số nghị sĩ Mỹ chính trị hóa và vũ khí hóa các vấn đề thương mại, công nghệ. Đại sứ quán Trung Quốc tại Washington cũng nhấn mạnh Bắc Kinh đã nhiều lần nói rõ lập trường phản đối và cho rằng không bên nào được lợi từ một động thái như vậy.",
+            "Điều bất thường là đạo luật này sắp thành luật mà không có chữ ký của Tổng thống Mỹ. Ngày 27/12, ông Donald Trump tuyên bố sẽ không ký Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu năm 2026 vì cho rằng nó không cần thiết, gây tổn hại nghiêm trọng cho quan hệ với Trung Quốc và nguy hiểm cho chính nước Mỹ, nhưng ông cũng không phủ quyết. Theo Hiến pháp Mỹ, một dự luật sẽ tự thành luật nếu tổng thống không ký cũng không phủ quyết trong mười ngày kể từ khi nhận được, không tính ngày Chủ nhật; các nguồn tin quốc tế dự kiến văn bản có hiệu lực vào đầu tháng 1/2027. Trước đó, dự luật đã được cả Hạ viện và Thượng viện thông qua với sự đồng thuận tuyệt đối, khiến khả năng phủ quyết thành công gần như không có.",
+            "Gói luật gồm ba cấu phần chính. Đạo luật AI Overwatch tăng cường hạn chế xuất khẩu chip Mỹ sang Trung Quốc và tăng vai trò giám sát của Quốc hội; Đạo luật An ninh Chip yêu cầu các nhà sản xuất trang bị cơ chế theo dõi, xác thực để ngăn chip tiên tiến bị tuồn lậu hoặc chuyển hướng; còn Đạo luật Match nhằm ngăn Trung Quốc và một số nước khác tiếp cận thiết bị chế tạo chip, đồng thời gây sức ép buộc các đồng minh của Mỹ áp dụng kiểm soát xuất khẩu tương tự. Bắc Kinh đặc biệt phản đối khía cạnh vươn ra ngoài lãnh thổ này, coi đó là cách Washington lôi kéo nước thứ ba vào việc kiềm chế sự trỗi dậy công nghệ của Trung Quốc, trong khi các nước cung cấp thiết bị như Hà Lan và Nhật Bản cũng đã bày tỏ lo ngại về phạm vi ảnh hưởng của luật.",
+            "Thời điểm luật sắp có hiệu lực khiến quan hệ hai nền kinh tế lớn nhất thế giới thêm căng thẳng, bởi chỉ ít ngày trước Washington và Bắc Kinh vừa gia hạn đình chiến thương mại thêm sáu tháng. Ông Trump cảnh báo đạo luật có thể làm đổ vỡ quan hệ vừa được cải thiện, thậm chí ảnh hưởng tới các đơn hàng nông sản lớn mà Trung Quốc dự kiến mua của Mỹ. Phía Trung Quốc thì nói các biện pháp này sẽ đe dọa trật tự kinh tế - thương mại quốc tế, gây bất ổn chuỗi công nghiệp và chuỗi cung ứng bán dẫn toàn cầu, đồng thời cản trở hợp tác AI trên thế giới.",
+            "Công cụ đáp trả mạnh nhất trong tay Bắc Kinh được giới quan sát nhắc tới nhiều nhất là đất hiếm — nhóm khoáng sản thiết yếu cho xe điện, điện tử, thiết bị quân sự và nhiều chuỗi cung ứng của Mỹ, đặc biệt là ngành ô tô. Cổ phiếu đất hiếm đã tăng sau tuyên bố của ông Trump vì lo ngại Trung Quốc siết xuất khẩu để trả đũa. Tuy vậy, Bắc Kinh tới nay chưa công bố biện pháp cụ thể, và tốc độ thực thi của phía Mỹ cũng còn nhiều khoảng linh hoạt: phần Match Act cho quan chức Mỹ 150 ngày để tìm thỏa thuận với đồng minh trước khi áp dụng các hạn chế chính, kèm khả năng miễn trừ an ninh quốc gia 90 ngày, còn các yêu cầu then chốt của Đạo luật An ninh Chip chỉ phải triển khai trong vòng một năm và có thể được miễn trừ trong một số điều kiện.",
+            "Vì vậy, những tuần đầu năm 2027 sẽ là phép thử cho cả hai bên: Washington thực thi luật nhanh và cứng tới đâu, Bắc Kinh đáp trả bằng đất hiếm hay công cụ khác ở mức nào, và đình chiến thương mại vừa gia hạn có đứng vững được trước tranh chấp công nghệ hay không. Với các hãng chip như Nvidia, ASML cùng chuỗi cung ứng toàn cầu, rủi ro không chỉ nằm ở việc bán được bao nhiêu chip cho Trung Quốc, mà còn ở khả năng một vòng xoáy hạn chế - trả đũa mới làm tăng chi phí sản xuất từ ô tô, điện thoại tới thiết bị AI trên khắp thế giới."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.thenationalnews.com/future/technology/2026/12/28/china-trump-taiwan-ai/",
+              "ten": "The National (UAE)"
+            },
+            {
+              "link": "https://www.businesstimes.com.sg/international/global/trump-will-let-china-chip-curbs-become-law-will-not-sign-legislation",
+              "ten": "The Business Times (Singapore, dẫn Bloomberg)"
+            },
+            {
+              "link": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+              "ten": "The Hindu BusinessLine (Ấn Độ, dẫn Bloomberg)"
+            }
+          ],
+          "tieuDe": "Trung Quốc cảnh báo đáp trả quyết liệt khi luật siết chip AI của Mỹ sắp có hiệu lực dù ông Trump không ký"
+        },
         {
           "tieuDe": "Indonesia phủ nhận mua S-400 từ Thổ Nhĩ Kỳ, số phận hệ thống phòng không Nga vẫn bỏ ngỏ",
           "baiViet": [
@@ -213,28 +244,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Tin tặc xâm nhập hệ thống Samsung qua nhà cung cấp, lộ hơn 1.600 số điện thoại nhân viên tại Hàn Quốc"
-        },
-        {
-          "baiViet": [
-            "Bộ Thương mại Trung Quốc ngày 27/12 thông báo đã hoàn thành đúng hạn hai cuộc điều tra về các rào cản thương mại của Mỹ và đã đi tới kết luận cuối cùng theo quy định pháp luật, nhưng chưa công bố nội dung mà chỉ nói sẽ thông báo vào thời điểm thích hợp. Cuộc điều tra thứ nhất xem xét các biện pháp của Washington mà Bắc Kinh cho là phá vỡ chuỗi công nghiệp và chuỗi cung ứng toàn cầu, cuộc thứ hai nhắm vào những hành động bị coi là cản trở thương mại sản phẩm xanh. Người phát ngôn bộ này khẳng định cả hai cuộc điều tra được tiến hành công bằng, khách quan và minh bạch theo Luật Ngoại thương cùng các quy định về điều tra rào cản thương mại nước ngoài của Trung Quốc. Việc giữ kín kết luận khiến bước đi tiếp theo của Bắc Kinh, từ biện pháp đáp trả tới việc dùng kết quả làm đòn bẩy đàm phán, vẫn là ẩn số.",
-            "Hai cuộc điều tra được mở ngày 27/3 năm nay như một động thái đáp trả tương xứng sau khi Washington khởi động hai cuộc điều tra theo Mục 301 nhắm vào Trung Quốc trong cùng tháng. Phía Mỹ khi đó mở một cuộc điều tra về tình trạng dư thừa năng lực công nghiệp đối với 16 nền kinh tế, trong đó có Trung Quốc, và một cuộc điều tra khác liên quan tới cáo buộc không ngăn chặn hiệu quả hàng hóa sản xuất bằng lao động cưỡng bức, bao trùm tới 60 nền kinh tế. Bắc Kinh ban đầu dự kiến kết thúc điều tra trong sáu tháng, nhưng tới ngày 27/9 đã gia hạn thêm ba tháng, đẩy hạn chót tới đúng ngày 27/12. Như vậy, hai bên đã dành gần trọn năm 2026 để dựng hồ sơ pháp lý chống lại các biện pháp thương mại của nhau, song song với các vòng đàm phán giảm căng thẳng.",
-            "Thời điểm công bố rất đáng chú ý: chỉ vài ngày trước, hai nền kinh tế lớn nhất thế giới vừa gia hạn thỏa thuận đình chiến thương mại thêm sáu tháng, tới ngày 10/7. Thỏa thuận này giúp hạ nhiệt nguy cơ áp thuế mới ngay lập tức, nhưng không xóa được rủi ro xung đột mới về công nghệ và thuế quan, nhất là khi Bắc Kinh đang cân nhắc đáp trả đạo luật mới của Mỹ nhằm hạn chế quyền tiếp cận chip trí tuệ nhân tạo tiên tiến của Trung Quốc. Trong bối cảnh đó, việc Trung Quốc tuyên bố đã có kết luận cuối cùng nhưng chưa tung ra được giới quan sát nhìn như một cách giữ lá bài trong tay: Bắc Kinh vừa chứng tỏ sẵn sàng đáp trả bằng công cụ pháp lý của mình, vừa tránh làm đổ vỡ đình chiến ngay trước thềm năm mới. Thị trường và các đối tác thương mại vì thế sẽ phải chờ xem kết luận được công bố khi nào, và liệu nó có đi kèm biện pháp trừng phạt cụ thể hay không."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://global.chinadaily.com.cn/a/202612/27/WS6b30f5cbe4b03ebf851a497c.html",
-              "ten": "China Daily"
-            },
-            {
-              "link": "https://www.businesstimes.com.sg/international/china-completes-us-trade-barrier-probes-holds-back-findings",
-              "ten": "The Business Times (Singapore)"
-            }
-          ],
-          "tieuDe": "Trung Quốc kết thúc hai cuộc điều tra rào cản thương mại của Mỹ nhưng chưa công bố kết luận"
         }
       ]
     }
