@@ -48,7 +48,7 @@ var thongBaoLeTet = [
 // Nguon: Bang gia dich vu pha Ben Dong Bai - Cai Vieng (anh user gui 28/10/2026).
 // Gia da bao gom thue VAT 8%. Can cu: Thong tu 45/2024/TT-BTC ngay 01/7/2024 va
 // Quyet dinh 3701/QD-UBND TP Hai Phong ngay 12/9/2025.
-var bangGiaVe = [
+var bangGiaVe2026 = [
   { nhom: "I. Giá dịch vụ chung",
     ghiChu: "Áp dụng cho mọi hành khách, gồm khách du lịch và người ngoài Đặc Khu Cát Hải. Giá xe tính theo xe, không kể khách ngồi trên xe.",
     muc: [
@@ -95,6 +95,73 @@ var bangGiaVe = [
     { loaiXe: "Xe ô tô dưới 9 chỗ ngồi (không kể người ngồi trên xe)", gia: "95.040đ/xe" }
   ]}
 ];
+
+
+// Bang gia 2027: anh thong bao cua Cong ty (Phuc gui 29/12/2026).
+// Can cu Quyet dinh 5005/QD-UBND TP Hai Phong ngay 22/11/2026 va Phu luc gia
+// dich vu qua pha nam 2027 cua Hop dong 01/5005/HDKT ngay 29/12/2026.
+// Ap dung 01/01/2027-31/12/2027. Lich chay thay doi 01/01/2027-25/4/2027
+// (thong bao ghi vay; bang gio lich moi chua co trong anh gui).
+var bangGiaVe2027 = [
+  { nhom: "I. Giá dịch vụ chung",
+    ghiChu: "Áp dụng cho mọi hành khách, gồm khách du lịch và người ngoài Đặc Khu Cát Hải. Giá xe tính theo xe, không kể khách ngồi trên xe.",
+    muc: [
+    { loaiXe: "Hành khách đi bộ", gia: "15.000đ/người" },
+    { loaiXe: "Hành khách đi xe đạp", gia: "14.000đ/người" },
+    { loaiXe: "Xe đạp thồ các loại", gia: "14.000đ/người" },
+    { loaiXe: "Hành khách đi xe máy", gia: "50.000đ/xe" },
+    { loaiXe: "Xe ô tô dưới 9 chỗ ngồi (không kể người ngồi trên xe)", gia: "240.000đ/xe" },
+    { loaiXe: "Xe ô tô khách từ 9 đến dưới 24 chỗ (không kể khách)", gia: "250.000đ/xe" },
+    { loaiXe: "Xe ô tô khách từ 24 đến dưới 32 chỗ (không kể khách)", gia: "280.000đ/xe" },
+    { loaiXe: "Xe ô tô khách từ 32 chỗ ngồi trở lên (không kể khách)", gia: "380.000đ/xe" },
+    { loaiXe: "Xe ô tô tải dưới 1 tấn có hàng", gia: "240.000đ/xe" },
+    { loaiXe: "Xe ô tô tải dưới 1 tấn không hàng", gia: "155.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 1 tấn đến dưới 3 tấn có hàng", gia: "417.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 1 tấn đến dưới 3 tấn không hàng", gia: "275.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 03 tấn đến dưới 05 tấn có hàng", gia: "550.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 03 tấn đến dưới 05 tấn không hàng", gia: "410.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 05 tấn đến dưới 10 tấn có hàng", gia: "850.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 05 tấn đến dưới 10 tấn không hàng", gia: "510.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 10 tấn đến dưới 13 tấn có hàng", gia: "1.045.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 10 tấn đến dưới 13 tấn không hàng", gia: "560.000đ/xe" },
+    { loaiXe: "Hàng hoá qua phà từ 61kg trở lên", gia: "22.000đ/tạ" },
+    { loaiXe: "Xe ô tô tải từ 13 tấn đến dưới 16 tấn có hàng", gia: "1.514.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 13 tấn đến dưới 16 tấn không hàng", gia: "770.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 16 tấn đến dưới 30 tấn có hàng", gia: "1.647.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 16 tấn đến dưới 30 tấn không hàng", gia: "830.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 30 tấn đến dưới 40 tấn có hàng", gia: "1.410.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 30 tấn đến dưới 40 tấn không hàng", gia: "920.000đ/xe" },
+    { loaiXe: "Xe ô tô tải từ 40 tấn đến dưới 47 tấn không hàng", gia: "1.000.000đ/xe" },
+    { loaiXe: "Xe trộn bê tông (khối lượng toàn bộ đến 25 tấn) có bê tông", gia: "1.120.000đ/xe" },
+    { loaiXe: "Xe trộn bê tông (khối lượng toàn bộ đến 25 tấn) không có bê tông", gia: "870.000đ/xe" },
+    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container đến 20Feet có hàng", gia: "1.595.000đ/xe" },
+    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container đến 20Feet không hàng", gia: "820.000đ/xe" },
+    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container trên 20Feet (khối lượng toàn bộ của tổ hợp xe đến 47 tấn) có hàng", gia: "2.200.000đ/xe" },
+    { loaiXe: "Xe đầu kéo sơmi rơ mooc chở Container trên 20Feet (khối lượng toàn bộ của tổ hợp xe đến 47 tấn) không hàng", gia: "1.340.000đ/xe" }
+  ]},
+  { nhom: "II. Áp dụng đối với người dân có hộ khẩu Cát Hải",
+    ghiChu: "Áp dụng đối với người dân có hộ khẩu Cát Hải.",
+    muc: [
+    { loaiXe: "Hành khách đi bộ", gia: "7.500đ/người" },
+    { loaiXe: "Hành khách đi xe đạp", gia: "7.000đ/người" },
+    { loaiXe: "Xe đạp thồ các loại", gia: "7.000đ/người" },
+    { loaiXe: "Hành khách đi xe máy", gia: "25.000đ/xe" },
+    { loaiXe: "Xe ô tô dưới 9 chỗ ngồi (không kể người ngồi trên xe)", gia: "120.000đ/xe" }
+  ]}
+];
+
+function daDenGia2027() {
+  var n = new Date();
+  return n.getFullYear() > 2027 || (n.getFullYear() === 2027);
+}
+function cacBangGiaHienThi() {
+  if (daDenGia2027()) return [{ tieuDe: "Bảng giá áp dụng từ 01/01/2027 đến hết 31/12/2027", bang: bangGiaVe2027 }];
+  return [
+    { tieuDe: "Bảng giá hiện tại — áp dụng đến hết 31/12/2026", bang: bangGiaVe2026 },
+    { tieuDe: "Bảng giá mới — bắt đầu áp dụng từ 01/01/2027 đến hết 31/12/2027", bang: bangGiaVe2027 }
+  ];
+}
+var bangGiaVe = daDenGia2027() ? bangGiaVe2027 : bangGiaVe2026;
 
 // ===== THAT LAC DO (them dong moi khi co tin tim do) =====
 var tinThatLac = [
@@ -410,17 +477,28 @@ function veTheDanhSach(ds, id, cauTrong) {
 function veGiaVe() {
   var el = document.getElementById("bangGia");
   var html = "";
-  for (var g = 0; g < bangGiaVe.length; g++) {
-    html += "<h3>" + bangGiaVe[g].nhom + "</h3>";
-    if (bangGiaVe[g].ghiChu) {
-      html += "<p class='ghiChuNho'>" + bangGiaVe[g].ghiChu + "</p>";
-    }
-    var muc = bangGiaVe[g].muc;
-    for (var i = 0; i < muc.length; i++) {
-      html += "<div class='theGia'><span>" + muc[i].loaiXe + "</span><span class='gia'>" + muc[i].gia + "</span></div>";
+  var cacBang = cacBangGiaHienThi();
+  for (var b = 0; b < cacBang.length; b++) {
+    html += "<h3>" + cacBang[b].tieuDe + "</h3>";
+    var bang = cacBang[b].bang;
+    for (var g = 0; g < bang.length; g++) {
+      html += "<h3>" + bang[g].nhom + "</h3>";
+      if (bang[g].ghiChu) {
+        html += "<p class='ghiChuNho'>" + bang[g].ghiChu + "</p>";
+      }
+      var muc = bang[g].muc;
+      for (var i = 0; i < muc.length; i++) {
+        html += "<div class='theGia'><span>" + muc[i].loaiXe + "</span><span class='gia'>" + muc[i].gia + "</span></div>";
+      }
     }
   }
   el.innerHTML = html;
+  var ghi = document.getElementById("ghiChuGiaVe");
+  if (ghi) {
+    ghi.textContent = daDenGia2027()
+      ? "Bảng giá áp dụng từ ngày 01/01/2027 đến hết ngày 31/12/2027. Căn cứ: Quyết định số 5005/QĐ-UBND ngày 22/11/2026 của Ủy ban nhân dân thành phố Hải Phòng và Phụ lục giá dịch vụ qua phà năm 2027 của Hợp đồng số 01/5005/HĐKT ngày 29/12/2026. Thời gian thực hiện lịch chạy thay đổi từ ngày 01/01/2027 đến hết ngày 25/4/2027."
+      : "Bảng giá hiện tại áp dụng đến hết ngày 31/12/2026 (đã bao gồm thuế VAT 8%; căn cứ Thông tư số 45/2024/TT-BTC ngày 01/7/2024 và Quyết định số 3701/QĐ-UBND ngày 12/9/2025). Từ ngày 01/01/2027 áp dụng bảng giá mới ở trên đến hết ngày 31/12/2027, căn cứ Quyết định số 5005/QĐ-UBND ngày 22/11/2026 của Ủy ban nhân dân thành phố Hải Phòng và Phụ lục giá dịch vụ qua phà năm 2027 của Hợp đồng số 01/5005/HĐKT ngày 29/12/2026. Thời gian thực hiện lịch chạy thay đổi từ ngày 01/01/2027 đến hết ngày 25/4/2027.";
+  }
 }
 
 function veNhomFB() {
