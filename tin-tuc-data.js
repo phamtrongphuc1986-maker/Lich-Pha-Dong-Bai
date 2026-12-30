@@ -5,12 +5,37 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Tư 30/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Tư 30/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 29/12, nhiều tiếng nổ vang lên gần một trại lính ở miền tây Ethiopia, cách cửa khẩu biên giới Sudan khoảng 35 km — nơi hai phe trong nội chiến Sudan vừa giao tranh tuần trước. Hai cư dân địa phương cho biết các vụ nổ xảy ra khoảng 10 giờ sáng giờ địa phương và làm rung chuyển thị trấn Genda Wuha; cả hai đều nói tiếng nổ phát ra gần trại lính nhưng chưa rõ trại có bị trúng đạn hay không.",
+            "Bối cảnh là cáo buộc của chính quyền quân sự Sudan rằng lực lượng bán quân sự RSF đã mở cuộc tấn công hôm thứ Sáu tuần trước vào quân đội Sudan từ lãnh thổ Ethiopia — nhận định được cư dân địa phương và phái bộ Pháp tại Liên Hợp Quốc chia sẻ. Khartoum gọi đó là hành động tương đương tuyên chiến và lâu nay vẫn cáo buộc Addis Ababa hậu thuẫn RSF.",
+            "Phía Ethiopia bác bỏ việc cuộc tấn công xuất phát từ lãnh thổ của mình và khẳng định giữ trung lập trong cuộc nội chiến Sudan đã kéo dài ba năm, khiến hàng chục nghìn người thiệt mạng và hàng triệu người phải rời bỏ nhà cửa. Trong trận đánh hôm thứ Sáu, pháo kích đã trúng nhà dân và trạm xăng bên trong Ethiopia, cho thấy ranh giới chiến sự đang bị xóa nhòa.",
+            "Cả quân đội Sudan lẫn RSF đều tuyên bố giành thắng lợi quyết định trong trận đánh đó, nhưng các tường thuật chiến trường chưa thể kiểm chứng độc lập và RSF không bình luận về nơi xuất phát của đòn tấn công. Bộ Ngoại giao Mỹ hôm thứ Bảy bày tỏ quan ngại sâu sắc, nói các đòn đánh của RSF được phát động từ bên kia biên giới quốc tế.",
+            "Ngày thứ Hai, Hội đồng Bảo an Liên Hợp Quốc đã họp về đợt giao tranh mới nhất theo yêu cầu của Sudan, song Khartoum bày tỏ thất vọng vì cuộc họp diễn ra kín. Với tiếng nổ mới ở Genda Wuha, giới quan sát lo ngại xung đột ở hai nước có thể tràn sang nhau, làm bất ổn thêm vùng Sừng châu Phi vốn đã mong manh.",
+            "Diễn biến này cho thấy nội chiến Sudan không còn là chuyện nội bộ: mỗi đòn đánh qua biên giới đều kéo theo cáo buộc ngoại giao và nguy cơ trả đũa. Khi chưa bên nào xác nhận được nguồn gốc các vụ nổ ngày 29/12, cộng đồng dân cư hai bên biên giới vẫn là phía hứng chịu rủi ro lớn nhất."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/africa/explosions-heard-near-ethiopian-military-camp-close-sudanese-border-witnesses-2026-12-29/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.arabnews.pk/world/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say-3011374",
+              "ten": "Arab News (dẫn Reuters)"
+            },
+            {
+              "link": "https://www.straitstimes.com/world/europe/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say",
+              "ten": "The Straits Times (dẫn Reuters)"
+            }
+          ],
+          "tieuDe": "Nổ gần trại lính Ethiopia sát biên giới Sudan, nguy cơ nội chiến Sudan lan sang nước láng giềng"
+        },
         {
           "baiViet": [
             "Ngày 30 và 31/12, Nga và Ukraine dự kiến trao đổi tổng cộng 1.400 tù binh chiến tranh, mỗi bên thả 700 người, tại Belarus. Đây là đợt cuối của thỏa thuận trao đổi khoảng 3.400 người — đợt trao đổi tù binh lớn nhất kể từ khi xung đột bùng nổ gần năm năm trước — đạt được sau các cuộc đàm phán ba bên ở Abu Dhabi hồi tháng 11 với vai trò trung gian của Mỹ. Tổng thống Mỹ Donald Trump, người công bố kế hoạch trên mạng xã hội hôm 29/12, nói những người được thả sẽ kịp trở về nhà trước thềm năm mới và kêu gọi hai bên tiến tới chấm dứt chiến tranh.",
@@ -60,31 +85,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Sau không kích Havana, Washington chịu sức ép đưa bằng chứng còn Brazil, Canada, Mexico cùng kêu gọi kiềm chế"
-        },
-        {
-          "tieuDe": "Mỹ không kích Havana, Cuba yêu cầu họp khẩn Hội đồng Bảo an và làn sóng lên án lan rộng",
-          "baiViet": [
-            "Rạng sáng 28/12, chiến đấu cơ Mỹ đã tấn công các cơ sở quân sự ở thủ đô Havana của Cuba, mở ra bước leo thang quân sự trực tiếp nhất giữa Washington và đảo quốc Caribe này trong nhiều thập kỷ. Tổng thống Donald Trump thông báo trên mạng xã hội rằng lực lượng Mỹ đã thực hiện một đòn đánh chính xác nhằm loại bỏ chương trình máy bay không người lái và tên lửa tấn công của Cuba, đồng thời tuyên bố một cơ sở quân sự cùng xưởng đóng tàu hải quân tại cảng Havana đã bị phá hủy.",
-            "Theo các quan chức quân sự Mỹ, chiến dịch được chuẩn bị từ chiều 27/12 với việc điều động tàu chiến, máy bay tiếp dầu và phương tiện trinh sát vào vị trí, trước khi ông Trump ra lệnh cuối cùng vào lúc 1 giờ 25 phút sáng giờ miền Đông Mỹ. Bốn tiêm kích F-35A sau đó thả bom đường kính nhỏ, đánh trúng mục tiêu lúc 2 giờ 57 phút giờ Havana. Lầu Năm Góc cho biết thời điểm tấn công được chọn giữa đêm, vào cuối tuần và trong điều kiện thời tiết xấu nhằm giảm rủi ro cho dân thường.",
-            "Tại cuộc họp báo ở Mar-a-Lago, Florida, ông Trump gọi Cuba là mối đe dọa trực tiếp đối với nước Mỹ, cáo buộc Havana bí mật chế tạo máy bay không người lái, tên lửa và hệ thống tấn công dưới nước không người lái tinh vi có thể gây nguy hiểm cho lãnh thổ và tàu thuyền Mỹ. Tuy nhiên, các nguồn tin quốc tế lưu ý Washington chưa công bố bằng chứng cụ thể chứng minh chương trình vũ khí như mô tả.",
-            "Tổng thống Cuba Miguel Diaz-Canel, xuất hiện trong quân phục trên truyền hình nhà nước, lên án chiến dịch là hành động xâm lược và cho rằng chính sách của Washington nhằm xóa bỏ thành quả cách mạng Cuba. Havana tuyên bố cắt quan hệ ngoại giao, yêu cầu nhà ngoại giao Mỹ rời đi theo lộ trình sẽ thông báo, đồng thời đề nghị Hội đồng Bảo an và Đại hội đồng Liên Hợp Quốc họp khẩn. Đại diện Cuba tại Liên Hợp Quốc khẳng định nước này không có kế hoạch tấn công Mỹ.",
-            "Phản ứng quốc tế phần lớn mang tính chỉ trích. Brazil, Trung Quốc, Nga, Iran, Mexico, Nam Phi và nhiều nước châu Âu yêu cầu Mỹ kiềm chế, tôn trọng chủ quyền Cuba và quay lại đối thoại; Pháp, Đức, Canada, Italy cùng Liên minh châu Âu đều đặt câu hỏi về cơ sở pháp lý của hành động quân sự. Ngược lại, lãnh đạo Argentina và Colombia bày tỏ ủng hộ Washington. Cuộc tấn công diễn ra sau nhiều tháng Mỹ gia tăng sức ép kinh tế, gồm cắt nguồn cung năng lượng khiến Cuba chìm sâu vào khủng hoảng, và chỉ một ngày sau khi các nhà lãnh đạo Caribe đề nghị làm trung gian hòa giải.",
-            "Ông Trump cho biết chưa dự kiến thêm đợt không kích, nhưng không loại trừ khả năng thay đổi lập trường nếu Cuba trả đũa, đồng thời nói Ngoại trưởng Marco Rubio sẽ tiếp xúc với giới lãnh đạo Havana. Tại Mỹ, nhiều nghị sĩ Dân chủ và một số nghị sĩ Cộng hòa cảnh báo nguy cơ sa lầy vào xung đột nước ngoài, trong khi đảng Dân chủ sắp kiểm soát Quốc hội từ đầu tháng 1 và hứa xem xét biện pháp ngăn chặn các chiến dịch quân sự gây tranh cãi."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/americas/us-prepared-cuba-retaliation-that-never-came-2026-12-28/"
-            },
-            {
-              "ten": "Al Jazeera",
-              "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
-            },
-            {
-              "ten": "Le Monde",
-              "link": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-struggles-to-clarify-his-cuba-strategy-doesn-t-rule-out-additional-strikes_6814975_4.html"
-            }
-          ]
         }
       ]
     },
@@ -92,6 +92,31 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Sáng 30/12, lực lượng cứu hỏa thành phố Leverkusen ở miền tây nước Đức thông báo số người chết trong vụ nổ làm sập một tòa nhà dân cư đã tăng lên 7, sau khi thêm nhiều thi thể được tìm thấy dưới đống đổ nát qua đêm. Một người vẫn còn mất tích và được cho là bị vùi dưới phế tích, công tác tìm kiếm vẫn tiếp diễn trong ngày.",
+            "Vụ nổ xảy ra rạng sáng thứ Hai 28/12, đánh sập tòa nhà bốn tầng ở khu Alkenrath; cảnh sát nhận tin báo khoảng 3 giờ 33 phút sáng về việc tòa nhà trên phố Maria-Terwiel-Straße bị sập một phần. Tòa nhà có 15 người đăng ký cư trú: ba người không có mặt khi sự cố xảy ra, một người tự thoát ra và ba người được cứu khỏi đống đổ nát đưa đi bệnh viện.",
+            "Điểm đáng chú ý là hướng điều tra đã quay vào chính tòa nhà: viện công tố và cảnh sát Cologne đang điều tra một cư dân 56 tuổi với nghi ngờ ban đầu là gây vụ nổ có hậu quả chết người. Nghi phạm bị thương nặng trong vụ sập và đang nằm viện, tình trạng sức khỏe chưa cho phép điều tra viên thẩm vấn; nhà chức trách chưa công bố danh tính hay động cơ.",
+            "Hai nạn nhân đầu tiên — một phụ nữ 46 tuổi, được cho là bạn đời cũ của nghi phạm, và một người đàn ông 44 tuổi cùng sống trong tòa nhà — được tìm thấy hôm thứ Hai; hai thi thể nữa vào thứ Ba và ba thi thể trong đêm sang thứ Tư. Hàng trăm nhân viên cứu hộ đã làm việc xuyên đêm, có lúc việc đưa thi thể nạn nhân thứ sáu bị gián đoạn vì khói và tia lửa bốc lên từ đống đổ nát.",
+            "Chính quyền thành phố khuyến cáo cư dân trong bán kính 150 mét đóng kín cửa, hạn chế ra ngoài vì vật liệu từ đống đổ nát có thể nhiễm bẩn, đồng thời mở điểm liên lạc hỗ trợ người bị ảnh hưởng và thân nhân. Thị trưởng Leverkusen Stefan Hebbel nói ông tin tưởng cơ quan điều tra và nhấn mạnh nguyên tắc suy đoán vô tội vẫn được áp dụng.",
+            "Vụ việc là một trong những thảm kịch dân cư nghiêm trọng nhất ở Đức dịp cuối năm, và con số thương vong vẫn là tạm thời khi một người còn mất tích. Kết luận cuối cùng về nguyên nhân — cố ý gây nổ hay sự cố — sẽ phụ thuộc vào kết quả giám định hiện trường và lời khai của nghi phạm khi sức khỏe cho phép."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/death-toll-rises-seven-deadly-building-collapse-germany-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece",
+              "ten": "The Hindu (dẫn AP)"
+            },
+            {
+              "link": "https://www.zaobao.com.sg/en/news/world/seven-dead-german-apartment-block-collapses-after-blast-police-suspect-resident-deliberately-caused",
+              "ten": "Lianhe Zaobao (dẫn Reuters)"
+            }
+          ],
+          "tieuDe": "Sập tòa nhà ở Leverkusen (Đức): 7 người chết, cảnh sát nghi một cư dân cố ý gây nổ"
+        },
         {
           "baiViet": [
             "Tại phiên họp khẩn của Hội đồng Bảo an Liên Hợp Quốc ngày 29/12, Anh và Pháp — hai thành viên thường trực của hội đồng và là đồng minh NATO của Mỹ — đã công khai không ủng hộ các cuộc không kích của Washington vào Cuba, một động thái hiếm thấy trong quan hệ xuyên Đại Tây Dương. Cuộc họp được triệu tập sau khi máy bay Mỹ tấn công bốn kho chứa tại thủ đô Havana vào rạng sáng 28/12; Tổng thống Donald Trump bảo vệ hành động này, nói rằng một cơ sở quân sự và một xưởng đóng tàu hải quân đã bị đánh trúng vì Cuba là mối đe dọa trực tiếp đối với Mỹ.",
@@ -141,31 +166,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ukraine cảnh báo Nga chuẩn bị khoảng 70 tên lửa đánh hạ tầng trước ngừng bắn năm mới, trong lúc drone tiếp tục gây chết người"
-        },
-        {
-          "tieuDe": "Xả súng tại đền Sikh ở California khiến một người chết, năm người bị thương",
-          "baiViet": [
-            "Một vụ xả súng xảy ra tối 27/12 tại đền thờ của cộng đồng Sikh ở bang California, Mỹ, đã khiến sáu người phải nhập viện, trong đó một nạn nhân sau đó không qua khỏi. Sự việc được báo cho lực lượng chức năng ngay sau 17 giờ tại Gurdwara Sri Guru Hargobind Sahib ji, nằm trên đường Manthey thuộc cộng đồng French Camp, hạt San Joaquin, cách San Francisco khoảng 110 km về phía đông. Ban đầu, văn phòng cảnh sát trưởng hạt thông báo địa điểm thuộc thành phố Lathrop lân cận và có bảy người được đưa đi cấp cứu, nhưng sau đó đính chính còn sáu nạn nhân và vị trí chính xác là French Camp.",
-            "Thời điểm nổ súng, hơn 200 người đang tập trung tại đền thờ trong ngày cuối của Tuần lễ Shaheedi, một dịp lễ tôn giáo quan trọng của người Sikh với các hoạt động cầu nguyện, âm nhạc thánh ca, bữa ăn cộng đồng langar và công việc thiện nguyện seva. Không khí lễ hội nhanh chóng biến thành hỗn loạn khi tiếng súng vang lên giữa đám đông. Cảnh sát hạt San Joaquin, cảnh sát Lathrop và lực lượng tuần tra đường cao tốc California đã có mặt để phong tỏa hiện trường, hỗ trợ cấp cứu và thu thập chứng cứ.",
-            "Một người từng bị tạm giữ để làm rõ khả năng liên quan đã được thả sau khi thẩm vấn. Người phát ngôn cảnh sát Heather Brent cho biết người này được điều tra về mức độ liên quan, nhưng chưa chắc liên quan trực tiếp tới vụ nổ súng. Trước đó, bà Brent mô tả đây dường như là vụ tấn công có chủ đích, dù chưa xác định được mục tiêu cụ thể và động cơ vẫn chưa rõ. Trong thông báo cập nhật tối 28/12, văn phòng cảnh sát trưởng cho biết chưa có dấu hiệu cho thấy vụ việc xuất phát từ định kiến, tâm lý chống tôn giáo hay việc cộng đồng Sikh bị nhắm tới vì đức tin.",
-            "Thống đốc California Gavin Newsom gửi lời chia buồn tới các nạn nhân và cho biết lực lượng thực thi pháp luật cấp bang đã được triển khai hỗ trợ địa phương. Thống đốc đắc cử Xavier Becerra cũng chia sẻ nỗi đau với gia đình các nạn nhân và toàn thể cộng đồng Sikh, nhấn mạnh không ai phải sống trong sợ hãi khi đến nơi thờ tự. Nhiều tổ chức tôn giáo bày tỏ đoàn kết, trong đó có giáo đường Temple Israel ở Michigan, nơi từng bị tấn công hồi tháng 3, gửi thông điệp chia sẻ với cộng đồng Sikh California.",
-            "Theo tổ chức Gun Violence Archive, vụ xả súng tại French Camp là một trong hơn 440 vụ xả súng hàng loạt được ghi nhận tại Mỹ trong năm 2026, theo định nghĩa có ít nhất bốn người trúng đạn không kể thủ phạm. Con số này tiếp tục đặt vấn đề kiểm soát súng đạn và phòng ngừa bạo lực tại nơi công cộng vào tâm điểm tranh luận chính trị Mỹ, đặc biệt khi các vụ việc xảy ra ngay trong mùa lễ cuối năm, thời điểm nhiều cộng đồng tôn giáo tổ chức tụ họp đông người.",
-            "Cảnh sát hạt San Joaquin cho biết đang tiếp tục xác định diễn biến cụ thể, số lượng tay súng và động cơ gây án, đồng thời kêu gọi nhân chứng cung cấp thông tin, hình ảnh hoặc video ghi lại tại hiện trường. Việc người bị tạm giữ ban đầu được thả cho thấy nhà chức trách vẫn chưa xác định được nghi phạm chính, trong khi mối liên hệ giữa vụ xô xát ban ngày và tiếng súng buổi tối cần được làm rõ bằng chứng cứ. Cộng đồng địa phương chờ đợi thông tin về danh tính nạn nhân tử vong và tình trạng những người bị thương, còn giới chức California cam kết hỗ trợ điều tra đến cùng."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/us/six-people-wounded-shooting-sikh-place-worship-california-2026-12-28/"
-            },
-            {
-              "ten": "CNN",
-              "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk?cid=external-feeds_iluminar_meta"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/world/six-people-wounded-in-shooting-at-sikh-place-of-worship-in-california"
-            }
-          ]
         }
       ]
     },
@@ -173,6 +173,31 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 30/12, Trung Quốc cáo buộc Đài Loan phản bội lợi ích của chính mình trước dự luật kiểm soát xuất khẩu của Mỹ nhằm hạn chế Bắc Kinh tiếp cận chip trí tuệ nhân tạo tiên tiến, đồng thời cảnh báo động thái của Washington chắc chắn sẽ tác động cả chuỗi cung ứng bán dẫn của Đài Loan.",
+            "Phát ngôn viên Văn phòng Các vấn đề Đài Loan của Trung Quốc, bà Chu Phượng Liên, nói thay vì phản đối những hành động gây hại cho Đài Loan, chính quyền Đảng Dân Tiến lại nhấn mạnh nhu cầu tuân thủ. Bà gọi đó là hệ quả của việc theo đuổi độc lập, chiều theo Mỹ và phản bội lợi ích ngành công nghiệp của hòn đảo, trong cuộc họp báo thường kỳ.",
+            "Bắc Kinh phản đối văn bản mà Tổng thống Mỹ Donald Trump nói sẽ để thành luật mà không cần chữ ký của ông, cho rằng nó sẽ làm gián đoạn ngành bán dẫn toàn cầu và cảnh báo sẽ có biện pháp đáp trả nếu được thực thi. Ông Trump cũng từng cảnh báo dự luật có thể dẫn tới một cuộc xâm lược Đài Loan mà ông gọi là không tránh khỏi — nơi đặt trụ sở của TSMC, nhà sản xuất chip theo hợp đồng lớn nhất thế giới.",
+            "Phát biểu của bà Chu đưa ra sau khi Đảng Dân Tiến bác bỏ nhận định của ông Trump rằng Đài Loan được coi là một phần của Trung Quốc. Bà đáp lại rằng bất kỳ mưu toan độc lập nào của Đài Loan cũng đi vào ngõ cụt, đồng thời cáo buộc đảng cầm quyền phớt lờ điều bà gọi là sự thật lịch sử và pháp lý rằng Đài Loan thuộc về Trung Quốc.",
+            "Về chính thức, Mỹ không có lập trường về chủ quyền của Đài Loan nhưng duy trì quan hệ không chính thức chặt chẽ với hòn đảo và là nhà cung cấp vũ khí chính, chỗ dựa quốc tế quan trọng nhất của Đài Bắc. Những phát biểu gần đây của ông Trump đã làm dấy lên lo ngại ở Đài Bắc về khả năng thay đổi chính sách của Washington.",
+            "Tranh cãi cho thấy cuộc đua chip AI đang kéo theo cả chuỗi cung ứng của Đài Loan vào vòng xoáy địa chính trị: một đạo luật ở Washington vừa là đòn siết với Bắc Kinh, vừa là phép thử cho quan hệ Mỹ – Đài Loan và cho vị thế của TSMC trong trật tự công nghệ mới."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+              "ten": "Channel NewsAsia"
+            },
+            {
+              "link": "https://www.straitstimes.com/asia/east-asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+              "ten": "The Straits Times (dẫn Reuters)"
+            }
+          ],
+          "tieuDe": "Trung Quốc chỉ trích Đài Loan “phản bội lợi ích của chính mình” vì luật kiểm soát chip AI của Mỹ"
+        },
         {
           "baiViet": [
             "Nhà lãnh đạo Triều Tiên Kim Jong Un tuyên bố ông vẫn có thiện cảm với Tổng thống Mỹ Donald Trump và hai nước không có lý do gì không thể hòa hợp, miễn là Washington tôn trọng vị thế hiện tại của Triều Tiên theo hiến pháp nước này và rút lại chính sách thù địch. Phát biểu được ông Kim đưa ra tại phiên họp Hội đồng Nhân dân Tối cao ngày 29/12 và được hãng thông tấn nhà nước KCNA đưa tin ngày 30/12, trong đó ông nói quan hệ cá nhân giữa ông và ông Trump vẫn rất tốt. Đây là tín hiệu cởi mở đáng chú ý nhất từ Bình Nhưỡng hướng về Washington trong những ngày cuối năm.",
@@ -222,31 +247,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Trung Quốc cảnh báo đáp trả quyết liệt khi luật siết chip AI của Mỹ sắp có hiệu lực dù ông Trump không ký"
-        },
-        {
-          "tieuDe": "Indonesia phủ nhận mua S-400 từ Thổ Nhĩ Kỳ, số phận hệ thống phòng không Nga vẫn bỏ ngỏ",
-          "baiViet": [
-            "Indonesia đã lên tiếng phủ nhận mạnh mẽ thông tin cho rằng nước này sắp tiếp nhận các hệ thống phòng không S-400 do Nga sản xuất từ Thổ Nhĩ Kỳ, qua đó làm gia tăng sự không chắc chắn quanh kế hoạch Ankara từ bỏ loại vũ khí từng khiến quan hệ với Mỹ rạn nứt suốt nhiều năm. Trong tuyên bố ngày 26/12, Bộ Quốc phòng Indonesia khẳng định thông tin về việc chuyển giao là không đúng sự thật, nhấn mạnh đến nay không có thỏa thuận hay quyết định nào của chính phủ về việc mua S-400 từ Thổ Nhĩ Kỳ và cũng không có hoạt động chuyển giao nào đang diễn ra.",
-            "Lời phủ nhận được đưa ra sau khi các nguồn tin quốc tế dẫn lời hai người am hiểu vấn đề, trong đó có một quan chức Mỹ, cho biết Thổ Nhĩ Kỳ chuẩn bị bắt đầu chuyển giao vật chất các hệ thống S-400 sang Indonesia chỉ trong vài giờ. Truyền thông Thổ Nhĩ Kỳ cũng đưa tin các bộ phận của hệ thống tại căn cứ không quân Murted gần Ankara đã được đóng gói từ ngày 24/12 để vận chuyển theo từng giai đoạn, có thể kéo dài từ một tuần đến hơn một tháng bằng đường biển và đường hàng không.",
-            "Tổng thống Thổ Nhĩ Kỳ Tayyip Erdogan trước đó thừa nhận Ankara đã trao đổi với Indonesia về các hệ thống S-400 mua từ Moscow, đồng thời tham vấn chặt chẽ với phía Nga. Điều này càng khiến lời phủ nhận của Jakarta trở nên đáng chú ý, bởi nó cho thấy hoặc các cuộc trao đổi chưa đi đến thỏa thuận, hoặc Indonesia không muốn bị xem là một phần trong thỏa thuận giữa Ankara và Washington. Bộ Quốc phòng Indonesia giải thích mọi đánh giá về hiện đại hóa trang bị đều được tiến hành toàn diện, thận trọng, có trách nhiệm và tuân thủ pháp luật, dựa trên các ưu tiên chiến lược quốc phòng của nước này.",
-            "Việc Thổ Nhĩ Kỳ mua S-400 của Nga năm 2019 từng khiến nước này bị loại khỏi chương trình tiêm kích tàng hình F-35 do Mỹ dẫn đầu, dù Ankara là đối tác sản xuất và đã có sáu chiếc F-35 hoàn thiện đang lưu giữ tại Mỹ. Washington lo ngại hệ thống radar của S-400 có thể thu thập dữ liệu về F-35 và giúp Nga tìm cách phát hiện máy bay tàng hình. Năm 2020, Mỹ áp đặt trừng phạt lên cơ quan mua sắm quốc phòng Thổ Nhĩ Kỳ theo đạo luật CAATSA, còn Quốc hội Mỹ thông qua quy định cấm bán F-35 cho Ankara chừng nào nước này còn sở hữu S-400.",
-            "Tại cuộc gặp bên lề hội nghị thượng đỉnh G20 ở Miami giữa tháng 12, Tổng thống Mỹ Donald Trump cho biết Thổ Nhĩ Kỳ đã đồng ý từ bỏ S-400 và đủ điều kiện mua F-35, dù không nêu tên bên tiếp nhận. Bộ Quốc phòng Thổ Nhĩ Kỳ sau đó nói quá trình dỡ bỏ trừng phạt CAATSA và tháo gỡ rào cản pháp lý đối với F-35 có thể tiến hành song song ngay khi việc chuyển giao hoàn tất. Tuy nhiên, tiến trình này không tự động diễn ra: chính quyền Mỹ phải chứng nhận với Quốc hội rằng Thổ Nhĩ Kỳ không còn sở hữu S-400 và sẽ không mua lại, rồi chờ ít nhất 90 ngày trước khi giao máy bay.",
-            "Trong bối cảnh Indonesia phủ nhận, Thổ Nhĩ Kỳ không công bố điểm đến và Nga chưa đưa ra lập trường công khai cuối cùng, số phận các khẩu đội S-400 vẫn là dấu hỏi lớn đối với cả ba nước G20 liên quan cùng quan hệ NATO. Nếu Ankara thực sự đã đóng gói và bắt đầu vận chuyển, câu hỏi đặt ra là thiết bị sẽ đi đâu và dưới danh nghĩa pháp lý nào; nếu chưa, tuyên bố bắt đầu quá trình từ bỏ có thể chỉ là bước đi chính trị nhằm tạo điều kiện đàm phán với Washington."
-          ],
-          "nguon": [
-            {
-              "ten": "Channel NewsAsia",
-              "link": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/asia/se-asia/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
-            },
-            {
-              "ten": "Hurriyet Daily News",
-              "link": "https://www.hurriyetdailynews.com/turkiye-starts-shipping-s-400s-to-indonesia-reports-say-230990"
-            }
-          ]
         }
       ]
     }
