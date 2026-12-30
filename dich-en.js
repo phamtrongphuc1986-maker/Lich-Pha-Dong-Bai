@@ -78,7 +78,7 @@
     "Khí tượng thủy văn Hải Phòng": "Hai Phong Hydro-Meteorological Station",
     "Dự báo thời tiết biển — NCHMF": "Marine weather forecast — NCHMF",
     "🕐 Lịch chạy trong ngày": "🕐 Today's Schedule",
-    "Lịch áp dụng từ 01/9/2026 đến 31/12/2026. Dòng được tô màu là chuyến sắp chạy gần nhất. Lịch mùa hè (25/03–25/09) và mùa đông chi tiết sẽ cập nhật sau.": "This schedule applies from 1 September 2026 to 31 December 2026. The highlighted row is the next departure. Detailed summer (25 March–25 September) and winter schedules will be updated later.",
+    "Lịch áp dụng từ 01/01/2027 đến 25/4/2027. Dòng được tô màu là chuyến sắp chạy gần nhất. Lịch mùa hè (25/03–25/09) và mùa đông chi tiết sẽ cập nhật sau.": "This schedule applies from 1 January 2027 to 25 April 2027. The highlighted row is the next departure. Detailed summer (25 March–25 September) and winter schedules will be updated later.",
     "Giờ khởi hành": "Departure time",
     "Loại phà": "Ferry type",
     "≥180 tấn": "≥180 tons",
