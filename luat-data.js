@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "29/12/2026",
+  capNhat: "30/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -12228,6 +12228,186 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "DLA Piper (20/10/2025) — UAE ban hành luật chống rửa tiền mới, thay đổi so với luật 2018, bối cảnh FATF/EU",
             "link": "https://www.dlapiper.com/en/insights/publications/2025/10/uae-issues-new-aml-law"
+        }
+    ]
+},
+{
+    "id": "mx-bau-tham-phan-2024-2028",
+    "nuoc": "mx",
+    "tieuDe": "Mexico: nước đầu tiên bầu toàn bộ thẩm phán bằng phiếu dân — đợt hai lùi sang 2028",
+    "tomTat": "Cải cách hiến pháp công bố 15/09/2024, hiệu lực 16/09/2024, thay cơ chế bổ nhiệm bằng bầu cử trực tiếp cho thẩm phán liên bang, kể cả Tòa Tối cao giảm từ 11 xuống 9 người, nhiệm kỳ 12 năm không tái cử. Cuộc bầu cử đầu tiên 01/06/2025 chọn khoảng 880 chức danh tư pháp liên bang nhưng chỉ khoảng 13% cử tri đi bỏ phiếu; sắc lệnh 02/06/2026 lùi đợt hai từ 2027 sang Chủ nhật đầu tiên của tháng 6/2028.",
+    "ngay": "30/12/2026",
+    "anh": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Angel_de_la_Independencia_Mexico_City.jpg",
+    "muc": [
+        {
+            "h": "Cải cách 2024: từ bổ nhiệm sang bầu cử toàn bộ ngành tư pháp",
+            "p": [
+                "Sắc lệnh sửa đổi Hiến pháp về cải cách ngành tư pháp được công bố trên Công báo Liên bang (Diario Oficial de la Federación) ngày 15/09/2024 và có hiệu lực ngày hôm sau. Mexico chuyển từ hệ thống bổ nhiệm sang bầu cử bằng phiếu phổ thông đối với thẩm phán Tòa Tối cao, thẩm phán tòa lưu động (circuit magistrates) và thẩm phán quận (district judges); ứng viên do ba nhánh quyền lực — hành pháp, lập pháp và tư pháp — đề cử, sàng lọc trước khi đưa ra dân bầu.",
+                "Chính quyền của Tổng thống Andrés Manuel López Obrador lập luận cải cách nhằm chống tham nhũng và nepotism (ưu ái người nhà) trong ngành tư pháp. Ngược lại, nhiều thẩm phán, học giả, tổ chức xã hội dân sự và đại sứ quán Mỹ, Canada cảnh báo bầu cử có thể làm suy yếu tính độc lập của tòa án và cơ chế kiểm soát, cân bằng quyền lực."
+            ]
+        },
+        {
+            "h": "Tòa Tối cao còn 9 người, nhiệm kỳ 12 năm, cần 6 phiếu để tuyên luật vi hiến",
+            "p": [
+                "Tòa Tối cao Mexico giảm từ 11 xuống 9 thẩm phán, nhiệm kỳ rút từ 15 năm xuống 12 năm và không được tái cử. Để tuyên một đạo luật là vi hiến, Tòa nay cần 6 trên 9 phiếu, thay cho 8 trên 11 phiếu trước đây. Cải cách cũng giới hạn hiệu lực của biện pháp bảo vệ hiến pháp amparo: phán quyết bảo vệ chỉ áp dụng cho nguyên đơn, không còn mở rộng tự động cho bên thứ ba có thể bị ảnh hưởng.",
+                "Ứng viên thẩm phán không còn bắt buộc phải đi lên từ nghề tư pháp, nhưng vẫn cần bằng luật với điểm trung bình 9/10 ở các môn liên quan, ít nhất 5 năm hành nghề luật, bài luận và thư giới thiệu. Quốc hội đề cử ứng viên bằng đa số hai phần ba (66,66%), cùng với đề cử của Tòa Tối cao và Tổng thống; bốc thăm được dùng để rút gọn danh sách đưa ra bầu."
+            ]
+        },
+        {
+            "h": "Cơ quan kỷ luật mới: 5 thành viên do dân bầu, quyết định không kháng cáo được",
+            "p": [
+                "Hội đồng Tư pháp Liên bang cũ bị thay bằng hai cơ quan: Cơ quan Quản trị Tư pháp phụ trách nguồn lực, nghề nghiệp tư pháp (trừ thẩm phán) và kiểm soát nội bộ; Tòa Kỷ luật Tư pháp (Judicial Discipline Tribunal) phụ trách giám sát kỷ luật, đánh giá và xử phạt. Tòa kỷ luật gồm 5 thành viên do dân bầu, nhiệm kỳ 6 năm, không tái cử.",
+                "Tòa kỷ luật có quyền đình chỉ, phạt tiền, bãi nhiệm, cấm đảm nhiệm chức vụ, khởi tố hình sự và yêu cầu luận tội thẩm phán; quyết định của cơ quan này là cuối cùng và không kháng cáo được — điểm bị Ủy ban Nhân quyền Liên Mỹ lo ngại có thể đe dọa độc lập tư pháp vì thiếu bảo đảm thủ tục. Từ 19/08/2024, thẩm phán và quan tòa liên bang đã đình công phản đối dự luật, làm gián đoạn nhiều thủ tục tố tụng."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mexico_City_Zocalo_Cathedral.jpg/960px-Mexico_City_Zocalo_Cathedral.jpg"
+        },
+        {
+            "h": "Bầu cử 01/06/2025: khoảng 880 ghế liên bang, chỉ 13% cử tri đi bầu",
+            "p": [
+                "Cuộc bầu cử tư pháp đầu tiên ngày 01/06/2025 nhằm lấp khoảng 880 chức danh tư pháp liên bang, gồm thẩm phán Tòa Tối cao, cùng hàng trăm thẩm phán địa phương. Chỉ khoảng 13% cử tri đủ điều kiện đi bỏ phiếu. Nhiều cử tri nói họ khó lựa chọn sáng suốt giữa hàng loạt ứng viên ít được biết đến, trong khi ứng viên bị cấm công khai liên kết đảng phái và vận động tranh cử rộng rãi.",
+                "Tổng thống Claudia Sheinbaum gọi cuộc bầu cử là thành công và giúp Mexico dân chủ hơn, trong khi giới phê bình cho rằng chính quyền tìm cách kiểm soát ngành tư pháp. Tổ chức Defensorxs xác định khoảng 20 ứng viên bị coi là rủi ro cao liên quan tội phạm có tổ chức hoặc bê bối tham nhũng, làm dấy lên lo ngại các nhóm tội phạm có thể lợi dụng bầu cử để thâm nhập tòa án."
+            ]
+        },
+        {
+            "h": "Sắc lệnh 02/06/2026: đợt hai lùi từ 2027 sang tháng 6/2028",
+            "p": [
+                "Kế hoạch ban đầu là bầu phần còn lại vào năm 2027. Tuy nhiên, sắc lệnh hiến pháp công bố 02/06/2026, hiệu lực 03/06/2026, đã lùi đợt bầu cử thứ hai — cho các thẩm phán liên bang và địa phương còn lại — sang Chủ nhật đầu tiên của tháng 6/2028, đồng thời rút gọn danh sách đề cử còn hai ứng viên mỗi nhánh quyền lực cho mỗi chức danh và cho phép Tòa Tối cao họp theo hai ban (sections) bên cạnh phiên toàn thể.",
+                "Như vậy, khi đọc các nguồn cũ ghi mốc 2027, cần hiểu mốc đó đã bị thay bằng 2028. Bài viết tổng hợp từ phân tích của Mayer Brown qua Legal 500, Al Jazeera và Jones Day, chỉ mang tính thông tin, không thay thế tư vấn pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Mayer Brown / Legal 500 — cải cách tư pháp Mexico có hiệu lực 15/09/2024, Tòa Tối cao 11 xuống 9, nhiệm kỳ 12 năm, Tòa Kỷ luật 5 thành viên",
+            "link": "https://www.legal500.com/intelligence/mexico/government-public-sector/mexico%27s-controversial-judicial-reform-takes-effect-assessing-its-impact"
+        },
+        {
+            "ten": "Al Jazeera (02/06/2025) — bầu cử tư pháp đầu tiên, khoảng 880 ghế liên bang, khoảng 13% cử tri đi bầu",
+            "link": "https://www.aljazeera.com/news/2025/6/2/turnout-low-as-mexico-votes-in-controversial-judicial-election"
+        },
+        {
+            "ten": "Jones Day (07/2026) — sửa đổi 2026 lùi bầu cử tư pháp đợt hai từ 2027 sang 04/06/2028",
+            "link": "https://www.jonesday.com/en/insights/2026/07/changes-to-mexican-judicial-reform-highlight-the-importance-of-proactive-investment-treaty-structuring"
+        }
+    ]
+},
+{
+    "id": "gr-ngay-lam-13-gio-2025",
+    "nuoc": "gr",
+    "tieuDe": "Hy Lạp: luật lao động 2025 cho phép ngày làm 13 giờ — tối đa 37 ngày/năm, lương tăng ca 140%",
+    "tomTat": "Quốc hội Hy Lạp thông qua ngày 16/10/2025 Luật 5239/2025 'Việc làm công bằng cho mọi người' (Công báo A' 178 ngày 17/10/2025): người lao động khu vực tư nhân có thể làm thêm tối đa 4 giờ/ngày, tức ngày làm 13 giờ, nhưng chỉ tối đa 37 ngày/năm (khoảng 3 ngày/tháng), tổng tăng ca không quá 150 giờ/năm, trả 140% lương giờ và vẫn phải bảo đảm 11 giờ nghỉ liên tục mỗi ngày. Từ chối tăng ca không phải lý do sa thải hợp pháp.",
+    "ngay": "30/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Athens_Parliament.jpg/960px-Athens_Parliament.jpg",
+    "muc": [
+        {
+            "h": "Luật 5239/2025: Quốc hội thông qua 16/10/2025 giữa hai cuộc tổng đình công",
+            "p": [
+                "Ngày 16/10/2025, Quốc hội Hy Lạp thông qua dự luật lao động cho phép chủ lao động khu vực tư nhân kéo dài ngày làm lên 13 giờ, bất chấp biểu tình và hai cuộc tổng đình công trong tháng 10/2025. Chính phủ bảo thủ nói luật giúp thị trường lao động linh hoạt và hiệu quả hơn; công đoàn cho rằng luật làm suy yếu quyền người lao động giữa lúc lương trì trệ và chi phí thực phẩm, nhà ở tăng.",
+                "Luật mang số 5239/2025, tên gọi 'Việc làm công bằng cho mọi người: Đơn giản hóa pháp luật — Hỗ trợ người lao động — Bảo vệ trong thực tiễn — Quy định hưu trí và các quy định khác', công bố trên Công báo Chính phủ A' 178 ngày 17/10/2025. Reuters ghi nhận Hy Lạp vốn đã có tuần làm việc dài hàng đầu châu Âu, khoảng 40 giờ, so với trung bình 34 giờ ở Đức và 32 giờ ở Hà Lan theo dữ liệu EU."
+            ]
+        },
+        {
+            "h": "13 giờ không phải chuẩn mới: 8 giờ thường + tối đa 4 giờ tăng ca",
+            "p": [
+                "Điều 7 của luật nâng trần tăng ca mỗi ngày từ 3 lên 4 giờ, tức ngày làm tối đa 13 giờ với một chủ lao động — trước đây muốn làm dài như vậy người lao động thường phải làm cho nhiều chủ khác nhau. Chính phủ khẳng định việc làm thêm là tự nguyện, chỉ áp dụng khu vực tư nhân và tối đa 37 ngày/năm, khoảng 3 ngày/tháng.",
+                "Các điều kiện tăng ca hợp pháp khác giữ nguyên: tổng tăng ca tối đa 150 giờ/năm, tiền tăng ca bằng 140% lương giờ (tức cộng thêm 40%), và phải khai báo tăng ca theo hệ thống thông báo trước hoặc sau. Người lao động từ chối tăng ca một cách thiện chí không bị coi là lý do hợp pháp để chấm dứt hợp đồng lao động."
+            ]
+        },
+        {
+            "h": "Điều kiện cứng: 11 giờ nghỉ liên tục mỗi ngày",
+            "p": [
+                "Giờ tăng ca thứ tư chỉ được phép khi bảo đảm đầy đủ 11 giờ nghỉ liên tục bắt buộc giữa lúc kết thúc ca và bắt đầu ca tiếp theo. Phân tích của EY Greece lưu ý trên thực tế điều này chỉ áp dụng được ở doanh nghiệp mà giờ nghỉ giải lao được tính trong thời gian làm việc; nếu nghỉ trưa không tính vào giờ làm, ngày 13 giờ cộng giờ nghỉ sẽ phá vỡ khoảng nghỉ 11 giờ.",
+                "Công đoàn lo ngại quyền nghỉ 11 giờ vẫn bị đe dọa bởi thời gian đi lại, nhất là ở nơi còn lao động không khai báo và lương trung bình thấp. Đây là điểm người lao động nước ngoài tại Hy Lạp cần kiểm tra kỹ trong hợp đồng: ngày làm dài phải vẫn chừa đủ 11 giờ nghỉ, và tăng ca phải được khai báo, trả đủ 140%."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Acropolis_Athens_Greece.jpg/960px-Acropolis_Athens_Greece.jpg"
+        },
+        {
+            "h": "Các thay đổi khác: tuần 4 ngày, tuyển gấp 2 ngày/tuần, chia nhỏ phép năm",
+            "p": [
+                "Luật cũng cho phép thỏa thuận tuần làm 4 ngày quanh năm, hệ thống điều chỉnh thời gian làm việc theo tuần đến theo năm (giờ làm thêm đổi thành giảm giờ, nghỉ bù hoặc phép năm có lương), và tuyển dụng khẩn cấp tối đa 2 ngày làm việc mỗi tuần qua ứng dụng điện tử 'Fast Recruitment' trên MyErgani. Phép năm về nguyên tắc nghỉ liền một đợt, nhưng người lao động có thể xin chia nhỏ bằng văn bản; ít nhất một đợt phải gồm tối thiểu 5 ngày làm việc với tuần 5 ngày, 6 ngày với tuần 6 ngày, 12 ngày với người chưa thành niên.",
+                "Từ ngày công bố luật, bãi bỏ xử phạt hành chính vì không niêm yết bảng nhân sự/lịch làm việc, không xuất trình sổ phép, điều khoản hợp đồng cá nhân hay phiếu lương 3 tháng gần nhất; từ 01/01/2026 bãi bỏ thêm nghĩa vụ nộp bảng nhân sự hằng năm (mẫu E4 ERGANI) và một số thông báo phép năm. Chủ doanh nghiệp chỉ được tự làm kỹ thuật viên an toàn khi doanh nghiệp tối đa 20 lao động, giảm từ trần 50 trước đây."
+            ]
+        },
+        {
+            "h": "Bối cảnh: sau tuần làm 6 ngày năm 2024",
+            "p": [
+                "Luật 13 giờ nối tiếp cải cách năm 2024 cho phép tuần làm 6 ngày ở một số ngành, nhất là du lịch mùa cao điểm. Chính phủ nói người lao động có thể tăng thu nhập bằng giờ làm thêm ngay tại chủ lao động chính thay vì làm nhiều việc bán thời gian; phe đối lập và công đoàn gọi đây là bước thụt lùi, hợp pháp hóa bóc lột quá mức và phá vỡ đời sống gia đình.",
+                "Bài viết tổng hợp từ Reuters, bản tin pháp luật của EY Greece và PwC Greece về Luật 5239/2025, chỉ mang tính thông tin, không thay thế tư vấn pháp lý lao động tại Hy Lạp."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Reuters (16/10/2025) — Quốc hội Hy Lạp thông qua ngày làm 13 giờ, tối đa 3 ngày/tháng, 37 ngày/năm, hai cuộc tổng đình công",
+            "link": "https://wncy.com/2025/10/16/greece-adopts-law-extending-working-hours-despite-protests/"
+        },
+        {
+            "ten": "EY Greece (10/2025) — Luật 5239/2025 Công báo A' 178 ngày 17/10/2025, Điều 7: 4 giờ tăng ca, 11 giờ nghỉ, 150 giờ/năm, 140% lương giờ",
+            "link": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2025/10/law-alert-fair-work-for-all-en-21-10-25.pdf"
+        },
+        {
+            "ten": "PwC Greece (10/2025) — Luật lao động mới 5239/2025: tăng ca tối đa 3 lên 4 giờ/ngày, từ chối thiện chí không bị sa thải",
+            "link": "https://www.pwc.ie/gr/en/Legal_flash_Law_5239_2025-New-Labour-Law.pdf"
+        }
+    ]
+},
+{
+    "id": "pt-doan-tu-gia-dinh-2-nam-2025",
+    "nuoc": "pt",
+    "tieuDe": "Bồ Đào Nha: luật người nước ngoài 2025 — đoàn tụ gia đình phải chờ thẻ cư trú đủ 2 năm",
+    "tomTat": "Luật 61/2025 ngày 22/10/2025, hiệu lực 23/10/2025, sửa Luật Người nước ngoài 23/2007: muốn đoàn tụ gia đình, người bảo lãnh nói chung phải có thẻ cư trú hợp lệ ít nhất 2 năm (15 tháng nếu vợ/chồng đã sống chung ít nhất 18 tháng trước khi người bảo lãnh nhập cảnh Bồ Đào Nha); trẻ vị thành niên phụ thuộc và một số diện tay nghề cao/đầu tư/Thẻ Xanh EU được miễn chờ. Cơ quan AIMA phải quyết định trong 9 tháng, trường hợp đặc biệt phức tạp gia hạn một lần cùng thời hạn.",
+    "ngay": "30/12/2026",
+    "anh": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lisbon_Tram.jpg",
+    "muc": [
+        {
+            "h": "Luật 61/2025 sửa Luật Người nước ngoài 23/2007, hiệu lực 23/10/2025",
+            "p": [
+                "Luật số 61/2025 ngày 22/10/2025 sửa đổi Luật 23/2007 ngày 04/07/2007 — văn bản quy định chế độ pháp lý về nhập cảnh, lưu trú, xuất cảnh và trục xuất người nước ngoài khỏi lãnh thổ Bồ Đào Nha — đồng thời sửa Sắc lệnh-Luật 37-A/2024 về bãi bỏ thủ tục cấp thẻ cư trú dựa trên 'bày tỏ nguyện vọng' (manifestação de interesse). Luật có hiệu lực từ 23/10/2025 và áp dụng cho thủ tục bắt đầu sau ngày đó.",
+                "Thay đổi gây chú ý nhất là đoàn tụ gia đình (reagrupamento familiar): trước đây chỉ cần có thẻ cư trú hợp lệ là có thể bảo lãnh; nay phải chờ đủ thời gian cư trú hợp pháp tối thiểu, kèm điều kiện nhà ở, sinh kế và hòa nhập chặt hơn."
+            ]
+        },
+        {
+            "h": "Quy tắc 2 năm, rút xuống 15 tháng cho vợ/chồng đã sống chung 18 tháng",
+            "p": [
+                "Điều 98 khoản 1 mới quy định người có thẻ cư trú hợp lệ ít nhất 2 năm mới có quyền đoàn tụ với thành viên gia đình thuộc Điều 99 và 100, với điều kiện họ đã sống chung với người bảo lãnh hoặc phụ thuộc vào người bảo lãnh, bất kể quan hệ gia đình hình thành trước hay sau khi người bảo lãnh nhập cảnh Bồ Đào Nha.",
+                "Thời gian chờ giảm xuống 15 tháng đối với vợ/chồng hoặc bạn đời tương đương đã sống chung với người bảo lãnh ít nhất 18 tháng ngay trước khi người bảo lãnh nhập cảnh Bồ Đào Nha. Trong trường hợp ngoại lệ có lý do chính đáng, thành viên Chính phủ phụ trách di trú có thể miễn hoặc giảm thời gian chờ 2 năm/15 tháng."
+            ]
+        },
+        {
+            "h": "Ai được miễn chờ: con vị thành niên phụ thuộc, diện tay nghề cao, đầu tư, Thẻ Xanh EU",
+            "p": [
+                "Luật giữ ngoại lệ không phải chờ cho: trẻ vị thành niên hoặc người khuyết tật/mất năng lực thuộc diện chăm sóc của người bảo lãnh; vợ/chồng hoặc bạn đời là cha/mẹ (kể cả cha/mẹ nuôi) của trẻ vị thành niên thuộc diện chăm sóc đó; và thành viên gia đình của người có thẻ cư trú theo Điều 90, 90-A và 121-A — tức diện giảng dạy, hoạt động tay nghề cao hoặc văn hóa; hoạt động đầu tư; và người hưởng Thẻ Xanh EU (EU Blue Card).",
+                "Đoàn tụ vợ/chồng còn đòi hỏi hôn nhân hoặc quan hệ chung sống phải hợp lệ và được công nhận theo luật Bồ Đào Nha, và cả hai phải đủ 18 tuổi vào ngày nộp hồ sơ. Gia đình nói chung phải sống chung hoặc phụ thuộc vào người bảo lãnh, không còn chỉ dựa vào quan hệ huyết thống trên giấy."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Belem%27s_Tower.jpg/960px-Belem%27s_Tower.jpg"
+        },
+        {
+            "h": "Nhà ở, sinh kế không dựa trợ cấp xã hội, hòa nhập và hạn quyết định 9 tháng",
+            "p": [
+                "Người bảo lãnh phải chứng minh nhà ở phù hợp và phương tiện sinh kế mà không dựa vào trợ cấp xã hội, theo tiêu chuẩn sẽ được quy định bằng thông tư (portaria). Thành viên gia đình phải tuân thủ biện pháp hòa nhập gồm học tiếng Bồ Đào Nha, nguyên tắc và giá trị hiến pháp, và giáo dục bắt buộc đối với trẻ vị thành niên.",
+                "Hồ sơ đoàn tụ phải được quyết định trong 9 tháng; trường hợp đặc biệt phức tạp được gia hạn một lần với cùng thời hạn. Hồ sơ cũng có thể bị từ chối vì lý do trật tự công cộng, an ninh công cộng hoặc sức khỏe công cộng. EY lưu ý trước đây thời gian xử lý là 90 ngày làm việc, nay kéo dài thành 9 tháng — điểm cần tính vào kế hoạch đưa gia đình sang."
+            ]
+        },
+        {
+            "h": "Chuyển tiếp 180 ngày và các thay đổi kèm theo",
+            "p": [
+                "Trong 180 ngày sau khi luật hiệu lực, người có quyền đoàn tụ vẫn có thể xin cư trú cho thành viên gia đình đã ở Bồ Đào Nha nếu họ nhập cảnh hợp pháp và đáp ứng điều kiện Điều 98; sau giai đoạn chuyển tiếp này, đoàn tụ cho người đã ở trong nước bị thu hẹp chủ yếu vào các diện được miễn chờ. Hồ sơ theo chế độ chuyển tiếp của Sắc lệnh-Luật 37-A/2024 phải nộp trước 31/12/2025 nếu không sẽ hết hạn.",
+                "Cùng luật còn tạo visa tìm việc tay nghề cao có hiệu lực tối đa 120 ngày chỉ tại Bồ Đào Nha, kèm lịch hẹn AIMA trong thời hạn visa; hết visa mà chưa bắt đầu làm việc và hợp thức hóa giấy tờ thì phải rời nước và chỉ được xin lại visa cùng mục đích sau 1 năm. Công dân Cộng đồng các nước nói tiếng Bồ Đào Nha (CPLP) muốn thẻ cư trú CPLP nay phải có visa cư trú trước, không còn đi đường nhập cảnh du lịch như thực tiễn cũ. Bài viết tổng hợp từ toàn văn Luật 61/2025 trên Công báo Bồ Đào Nha, Cuatrecasas và EY, chỉ mang tính thông tin, không thay thế tư vấn di trú."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Công báo Bồ Đào Nha (Diário da República) — toàn văn Luật 61/2025 ngày 22/10/2025, Điều 98: thẻ cư trú ít nhất 2 năm, 15 tháng cho vợ/chồng sống chung 18 tháng",
+            "link": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf"
+        },
+        {
+            "ten": "Cuatrecasas (13/11/2025) — sửa đổi Luật Người nước ngoài: đoàn tụ 2 năm, ngoại lệ, quyết định 9 tháng, chuyển tiếp 180 ngày",
+            "link": "https://www.cuatrecasas.com/en/global/labor-and-employment/art/amendments-foreigners-act"
+        },
+        {
+            "ten": "EY (10/2025) — quy định mới về đoàn tụ gia đình Bồ Đào Nha: xử lý 9 tháng thay 90 ngày làm việc, nhà ở và sinh kế",
+            "link": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/new-border-rules-on-family-reunification-and-cplp-permits.pdf"
         }
     ]
 }
