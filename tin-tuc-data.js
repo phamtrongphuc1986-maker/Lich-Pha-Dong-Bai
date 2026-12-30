@@ -5,12 +5,37 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Tư 30/12/2026 — bản tin chiều",
+  "capNhat": "Thứ Năm 31/12/2026 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Chỉ vài giờ trước khi lệnh ngừng bắn dịp năm mới có hiệu lực tối 30/12, các đợt không kích của Nga đã khiến phần lớn thủ đô Kyiv mất điện. Công ty điện lực DTEK và chính quyền quân sự thành phố cho biết 7 trong 10 quận của Kyiv bị cắt điện, trong khi Tổng thống Volodymyr Zelenskiy nói hơn 420.000 gia đình trên khắp nhiều vùng vẫn chưa có ánh sáng sau đòn đánh.",
+            "Theo phía Ukraine, Nga đã dùng khoảng 55 tên lửa — gồm 15 tên lửa đạn đạo, trong đó có Kinzhal, và tới 40 tên lửa hành trình — cùng khoảng 350 drone tấn công, phần lớn là drone phản lực. Mục tiêu chính, theo ông Zelenskiy, là hạ tầng năng lượng, sưởi ấm và cấp nước; Bộ Quốc phòng Nga thì nói đã đánh các mục tiêu quân sự và năng lượng, gồm nơi lắp ráp, lưu trữ drone ở Kyiv.",
+            "Hậu quả lan rộng ngoài thủ đô: cắt điện khẩn cấp được áp dụng ở Kyiv và chín vùng khác, nước sinh hoạt ở một số nơi bị gián đoạn, và tại thành phố Kryvyi Rih, 223 thợ mỏ bị mắc kẹt dưới lòng đất khi toàn thành phố mất điện. Ở Boryspil, ngoại ô Kyiv, một người thiệt mạng và một người bị thương khi một nhà kho trúng đòn và bốc cháy; tại Kyiv, nhiều người bị thương, trong đó có một bé gái 14 tuổi.",
+            "Đòn đánh diễn ra đúng lúc hai bên bắt đầu đợt trao đổi tù binh lớn: 350 tù binh mỗi phía đã được trao trong ngày 30/12 tại Belarus, với sự trung gian của Mỹ và Các Tiểu vương quốc Ả Rập Thống nhất, và một đợt tương tự dự kiến ngày 31/12, hoàn tất tổng cộng 1.400 người trong hai ngày. Đây là đợt trao đổi lớn nhất của cuộc chiến gần năm năm, với hơn 3.400 tù binh được trao riêng trong tháng 12.",
+            "Lệnh ngừng bắn 48 giờ dịp năm mới — đợt thứ hai trong ba đợt ngừng bắn lễ hội do Mỹ làm trung gian — dự kiến bắt đầu lúc 21 giờ GMT ngày 30/12 và kéo dài tới 2/1, tiếp nối đợt ngừng bắn Giáng sinh tuần trước; một đợt nữa dự kiến từ 6 đến 8/1 dịp Giáng sinh Chính thống giáo. Song song, Điện Kremlin cho biết một vòng đàm phán hòa bình mới do Mỹ điều phối có thể diễn ra tại Abu Dhabi ngay trong tháng 1.",
+            "Hình ảnh hai mặt của ngày 30/12 — tù binh trở về nhà trong lúc lưới điện bị đánh sập — cho thấy các khoảng lặng nhân đạo vẫn chưa chạm tới logic của chiến tranh hạ tầng. Với người dân Kyiv, câu hỏi trước mắt không phải bàn đàm phán ở Abu Dhabi mà là điện và sưởi có trở lại kịp trước đêm giao thừa hay không."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/most-kyiv-without-electricity-after-russian-strikes-officials-say-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://aapnews.aap.com.au/news/russia-cuts-power-in-ukraine-ahead-of-prisoner-swap",
+              "ten": "AAP (dẫn AP)"
+            },
+            {
+              "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+              "ten": "Al Jazeera"
+            }
+          ],
+          "tieuDe": "Nga đánh hạ tầng năng lượng Ukraine trước ngừng bắn năm mới, phần lớn Kyiv mất điện, hơn 420.000 hộ không có ánh sáng"
+        },
         {
           "baiViet": [
             "Ngày 29/12, nhiều tiếng nổ vang lên gần một trại lính ở miền tây Ethiopia, cách cửa khẩu biên giới Sudan khoảng 35 km — nơi hai phe trong nội chiến Sudan vừa giao tranh tuần trước. Hai cư dân địa phương cho biết các vụ nổ xảy ra khoảng 10 giờ sáng giờ địa phương và làm rung chuyển thị trấn Genda Wuha; cả hai đều nói tiếng nổ phát ra gần trại lính nhưng chưa rõ trại có bị trúng đạn hay không.",
@@ -60,31 +85,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Nga và Ukraine trao đổi 1.400 tù binh trong hai ngày cuối năm, kèm ngừng bắn 48 giờ dịp năm mới"
-        },
-        {
-          "baiViet": [
-            "Ngày 29/12, một ngày sau khi chiến đấu cơ Mỹ ném bom các cơ sở quân sự ở Havana, trọng tâm tranh cãi đã chuyển từ diễn biến cuộc tấn công sang câu hỏi Washington có bằng chứng gì để biện minh cho hành động đó. Tổng thống Donald Trump khẳng định Cuba là mối đe dọa trực tiếp và mục tiêu bị đánh là nơi cất giữ máy bay không người lái cùng các loại vũ khí khác. Ngược lại, Tổng thống Cuba Miguel Diaz-Canel bác bỏ lập luận này, cho rằng đó là cái cớ bịa đặt cho hành động quân sự và khẳng định Havana không sở hữu vũ khí tấn công nhằm vào lãnh thổ Mỹ.",
-            "Điểm khiến sức ép lên Nhà Trắng tăng thêm là thông tin từ hai quan chức Mỹ am hiểu tình báo: giới tình báo nước này gần đây có theo dõi chương trình máy bay không người lái của quân đội Cuba và nỗ lực mua linh kiện từ nước ngoài, nhưng dữ liệu hiện có không cho thấy Cuba đủ khả năng tấn công Mỹ bằng phương tiện đó, đồng thời công nghệ của họ được đánh giá đã lạc hậu. Các nghị sĩ Dân chủ và một số chuyên gia độc lập vì thế yêu cầu chính quyền công khai cơ sở đánh giá mối đe dọa, trong khi lãnh đạo phe Dân chủ tại Hạ viện Hakeem Jeffries cho biết sẽ thúc đẩy một nghị quyết về quyền chiến tranh nhằm ngăn các hành động thù địch tiếp theo chống Cuba khi Quốc hội khóa mới bắt đầu làm việc.",
-            "Ở chiều ngược lại, chính quyền Trump vẫn để ngỏ khả năng dùng thêm sức mạnh. Đại sứ Mỹ tại Liên Hợp Quốc Mike Waltz nói mọi lựa chọn còn trên bàn và Washington quyết tâm nhìn thấy một Cuba tự do dưới nhiệm kỳ của ông Trump. Bản thân ông Trump cũng không loại trừ việc đi xa hơn nếu Havana không làm theo yêu cầu của Mỹ, dù chưa nêu rõ mục tiêu cuối cùng của các cuộc tiếp xúc sắp tới hay liệu ông có chấp nhận ông Diaz-Canel tiếp tục cầm quyền hay không. Ngoại trưởng Marco Rubio, nhân vật chủ chốt trong chính sách Cuba của Washington, cho rằng chính phủ hiện tại ở Havana là không thể chấp nhận và người dân Cuba cần được tự chọn lãnh đạo trong tương lai.",
-            "Kênh ngoại giao vì thế xuất hiện trong thế rất mong manh và còn mâu thuẫn về thông tin. Ông Trump nói ông Rubio dự kiến trao đổi với các quan chức cấp cao của Cuba trong ngày 29/12, nhưng Ngoại trưởng Cuba Bruno Rodriguez lại phủ nhận dứt khoát rằng đang có cuộc đàm phán nào, đồng thời Havana tuyên bố cắt quan hệ ngoại giao với Washington. Trước đám đông ủng hộ ngoài Đại sứ quán Mỹ, ông Diaz-Canel tuyên bố Cuba sẽ không đầu hàng, song cũng nhấn mạnh nước này sẽ không bao giờ tấn công Mỹ — một tín hiệu vừa cứng rắn về chủ quyền, vừa để lại khoảng trống cho việc hạ nhiệt nếu hai bên thực sự ngồi lại với nhau.",
-            "Phản ứng bên ngoài Mỹ ngày càng đồng loạt theo hướng yêu cầu dừng leo thang. Trong một tuyên bố chung hiếm thấy, Brazil, Canada và Mexico — ba nền kinh tế lớn nhất châu Mỹ sau Mỹ — kêu gọi Washington không tiến hành thêm hành động quân sự, tôn trọng chủ quyền và quyền tự quyết của Cuba, đồng thời tạo không gian cho ngoại giao. Ngoại trưởng Trung Quốc Vương Nghị phản đối việc sử dụng vũ lực tùy tiện và lên án vi phạm luật pháp quốc tế, còn Thủ tướng Australia Anthony Albanese nói Canberra không ủng hộ leo thang quân sự và khó có thể lập luận rằng chủ quyền Mỹ bị đe dọa bởi một nước yếu hơn nhiều như Cuba.",
-            "Bức tranh trong ngày 29/12 vì vậy là một cuộc khủng hoảng chưa có lối ra rõ ràng: Washington vừa đe dọa thêm đòn quân sự, vừa nhắc tới tiếp xúc với Havana; Cuba vừa phủ nhận đàm phán, vừa khẳng định không tấn công Mỹ; còn các đồng minh và đối tác của Mỹ tập trung yêu cầu bằng chứng, kiềm chế và đối thoại. Việc ông Rubio có thực sự nói chuyện được với phía Cuba hay không, cùng cách Nhà Trắng trả lời yêu cầu công khai cơ sở tình báo, sẽ là hai phép thử đầu tiên cho thấy khủng hoảng này đi về phía đàm phán hay leo thang tiếp."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.straitstimes.com/world/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps",
-              "ten": "The Straits Times"
-            },
-            {
-              "link": "https://www.thedailystar.net/news/world/news/cuban-leaders-vow-no-surrender-after-us-bombing-4372441",
-              "ten": "The Daily Star (dẫn AFP)"
-            }
-          ],
-          "tieuDe": "Sau không kích Havana, Washington chịu sức ép đưa bằng chứng còn Brazil, Canada, Mexico cùng kêu gọi kiềm chế"
         }
       ]
     },
@@ -92,6 +92,31 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Chính phủ Ý ngày 30/12 cho biết các vụ tấn công mạng ở nước này đã tăng hơn mười lần trong quý cuối năm 2026 so với cùng kỳ năm trước, với ngân hàng, công ty năng lượng và viễn thông nằm trong nhóm mục tiêu chính. Từ 1/10 đến 28/12, Ý ghi nhận 1.422 sự cố mạng có hậu quả được xác nhận, so với chỉ 137 vụ cùng kỳ năm 2025.",
+            "Riêng tuần Giáng sinh, từ 23 đến 28/12, đã có 101 sự cố được xác nhận, so với 6 vụ một năm trước — con số được công bố sau cuộc họp khẩn tại Palazzo Chigi do Thứ trưởng Alfredo Mantovano, trợ lý thân cận của Thủ tướng Giorgia Meloni phụ trách tình báo, chủ trì cùng cơ quan an ninh mạng quốc gia và các cơ quan tình báo. Cơ quan an ninh mạng Ý trước đó đã cảnh báo rủi ro tăng cao trong kỳ nghỉ lễ.",
+            "Ở một mặt trận khác, cơ quan bảo vệ dữ liệu của Ý cho biết từ đầu tháng 11 đã nhận hơn 2.500 thông báo rò rỉ dữ liệu, vượt tổng số của cả năm 2025; một số tổng hợp từ tuyên bố của cơ quan này đưa con số lên trên 2.800 vụ. Hai con số thuộc hai hệ thống đếm khác nhau — sự cố gây hậu quả và thông báo rò rỉ dữ liệu cá nhân — nên không thể cộng gộp.",
+            "Một vụ việc cụ thể cho thấy rủi ro nằm ở nhà cung cấp bên thứ ba: hàng chục công ty tài chính Ý bị ảnh hưởng bởi vụ tấn công vào Xchanging Italy, nhà cung cấp dịch vụ công nghệ thông tin dùng chung, xảy ra khoảng cuối tháng 9 đầu tháng 10 nhưng chỉ gần đây mới thông báo cho khách hàng rằng dữ liệu đã bị đánh cắp. Các đơn vị bị ảnh hưởng gồm hoạt động tại Ý của Deutsche Bank và Eurizon của Intesa Sanpaolo, theo các nguồn tin và tài liệu công ty.",
+            "Giới chức Ý bày tỏ đặc biệt quan ngại về tính chất mục tiêu: ngân hàng, bảo hiểm, năng lượng, viễn thông và nhà cung cấp công nghệ thông tin cho khu vực tài chính. Một nguồn tin tình báo nói người dân không được khuyến cáo rút tiền mặt khỏi tài khoản, trong khi các ngân hàng trên thế giới cũng đang siết chặt phòng thủ sau làn sóng tấn công dịp cuối năm; ngân hàng lớn nhất Malta, Bank of Valletta, chỉ mới khôi phục một phần dịch vụ hôm 30/12 sau một vụ tấn công bị nghi ngờ.",
+            "Với Ý — thành viên G7 — đợt tăng vọt này đặt an ninh mạng ngang hàng các rủi ro hạ tầng truyền thống: khi một nhà cung cấp dùng chung bị xuyên thủng, hậu quả lan sang hàng chục tổ chức tài chính cùng lúc. Chính phủ chưa nêu tên thủ phạm, và một số quan chức châu Âu nghi ngờ Nga đứng sau chiến dịch gây rối các nước ủng hộ Ukraine, điều Moskva bác bỏ và Ý nói chưa có bằng chứng."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
+              "ten": "Reuters (vụ Xchanging Italy)"
+            },
+            {
+              "link": "https://www.channelnewsasia.com/business/italy-cyberattacks-surge-banks-energy-it-firms-6743481",
+              "ten": "Channel NewsAsia (dẫn Reuters)"
+            }
+          ],
+          "tieuDe": "Ý ghi nhận 1.422 vụ tấn công mạng gây hậu quả trong quý cuối năm, tăng hơn mười lần, ngân hàng và năng lượng là mục tiêu chính"
+        },
         {
           "baiViet": [
             "Sáng 30/12, lực lượng cứu hỏa thành phố Leverkusen ở miền tây nước Đức thông báo số người chết trong vụ nổ làm sập một tòa nhà dân cư đã tăng lên 7, sau khi thêm nhiều thi thể được tìm thấy dưới đống đổ nát qua đêm. Một người vẫn còn mất tích và được cho là bị vùi dưới phế tích, công tác tìm kiếm vẫn tiếp diễn trong ngày.",
@@ -141,31 +166,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Anh và Pháp công khai tách khỏi Mỹ tại Liên Hợp Quốc, từ chối ủng hộ đòn không kích Cuba"
-        },
-        {
-          "baiViet": [
-            "Tối 28/12, Tổng thống Ukraine Volodymyr Zelensky cảnh báo Nga đang chuẩn bị một đợt tấn công quy mô lớn mới nhằm vào hạ tầng của Ukraine ngay trước giai đoạn ngừng bắn thứ hai trong ba đợt tạm dừng giao tranh dịp lễ cuối năm. Dẫn báo cáo tình báo, ông Zelensky nói Moskva đang tập hợp hàng chục tên lửa, khoảng 70 quả, với mục tiêu dự kiến là các cơ sở năng lượng, hạ tầng trọng yếu và hệ thống cấp nước. Ông đã yêu cầu các nhà đàm phán hàng đầu của Ukraine trao đổi ngay với phía Mỹ về nguy cơ này.",
-            "Cảnh báo được đưa ra trong khoảng lặng rất ngắn giữa các đợt ngừng bắn. Đợt đầu tiên quanh lễ Giáng sinh phương Tây đã kết thúc, đợt thứ hai gắn với dịp năm mới và đợt thứ ba dự kiến quanh Giáng sinh Chính thống giáo ngày 7/1. Trong đợt ngừng bắn đầu, hai bên vẫn ghi nhận giao tranh và tấn công bằng máy bay không người lái gần tiền tuyến, dù không bên nào báo cáo các đòn đánh tầm xa vào thành phố ở xa mặt trận. Theo Kyiv, việc Nga chuẩn bị một đợt tập kích lớn ngay trước đợt tạm dừng tiếp theo cho thấy Moskva muốn người dân Ukraine không cảm nhận được sự yên ổn thực sự nào trong kỳ nghỉ lễ.",
-            "Thực tế trên mặt đất những ngày qua cũng cho thấy giao tranh chưa hề lắng xuống. Ngày 28/12, các máy bay không người lái phản lực của Nga đánh trúng hai ô tô dân sự đang di chuyển ở thị trấn Barvinkove, tỉnh Kharkiv, làm bốn người thiệt mạng gồm ba người đàn ông và một phụ nữ, đồng thời gây hư hại nhà dân xung quanh. Cùng ngày, một đợt tấn công khác ở tỉnh Sumy, gần biên giới phía bắc với Nga, khiến ba người chết tại thị trấn Shostka cách biên giới khoảng 40 km; lực lượng cứu hộ kéo được bốn người còn sống khỏi đống đổ nát, còn các nạn nhân thiệt mạng gồm một phụ nữ 52 tuổi và hai người đàn ông 34 và 48 tuổi, theo chính quyền địa phương.",
-            "Các vụ việc ở Kharkiv và Sumy nối tiếp vụ tấn công vào nhà dân ở Zaporizhzhia đêm 27 rạng sáng 28/12 khiến ba người thiệt mạng. Cả Ukraine và Nga đều tuyên bố không nhắm vào dân thường, nhưng các cơ quan công tố và chính quyền địa phương Ukraine đang điều tra những vụ việc mới nhất như các cuộc tấn công vào mục tiêu dân sự. Máy bay không người lái phản lực được cho là khó bị phòng không Ukraine đánh chặn hơn loại thông thường, làm tăng thêm lo ngại nếu chúng được dùng phối hợp với tên lửa trong một đợt tập kích lớn vào lưới điện và hệ thống cấp nước giữa mùa đông.",
-            "Một khó khăn nữa được ông Zelensky nêu công khai là nguồn cung tên lửa đánh chặn từ Mỹ đang chậm lại. Ông nói Ukraine có bằng chứng việc giao các tên lửa phòng không theo kế hoạch bị trì hoãn, đặc biệt là gói lớn tên lửa cho hệ thống NASAMS đã được hứa và thống nhất nhưng vẫn chưa tới nơi. Nếu cảnh báo về khoảng 70 tên lửa là chính xác, sự chậm trễ này sẽ trực tiếp ảnh hưởng khả năng bảo vệ các nhà máy điện, trạm cấp nước và hạ tầng đô thị trong những ngày giáp năm mới, thời điểm nhu cầu sưởi ấm và điện sinh hoạt ở mức cao.",
-            "Giữa bức tranh u ám đó vẫn có một tín hiệu nhân đạo đáng chú ý: Kyiv và Moskva đã thống nhất danh sách trao đổi tù binh theo tỉ lệ 700 đổi 700, dự kiến diễn ra ngày 30/12 để những người được thả kịp về nhà đón năm mới. Tuy nhiên, thỏa thuận trao đổi này không làm thay đổi cục diện quân sự trước mắt. Câu hỏi lớn nhất trong những ngày tới là liệu đợt ngừng bắn năm mới có thực sự bắt đầu trong yên tĩnh, hay sẽ bị phủ bóng bởi một đợt tấn công hạ tầng quy mô lớn như Kyiv cảnh báo, trong lúc kho tên lửa đánh chặn của Ukraine đang vơi đi vì nguồn cung chậm trễ."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.reuters.com/world/russian-jet-powered-drones-kill-four-ukraines-kharkiv-region-prosecutors-say-2026-12-28/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.letemps.ch/en/world/live-war-against-ukraine-russian-strikes-killed-at-least-three-people-in-the-north-east",
-              "ten": "Le Temps (Thụy Sĩ)"
-            }
-          ],
-          "tieuDe": "Ukraine cảnh báo Nga chuẩn bị khoảng 70 tên lửa đánh hạ tầng trước ngừng bắn năm mới, trong lúc drone tiếp tục gây chết người"
         }
       ]
     },
@@ -173,6 +173,31 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Ngày 30/12, Tổng thống Brazil Luiz Inacio Lula da Silva công bố thêm một nhóm bộ trưởng sẽ phục vụ trong chính phủ mới bắt đầu từ tháng 1, khi nhiệm kỳ thứ tư không liên tiếp của ông chính thức khởi động. Danh sách gồm các vị trí môi trường, nông nghiệp, công nghiệp và thương mại, quan hệ thể chế và tư pháp, trong lúc Bộ trưởng Kế hoạch Bruno Moretti được giữ lại.",
+            "Đáng chú ý nhất là ghế môi trường: ông Jorge Viana được chọn thay ông Joao Paulo Capobianco, bất chấp lời kêu gọi từ các tổ chức môi trường, người dân và nhiều nhân vật nổi tiếng muốn đưa bà Marina Silva — gương mặt khí hậu được quốc tế biết đến — trở lại vị trí này. Ông Viana, kỹ sư lâm nghiệp và chính trị gia kỳ cựu của Đảng Lao động, từng là thống đốc bang Amazon Acre giai đoạn 1999–2007 và thượng nghị sĩ từ 2011 đến 2019.",
+            "Các vị trí còn lại gồm nghị sĩ Domingos Neto làm bộ trưởng nông nghiệp thay ông Andre de Paula; nghị sĩ Aguinaldo Ribeiro phụ trách công nghiệp và thương mại thay ông Marcio Elias Rosa; nghị sĩ Isnaldo Bulhoes phụ trách quan hệ thể chế thay ông Jose Guimaraes; và ông Marco Aurelio de Carvalho làm bộ trưởng tư pháp — vai trò mới sau khi Bộ Tư pháp và An ninh Công cộng được tách ra.",
+            "Lựa chọn ông Viana được cho là quyết định cá nhân của ông Lula, đưa ra sau Giáng sinh mà không qua tranh luận nội bộ Đảng Lao động, trong lúc vai trò tương lai của bà Marina Silva trong chính phủ nhiệm kỳ bốn vẫn chưa rõ. Bối cảnh cũng không thuận lợi: dữ liệu hệ thống cảnh báo vệ tinh Deter cho thấy cảnh báo phá rừng ở vùng Amazon hợp pháp tăng 30% từ 1/8 đến 23/12/2026 so với cùng kỳ năm 2025.",
+            "Với bộ máy dự kiến tới 41 bộ — con số kỷ lục — và lễ nhậm chức dự kiến đầu tháng 1, ông Lula vẫn còn nhiều ghế chưa công bố khi năm cũ khép lại. Brazil là thành viên G20 và là chủ nhà của rừng Amazon, nên nhân sự môi trường của Brasilia luôn được theo dõi vượt ra ngoài biên giới nước này.",
+            "Phép thử đầu tiên của đội ngũ mới sẽ là liệu chính phủ nhiệm kỳ bốn có đảo ngược được đà tăng cảnh báo phá rừng hay không, đồng thời cân bằng giữa chương trình nông nghiệp, công nghiệp và cam kết khí hậu mà Brazil đã đưa ra với thế giới."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/americas/brazils-lula-unveils-additional-group-ministers-next-term-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.guardonline.com/news/world/brazil-lula-environment-minister/image_a457089a-22f9-563c-900f-17d8e5ab33fc.html?utm_medium=social&utm_source=facebook&utm_campaign=user-share",
+              "ten": "AP (qua Guard Online)"
+            },
+            {
+              "link": "https://vddbrazil.com/en/jorge-viana-environment-minister-brazil-lula/",
+              "ten": "VDD Brazil"
+            }
+          ],
+          "tieuDe": "Ông Lula công bố thêm loạt bộ trưởng cho nhiệm kỳ thứ tư ở Brazil, chọn Jorge Viana làm bộ trưởng môi trường thay vì đưa bà Marina Silva trở lại"
+        },
         {
           "baiViet": [
             "Ngày 30/12, Trung Quốc cáo buộc Đài Loan phản bội lợi ích của chính mình trước dự luật kiểm soát xuất khẩu của Mỹ nhằm hạn chế Bắc Kinh tiếp cận chip trí tuệ nhân tạo tiên tiến, đồng thời cảnh báo động thái của Washington chắc chắn sẽ tác động cả chuỗi cung ứng bán dẫn của Đài Loan.",
@@ -222,31 +247,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ông Kim Jong Un nói vẫn có thiện cảm với ông Trump, nhưng loại trừ hoàn toàn Hàn Quốc và lên án đòn đánh Cuba"
-        },
-        {
-          "baiViet": [
-            "Trung Quốc ngày 28-29/12 tiếp tục lên tiếng phản đối đạo luật mới của Mỹ nhằm siết chặt quyền tiếp cận chip trí tuệ nhân tạo tiên tiến của Bắc Kinh, cảnh báo sẽ đáp trả quyết liệt nếu luật được thực thi đầy đủ. Người phát ngôn Bộ Ngoại giao Trung Quốc Mao Ninh cho rằng văn bản này đi ngược lại nhận thức chung giữa lãnh đạo hai nước và thỏa thuận kinh tế - thương mại song phương, đồng thời cáo buộc một số nghị sĩ Mỹ chính trị hóa và vũ khí hóa các vấn đề thương mại, công nghệ. Đại sứ quán Trung Quốc tại Washington cũng nhấn mạnh Bắc Kinh đã nhiều lần nói rõ lập trường phản đối và cho rằng không bên nào được lợi từ một động thái như vậy.",
-            "Điều bất thường là đạo luật này sắp thành luật mà không có chữ ký của Tổng thống Mỹ. Ngày 27/12, ông Donald Trump tuyên bố sẽ không ký Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu năm 2026 vì cho rằng nó không cần thiết, gây tổn hại nghiêm trọng cho quan hệ với Trung Quốc và nguy hiểm cho chính nước Mỹ, nhưng ông cũng không phủ quyết. Theo Hiến pháp Mỹ, một dự luật sẽ tự thành luật nếu tổng thống không ký cũng không phủ quyết trong mười ngày kể từ khi nhận được, không tính ngày Chủ nhật; các nguồn tin quốc tế dự kiến văn bản có hiệu lực vào đầu tháng 1/2027. Trước đó, dự luật đã được cả Hạ viện và Thượng viện thông qua với sự đồng thuận tuyệt đối, khiến khả năng phủ quyết thành công gần như không có.",
-            "Gói luật gồm ba cấu phần chính. Đạo luật AI Overwatch tăng cường hạn chế xuất khẩu chip Mỹ sang Trung Quốc và tăng vai trò giám sát của Quốc hội; Đạo luật An ninh Chip yêu cầu các nhà sản xuất trang bị cơ chế theo dõi, xác thực để ngăn chip tiên tiến bị tuồn lậu hoặc chuyển hướng; còn Đạo luật Match nhằm ngăn Trung Quốc và một số nước khác tiếp cận thiết bị chế tạo chip, đồng thời gây sức ép buộc các đồng minh của Mỹ áp dụng kiểm soát xuất khẩu tương tự. Bắc Kinh đặc biệt phản đối khía cạnh vươn ra ngoài lãnh thổ này, coi đó là cách Washington lôi kéo nước thứ ba vào việc kiềm chế sự trỗi dậy công nghệ của Trung Quốc, trong khi các nước cung cấp thiết bị như Hà Lan và Nhật Bản cũng đã bày tỏ lo ngại về phạm vi ảnh hưởng của luật.",
-            "Thời điểm luật sắp có hiệu lực khiến quan hệ hai nền kinh tế lớn nhất thế giới thêm căng thẳng, bởi chỉ ít ngày trước Washington và Bắc Kinh vừa gia hạn đình chiến thương mại thêm sáu tháng. Ông Trump cảnh báo đạo luật có thể làm đổ vỡ quan hệ vừa được cải thiện, thậm chí ảnh hưởng tới các đơn hàng nông sản lớn mà Trung Quốc dự kiến mua của Mỹ. Phía Trung Quốc thì nói các biện pháp này sẽ đe dọa trật tự kinh tế - thương mại quốc tế, gây bất ổn chuỗi công nghiệp và chuỗi cung ứng bán dẫn toàn cầu, đồng thời cản trở hợp tác AI trên thế giới.",
-            "Công cụ đáp trả mạnh nhất trong tay Bắc Kinh được giới quan sát nhắc tới nhiều nhất là đất hiếm — nhóm khoáng sản thiết yếu cho xe điện, điện tử, thiết bị quân sự và nhiều chuỗi cung ứng của Mỹ, đặc biệt là ngành ô tô. Cổ phiếu đất hiếm đã tăng sau tuyên bố của ông Trump vì lo ngại Trung Quốc siết xuất khẩu để trả đũa. Tuy vậy, Bắc Kinh tới nay chưa công bố biện pháp cụ thể, và tốc độ thực thi của phía Mỹ cũng còn nhiều khoảng linh hoạt: phần Match Act cho quan chức Mỹ 150 ngày để tìm thỏa thuận với đồng minh trước khi áp dụng các hạn chế chính, kèm khả năng miễn trừ an ninh quốc gia 90 ngày, còn các yêu cầu then chốt của Đạo luật An ninh Chip chỉ phải triển khai trong vòng một năm và có thể được miễn trừ trong một số điều kiện.",
-            "Vì vậy, những tuần đầu năm 2027 sẽ là phép thử cho cả hai bên: Washington thực thi luật nhanh và cứng tới đâu, Bắc Kinh đáp trả bằng đất hiếm hay công cụ khác ở mức nào, và đình chiến thương mại vừa gia hạn có đứng vững được trước tranh chấp công nghệ hay không. Với các hãng chip như Nvidia, ASML cùng chuỗi cung ứng toàn cầu, rủi ro không chỉ nằm ở việc bán được bao nhiêu chip cho Trung Quốc, mà còn ở khả năng một vòng xoáy hạn chế - trả đũa mới làm tăng chi phí sản xuất từ ô tô, điện thoại tới thiết bị AI trên khắp thế giới."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.thenationalnews.com/future/technology/2026/12/28/china-trump-taiwan-ai/",
-              "ten": "The National (UAE)"
-            },
-            {
-              "link": "https://www.businesstimes.com.sg/international/global/trump-will-let-china-chip-curbs-become-law-will-not-sign-legislation",
-              "ten": "The Business Times (Singapore, dẫn Bloomberg)"
-            },
-            {
-              "link": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
-              "ten": "The Hindu BusinessLine (Ấn Độ, dẫn Bloomberg)"
-            }
-          ],
-          "tieuDe": "Trung Quốc cảnh báo đáp trả quyết liệt khi luật siết chip AI của Mỹ sắp có hiệu lực dù ông Trump không ký"
         }
       ]
     }
