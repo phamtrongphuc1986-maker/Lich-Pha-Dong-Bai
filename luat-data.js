@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "30/12/2026",
+  capNhat: "31/12/2026",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -12408,6 +12408,211 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "EY (10/2025) — quy định mới về đoàn tụ gia đình Bồ Đào Nha: xử lý 9 tháng thay 90 ngày làm việc, nhà ở và sinh kế",
             "link": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/new-border-rules-on-family-reunification-and-cplp-permits.pdf"
+        }
+    ]
+}
+,
+{
+    "id": "es-an-xa-catalonia-2024-2026",
+    "nuoc": "es",
+    "tieuDe": "Tây Ban Nha: Luật ân xá Catalonia 2024 — ai được xóa trách nhiệm, ai bị loại trừ, và diễn biến tới cuối 2026",
+    "tomTat": "Luật Tổ chức 1/2024 ngày 10/06/2024 ân xá trách nhiệm hình sự, hành chính và kế toán cho các hành vi liên quan quá trình độc lập Catalonia thực hiện từ 01/11/2011 đến 13/11/2023, nhưng loại trừ hành vi gây chết người, tra tấn, khủng bố và tội phạm phân biệt đối xử. Ân xá không tự động: từng trường hợp phải có quyết định của cơ quan có thẩm quyền trong tối đa 2 tháng. Tới 11/2026, Tòa Tối cao đã lưu trữ vụ án của Carles Puigdemont sau khi Tòa Hiến pháp xác định ân xá áp dụng cả cho cáo buộc lạm dụng công quỹ.",
+    "ngay": "31/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Congreso_de_los_diputados%2C_Madrid_Espa%C3%B1a.jpg/960px-Congreso_de_los_diputados%2C_Madrid_Espa%C3%B1a.jpg",
+    "muc": [
+        {
+            "h": "Luật Tổ chức 1/2024: thông qua 177–172 sau khi Thượng viện phủ quyết",
+            "p": [
+                "Luật có tên chính thức Ley Orgánica 1/2024, de 10 de junio, de amnistía para la normalización institucional, política y social en Cataluña (Luật Tổ chức 1/2024 về ân xá nhằm bình thường hóa thể chế, chính trị và xã hội tại Catalonia), mã văn bản BOE-A-2024-11776, ký tại Madrid ngày 10/06/2024. Điều khoản cuối của luật quy định luật có hiệu lực ngay trong ngày đăng trên Công báo nhà nước (Boletín Oficial del Estado).",
+                "Theo AP, Hạ viện Tây Ban Nha thông qua lần cuối ngày 30/05/2024 với 177 phiếu thuận và 172 phiếu chống, sau khi Thượng viện — nơi phe cánh hữu chiếm đa số — đã phủ quyết vào đầu tháng 5/2024. AP cho biết ân xá là một phần thỏa thuận chính trị năm 2023: Thủ tướng Pedro Sánchez cần sự ủng hộ của các đảng ly khai Catalonia để thành lập chính phủ mới vào tháng 11/2023, trong khi Đảng Nhân dân (PP) và Vox phản đối."
+            ]
+        },
+        {
+            "h": "Phạm vi: hành vi từ 01/11/2011 đến 13/11/2023 liên quan quá trình độc lập",
+            "p": [
+                "Điều 1 ân xá trách nhiệm hình sự, hành chính và kế toán/tài chính công phát sinh từ các hành vi thực hiện trong khuôn khổ cuộc tham vấn tại Catalonia ngày 09/11/2014, cuộc trưng cầu dân ý ngày 01/10/2017, quá trình chuẩn bị hoặc hậu quả của hai cuộc bỏ phiếu, và các hành động khác trong quá trình độc lập Catalonia. Hành vi phải thực hiện từ 01/11/2011 đến 13/11/2023, bất kể mức độ thực hiện, kể cả hành vi chuẩn bị.",
+                "Sáu nhóm hành vi được liệt kê gồm: thúc đẩy ly khai/độc lập; tổ chức hai cuộc bỏ phiếu 2014 và 2017; không tuân lệnh, rối loạn công cộng, chống đối để tổ chức bỏ phiếu; hành vi ủng hộ mục tiêu độc lập hoặc người bị truy tố, kết án; hành động của cảnh sát nhằm ngăn chặn các hành vi trên; và hành vi tạo điều kiện hoặc liên quan vật chất. Tội chiếm đoạt chức năng công và lạm dụng công quỹ chỉ được bao phủ khi nhằm tài trợ, tạo điều kiện cho các hành vi đó và không có mục đích làm giàu cá nhân."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/075_Palau_del_Parlament_de_Catalunya%2C_parc_de_la_Ciutadella_%28Barcelona%29.jpg/960px-075_Palau_del_Parlament_de_Catalunya%2C_parc_de_la_Ciutadella_%28Barcelona%29.jpg"
+        },
+        {
+            "h": "Loại trừ tuyệt đối: chết người, tra tấn, khủng bố, phân biệt đối xử",
+            "p": [
+                "Điều 2 loại trừ khỏi ân xá: hành vi cố ý gây chết người, phá thai hoặc tổn thương thai nhi, mất cơ quan/bộ phận cơ thể hoặc giác quan, vô sinh, biến dạng nghiêm trọng; tra tấn hoặc đối xử vô nhân đạo, hạ nhục theo Điều 3 Công ước châu Âu về Nhân quyền; hành vi có thể bị coi là khủng bố theo Chỉ thị EU 2017/541 đồng thời cố ý vi phạm nghiêm trọng nhân quyền; tội phạm có động cơ phân biệt đối xử; tội phạm ảnh hưởng lợi ích tài chính của Liên minh châu Âu; và tội chống cộng đồng quốc tế.",
+                "Tội phản quốc và các tội chống hòa bình, độc lập quốc gia chỉ bị loại trừ khi đồng thời có đe dọa thực tế, thực sự và việc sử dụng vũ lực thực tế chống toàn vẹn lãnh thổ hoặc độc lập chính trị của Tây Ban Nha. Luật không lập danh sách tên người: chính phủ ước tính vài trăm người có thể thuộc diện ân xá, phía ly khai cho rằng con số có thể lên tới hàng nghìn, theo AP; tới tháng 06/2025, Reuters cho biết hơn 300 người đã được hưởng ân xá."
+            ]
+        },
+        {
+            "h": "Hệ quả và thủ tục: không tự động, quyết định trong tối đa 2 tháng",
+            "p": [
+                "Khi ân xá được tuyên bố, cơ quan tư pháp phải thả ngay người đang bị tạm giam hoặc chấp hành án, hủy lệnh truy nã trong nước, châu Âu và quốc tế, chấm dứt thi hành án tù, án tước quyền và tiền phạt, đồng thời xóa tiền án phát sinh từ hành vi được ân xá. Công chức được khôi phục đầy đủ quyền công vụ, quyền hưu trí và thâm niên như không bị gián đoạn, nhưng không được nhận lương cho thời gian không thực tế làm việc. Ân xá không tạo quyền bồi thường hay hoàn lại tiền phạt đã nộp, trừ một số khoản phạt an ninh công dân.",
+                "Điểm quan trọng: ân xá không tự động xóa hồ sơ. Điều 9.3 quy định một hành vi chỉ được coi là đã ân xá khi cơ quan có thẩm quyền ban hành quyết định có hiệu lực tuyên bố như vậy, xét theo từng trường hợp. Điều 10 yêu cầu xử lý ưu tiên, khẩn cấp và ra quyết định trong tối đa 2 tháng; kháng cáo không đình chỉ quyết định ân xá. Quyền yêu cầu công nhận các quyền trong luật chịu thời hiệu 5 năm theo Điều 15."
+            ]
+        },
+        {
+            "h": "Tới cuối 2026: Tòa Hiến pháp giữ cốt lõi, vụ Puigdemont được lưu trữ",
+            "p": [
+                "Ngày 26/06/2025, Tòa Hiến pháp giữ nguyên các yếu tố cốt lõi của luật trong vụ kiện do PP khởi xướng; Reuters dẫn phán quyết rằng ân xá không bị Hiến pháp cấm và có thể chấp nhận khi đáp ứng tình huống đặc biệt cùng lợi ích công cộng hợp pháp. Tuy nhiên, ghi chú trong văn bản BOE cho biết một số phần của Điều 1 đã bị tuyên vi hiến, vô hiệu theo Phán quyết TC 137/2025, nên phạm vi áp dụng thực tế hẹp hơn văn bản gốc năm 2024 ở những điểm đó.",
+                "Ngày 23/11/2026, Reuters đưa tin Tòa Tối cao Tây Ban Nha đã lưu trữ vụ án hình sự chống cựu Chủ tịch vùng Catalonia Carles Puigdemont, sau khi Tòa Hiến pháp trước đó xác định ân xá áp dụng cả cho cáo buộc lạm dụng công quỹ và lệnh bắt ông đã bị hủy — rào cản pháp lý cuối cùng đối với việc ông trở về sau gần một thập kỷ tự lưu vong được gỡ bỏ. Hai ngày sau, Puigdemont tuyên bố sẽ trở về Tây Ban Nha ngày 12/12/2026, theo Reuters. Bài viết tổng hợp từ toàn văn luật trên BOE, AP và Reuters, chỉ mang tính thông tin."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Công báo nhà nước Tây Ban Nha (BOE) — toàn văn Ley Orgánica 1/2024, mã BOE-A-2024-11776: phạm vi Điều 1, loại trừ Điều 2, hệ quả và thủ tục Điều 3–16, quyết định tối đa 2 tháng, thời hiệu 5 năm",
+            "link": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11776"
+        },
+        {
+            "ten": "Associated Press (AP), 30/05/2024 — Hạ viện thông qua lần cuối 177–172 sau phủ quyết của Thượng viện, ước tính vài trăm tới hàng nghìn người, áp dụng theo từng trường hợp",
+            "link": "https://www.wcia.com/news/international/ap-spains-parliament-to-give-final-approval-to-amnesty-law-for-catalonias-separatists/amp/"
+        },
+        {
+            "ten": "Reuters, 26/06/2025 — Tòa Hiến pháp giữ yếu tố cốt lõi của luật ân xá, hơn 300 người đã được hưởng ân xá",
+            "link": "https://srnnews.com/spains-top-court-upholds-amnesty-law-for-catalan-separatists/"
+        },
+        {
+            "ten": "Reuters, 23/11/2026 — Tòa Tối cao lưu trữ vụ án Puigdemont, gỡ rào cản pháp lý cuối cùng đối với việc trở về",
+            "link": "https://www.reuters.com/world/spanish-court-removes-last-hurdle-catalan-leaders-return-exile-2026-11-23/"
+        },
+        {
+            "ten": "Reuters, 25/11/2026 — Puigdemont tuyên bố trở về Tây Ban Nha ngày 12/12/2026",
+            "link": "https://www.reuters.com/world/catalan-separatist-puigdemont-return-spain-december-12-2026-11-25/"
+        }
+    ]
+},
+{
+    "id": "nl-he-hai-trang-thai-ti-nan-2026",
+    "nuoc": "nl",
+    "tieuDe": "Hà Lan: hệ hai trạng thái tị nạn từ 12/06/2026 — người bảo hộ phụ trợ chờ 2 năm mới được đoàn tụ gia đình",
+    "tomTat": "Luật Wet invoering tweestatusstelsel sửa Luật Người nước ngoài 2000, được Hạ viện thông qua 95–55 ngày 03/07/2025 và Thượng viện thông qua 41–34 ngày 21/04/2026, có hiệu lực 12/06/2026. Người tị nạn theo Công ước (A-status) phải nộp đơn đoàn tụ trong 3 tháng; người bảo hộ phụ trợ (B-status) phải chờ 2 năm, có chỗ ở và đủ khả năng tài chính. Luật biện pháp khẩn cấp về tị nạn đi kèm, trong đó có hình sự hóa cư trú bất hợp pháp tối đa 6 tháng tù, đã bị Thượng viện bác cùng ngày nên không thành luật.",
+    "ngay": "31/12/2026",
+    "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Den_Haag_Binnenhof_02.jpg/960px-Den_Haag_Binnenhof_02.jpg",
+    "muc": [
+        {
+            "h": "Hai dự luật, hai số phận: một thành luật, một bị Thượng viện bác",
+            "p": [
+                "Ngày 07/03/2025, nội các Hà Lan phê duyệt trình Quốc hội gói cải cách tị nạn của Bộ trưởng Faber, được chính phủ gọi là chính sách tị nạn nghiêm ngặt nhất trong lịch sử Hà Lan, gồm hai dự luật: Wet invoering tweestatusstelsel (Luật đưa vào hệ thống hai trạng thái, số hồ sơ 36.703) và Asielnoodmaatregelenwet (Luật biện pháp khẩn cấp về tị nạn, số hồ sơ 36.704). Chi phí thực thi dự kiến của cả gói là 115 triệu euro, trong đó 101,8 triệu euro cho hệ hai trạng thái.",
+                "Ngày 03/07/2025, Hạ viện (Tweede Kamer) thông qua luật hai trạng thái với 95 phiếu thuận, 55 phiếu chống và luật biện pháp khẩn cấp với 94 phiếu thuận, 56 phiếu chống. Nhưng ngày 21/04/2026, Thượng viện (Eerste Kamer) chỉ thông qua luật hai trạng thái với 41 phiếu thuận, 34 phiếu chống, đồng thời bác luật biện pháp khẩn cấp với 31 phiếu thuận, 44 phiếu chống và bác dự luật sửa đổi về hình sự hóa cư trú bất hợp pháp với 37 phiếu thuận, 38 phiếu chống. Luật hai trạng thái được ký ban hành ngày 22/04/2026 (Công báo Staatsblad 2026, 105) và có hiệu lực ngày 12/06/2026, cùng ngày Hiệp ước Di cư và Tị nạn EU bắt đầu áp dụng."
+            ]
+        },
+        {
+            "h": "A-status và B-status: chấm dứt hệ một trạng thái",
+            "p": [
+                "Trước 12/06/2026, mọi người được bảo hộ tại Hà Lan có cùng một loại giấy phép và quyền đoàn tụ như nhau. Từ ngày luật hiệu lực, Cơ quan Nhập cư và Nhập tịch Hà Lan (IND) phân biệt hai nhóm: A-status dành cho người tị nạn theo Công ước, tức bị đe dọa bức hại cá nhân vì tôn giáo, chính trị, bản sắc; B-status dành cho người được bảo hộ phụ trợ, ví dụ chạy trốn chiến tranh, bạo lực hoặc nguy cơ thiệt hại nghiêm trọng.",
+                "Sự phân biệt này quyết định trực tiếp quyền đoàn tụ gia đình (nareis): hai nhóm có thời hạn nộp đơn và điều kiện khác nhau rõ rệt, trong đó B-status bị siết chặt hơn nhiều. Luật cũng yêu cầu Bộ trưởng báo cáo Quốc hội về hiệu quả của luật trong vòng 3 năm kể từ ngày hiệu lực."
+            ],
+            "anh": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Algemene_Politieke_Beschouwingen_in_Eerste_Kamer_%2810553669036%29.jpg/960px-Algemene_Politieke_Beschouwingen_in_Eerste_Kamer_%2810553669036%29.jpg"
+        },
+        {
+            "h": "Đoàn tụ gia đình: A-status nộp trong 3 tháng, B-status chờ 2 năm",
+            "p": [
+                "Theo IND, đoàn tụ gia đình nay chỉ dành cho gia đình hạt nhân: vợ/chồng đã kết hôn và con ruột hoặc con nuôi dưới 18 tuổi. Anh chị em ruột chưa thành niên của trẻ vị thành niên không có người đi kèm có thể nộp đơn cùng lúc với đơn cho cha mẹ. Bạn đời chưa kết hôn, con đã trưởng thành và con nuôi dạng foster không còn được đoàn tụ theo diện này; chỉ trường hợp hiếm mới xét theo Điều 8 Công ước Nhân quyền châu Âu về quyền tôn trọng đời sống gia đình.",
+                "Người có A-status phải nộp đơn đoàn tụ trong vòng 3 tháng sau khi được cấp giấy phép cư trú. Người có B-status phải chờ 2 năm kể từ khi nhận giấy phép mới đủ điều kiện đoàn tụ, đồng thời phải có chỗ ở và chứng minh đủ khả năng tài chính nuôi gia đình. Cả hai nhóm đều phải chứng minh danh tính và quan hệ gia đình, thường bằng giấy tờ; IND có thể xét nghiệm DNA hoặc phỏng vấn."
+            ]
+        },
+        {
+            "h": "Giấy phép vĩnh viễn bị bãi bỏ và không có chuyển tiếp cho đoàn tụ",
+            "p": [
+                "Gói dự luật gốc đề xuất giảm thời hạn giấy phép tị nạn xuống 3 năm và bãi bỏ giấy phép cư trú vĩnh viễn cho người tị nạn. Trên thực tế, từ 12/06/2026 giấy phép tị nạn vĩnh viễn đã bị bãi bỏ, nhưng IND cho biết cơ sở pháp lý là Quy định Tư cách của EU cùng Luật thực thi Hiệp ước Di cư, không phải luật biện pháp khẩn cấp đã bị bác. Người đã có giấy phép vĩnh viễn trước ngày này thì giữ nguyên.",
+                "Đáng chú ý, không có điều khoản chuyển tiếp cho đoàn tụ gia đình: điều kiện mới áp dụng cả với hồ sơ đang chờ quyết định vào ngày 12/06/2026. Tuy nhiên, IND cho biết cơ quan này đang tạm dừng ra quyết định với các hồ sơ bị ảnh hưởng, chờ tòa án làm rõ có được áp điều kiện mới cho hồ sơ nộp trước 12/06/2026 hay không."
+            ]
+        },
+        {
+            "h": "Điều khoản không thành luật: hình sự hóa cư trú bất hợp pháp",
+            "p": [
+                "Dự luật biện pháp khẩn cấp từng đề xuất Điều 108a: người nước ngoài trưởng thành cư trú bất hợp pháp tại Hà Lan bị phạt tù tối đa 6 tháng hoặc phạt tiền hạng hai theo luật Hà Lan. Vì cả dự luật này và dự luật sửa đổi đi kèm đều bị Thượng viện bác ngày 21/04/2026, điều khoản hình sự hóa cư trú bất hợp pháp không thành luật qua con đường đó — người đọc tin tức cần phân biệt rõ với luật hai trạng thái đã có hiệu lực.",
+                "Bài viết tổng hợp từ chính phủ Hà Lan (government.nl), hồ sơ Thượng viện, Công báo Staatsblad 2026, 107 và hướng dẫn của IND, chỉ mang tính thông tin, không thay thế tư vấn di trú."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Chính phủ Hà Lan (government.nl), 07/03/2025 — nội các phê duyệt gói cải cách tị nạn: giấy phép 3 năm, bãi bỏ giấy phép vĩnh viễn, chờ đoàn tụ 2 năm kèm nhà ở và thu nhập, chi phí 115 triệu euro",
+            "link": "https://www.government.nl/latest/news/2025/03/07/cabinet-green-light-for-minister-fabers-asylum-plans"
+        },
+        {
+            "ten": "Thượng viện Hà Lan (Eerste Kamer) — hồ sơ luật 36.703: trình 07/03/2025, Hạ viện thông qua 95–55 ngày 03/07/2025, Thượng viện thông qua 41–34 ngày 21/04/2026",
+            "link": "https://www.eerstekamer.nl/wetsvoorstel/36703_wet_invoering"
+        },
+        {
+            "ten": "Công báo Hà Lan (Staatsblad 2026, 107) — luật ký 22/04/2026, hiệu lực 12/06/2026",
+            "link": "https://zoek.officielebekendmakingen.nl/stb-2026-107.html"
+        },
+        {
+            "ten": "IND (Cơ quan Nhập cư và Nhập tịch Hà Lan) — quy định đoàn tụ gia đình từ 12/06/2026: A/B-status, gia đình hạt nhân, A-status nộp trong 3 tháng, B-status chờ 2 năm",
+            "link": "https://ind.nl/nl/over-ons/achtergrondartikelen/nareis"
+        },
+        {
+            "ten": "IND (tiếng Anh) — bãi bỏ giấy phép vĩnh viễn từ 12/06/2026 theo quy định EU, không chuyển tiếp, tạm dừng quyết định hồ sơ đoàn tụ bị ảnh hưởng",
+            "link": "https://ind.nl/en/about-us/background-articles/five-questions-about-the-transitional-law-following-the-introduction-of-the-new-asylum-procedure"
+        }
+    ]
+},
+{
+    "id": "se-quoc-tich-8-nam-cu-tru-2026",
+    "nuoc": "se",
+    "tieuDe": "Thụy Điển siết quốc tịch từ 06/06/2026: cư trú 8 năm, thu nhập khoảng 20.000 krona/tháng, thi tiếng Thụy Điển và xã hội",
+    "tomTat": "Dự luật Proposition 2025/26:175 sửa Luật Quốc tịch Thụy Điển (2001:82), được Riksdag thông qua ngày 29/04/2026 và có hiệu lực 06/06/2026, không có điều khoản chuyển tiếp: mọi hồ sơ chưa quyết định đều xét theo luật mới. Thời gian cư trú nói chung tăng từ 5 lên 8 năm; người tị nạn và vợ/chồng của công dân Thụy Điển cần 7 năm; thêm yêu cầu tự nuôi sống bằng thu nhập ít nhất 3 lần mức cơ sở thu nhập mỗi năm và kiến thức tiếng Thụy Điển, xã hội Thụy Điển cho người 16–66 tuổi.",
+    "ngay": "31/12/2026",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sveriges_riksdag_July_2025_01.jpg/960px-Sveriges_riksdag_July_2025_01.jpg",
+    "muc": [
+        {
+            "h": "Luật mới hiệu lực 06/06/2026, áp dụng cả hồ sơ nộp trước đó",
+            "p": [
+                "Chính phủ Thụy Điển trình dự luật Proposition 2025/26:175 mang tên Skärpta krav för svenskt medborgarskap (Siết chặt yêu cầu đối với quốc tịch Thụy Điển), sửa đổi trong đó có Luật Quốc tịch Thụy Điển (lagen 2001:82 om svenskt medborgarskap). Riksdag (Quốc hội) biểu quyết thông qua ngày 29/04/2026 với mục đích được nêu là nâng cao vị thế của quốc tịch và tăng khả năng tham gia tích cực vào xã hội của cá nhân.",
+                "Các sửa đổi có hiệu lực ngày 06/06/2026 và không có điều khoản chuyển tiếp: Cơ quan Di trú Thụy Điển (Migrationsverket) xét mọi hồ sơ chưa có quyết định theo quy định mới, kể cả hồ sơ nộp trước ngày 06/06/2026. Đây là điểm khiến nhiều người đã chờ xét duyệt nhiều năm bị ảnh hưởng ngay lập tức."
+            ]
+        },
+        {
+            "h": "Cư trú: nói chung 5 lên 8 năm, người tị nạn và vợ/chồng 7 năm",
+            "p": [
+                "Thời gian cư trú (hemvist) yêu cầu nói chung tăng từ 5 năm lên 8 năm. Các mức riêng gồm: 2 năm cho công dân Bắc Âu hoặc người từng có quốc tịch Thụy Điển; 5 năm cho người không quốc tịch (trước đây 4 năm); 7 năm cho người tị nạn (trước đây 4 năm); 7 năm cho người dưới 21 tuổi.",
+                "Người kết hôn, đăng ký bạn đời hoặc sống chung với công dân Thụy Điển cần cư trú 7 năm (trước đây 3 năm), với điều kiện đã sống chung 5 năm và người bạn đời đã là công dân Thụy Điển 5 năm. Người không chứng minh được danh tính chỉ có thể được xét sớm nhất sau 10 năm cư trú liên tục với cùng một danh tính và không có yếu tố nào mâu thuẫn với danh tính đó."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Nya_svensk_pass.png/960px-Nya_svensk_pass.png"
+        },
+        {
+            "h": "Tự nuôi sống: thu nhập ít nhất 3 lần mức cơ sở thu nhập mỗi năm",
+            "p": [
+                "Yêu cầu mới về tự nuôi sống (försörjningskrav) đòi hỏi thu nhập riêng, lâu dài từ việc làm hoặc tự kinh doanh không được trợ cấp, ổn định theo thời gian, đạt ít nhất 3 lần mức cơ sở thu nhập (inkomstbasbelopp) mỗi năm trước thuế. Migrationsverket nêu mức này tương đương khoảng 20.000 krona Thụy Điển mỗi tháng trước thuế; mức cơ sở thu nhập năm 2026 do Cơ quan Thuế (Skatteverket) công bố là 83.400 krona, nên ngưỡng tương ứng 250.200 krona mỗi năm.",
+                "Người nộp đơn không được nhận trợ cấp sinh hoạt (försörjningsstöd) quá 6 tháng cộng dồn trong 3 năm gần nhất. Thu nhập của bạn đời, tài sản, tiền tiết kiệm hay việc làm tạm thời không ổn định lâu dài đều không được tính. Có thể miễn trừ cho người hưởng lương hưu tuổi già, người khuyết tật vĩnh viễn và một số sinh viên toàn thời gian tại đại học Thụy Điển có kết quả học tập đạt yêu cầu hướng tới bằng cấp; trẻ em không phải tự nuôi sống."
+            ]
+        },
+        {
+            "h": "Kiến thức tiếng Thụy Điển và xã hội: bài thi xã hội từ 08/2026",
+            "p": [
+                "Người nộp đơn từ 16 đến 66 tuổi phải chứng minh kiến thức tiếng Thụy Điển và xã hội Thụy Điển, ví dụ bằng điểm học tại trường phổ thông, giáo dục người lớn cấp xã (komvux) hoặc trường dân gian (folk high school), đạt khóa D của chương trình tiếng Thụy Điển cho người nhập cư (SFI), điểm tiếng Thụy Điển từ một nước Bắc Âu khác, hoặc kết quả kỳ thi Tisus. Người khuyết tật hoặc có lý do khác ngăn cản việc đáp ứng yêu cầu có thể được miễn trừ.",
+                "Từ tháng 08/2026, phần đầu của kỳ thi quốc tịch về kiến thức xã hội Thụy Điển đã được triển khai do Hội đồng Giáo dục Đại học (UHR) tổ chức tại Stockholm, chỉ đăng ký được sau khi nhận thư mời của Migrationsverket. Phần thi tiếng Thụy Điển riêng chưa sẵn sàng: ngày 30/09/2026, Migrationsverket cho biết UHR khuyến nghị hoãn kỳ thi tiếng và chính phủ sẽ xem xét khuyến nghị này, trong khi yêu cầu kiến thức vẫn giữ nguyên. Theo lịch trong quyết định của Riksdag, bài kiểm tra đọc, nghe hiểu tiếng Thụy Điển ở mức chức năng có hiệu lực ngày 01/10/2027 hoặc sớm hơn do chính phủ quyết định."
+            ]
+        },
+        {
+            "h": "Trẻ em nộp đơn riêng và diện thông báo bị thu hẹp",
+            "p": [
+                "Từ 06/06/2026, trẻ em không còn được đưa vào hồ sơ của cha mẹ mà mỗi trẻ nộp đơn riêng do cha mẹ hoặc người giám hộ ký. Thời gian cư trú yêu cầu: trẻ dưới 15 tuổi là 3 năm (trẻ không quốc tịch 2 năm), từ 15 tuổi là 5 năm, trẻ em Bắc Âu là 2 năm bất kể tuổi. Từ 15 tuổi phải đáp ứng yêu cầu lối sống trật tự, trung thực; từ 16 tuổi áp dụng yêu cầu kiến thức.",
+                "Diện thông báo (anmälan) để nhận quốc tịch cũng bị thu hẹp: từ 06/06/2026 chỉ còn công dân Bắc Âu trưởng thành, trẻ em không quốc tịch và thanh niên sinh tại Thụy Điển được dùng diện này, cùng một trường hợp hẹp liên quan trẻ sinh ngoài hôn nhân ở nước ngoài trước 01/04/2015 có cha là công dân Thụy Điển. Mọi đối tượng khác phải nộp đơn xin nhập tịch. Bài viết tổng hợp từ Riksdag, Migrationsverket, chính phủ Thụy Điển và Skatteverket, chỉ mang tính thông tin."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Riksdag (Quốc hội Thụy Điển), 29/04/2026 — thông qua yêu cầu quốc tịch nghiêm ngặt hơn: cư trú 8 năm, tự nuôi sống, kiến thức tiếng và xã hội",
+            "link": "https://www.riksdagen.se/en/news/articles/2026/apr/29/more-stringent-requirements-for-swedish_cmsda89d1d5-5403-402f-9a7c-61b4ed37538den"
+        },
+        {
+            "ten": "Migrationsverket (Cơ quan Di trú Thụy Điển), 06/05/2026 — quy định quốc tịch mới từ 06/06/2026, không chuyển tiếp, thu nhập khoảng 20.000 krona/tháng, trẻ em nộp đơn riêng",
+            "link": "https://www.migrationsverket.se/en/news/2026-05-06-new-rules-for-swedish-citizenship-from-6-june-2026.html"
+        },
+        {
+            "ten": "Migrationsverket, 30/09/2026 — kỳ thi tiếng Thụy Điển cho quốc tịch có thể bị hoãn theo khuyến nghị của UHR",
+            "link": "https://www.migrationsverket.se/en/news/2026-09-30-the-swedish-language-test-for-citizenship-may-be-postponed.html"
+        },
+        {
+            "ten": "Chính phủ Thụy Điển (government.se), 17/01/2025 — báo cáo điều tra đề xuất siết yêu cầu quốc tịch",
+            "link": "https://archive.government.se/press-releases/2025/01/inquiry-proposes-more-stringent-swedish-citizenship-requirements/"
+        },
+        {
+            "ten": "Skatteverket (Cơ quan Thuế Thụy Điển) — mức cơ sở thu nhập năm 2026 là 83.400 krona",
+            "link": "https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.html"
         }
     ]
 }
