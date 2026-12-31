@@ -5,12 +5,36 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Năm 31/12/2026 — bản tin chiều",
+  "capNhat": "Thứ Sáu 01/01/2027 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Tổng thống Mỹ Donald Trump đã ký tuyên bố áp thuế nhập khẩu 15% đối với đồng tinh luyện từ ngày 01/01/2027 và tăng lên 30% từ ngày 01/01/2028, khép lại nhiều tháng đồn đoán liệu Washington có thực thi mức thuế đã đe dọa hay không. Tuyên bố, công bố tối 30/12 theo giờ Mỹ, dựa trên Điều 232 của Đạo luật Mở rộng Thương mại 1962 về an ninh quốc gia, sau cuộc điều tra Bộ Thương mại khởi động từ tháng 2/2025; Bộ trưởng Thương mại Howard Lutnick khuyến nghị lộ trình thuế hai nấc để buộc năng lực luyện đồng trong nước mở rộng nhanh hơn và giảm phụ thuộc nguồn cung nước ngoài.",
+            "Phạm vi áp thuế gồm đồng cathode — dạng kim loại giao dịch trên các sàn lớn — cùng thanh dây, phôi và một số hợp kim đồng chưa gia công như đồng thau, đồng thanh; quặng đồng, tinh quặng và phế liệu được loại trừ. Mức thuế cộng thêm vào các khoản thuế, phí hiện hành và tuyên bố không công bố miễn trừ tự động cho bất kỳ quốc gia nào, dù Nhà Trắng cho phép đàm phán với đối tác thương mại và có thể tạm dừng hoặc sửa mức thuế với nước đạt thỏa thuận trước 01/01/2028. Đây là bước nối tiếp mức thuế 50% áp từ tháng 7/2025 lên sản phẩm đồng bán thành phẩm như ống, dây, thanh, tấm — khi đó đồng tinh luyện được chừa ra.",
+            "Thị trường phản ứng ngay trong phiên giao dịch cuối năm: giá đồng chuẩn trên Sàn Kim loại London có lúc tăng tới 9% rồi chốt quanh mức tăng 2,6% ở 12.321 USD/tấn vào giữa buổi sáng 31/12 giờ GMT, đảo ngược triển vọng giảm cả năm đầu tiên kể từ 2022 thành mức tăng hơn 3%. Cổ phiếu các hãng khai thác đồng niêm yết tại Mỹ tăng mạnh, Freeport-McMoRan nhảy gần 13%, Southern Copper tăng 6,7%, Rio Tinto và BHP cùng tăng vài phần trăm.",
+            "Giới phân tích cảnh báo thuế sẽ làm dòng chảy đồng toàn cầu méo thêm: kỳ vọng thuế từ đầu 2025 đã khiến kim loại dồn về Mỹ, làm nguồn cung ngoài Mỹ — nhất là Trung Quốc, nước tiêu thụ lớn nhất — thêm chật, trong khi tồn kho đồng tinh luyện tại Mỹ khoảng 1,7 triệu tấn, đủ cho một năm tiêu thụ, theo ước tính của CRU. Xây thêm nhà máy luyện đồng mất nhiều năm, nên trong ngắn hạn thuế chủ yếu giữ đồng ở lại Mỹ và đẩy giá nơi khác lên, thay vì tạo ngay nguồn cung nội địa mới.",
+            "Đồng là nguyên liệu lõi của xe điện, lưới điện, xây dựng và điện tử, nên cú sốc thuế này chạm tới chi phí của cả quá trình chuyển đổi năng lượng lẫn sản xuất công nghiệp năm 2027. Câu hỏi lớn là các đối tác xuất khẩu đồng lớn sẽ đàm phán miễn giảm hay trả đũa, và liệu mức 30% năm 2028 có thật sự giữ nguyên khi chi phí trong nước Mỹ tăng theo."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+              "ten": "Channel News Asia"
+            },
+            {
+              "link": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff",
+              "ten": "The Korea Times"
+            }
+          ],
+          "tieuDe": "Mỹ áp thuế 15% lên đồng tinh luyện từ 01/01/2027, tăng gấp đôi lên 30% sau một năm, giá đồng thế giới vọt lên"
+        },
         {
           "baiViet": [
             "Quân đội Iran ngày 31/12 cho biết bảy tàu chở dầu đã bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz trong đêm 30 rạng sáng 31/12, nâng tổng số tàu Iran tuyên bố bốc cháy trong khu vực suốt hai đêm lên 13 chiếc. Theo tuyên bố do hãng thông tấn Tasnim và truyền hình nhà nước Iran dẫn lại, các tàu đi vào khu vực hạn chế từ khoảng 23 giờ 30 đến 2 giờ sáng giờ địa phương mà không phối hợp với lực lượng vũ trang Iran, rồi va phải hàng rào thủy lôi và bốc cháy.",
@@ -59,31 +83,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Nga đánh hạ tầng năng lượng Ukraine trước ngừng bắn năm mới, phần lớn Kyiv mất điện, hơn 420.000 hộ không có ánh sáng"
-        },
-        {
-          "baiViet": [
-            "Ngày 29/12, nhiều tiếng nổ vang lên gần một trại lính ở miền tây Ethiopia, cách cửa khẩu biên giới Sudan khoảng 35 km — nơi hai phe trong nội chiến Sudan vừa giao tranh tuần trước. Hai cư dân địa phương cho biết các vụ nổ xảy ra khoảng 10 giờ sáng giờ địa phương và làm rung chuyển thị trấn Genda Wuha; cả hai đều nói tiếng nổ phát ra gần trại lính nhưng chưa rõ trại có bị trúng đạn hay không.",
-            "Bối cảnh là cáo buộc của chính quyền quân sự Sudan rằng lực lượng bán quân sự RSF đã mở cuộc tấn công hôm thứ Sáu tuần trước vào quân đội Sudan từ lãnh thổ Ethiopia — nhận định được cư dân địa phương và phái bộ Pháp tại Liên Hợp Quốc chia sẻ. Khartoum gọi đó là hành động tương đương tuyên chiến và lâu nay vẫn cáo buộc Addis Ababa hậu thuẫn RSF.",
-            "Phía Ethiopia bác bỏ việc cuộc tấn công xuất phát từ lãnh thổ của mình và khẳng định giữ trung lập trong cuộc nội chiến Sudan đã kéo dài ba năm, khiến hàng chục nghìn người thiệt mạng và hàng triệu người phải rời bỏ nhà cửa. Trong trận đánh hôm thứ Sáu, pháo kích đã trúng nhà dân và trạm xăng bên trong Ethiopia, cho thấy ranh giới chiến sự đang bị xóa nhòa.",
-            "Cả quân đội Sudan lẫn RSF đều tuyên bố giành thắng lợi quyết định trong trận đánh đó, nhưng các tường thuật chiến trường chưa thể kiểm chứng độc lập và RSF không bình luận về nơi xuất phát của đòn tấn công. Bộ Ngoại giao Mỹ hôm thứ Bảy bày tỏ quan ngại sâu sắc, nói các đòn đánh của RSF được phát động từ bên kia biên giới quốc tế.",
-            "Ngày thứ Hai, Hội đồng Bảo an Liên Hợp Quốc đã họp về đợt giao tranh mới nhất theo yêu cầu của Sudan, song Khartoum bày tỏ thất vọng vì cuộc họp diễn ra kín. Với tiếng nổ mới ở Genda Wuha, giới quan sát lo ngại xung đột ở hai nước có thể tràn sang nhau, làm bất ổn thêm vùng Sừng châu Phi vốn đã mong manh.",
-            "Diễn biến này cho thấy nội chiến Sudan không còn là chuyện nội bộ: mỗi đòn đánh qua biên giới đều kéo theo cáo buộc ngoại giao và nguy cơ trả đũa. Khi chưa bên nào xác nhận được nguồn gốc các vụ nổ ngày 29/12, cộng đồng dân cư hai bên biên giới vẫn là phía hứng chịu rủi ro lớn nhất."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/africa/explosions-heard-near-ethiopian-military-camp-close-sudanese-border-witnesses-2026-12-29/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.arabnews.pk/world/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say-3011374",
-              "ten": "Arab News (dẫn Reuters)"
-            },
-            {
-              "link": "https://www.straitstimes.com/world/europe/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say",
-              "ten": "The Straits Times (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Nổ gần trại lính Ethiopia sát biên giới Sudan, nguy cơ nội chiến Sudan lan sang nước láng giềng"
         }
       ]
     },
@@ -91,6 +90,30 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Số người di cư vượt eo biển Manche bằng thuyền nhỏ từ châu Âu lục địa vào Anh trong năm 2026 giảm xuống mức thấp nhất trong sáu năm, chính phủ Anh công bố ngày 31/12. Dữ liệu Bộ Nội vụ Anh tính tới hết 30/12 ghi nhận 25.636 người đến bằng thuyền nhỏ trong năm, giảm mạnh so với 41.472 người năm 2025 và đỉnh 45.774 người năm 2022; chính phủ Anh nói con số năm nay thấp hơn cả năm 2021 khoảng 10% và ít hơn năm ngoái trên 15.000 người, tương đương giảm 38% chỉ trong một năm.",
+            "London lập luận đà giảm không phải nhờ thời tiết xấu: phân tích của Bộ Nội vụ cho thấy ngay trong những ngày điều kiện vượt biển thuận lợi — gọi là ngày đỏ — lượng người đến trung bình cũng ở mức thấp nhất kể từ 2021 và giảm 36% so với 2025, trong khi số ngày đỏ từ tháng 1 đến tháng 11 chỉ giảm 7%. Chính phủ ghi công cho việc truy quét các băng nhóm đưa người, phối hợp với cảnh sát Pháp ngăn thuyền xuất phát và các thỏa thuận quốc tế; Thủ tướng Andy Burnham nói không ai nên lên thuyền nhỏ vượt biển trái phép, còn Bộ trưởng Nội vụ Shabana Mahmood thừa nhận bước sang 2027 vẫn còn nhiều việc phải làm.",
+            "Báo chí Anh ghi nhận thêm một thay đổi chiến thuật phía Pháp: cảnh sát Pháp sẽ triển khai đơn vị chuyên trách ngoài khơi Normandy để chặn các thuyền taxi trước khi chúng đón người dọc bờ biển, vì lo ngại băng nhóm đang dịch chuyển địa bàn hoạt động dọc bờ biển Pháp. Đơn vị mới dùng kỹ thuật can thiệp an toàn đã áp dụng từ mùa xuân để vô hiệu hóa thuyền trước khi quá tải, được tài trợ qua thỏa thuận Anh – Pháp trả tiền theo kết quả, đồng thời tăng sĩ quan Pháp ở các bãi biển phía tây trong cao điểm xuân hè.",
+            "Bức tranh rộng hơn cũng được chính phủ Anh nêu: di cư ròng giảm 92% so với đỉnh năm 2023, xuống mức thấp nhất kể từ 1997 nếu trừ giai đoạn đại dịch. Tuy vậy hơn 25.000 người vẫn vượt biển thành công trong năm, phần lớn là nam giới trẻ theo mô tả của báo chí Anh, và con số tuyệt đối này vẫn là điểm nóng chính trị trong nước Anh — thành viên G7 — nơi vấn đề thuyền nhỏ chi phối tranh luận về biên giới nhiều năm qua.",
+            "Phép thử của năm 2027 nằm ở mùa xuân hè, khi điều kiện biển thuận lợi trở lại: nếu lượng người đến trong ngày đỏ giữ được mức thấp của 2026, lập luận rằng thực thi pháp luật chứ không phải thời tiết đã kéo con số xuống sẽ vững hơn; ngược lại, các băng nhóm dịch chuyển tuyến sang Normandy hay xa hơn sẽ cho thấy áp lực chỉ đổi địa điểm."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/small-boat-migrant-arrivals-uk-fall-six-year-low-government-says-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.thetimes.com/uk/politics/article/small-boat-channel-crossings-2026-drop-migrants-b7t8l0zl0",
+              "ten": "The Times"
+            },
+            {
+              "link": "https://www.straitstimes.com/world/europe/small-boat-migrant-arrivals-in-uk-fall-to-six-year-low-government-says",
+              "ten": "The Straits Times"
+            }
+          ],
+          "tieuDe": "Người vượt eo biển Manche bằng thuyền nhỏ vào Anh giảm xuống mức thấp nhất 6 năm trong 2026, còn 25.636 người"
+        },
         {
           "baiViet": [
             "Thủ tướng Đức Friedrich Merz trong thông điệp đêm giao thừa 31/12 kêu gọi người dân không đánh mất niềm tin vào tương lai, khẳng định chính phủ liên minh sẽ tiếp tục cải cách và nỗ lực hướng tới hòa bình ở Ukraine. Bài phát biểu năm mới thứ hai của ông, văn bản được công bố trước một ngày và phát sóng tối 31/12, mở đầu bằng thừa nhận thẳng thắn rằng năm cũ khép lại không trọn vẹn không lo âu, cả trong nước lẫn ngoài nước.",
@@ -139,31 +162,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ý ghi nhận 1.422 vụ tấn công mạng gây hậu quả trong quý cuối năm, tăng hơn mười lần, ngân hàng và năng lượng là mục tiêu chính"
-        },
-        {
-          "baiViet": [
-            "Sáng 30/12, lực lượng cứu hỏa thành phố Leverkusen ở miền tây nước Đức thông báo số người chết trong vụ nổ làm sập một tòa nhà dân cư đã tăng lên 7, sau khi thêm nhiều thi thể được tìm thấy dưới đống đổ nát qua đêm. Một người vẫn còn mất tích và được cho là bị vùi dưới phế tích, công tác tìm kiếm vẫn tiếp diễn trong ngày.",
-            "Vụ nổ xảy ra rạng sáng thứ Hai 28/12, đánh sập tòa nhà bốn tầng ở khu Alkenrath; cảnh sát nhận tin báo khoảng 3 giờ 33 phút sáng về việc tòa nhà trên phố Maria-Terwiel-Straße bị sập một phần. Tòa nhà có 15 người đăng ký cư trú: ba người không có mặt khi sự cố xảy ra, một người tự thoát ra và ba người được cứu khỏi đống đổ nát đưa đi bệnh viện.",
-            "Điểm đáng chú ý là hướng điều tra đã quay vào chính tòa nhà: viện công tố và cảnh sát Cologne đang điều tra một cư dân 56 tuổi với nghi ngờ ban đầu là gây vụ nổ có hậu quả chết người. Nghi phạm bị thương nặng trong vụ sập và đang nằm viện, tình trạng sức khỏe chưa cho phép điều tra viên thẩm vấn; nhà chức trách chưa công bố danh tính hay động cơ.",
-            "Hai nạn nhân đầu tiên — một phụ nữ 46 tuổi, được cho là bạn đời cũ của nghi phạm, và một người đàn ông 44 tuổi cùng sống trong tòa nhà — được tìm thấy hôm thứ Hai; hai thi thể nữa vào thứ Ba và ba thi thể trong đêm sang thứ Tư. Hàng trăm nhân viên cứu hộ đã làm việc xuyên đêm, có lúc việc đưa thi thể nạn nhân thứ sáu bị gián đoạn vì khói và tia lửa bốc lên từ đống đổ nát.",
-            "Chính quyền thành phố khuyến cáo cư dân trong bán kính 150 mét đóng kín cửa, hạn chế ra ngoài vì vật liệu từ đống đổ nát có thể nhiễm bẩn, đồng thời mở điểm liên lạc hỗ trợ người bị ảnh hưởng và thân nhân. Thị trưởng Leverkusen Stefan Hebbel nói ông tin tưởng cơ quan điều tra và nhấn mạnh nguyên tắc suy đoán vô tội vẫn được áp dụng.",
-            "Vụ việc là một trong những thảm kịch dân cư nghiêm trọng nhất ở Đức dịp cuối năm, và con số thương vong vẫn là tạm thời khi một người còn mất tích. Kết luận cuối cùng về nguyên nhân — cố ý gây nổ hay sự cố — sẽ phụ thuộc vào kết quả giám định hiện trường và lời khai của nghi phạm khi sức khỏe cho phép."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/death-toll-rises-seven-deadly-building-collapse-germany-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece",
-              "ten": "The Hindu (dẫn AP)"
-            },
-            {
-              "link": "https://www.zaobao.com.sg/en/news/world/seven-dead-german-apartment-block-collapses-after-blast-police-suspect-resident-deliberately-caused",
-              "ten": "Lianhe Zaobao (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Sập tòa nhà ở Leverkusen (Đức): 7 người chết, cảnh sát nghi một cư dân cố ý gây nổ"
         }
       ]
     },
@@ -171,6 +169,30 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Trung Quốc sẽ điều chỉnh trọng số các đồng tiền trong rổ CFETS của nhân dân tệ năm 2027, với euro lần đầu vượt đô la Mỹ thành đồng tiền có trọng số lớn nhất trong rổ, Hệ thống Giao dịch Ngoại hối Trung Quốc (CFETS) thông báo ngày 31/12. Từ ngày 01/01/2027, CFETS — đơn vị thuộc ngân hàng trung ương Trung Quốc — giảm trọng số của nhiều đồng tiền chủ chốt gồm đô la Mỹ, đồng thời tăng trọng số của euro, yên Nhật, won Hàn Quốc và đô la Hồng Kông.",
+            "Con số cụ thể cho thấy bước ngoặt rõ ràng: trọng số đô la Mỹ bị cắt từ 18,307% xuống 15,946%, giảm 2,361 điểm phần trăm, trong khi euro tăng từ 17,862% lên 18,375%. Đây là năm thứ hai liên tiếp trọng số đô la bị hạ — đầu năm 2026 nó đã giảm 0,6 điểm phần trăm — nhưng lần này mức cắt đủ lớn để đảo thứ hạng vốn giữ nguyên nhiều năm trong chỉ số tỷ giá nhân dân tệ CFETS.",
+            "CFETS nói đây là đợt điều chỉnh thường niên theo phương pháp trọng số thương mại và xu hướng vận động của chỉ số phiên bản mới với phiên bản hiện tại nhìn chung nhất quán — cách diễn đạt nhằm trấn an thị trường rằng thay đổi mang tính kỹ thuật, phản ánh cơ cấu thương mại chứ không phải một quyết định chính trị đột ngột. Trọng số thương mại nghĩa là khi quan hệ buôn bán của Trung Quốc với khu vực đồng euro và châu Á tăng tương đối so với Mỹ, các đồng tiền đó tự nhiên nặng ký hơn trong rổ tham chiếu điều hành tỷ giá.",
+            "Dù vậy, thời điểm và quy mô cắt trọng số đô la vẫn được giới quan sát đọc như tín hiệu dài hạn: Bắc Kinh đang giảm dần vai trò tham chiếu của đồng bạc xanh trong điều hành nhân dân tệ, đúng lúc căng thẳng thương mại với Mỹ và Liên minh châu Âu đều là biến số lớn cho xuất khẩu Trung Quốc năm 2027. Chủ tịch Tập Cận Bình cùng ngày 31/12 nói tăng trưởng kinh tế 2026 dự kiến khoảng 4,6%, nằm trong mục tiêu 4,5–5%, nhưng triển vọng 2027 chịu sức ép từ thị trường AI và tranh chấp thương mại.",
+            "Với các nước G20, thay đổi này không làm nhân dân tệ thành đồng tiền dự trữ thay thế đô la qua một đêm, nhưng nó cho thấy trọng tâm thương mại của nền kinh tế lớn thứ hai thế giới đang dịch chuyển đo được bằng con số. Doanh nghiệp thanh toán bằng nhân dân tệ sẽ theo dõi sát hơn biến động euro – nhân dân tệ trong năm 2027, vì đồng tiền châu Âu giờ là neo tham chiếu nặng nhất của Bắc Kinh."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/china-raise-euro-weighting-above-us-dollar-2027-yuan-basket-adjustment-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
+              "ten": "The Straits Times"
+            },
+            {
+              "link": "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/",
+              "ten": "Reuters (tăng trưởng Trung Quốc 2026)"
+            }
+          ],
+          "tieuDe": "Euro lần đầu vượt đô la Mỹ thành đồng tiền trọng số lớn nhất trong rổ tiền tệ nhân dân tệ của Trung Quốc từ 2027"
+        },
         {
           "baiViet": [
             "Một xe buýt chở khách du lịch từ miền đông Thổ Nhĩ Kỳ sang Georgia đón năm mới đã trượt khỏi đường đóng băng rạng sáng 31/12, làm 23 người thiệt mạng và 25 người bị thương, theo giới chức Thổ Nhĩ Kỳ. Bộ trưởng Nội vụ Mustafa Ciftci xác nhận con số thương vong trên mạng xã hội X, trong khi Thống đốc tỉnh Erzurum Aydin Barus cho biết tai nạn xảy ra khoảng 2 giờ 24 sáng trên tuyến Erzurum–Tortum, cách thành phố Erzurum khoảng 50 km về phía bắc.",
@@ -219,31 +241,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ông Lula công bố thêm loạt bộ trưởng cho nhiệm kỳ thứ tư ở Brazil, chọn Jorge Viana làm bộ trưởng môi trường thay vì đưa bà Marina Silva trở lại"
-        },
-        {
-          "baiViet": [
-            "Ngày 30/12, Trung Quốc cáo buộc Đài Loan phản bội lợi ích của chính mình trước dự luật kiểm soát xuất khẩu của Mỹ nhằm hạn chế Bắc Kinh tiếp cận chip trí tuệ nhân tạo tiên tiến, đồng thời cảnh báo động thái của Washington chắc chắn sẽ tác động cả chuỗi cung ứng bán dẫn của Đài Loan.",
-            "Phát ngôn viên Văn phòng Các vấn đề Đài Loan của Trung Quốc, bà Chu Phượng Liên, nói thay vì phản đối những hành động gây hại cho Đài Loan, chính quyền Đảng Dân Tiến lại nhấn mạnh nhu cầu tuân thủ. Bà gọi đó là hệ quả của việc theo đuổi độc lập, chiều theo Mỹ và phản bội lợi ích ngành công nghiệp của hòn đảo, trong cuộc họp báo thường kỳ.",
-            "Bắc Kinh phản đối văn bản mà Tổng thống Mỹ Donald Trump nói sẽ để thành luật mà không cần chữ ký của ông, cho rằng nó sẽ làm gián đoạn ngành bán dẫn toàn cầu và cảnh báo sẽ có biện pháp đáp trả nếu được thực thi. Ông Trump cũng từng cảnh báo dự luật có thể dẫn tới một cuộc xâm lược Đài Loan mà ông gọi là không tránh khỏi — nơi đặt trụ sở của TSMC, nhà sản xuất chip theo hợp đồng lớn nhất thế giới.",
-            "Phát biểu của bà Chu đưa ra sau khi Đảng Dân Tiến bác bỏ nhận định của ông Trump rằng Đài Loan được coi là một phần của Trung Quốc. Bà đáp lại rằng bất kỳ mưu toan độc lập nào của Đài Loan cũng đi vào ngõ cụt, đồng thời cáo buộc đảng cầm quyền phớt lờ điều bà gọi là sự thật lịch sử và pháp lý rằng Đài Loan thuộc về Trung Quốc.",
-            "Về chính thức, Mỹ không có lập trường về chủ quyền của Đài Loan nhưng duy trì quan hệ không chính thức chặt chẽ với hòn đảo và là nhà cung cấp vũ khí chính, chỗ dựa quốc tế quan trọng nhất của Đài Bắc. Những phát biểu gần đây của ông Trump đã làm dấy lên lo ngại ở Đài Bắc về khả năng thay đổi chính sách của Washington.",
-            "Tranh cãi cho thấy cuộc đua chip AI đang kéo theo cả chuỗi cung ứng của Đài Loan vào vòng xoáy địa chính trị: một đạo luật ở Washington vừa là đòn siết với Bắc Kinh, vừa là phép thử cho quan hệ Mỹ – Đài Loan và cho vị thế của TSMC trong trật tự công nghệ mới."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
-              "ten": "Channel NewsAsia"
-            },
-            {
-              "link": "https://www.straitstimes.com/asia/east-asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
-              "ten": "The Straits Times (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Trung Quốc chỉ trích Đài Loan “phản bội lợi ích của chính mình” vì luật kiểm soát chip AI của Mỹ"
         }
       ]
     }
