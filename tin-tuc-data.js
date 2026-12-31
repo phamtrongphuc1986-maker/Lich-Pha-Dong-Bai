@@ -5,12 +5,36 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Năm 31/12/2026 — bản tin sáng",
+  "capNhat": "Thứ Năm 31/12/2026 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Quân đội Iran ngày 31/12 cho biết bảy tàu chở dầu đã bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz trong đêm 30 rạng sáng 31/12, nâng tổng số tàu Iran tuyên bố bốc cháy trong khu vực suốt hai đêm lên 13 chiếc. Theo tuyên bố do hãng thông tấn Tasnim và truyền hình nhà nước Iran dẫn lại, các tàu đi vào khu vực hạn chế từ khoảng 23 giờ 30 đến 2 giờ sáng giờ địa phương mà không phối hợp với lực lượng vũ trang Iran, rồi va phải hàng rào thủy lôi và bốc cháy.",
+            "Điểm cần giữ rõ là tính kiểm chứng: Reuters nói không thể kiểm chứng độc lập báo cáo này, phía Iran không nêu tên tàu, quốc tịch hay thương vong, và quân đội Mỹ đầu tháng từng bác bỏ tuyên bố tương tự của Vệ binh Cách mạng Iran rằng năm tàu trúng thủy lôi, khẳng định các tuyến hàng hải chính đã được rà phá. Hôm 28/12, quân đội Mỹ cũng nói đã phá hủy một drone biển của Iran bị nghi đang rải thủy lôi trong eo biển.",
+            "Một phân tích của AFP về khoảng 200 vụ tấn công tàu thuyền trong khu vực cho thấy chưa ghi nhận vụ nào tàu trúng thủy lôi, bằng chứng thay vào đó hướng tới drone và tên lửa chống hạm — chi tiết khiến tuyên bố mới nhất càng cần đối chiếu với dữ liệu hàng hải độc lập, chẳng hạn báo cáo của Cơ quan Điều phối Thương mại Hàng hải Anh (UKMTO), đơn vị hôm 28/12 ghi nhận hai tàu bị vật thể lạ đánh trúng gần Oman khi qua Hormuz.",
+            "Tuyên bố của Tehran xuất hiện đúng lúc Tổng thống Mỹ Donald Trump được báo chí Mỹ đưa tin đang cân nhắc một đợt tấn công lớn mới vào Iran và đã họp với đội an ninh quốc gia tại Mar-a-Lago, trong khi Ngoại trưởng Iran Abbas Araghchi nói Tehran sẵn sàng cho chiến tranh. Thị trường dầu phản ứng ngay: Brent tăng khoảng 5% trong phiên 31/12, lên quanh 88,80 USD/thùng vào giữa buổi sáng giờ GMT.",
+            "Hormuz là yết hầu của thương mại năng lượng toàn cầu, nên ngay cả tuyên bố chưa kiểm chứng cũng đủ làm tăng phí bảo hiểm hàng hải và khiến các hãng tàu cân nhắc lại lịch trình qua Vịnh. Với các nước nhập khẩu dầu ở châu Á, rủi ro không chỉ nằm ở giá dầu giao sau mà còn ở khả năng chậm tàu, đổi tuyến và chi phí vận tải biển leo thang trong những ngày đầu năm 2027."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?update=5293503",
+              "ten": "Al Jazeera"
+            },
+            {
+              "link": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
+              "ten": "Arab News"
+            }
+          ],
+          "tieuDe": "Iran nói 7 tàu dầu bốc cháy vì trúng thủy lôi ở Hormuz, nâng tổng số hai đêm lên 13 tàu, chưa được kiểm chứng độc lập"
+        },
         {
           "baiViet": [
             "Chỉ vài giờ trước khi lệnh ngừng bắn dịp năm mới có hiệu lực tối 30/12, các đợt không kích của Nga đã khiến phần lớn thủ đô Kyiv mất điện. Công ty điện lực DTEK và chính quyền quân sự thành phố cho biết 7 trong 10 quận của Kyiv bị cắt điện, trong khi Tổng thống Volodymyr Zelenskiy nói hơn 420.000 gia đình trên khắp nhiều vùng vẫn chưa có ánh sáng sau đòn đánh.",
@@ -60,31 +84,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Nổ gần trại lính Ethiopia sát biên giới Sudan, nguy cơ nội chiến Sudan lan sang nước láng giềng"
-        },
-        {
-          "baiViet": [
-            "Ngày 30 và 31/12, Nga và Ukraine dự kiến trao đổi tổng cộng 1.400 tù binh chiến tranh, mỗi bên thả 700 người, tại Belarus. Đây là đợt cuối của thỏa thuận trao đổi khoảng 3.400 người — đợt trao đổi tù binh lớn nhất kể từ khi xung đột bùng nổ gần năm năm trước — đạt được sau các cuộc đàm phán ba bên ở Abu Dhabi hồi tháng 11 với vai trò trung gian của Mỹ. Tổng thống Mỹ Donald Trump, người công bố kế hoạch trên mạng xã hội hôm 29/12, nói những người được thả sẽ kịp trở về nhà trước thềm năm mới và kêu gọi hai bên tiến tới chấm dứt chiến tranh.",
-            "Phía Nga xác nhận tiến trình này nhưng nhấn mạnh khâu tổ chức không hề đơn giản. Trưởng đoàn đàm phán Nga Vladimir Medinsky cho biết việc trao đổi sẽ kéo dài trong hai ngày 30 và 31/12, đồng thời thừa nhận cả logistics lẫn việc thống nhất điều khoản với Kyiv đều phức tạp. Về phía Ukraine, ông Davyd Arakhamia, lãnh đạo khối cầm quyền tại quốc hội, cho biết đợt trao đổi bắt đầu từ ngày 30/12. Theo thỏa thuận Abu Dhabi, mỗi bên cam kết thả 1.702 người; trong đợt giữa tháng 12, Ukraine đã đón về 500 người ngày 15/12 và 502 người ngày 16/12, đồng thời bàn giao số tù binh Nga tương ứng.",
-            "Đợt trao đổi diễn ra song song với lệnh ngừng bắn 48 giờ dịp năm mới, bắt đầu lúc 0h01 ngày 31/12 giờ Moskva, tức 23h01 ngày 30/12 giờ Kyiv, và kéo dài tới tối 1/1/2027. Đây là đợt tạm dừng giao tranh thứ hai trong ba đợt ngừng bắn dịp lễ cuối năm do Mỹ làm trung gian, sau đợt Giáng sinh và trước đợt Giáng sinh Chính thống giáo ngày 7/1. Ông Trump nói ông kỳ vọng cả hai bên tuân thủ đầy đủ cam kết, dù đợt ngừng bắn Giáng sinh trước đó đã bị cả Moskva và Kyiv cáo buộc vi phạm lẫn nhau.",
-            "Không khí trước thềm ngừng bắn vẫn căng thẳng. Tổng thống Ukraine Volodymyr Zelensky cảnh báo Nga đang chuẩn bị một đợt tấn công tên lửa quy mô lớn vào các thành phố và cộng đồng của Ukraine ngay trước khi lệnh ngừng bắn năm mới có hiệu lực, trong khi Kyiv cũng cho biết đã đạt thỏa thuận với một số nước về việc cung cấp thêm tên lửa đánh chặn cho hệ thống phòng không. Những cảnh báo qua lại như vậy cho thấy các đợt tạm dừng giao tranh dịp lễ vẫn rất mong manh và phụ thuộc nhiều vào tính toán của từng bên trong từng giờ.",
-            "Về tổng thể, trao đổi tù binh là một trong số ít kết quả cụ thể hiếm hoi của nỗ lực hòa bình do Mỹ dẫn dắt, trong khi các vấn đề cốt lõi vẫn còn cách xa nhau. Hai bên vẫn bất đồng sâu sắc về lãnh thổ và các điều kiện chấm dứt chiến tranh, bất chấp sức ép từ Washington. Theo số liệu chính thức của cả hai phía, hơn 18.000 người Nga và Ukraine, gồm cả quân nhân lẫn dân thường, đã được đưa về từ nơi giam giữ kể từ tháng 2/2022 — con số cho thấy quy mô nhân đạo khổng lồ đằng sau mỗi đợt trao đổi, dù con đường tới một thỏa thuận hòa bình toàn diện vẫn chưa rõ ràng.",
-            "Với 1.400 gia đình sắp đoàn tụ trong hai ngày cuối năm, đợt trao đổi này mang ý nghĩa nhân đạo rõ rệt và là phép thử mới cho khả năng hai bên giữ được các cam kết tối thiểu với nhau. Việc lệnh ngừng bắn năm mới có được tôn trọng trọn vẹn 48 giờ hay không, cùng diễn biến đợt ngừng bắn ngày 7/1, sẽ cho thấy các thỏa thuận tạm thời kiểu này có thể trở thành nền cho đàm phán rộng hơn, hay chỉ là những khoảng lặng ngắn giữa một cuộc chiến chưa có hồi kết."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919708",
-              "ten": "The Jerusalem Post"
-            },
-            {
-              "link": "https://timesofindia.indiatimes.com/world/europe/now-lets-end-russia-ukraine-war-trump-announces-1400-prisoner-swap-during-new-year-ceasefire/articleshow/137146707.cms",
-              "ten": "The Times of India"
-            }
-          ],
-          "tieuDe": "Nga và Ukraine trao đổi 1.400 tù binh trong hai ngày cuối năm, kèm ngừng bắn 48 giờ dịp năm mới"
         }
       ]
     },
@@ -92,6 +91,30 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Thủ tướng Đức Friedrich Merz trong thông điệp đêm giao thừa 31/12 kêu gọi người dân không đánh mất niềm tin vào tương lai, khẳng định chính phủ liên minh sẽ tiếp tục cải cách và nỗ lực hướng tới hòa bình ở Ukraine. Bài phát biểu năm mới thứ hai của ông, văn bản được công bố trước một ngày và phát sóng tối 31/12, mở đầu bằng thừa nhận thẳng thắn rằng năm cũ khép lại không trọn vẹn không lo âu, cả trong nước lẫn ngoài nước.",
+            "Trọng tâm trong nước là cải cách phúc lợi: ông Merz nói chính phủ sẽ tiếp tục cải cách hưu trí, y tế, chăm sóc dài hạn và an sinh xã hội, cảnh báo nếu không hành động, nhà nước phúc lợi sẽ không còn đủ khả năng chi trả cho thế hệ sau. Ông cũng hứa giảm gánh nặng cho doanh nghiệp và các cách tích lũy hưu trí bổ sung mới từ năm 2027, nhưng nhấn mạnh mục tiêu sẽ đạt được bằng nhiều bước nhỏ chứ không phải một bước nhảy lớn, đồng thời bảo vệ đường lối trung dung cần kiên nhẫn và thỏa hiệp.",
+            "Bối cảnh chính trị không thuận lợi: chính phủ của ông Merz tụt dốc trong các cuộc thăm dò, tỷ lệ ủng hộ cá nhân xuống mức thấp kỷ lục — một số tổng hợp từ báo chí Đức đưa con số tán thành trong tháng 12 chỉ quanh 19% — tăng trưởng yếu, cảnh báo tấn công hỗn hợp và đảng cực hữu AfD giành quyền lực ở cấp bang, trong đó có thắng lợi ở Saxony-Anhalt khiến nhiều người lo ngại cho nền dân chủ. Ông Merz đáp lại bằng cam kết không để chia rẽ định hình đất nước và không dành chỗ cho cực đoan, bài ngoại hay bài Do Thái.",
+            "Về đối ngoại, ông nói việc duy trì ủng hộ mạnh mẽ cho Ukraine nằm trong lợi ích của chính nước Đức, vì người Đức đã cảm nhận tác động của cuộc chiến của Nga từ lâu, và Berlin đang làm mọi cách để cơn ác mộng này sớm kết thúc. Ông cũng gọi thông điệp quan trọng nhất là người dân vẫn sống trong an toàn bất chấp mọi mối đe dọa, điều không nên coi là đương nhiên.",
+            "Đức là nền kinh tế lớn nhất châu Âu và thành viên G7, nên thông điệp của ông Merz được đọc như tín hiệu về cả chính sách tài khóa lẫn vai trò của Berlin trong việc đỡ Ukraine năm 2027. Điều bài phát biểu chưa đưa ra là lịch trình và con số cụ thể cho các cải cách — phép thử thật sự sẽ nằm ở các dự luật hưu trí và y tế trình trong những tháng tới, khi đảng SPD trong liên minh cũng chuẩn bị bầu ban lãnh đạo mới giữa tháng 1."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/merz-urges-germans-new-year-message-have-confidence-future-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070172/",
+              "ten": "Ukrainska Pravda"
+            },
+            {
+              "link": "https://frontend.prod.blue-digital.ch/en/news/merz-calls-for-optimism-and-confidence-in-the-coalition-li.3735395",
+              "ten": "Keystone (qua Blue News)"
+            }
+          ],
+          "tieuDe": "Thủ tướng Đức Merz kêu gọi người dân giữ niềm tin trong thông điệp năm mới, cam kết cải cách hưu trí, y tế và tiếp tục ủng hộ Ukraine"
+        },
         {
           "baiViet": [
             "Chính phủ Ý ngày 30/12 cho biết các vụ tấn công mạng ở nước này đã tăng hơn mười lần trong quý cuối năm 2026 so với cùng kỳ năm trước, với ngân hàng, công ty năng lượng và viễn thông nằm trong nhóm mục tiêu chính. Từ 1/10 đến 28/12, Ý ghi nhận 1.422 sự cố mạng có hậu quả được xác nhận, so với chỉ 137 vụ cùng kỳ năm 2025.",
@@ -141,31 +164,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Sập tòa nhà ở Leverkusen (Đức): 7 người chết, cảnh sát nghi một cư dân cố ý gây nổ"
-        },
-        {
-          "baiViet": [
-            "Tại phiên họp khẩn của Hội đồng Bảo an Liên Hợp Quốc ngày 29/12, Anh và Pháp — hai thành viên thường trực của hội đồng và là đồng minh NATO của Mỹ — đã công khai không ủng hộ các cuộc không kích của Washington vào Cuba, một động thái hiếm thấy trong quan hệ xuyên Đại Tây Dương. Cuộc họp được triệu tập sau khi máy bay Mỹ tấn công bốn kho chứa tại thủ đô Havana vào rạng sáng 28/12; Tổng thống Donald Trump bảo vệ hành động này, nói rằng một cơ sở quân sự và một xưởng đóng tàu hải quân đã bị đánh trúng vì Cuba là mối đe dọa trực tiếp đối với Mỹ.",
-            "Lập trường của Paris được đại diện Pháp tại Liên Hợp Quốc nêu rõ khi dẫn lại phát biểu của Tổng thống Emmanuel Macron, người lên án hành động quân sự của Mỹ chống Cuba là vi phạm luật pháp quốc tế. Phát biểu đó trước đó đã vấp phải phản ứng gay gắt từ ông Trump, người bác bỏ quyền lên tiếng của Pháp và bảo ông Macron nên tập trung vào các cuộc biểu tình đang làm rung chuyển nước Pháp. Việc Paris vẫn giữ nguyên quan điểm tại Hội đồng Bảo an cho thấy bất đồng lần này không chỉ là lời qua tiếng lại giữa hai nhà lãnh đạo.",
-            "Về phía London, Đại sứ Anh tại Liên Hợp Quốc Sarah MacIntosh nói Anh chưa thấy bằng chứng nào có thể biện minh theo luật pháp quốc tế cho hành động quân sự ngày 28/12, do đó không thể ủng hộ. Bà nhấn mạnh các vấn đề của Cuba sẽ không được giải quyết bằng biện pháp quân sự và Anh ủng hộ một con đường tiến về phía trước dựa trên đối thoại. Đây là cách diễn đạt thận trọng nhưng rõ ràng: một đồng minh thân cận nhất của Washington công khai đặt câu hỏi về cơ sở pháp lý của đòn tấn công.",
-            "Đại sứ Mỹ tại Liên Hợp Quốc Mike Waltz bảo vệ quyết định ném bom, cho rằng ông Trump hành động để bảo vệ quê hương nước Mỹ trước mối đe dọa quân sự tấn công đang gia tăng, chỉ cách bang Florida quê ông khoảng 90 dặm. Ông Waltz còn giơ bảng hình ảnh được cho là khí tài quân sự của Cuba trước các đại biểu và liệt kê hàng loạt nghị quyết của Liên Hợp Quốc kêu gọi Cuba thả tù nhân chính trị, bảo đảm các quyền tự do chính trị cơ bản mà Havana chưa thực thi. Đại sứ Cuba Ernesto Soberon Guzman đáp lại bằng lời lên án mạnh mẽ các cuộc không kích.",
-            "Tổng Thư ký Liên Hợp Quốc Antonio Guterres kêu gọi kiềm chế, đối thoại và tôn trọng Hiến chương Liên Hợp Quốc, đồng thời nhắc lại lời lên án các cuộc không kích. Ông Guterres, 77 tuổi, phát biểu chỉ ít ngày trước khi nhiệm kỳ mười năm của ông kết thúc vào cuối năm, trong bối cảnh hội đồng bế tắc về người kế nhiệm và Liên Hợp Quốc đang bị gạt ra ngoài các cuộc đàm phán hòa bình ở Iran và Ukraine, lại chịu cắt giảm tài trợ lớn từ Mỹ. Trung Quốc và Nga, hai nước truyền thống ủng hộ Cuba, cũng lên án các cuộc tấn công, kêu gọi chấm dứt hoạt động quân sự và chỉ trích lệnh phong tỏa kinh tế của Washington là nguyên nhân làm khủng hoảng nhân đạo ở Cuba trầm trọng thêm.",
-            "Cuộc tranh cãi tại Hội đồng Bảo an phản ánh căng thẳng ngày càng chồng chất trong khối xuyên Đại Tây Dương, từ cách ứng phó cuộc chiến ở Ukraine, đòn tấn công chung của Mỹ và Israel vào Iran, cho tới yêu sách trước đây của Washington về quyền sở hữu Greenland. Khi hai đồng minh thường trực của Mỹ cùng từ chối đứng sau một hành động quân sự của Washington ngay tại Liên Hợp Quốc, thông điệp gửi đi vượt xa phạm vi Cuba: liên minh phương Tây đang rạn nứt công khai về giới hạn của việc sử dụng vũ lực, và Washington sẽ phải đối mặt với sức ép ngày càng lớn phải đưa ra bằng chứng cho các quyết định quân sự của mình."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.jpost.com/international/article-919738",
-              "ten": "The Jerusalem Post"
-            },
-            {
-              "link": "https://www.lse.co.uk/news/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un-wuwdsjgd66nl436.html",
-              "ten": "LSE (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Anh và Pháp công khai tách khỏi Mỹ tại Liên Hợp Quốc, từ chối ủng hộ đòn không kích Cuba"
         }
       ]
     },
@@ -173,6 +171,30 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Một xe buýt chở khách du lịch từ miền đông Thổ Nhĩ Kỳ sang Georgia đón năm mới đã trượt khỏi đường đóng băng rạng sáng 31/12, làm 23 người thiệt mạng và 25 người bị thương, theo giới chức Thổ Nhĩ Kỳ. Bộ trưởng Nội vụ Mustafa Ciftci xác nhận con số thương vong trên mạng xã hội X, trong khi Thống đốc tỉnh Erzurum Aydin Barus cho biết tai nạn xảy ra khoảng 2 giờ 24 sáng trên tuyến Erzurum–Tortum, cách thành phố Erzurum khoảng 50 km về phía bắc.",
+            "Theo ông Barus, xe buýt đang đi từ Diyarbakir ở đông nam Thổ Nhĩ Kỳ tới thủ đô Tbilisi của Georgia với 48 người trên xe — 45 hành khách và ba nhân viên công ty du lịch — khi mất lái trên mặt đường phủ băng đen và lao xuống sườn dốc khoảng 50 mét. Ông nói xe không được lái phù hợp với điều kiện đường và thời tiết, dù nguyên nhân chính thức vẫn chờ điều tra của cảnh sát giao thông và công tố viên về mặt đường, tốc độ và khả năng lỗi kỹ thuật.",
+            "Chiếc xe là một trong đoàn bảy xe buýt của cùng công ty thực hiện chuyến du lịch Diyarbakir–Tbilisi; một số nguồn tin cho biết bốn xe rời Diyarbakir tối 30/12 trong chuyến đón năm mới do Ahura Tours tổ chức. Khoảng 250 nhân viên cứu hộ gồm cảnh sát, cấp cứu và đội ứng phó thảm họa được điều tới hiện trường; 20 người chết tại chỗ và ba người chết trong bệnh viện, những người bị thương được đưa tới Bệnh viện Thành phố Erzurum và bệnh viện Đại học Ataturk, ít nhất một người trong tình trạng nghiêm trọng.",
+            "Thổ Nhĩ Kỳ là thành viên G20 và vụ tai nạn được mô tả là một trong những vụ tai nạn đường bộ chết người nhất của nước này những năm gần đây. Thủ tướng Pakistan Shehbaz Sharif đã gửi lời chia buồn, gọi đây là mất mát của những người anh em Thổ Nhĩ Kỳ.",
+            "Vụ việc một lần nữa đặt câu hỏi về an toàn xe khách đường dài trong điều kiện băng giá mùa đông ở vùng núi phía đông Thổ Nhĩ Kỳ, nơi các đoàn xe du lịch xuyên biên giới vẫn chạy đêm để kịp lịch lễ hội. Kết luận điều tra về tốc độ, tình trạng xe và mặt đường sẽ quyết định trách nhiệm thuộc về tài xế, doanh nghiệp vận tải hay điều kiện hạ tầng."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/23-dead-more-than-two-dozen-injured-turkey-bus-accident-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://WWW.STRAITSTIMES.COM/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
+              "ten": "AFP (qua The Straits Times)"
+            },
+            {
+              "link": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369",
+              "ten": "Arab News"
+            }
+          ],
+          "tieuDe": "Xe buýt du lịch lao xuống vực ở miền đông Thổ Nhĩ Kỳ rạng sáng cuối năm, 23 người chết, 25 người bị thương"
+        },
         {
           "baiViet": [
             "Ngày 30/12, Tổng thống Brazil Luiz Inacio Lula da Silva công bố thêm một nhóm bộ trưởng sẽ phục vụ trong chính phủ mới bắt đầu từ tháng 1, khi nhiệm kỳ thứ tư không liên tiếp của ông chính thức khởi động. Danh sách gồm các vị trí môi trường, nông nghiệp, công nghiệp và thương mại, quan hệ thể chế và tư pháp, trong lúc Bộ trưởng Kế hoạch Bruno Moretti được giữ lại.",
@@ -222,31 +244,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Trung Quốc chỉ trích Đài Loan “phản bội lợi ích của chính mình” vì luật kiểm soát chip AI của Mỹ"
-        },
-        {
-          "baiViet": [
-            "Nhà lãnh đạo Triều Tiên Kim Jong Un tuyên bố ông vẫn có thiện cảm với Tổng thống Mỹ Donald Trump và hai nước không có lý do gì không thể hòa hợp, miễn là Washington tôn trọng vị thế hiện tại của Triều Tiên theo hiến pháp nước này và rút lại chính sách thù địch. Phát biểu được ông Kim đưa ra tại phiên họp Hội đồng Nhân dân Tối cao ngày 29/12 và được hãng thông tấn nhà nước KCNA đưa tin ngày 30/12, trong đó ông nói quan hệ cá nhân giữa ông và ông Trump vẫn rất tốt. Đây là tín hiệu cởi mở đáng chú ý nhất từ Bình Nhưỡng hướng về Washington trong những ngày cuối năm.",
-            "Ông Kim lập luận rằng ông Trump đã nhiều lần nhắc tới việc Triều Tiên sở hữu vũ khí hạt nhân và cho rằng Mỹ duy trì quan hệ tốt với một nước có năng lực hạt nhân đáng kể là điều tốt. Theo ông Kim, hai nước cùng sở hữu năng lực nguy hiểm và to lớn thì việc tránh đối đầu, tránh đọ sức và để lãnh đạo cấp cao giữ quan hệ tốt là điều không tệ. Giới quan sát Hàn Quốc đọc điều kiện về vị thế hiến định như một cách lặp lại yêu cầu được chấp nhận là quốc gia hạt nhân, đồng thời ông Kim khẳng định lập trường cứng rắn đối với Washington không thay đổi.",
-            "Bối cảnh của phát biểu là kỳ vọng về một cuộc gặp thượng đỉnh mới. Đầu tháng 12, ông Trump nói cuộc gặp với ông Kim sẽ được sắp xếp vào một thời điểm nào đó trong năm tới, dù chưa có ngày giờ hay địa điểm nào được công bố. Trước đó, ông Kim đã không tham dự hội nghị APEC tại Thâm Quyến hồi tháng 11, nơi từng được đồn đoán là dịp hai nhà lãnh đạo có thể chạm mặt. Việc Bình Nhưỡng chủ động nhắc lại thiện cảm cá nhân vào thời điểm này được xem là cách giữ cánh cửa đối thoại mở mà không nhượng bộ về nguyên tắc.",
-            "Tuy nhiên, thông điệp hòa hoãn dành cho ông Trump đi kèm lời lên án gay gắt hành động quân sự của Mỹ tại Cuba. Ông Kim cho rằng Washington một lần nữa vượt qua lằn ranh không được phép vượt trong quan hệ quốc tế, gọi đòn không kích Havana là hành vi xâm phạm chủ quyền mang tính xâm lược và man rợ, không thể dung thứ dưới bất kỳ lý do nào. Ông yêu cầu Mỹ rút lại việc sử dụng vũ lực bất hợp pháp chống Cuba cùng mọi hình thức cưỡng ép đơn phương, gồm trừng phạt và phong tỏa, đồng thời cho rằng vụ việc cho thấy chủ quyền và an ninh của một nước sẽ sụp đổ nếu nước đó không có sức mạnh tự vệ trước cường quyền. Truyền thông Hàn Quốc ghi nhận ông Kim coi đây là lần thứ ba trong năm Mỹ sử dụng vũ lực chống một quốc gia có chủ quyền, sau Venezuela và Iran.",
-            "Đối với Hàn Quốc — thành viên G20 và là bên còn lại của bán đảo — thái độ của ông Kim hoàn toàn ngược lại. Ông gọi Hàn Quốc là đối tượng phải loại trừ vô điều kiện, nói công trình củng cố biên giới phía nam nhằm cắt đứt mọi liên hệ vĩnh viễn và khi hoàn thành sẽ giảm nguy cơ xung đột. Ông cũng cảnh báo sẽ hành động tự vệ nếu phía Nam can thiệp. Sự tương phản này cho thấy Bình Nhưỡng đang tách bạch rõ hai kênh: để ngỏ khả năng làm việc với Washington ở cấp lãnh đạo, nhưng đóng sập mọi triển vọng hòa giải liên Triều.",
-            "Kèm theo thông điệp ngoại giao là lời nhắc về sức mạnh quân sự. Ông Kim cho biết trong năm nay Triều Tiên đã triển khai các hệ thống tên lửa đạn đạo liên lục địa cơ động và ngầm tại ba khu vực để đối phó các mối đe dọa mới, và các đơn vị tên lửa chiến lược mới thành lập sẽ bắt đầu nhiệm vụ trực chiến từ tháng 1. Bức tranh tổng thể vì thế là một Triều Tiên vừa chìa tay về phía ông Trump, vừa củng cố kho vũ khí hạt nhân và biên giới với Hàn Quốc — một thế cân bằng quen thuộc, trong đó thiện cảm cá nhân được dùng làm đòn bẩy, còn điều kiện tiên quyết vẫn là Washington phải chấp nhận thực tế hạt nhân của Bình Nhưỡng."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thetimes.com/world/latin-america/article/cuba-un-us-strikes-attack-mike-waltz-s0s9wqwhg",
-              "ten": "The Times (Anh)"
-            },
-            {
-              "link": "https://clashreport.com/world/articles/kim-jong-un-sends-warm-message-to-trump-despite-cuba-strikes-se3v11yu6u",
-              "ten": "Clash Report (dẫn Yonhap)"
-            }
-          ],
-          "tieuDe": "Ông Kim Jong Un nói vẫn có thiện cảm với ông Trump, nhưng loại trừ hoàn toàn Hàn Quốc và lên án đòn đánh Cuba"
         }
       ]
     }
