@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "31/12/2026",
+  capNhat: "01/01/2027",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -12613,6 +12613,169 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "Skatteverket (Cơ quan Thuế Thụy Điển) — mức cơ sở thu nhập năm 2026 là 83.400 krona",
             "link": "https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.html"
+        }
+    ]
+},
+{
+    "id": "no-luat-dong-thuan-hiep-dam-2025",
+    "nuoc": "no",
+    "tieuDe": "Na Uy luật đồng thuận từ 01/07/2025: quan hệ không có đồng thuận bằng lời nói hoặc hành động là hiếp dâm, tối đa 6 năm tù; phớt lờ sự từ chối tối đa 10 năm",
+    "tomTat": "Storting (Quốc hội Na Uy) thông qua sửa đổi Chương 26 Bộ luật Hình sự vào tháng 06/2025, hiệu lực 01/07/2025: Điều 291 khoản 1 quy định quan hệ tình dục với người chưa đồng thuận bằng lời nói hoặc hành động là hiếp dâm, phạt tù tối đa 6 năm, kể cả khi không có bạo lực hay đe dọa và nạn nhân không nói \"không\". Khoản 2 giữ mức tối đa 10 năm cho bạo lực, đe dọa, phớt lờ biểu thị từ chối hoặc nạn nhân không thể chống cự; trường hợp tăng nặng Điều 293 tối đa 21 năm.",
+    "ngay": "01/01/2027",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Storting_building.jpg/960px-Storting_building.jpg",
+    "muc": [
+        {
+            "h": "Từ 01/07/2025: không đồng thuận là hiếp dâm, không cần bạo lực",
+            "p": [
+                "Reuters đưa tin ngày 06/06/2025 Quốc hội Na Uy thông qua luật tăng cường quy định về hiếp dâm bằng cách hình sự hóa quan hệ tình dục không có sự đồng thuận rõ ràng, gia nhập nhóm nước mở rộng định nghĩa tấn công tình dục. Tổ chức International IDEA ghi nhận Storting phê chuẩn sửa đổi Chương 26 Bộ luật Hình sự (tội phạm tình dục) ngày 20/06/2025 và luật có hiệu lực ngày 01/07/2025.",
+                "Trước sửa đổi, để kết tội hiếp dâm, cơ quan công tố phải chứng minh người phạm tội dùng bạo lực hoặc hành vi đe dọa, hoặc quan hệ với người không thể chống cự. Nay Điều 291 khoản 1 quy định: người quan hệ tình dục với người chưa đồng thuận bằng lời nói hoặc hành động bị phạt tù tối đa 6 năm. Đồng thuận có thể thể hiện bằng lời hoặc hành động, nhưng phải tồn tại; im lặng, đông cứng vì sợ hoặc không chống cự không phải là đồng thuận."
+            ]
+        },
+        {
+            "h": "Mức 10 năm: bạo lực, đe dọa, phớt lờ từ chối, nạn nhân không thể chống cự",
+            "p": [
+                "Điều 291 khoản 2 áp mức tù tối đa 10 năm cho bốn nhóm hành vi: dùng bạo lực hoặc hành vi đe dọa để quan hệ; quan hệ với người đã biểu thị bằng lời nói hoặc hành động là không muốn; quan hệ với người không thể chống cự hành vi, ví dụ đang ngủ hoặc bất tỉnh; và dùng bạo lực, đe dọa ép một người quan hệ với người khác.",
+                "Trường hợp tăng nặng thuộc Điều 293 với mức tối đa 21 năm tù. Điều 294 xử lý hiếp dâm do vô ý nghiêm trọng đối với hành vi ở khoản 2 Điều 291, tối đa 6 năm; theo văn bản, Điều 294 không áp dụng cho quy tắc đồng thuận mới ở khoản 1. Tòa Tối cao Na Uy cũng ghi nhận sửa đổi 01/07/2025 đã bãi bỏ mức án tối thiểu theo luật định đối với tấn công tình dục, để tòa cân nhắc hoàn cảnh từng vụ."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sp%C3%B8rretimen_i_Stortinget_22._november_2007.jpg/960px-Sp%C3%B8rretimen_i_Stortinget_22._november_2007.jpg"
+        },
+        {
+            "h": "Áp dụng cả trong hôn nhân, nhưng vẫn phải chứng minh tại tòa",
+            "p": [
+                "Quy tắc đồng thuận áp dụng cho mọi quan hệ tình dục, kể cả giữa người yêu, người sống chung và vợ chồng: đã quan hệ trước đây hoặc đang sống cùng nhau không có nghĩa là đồng thuận cho lần tiếp theo. Trọng tâm chuyển từ việc nạn nhân có chống cự hay không sang câu hỏi có đồng thuận hay không; nạn nhân không bắt buộc phải nói \"không\", đánh trả hay bỏ chạy.",
+                "Tuy vậy, tại tòa vẫn phải chứng minh không có đồng thuận và bị cáo hiểu điều đó, theo chuẩn chứng minh nghiêm ngặt của vụ án hình sự. Luật mới thay đổi hành vi nào bị coi là tội phạm, nhưng tự nó không thay đổi chất lượng điều tra."
+            ]
+        },
+        {
+            "h": "Quyền trợ giúp và số liệu báo cáo",
+            "p": [
+                "Người bị hiếp dâm ở Na Uy có quyền được 3 giờ tư vấn với luật sư miễn phí để cân nhắc việc tố cáo, không xét điều kiện thu nhập; nếu tố cáo, họ có quyền có luật sư bảo vệ quyền lợi cho bên bị hại. Trong tình huống nguy hiểm tức thì gọi 112; đường dây bạo lực và lạm dụng hoạt động suốt ngày đêm là 116 006; các trung tâm tấn công tình dục cung cấp hỗ trợ y tế và pháp y.",
+                "Theo số liệu Cơ quan Thống kê Na Uy (SSB) được Justice for All Norway dẫn lại, năm 2025 Na Uy ghi nhận 2.306 vụ hiếp dâm được báo cáo, trong đó 611 vụ liên quan trẻ dưới 14 tuổi. Bài viết tổng hợp từ Reuters, International IDEA, văn bản Điều 291–294 Bộ luật Hình sự qua Lovdata và Tòa Tối cao Na Uy, chỉ mang tính thông tin."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Reuters qua ThePrint, 06/06/2025 — Na Uy hình sự hóa quan hệ không đồng thuận rõ ràng, kể cả không bạo lực",
+            "link": "https://theprint.in/world/norway-outlaws-sex-without-consent-as-europe-strengthens-rape-laws/2650069/"
+        },
+        {
+            "ten": "International IDEA, tháng 06/2025 — Storting phê chuẩn 20/06/2025, tối đa 6 năm không đồng thuận, 10 năm khi phớt lờ từ chối, hiệu lực 01/07/2025",
+            "link": "https://www.idea.int/democracytracker/report/norway/june-2025"
+        },
+        {
+            "ten": "Justice for All Norway — Điều 291 khoản 1 tối đa 6 năm, khoản 2 tối đa 10 năm, Điều 293 tối đa 21 năm, Điều 294 tối đa 6 năm, quyền 3 giờ luật sư",
+            "link": "https://www.rettssikkerhet.org/english/nyheter/voldtekt-samtykke-ny-lov/"
+        },
+        {
+            "ten": "Tòa án Na Uy (domstol.no) — sửa đổi 01/07/2025 bãi bỏ án tối thiểu theo luật định với tấn công tình dục",
+            "link": "https://www.domstol.no/en/supremecourt/rulings/rulings-2026/supreme-court---criminal-cases/HR-2026-712-S/"
+        }
+    ]
+},
+{
+    "id": "dk-pha-thai-18-tuan-2025",
+    "nuoc": "dk",
+    "tieuDe": "Đan Mạch nâng phá thai theo yêu cầu từ 12 lên 18 tuần từ 01/06/2025: 15–17 tuổi không cần cha mẹ đồng ý, sau 18 tuần do hội đồng quốc gia quyết định",
+    "tomTat": "Đạo luật số 404 ngày 29/04/2025 sửa Luật Y tế Đan Mạch có hiệu lực 01/06/2025: phá thai theo yêu cầu của người mang thai được phép tới hết tuần thai thứ 18 thay vì 12 tuần như từ năm 1973, không cần nêu lý do. Người 15–17 tuổi không còn cần cha mẹ đồng ý. Sau tuần 18 phải có phép của Hội đồng Phá thai quốc gia (Abortnævnet) theo các căn cứ luật định; nguy hiểm tính mạng hoặc sức khỏe nghiêm trọng được xử lý ở mọi giai đoạn không cần phép hội đồng.",
+    "ngay": "01/01/2027",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Christiansborg_Slot_Copenhagen_2014_01.jpg/960px-Christiansborg_Slot_Copenhagen_2014_01.jpg",
+    "muc": [
+        {
+            "h": "Mốc 12 tuần từ năm 1973 được nâng lên 18 tuần",
+            "p": [
+                "Đan Mạch hợp pháp hóa phá thai theo yêu cầu từ 01/10/1973 với giới hạn 12 tuần. Cải cách mới được thỏa thuận chính trị ngày 03/05/2024, trình chính thức ngày 30/01/2025 và thông qua biểu quyết cuối tại Folketinget (Quốc hội) ngày 24/04/2025; Đạo luật số 404 ngày 29/04/2025 sửa Chương 25 Luật Y tế, có hiệu lực 01/06/2025.",
+                "Cơ quan Thống kê Đan Mạch (Statistics Denmark) xác nhận: theo luật phá thai mới hiệu lực 01/06/2025, phụ nữ được phá thai muộn hơn trong thai kỳ, tới hết tuần thai thứ 18, và người trẻ 15–17 tuổi được phá thai không cần cha mẹ đồng ý. Trong giới hạn 18 tuần (tức tới 17 tuần 6 ngày) không cần nêu lý do."
+            ]
+        },
+        {
+            "h": "15–17 tuổi tự quyết định, dưới 15 tuổi vẫn cần cha mẹ",
+            "p": [
+                "Trước cải cách, phá thai là ngoại lệ: dù luật Đan Mạch nói chung cho phép trẻ từ 15 tuổi đồng ý với thủ thuật y tế, riêng phá thai vẫn cần cha mẹ đồng ý tới 18 tuổi. Từ 01/06/2025, tuổi không cần cha mẹ đồng ý hạ từ 18 xuống 15, khớp với tuổi tự chủ y tế chung. Trẻ dưới 15 tuổi vẫn cần sự đồng ý của cha mẹ theo quy định chung."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Danish_parlement_in_Copenhagen.JPG/960px-Danish_parlement_in_Copenhagen.JPG"
+        },
+        {
+            "h": "Sau 18 tuần: một hội đồng quốc gia thay năm hội đồng vùng",
+            "p": [
+                "Sau hết tuần 18, phá thai cần phép của Hội đồng Phá thai quốc gia Abortnævnet, với quyền kháng cáo lên Abortankenævnet; năm hội đồng vùng trước đây bị thay bằng một hội đồng quốc gia để quyết định thống nhất trên cả nước. Căn cứ cấp phép theo Điều 94 Luật Y tế gồm: mang thai, sinh con hoặc nuôi con gây hại nghiêm trọng cho sức khỏe thể chất, tinh thần; thai do hiếp dâm hoặc tội phạm tình dục khác; nguy cơ nghiêm trọng thai nhi mắc rối loạn thể chất, tinh thần nặng; và hoàn cảnh xã hội khiến việc mang thai, sinh con hoặc chăm sóc trẻ là gánh nặng nghiêm trọng không thể khắc phục bằng cách khác.",
+                "Hướng dẫn y tế Đan Mạch coi thai có khả năng sống được từ khoảng tuần 23+0; sau mốc này, phép phá thai chỉ được cấp khi có nguy cơ đáng kể trẻ mắc bệnh nghiêm trọng do yếu tố di truyền, bệnh, dị tật hoặc phơi nhiễm có hại. Riêng trường hợp cần thiết để tránh nguy hiểm tính mạng hoặc suy giảm nghiêm trọng sức khỏe người mang thai, phá thai được phép ở mọi giai đoạn mà không cần phép hội đồng."
+            ]
+        },
+        {
+            "h": "Tiếp cận miễn phí và ý nghĩa của cải cách",
+            "p": [
+                "Statistics Denmark nêu luật pháp Đan Mạch bảo đảm tiếp cận đầy đủ, bình đẳng tới dịch vụ chăm sóc sức khỏe sinh sản, trong đó có phá thai miễn phí. Nghiên cứu chính sách công bố trên PubMed ghi nhận cải cách 2025 mở rộng giới hạn phá thai theo yêu cầu từ 12 lên 18 tuần là thay đổi lớn nhất của khung pháp lý phá thai Đan Mạch trong nhiều thập kỷ.",
+                "Bài viết tổng hợp từ Statistics Denmark, văn bản Đạo luật 404/2025 qua cơ sở dữ liệu pháp luật y tế HBTO và nghiên cứu chính sách trên PubMed, chỉ mang tính thông tin, không phải tư vấn y tế hay pháp lý."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Statistics Denmark (dst.dk) — luật phá thai mới hiệu lực 01/06/2025 tới hết tuần 18, 15–17 tuổi không cần cha mẹ đồng ý, phá thai miễn phí",
+            "link": "https://www.dst.dk/en/Statistik/temaer/SDG/globale-verdensmaal/05-ligestilling-mellem-koennene/delmaal-06/indikator-2"
+        },
+        {
+            "ten": "HBTO — Đạo luật 404 ngày 29/04/2025 sửa Chương 25 Luật Y tế, Abortnævnet cấp phép sau 18 tuần, Điều 94, nguy hiểm tính mạng không cần phép",
+            "link": "https://hbto.euclid.int/country/?c=dk"
+        },
+        {
+            "ten": "Nghiên cứu chính sách trên PubMed — cải cách 2025 nâng giới hạn phá thai theo yêu cầu từ 12 lên 18 tuần",
+            "link": "https://pubmed.ncbi.nlm.nih.gov/43138882/"
+        }
+    ]
+},
+{
+    "id": "fi-quoc-tich-8-nam-thi-xa-hoi-2027",
+    "nuoc": "fi",
+    "tieuDe": "Phần Lan siết quốc tịch ba giai đoạn: cư trú 8 năm từ 01/10/2024, trợ cấp tối đa 3 tháng trong 2 năm từ 17/12/2025, thi kiến thức xã hội cho hồ sơ từ 01/03/2027",
+    "tomTat": "Luật Quốc tịch Phần Lan được siết theo ba đợt: từ 01/10/2024 thời gian cư trú nói chung tăng từ 5 lên 8 năm hợp pháp có giấy phép, vắng mặt tổng cộng tối đa 365 ngày; từ 17/12/2025 người nộp đơn không được nhận trợ cấp thất nghiệp hoặc trợ giúp xã hội quá 3 tháng trong 2 năm; sửa đổi hiệu lực 01/01/2027 thêm yêu cầu kiến thức xã hội, áp dụng cho hồ sơ nộp từ 01/03/2027 với người 18–64 tuổi, chứng minh bằng kỳ thi quốc tịch trắc nghiệm hoặc bằng cấp tiếng Phần Lan, Thụy Điển.",
+    "ngay": "01/01/2027",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Eduskuntatalo_20211025.jpg/960px-Eduskuntatalo_20211025.jpg",
+    "muc": [
+        {
+            "h": "Giai đoạn một từ 01/10/2024: cư trú 5 lên 8 năm",
+            "p": [
+                "Cơ quan Di trú Phần Lan (Migri) cho biết Luật Quốc tịch được sửa đổi ngày 01/10/2024 và hướng dẫn mới áp dụng cho hồ sơ nộp từ ngày này; hồ sơ nộp trước đó xét theo luật cũ (5 năm cư trú liên tục hoặc 7 năm tích lũy với 2 năm cuối liên tục). Theo luật mới, người nộp đơn phải đang sống ở Phần Lan, đã sống ở Phần Lan 8 năm qua và toàn bộ thời gian cư trú phải hợp pháp, có giấy phép; khoảng trống giữa các giấy phép không được tính.",
+                "Trong thời gian cư trú yêu cầu, tổng số ngày ở nước ngoài được chấp nhận tối đa 365 ngày, trong đó tối đa 90 ngày thuộc năm ngay trước khi nộp hồ sơ; ngày rời đi và ngày trở về được tính là ngày cư trú. Ở nước ngoài liên tục 5 năm thì thời gian cư trú coi như bị gián đoạn và đếm lại từ đầu. Một số trường hợp được rút ngắn, ví dụ 5 năm khi đạt yêu cầu ngôn ngữ, là vợ/chồng công dân Phần Lan hoặc không quốc tịch, và 2 năm cho công dân Bắc Âu, theo tổng hợp của KPMG và các hướng dẫn pháp lý."
+            ]
+        },
+        {
+            "h": "Giai đoạn hai từ 17/12/2025: trợ cấp tối đa 3 tháng trong 2 năm",
+            "p": [
+                "Từ 17/12/2025, yêu cầu nguồn sinh sống đầy đủ được lượng hóa rõ: người nộp đơn không được nhận trợ cấp thất nghiệp hoặc trợ giúp xã hội quá 3 tháng cộng dồn trong 2 năm qua. Trợ cấp thất nghiệp gồm trợ cấp thị trường lao động, trợ cấp thất nghiệp cơ bản, trợ cấp an sinh xã hội chung và trợ cấp theo thu nhập; trợ giúp xã hội gồm trợ giúp cơ bản do Kela chi trả cho người nộp đơn hoặc vợ/chồng, bạn đời, cùng trợ giúp bổ sung, phòng ngừa của khu vực phúc lợi.",
+                "Thu nhập phải hợp pháp và đủ sống; chỉ nhận trợ cấp nhà ở chung thì không được coi là đủ nếu không có nguồn thu khác. Người nộp đơn phải khai các nguồn thu ở Phần Lan trong 2 năm qua. KPMG ghi nhận giai đoạn hai cũng siết tiêu chí nhập tịch khác và quy định mất quốc tịch."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Eduskunta_istuntosali.jpg/960px-Eduskunta_istuntosali.jpg"
+        },
+        {
+            "h": "Ngôn ngữ vẫn bắt buộc: tiếng Phần Lan hoặc Thụy Điển mức B1",
+            "p": [
+                "Ngoài cư trú và sinh sống, người xin quốc tịch phải có kỹ năng tiếng Phần Lan hoặc tiếng Thụy Điển ít nhất mức đạt yêu cầu, cả nói và viết, chứng minh trước khi nộp hồ sơ. Một cách chứng minh là kỳ thi YKI: đạt ít nhất điểm 3 ở bậc trung cấp, tương đương mức B1 khung CEFR, với một phần thi nói và một phần thi viết theo tổ hợp được chấp nhận.",
+                "Miễn trừ ngôn ngữ rất hiếm, chỉ xét vì tuổi từ 65, sức khỏe, mù chữ khi tới Phần Lan lúc trưởng thành hoặc lý do rất nghiêm trọng khác; sống lâu ở Phần Lan hay gia đình đã có quốc tịch không phải căn cứ miễn trừ."
+            ]
+        },
+        {
+            "h": "Giai đoạn ba: thi kiến thức xã hội cho hồ sơ từ 01/03/2027",
+            "p": [
+                "Migri thông báo Quốc hội Phần Lan đã thông qua sửa đổi Luật Quốc tịch, hiệu lực 01/01/2027 và áp dụng cho hồ sơ nộp từ 01/03/2027; giai đoạn chuyển tiếp 01/01–28/02/2027 giúp người nộp đơn có thời gian chuẩn bị, hồ sơ nộp chậm nhất 28/02/2027 qua Enter Finland hoặc tại điểm dịch vụ Migri vẫn xét theo luật hiện hành, kể cả khi lịch hẹn xác minh danh tính rơi sau ngày đó.",
+                "Yêu cầu kiến thức xã hội áp dụng cho người 18–64 tuổi: đạt bằng cách đỗ kỳ thi quốc tịch, hoặc có bằng tốt nghiệp trung học phổ thông tiếng Phần Lan, Thụy Điển, hoặc bằng đại học, đại học ứng dụng, tiến sĩ tại Phần Lan bằng tiếng Phần Lan hoặc Thụy Điển. Kỳ thi làm trên máy tại địa điểm thi, bằng tiếng Phần Lan hoặc Thụy Điển, dạng trắc nghiệm về luật cơ bản, quyền cơ bản và nhân quyền, bình đẳng gồm bình đẳng giới, lịch sử và văn hóa Phần Lan; đỗ khi đa số câu trả lời đúng. Tài liệu học được công bố công khai trước kỳ thi đầu tiên, dự kiến tháng 03/2027. Miễn trừ có thể xét vì sức khỏe, khuyết tật hoặc lý do rất nghiêm trọng; bố trí đặc biệt như thêm thời gian hoặc thi miệng cũng có thể được yêu cầu.",
+                "Bài viết tổng hợp từ Migri và KPMG, chỉ mang tính thông tin; người nộp đơn nên kiểm tra điều kiện hiện hành trên migri.fi trước khi nộp vì nộp khi chưa đủ điều kiện có thể bị quyết định từ chối."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Migri (Cơ quan Di trú Phần Lan) — cư trú 8 năm từ 01/10/2024, vắng tối đa 365/90 ngày, sinh sống từ 17/12/2025 tối đa 3 tháng trợ cấp/2 năm, ngôn ngữ B1, thi xã hội từ 01/03/2027",
+            "link": "https://migri.fi/en/information-on-finnish-citizenship"
+        },
+        {
+            "ten": "Migri, 17/06/2026 — thi quốc tịch: luật hiệu lực 01/01/2027, áp hồ sơ từ 01/03/2027, tuổi 18–64, chuyển tiếp tới 28/02/2027",
+            "link": "https://migri.fi/en/-/finland-to-introduce-citizenship-test-as-changes-to-citizenship-act-take-effect-on-1-january-2027"
+        },
+        {
+            "ten": "KPMG, 2026 — cải cách quốc tịch Phần Lan ba giai đoạn: 10/2024 cư trú 8 năm, 12/2025 sinh sống, 01/2027 kiến thức xã hội",
+            "link": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-231.html"
         }
     ]
 }
