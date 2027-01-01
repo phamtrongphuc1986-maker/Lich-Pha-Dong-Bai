@@ -5,12 +5,36 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Sáu 01/01/2027 — bản tin sáng",
+  "capNhat": "Thứ Sáu 01/01/2027 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Ukraine cho biết Nga đã làm 6 dân thường thiệt mạng và 15 người bị thương kể từ khi lệnh ngừng bắn năm mới bắt đầu ngày 30/12, Bộ Tổng tham mưu Ukraine thông báo ngày 01/01. Tính tới 06h00 GMT ngày đầu năm, quân đội Ukraine ghi nhận 4.681 vụ tấn công bằng máy bay không người lái, 990 vụ pháo kích và 55 hành động tấn công trên bộ trong thời gian ngừng bắn — tổng cộng 5.726 lần vi phạm theo cách đếm của Kyiv tính tới 08h00 giờ địa phương. Lực lượng Ukraine nói họ tuân thủ ngừng bắn và chỉ đẩy lùi các đợt tấn công vào vị trí của mình.",
+            "Các quan chức khu vực xác nhận một phần thương vong: tỉnh Donetsk ghi nhận ba người chết và sáu người bị thương, còn tại thành phố Kharkiv một thiếu niên 16 tuổi thiệt mạng trong vụ tấn công bằng máy bay không người lái ngày 31/12, hai người khác bị thương. Nga bác bỏ cáo buộc vi phạm, nói hôm 31/12 rằng họ tuân thủ thỏa thuận và cáo buộc Ukraine vi phạm ở nhiều khu vực dọc chiến tuyến — hai phía tiếp tục đổ lỗi cho nhau như mọi đợt ngừng bắn ngắn trước đây.",
+            "Đây là giai đoạn thứ hai trong chuỗi ba đợt ngừng bắn ngắn quanh dịp lễ cuối năm do Mỹ làm trung gian: đợt Giáng sinh 23–25/12, đợt năm mới từ 23h01 ngày 30/12 giờ Kyiv tới 23h01 ngày 01/01, và một đợt nữa dự kiến 06–08/01 nhân Giáng sinh Chính thống giáo. Ngay trước mỗi đợt, Nga đều mở các cuộc tấn công lớn vào hạ tầng năng lượng Ukraine, gây mất điện trên diện rộng và gián đoạn nước, sưởi ấm — Kyiv cho rằng Moscow cố tình tước đi sự yên tĩnh của người dân trong dịp lễ và phá hoại nỗ lực ngoại giao.",
+            "Con số 5.726 lần vi phạm cần được đọc đúng bản chất: đây là thống kê của một bên tham chiến, chưa được kiểm chứng độc lập, và phần lớn là các vụ máy bay không người lái quy mô nhỏ dọc chiến tuyến chứ không phải các đợt oanh kích lớn vào thành phố. Tuy vậy, sáu dân thường thiệt mạng trong một lệnh ngừng bắn vẫn là bằng chứng cho thấy thỏa thuận chỉ giảm cường độ chứ không dừng được giao tranh.",
+            "Lệnh ngừng bắn hết hạn lúc 21h01 GMT tối 01/01. Câu hỏi cho những ngày tới là liệu đợt ngừng bắn 06–08/01 có diễn ra như dự kiến hay không, và liệu chuỗi thỏa thuận ngắn này có mở đường cho một lệnh ngừng bắn dài hơn trong năm 2027 hay chỉ là khoảng lặng lễ hội trước khi chiến sự trở lại cường độ cũ."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
+              "ten": "Kyiv Independent"
+            },
+            {
+              "link": "https://www.straitstimes.com/world/europe/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
+              "ten": "The Straits Times"
+            }
+          ],
+          "tieuDe": "Ukraine nói Nga vi phạm ngừng bắn năm mới 5.726 lần, 6 dân thường thiệt mạng, lệnh ngừng bắn hết hạn tối 01/01"
+        },
         {
           "baiViet": [
             "Tổng thống Mỹ Donald Trump đã ký tuyên bố áp thuế nhập khẩu 15% đối với đồng tinh luyện từ ngày 01/01/2027 và tăng lên 30% từ ngày 01/01/2028, khép lại nhiều tháng đồn đoán liệu Washington có thực thi mức thuế đã đe dọa hay không. Tuyên bố, công bố tối 30/12 theo giờ Mỹ, dựa trên Điều 232 của Đạo luật Mở rộng Thương mại 1962 về an ninh quốc gia, sau cuộc điều tra Bộ Thương mại khởi động từ tháng 2/2025; Bộ trưởng Thương mại Howard Lutnick khuyến nghị lộ trình thuế hai nấc để buộc năng lực luyện đồng trong nước mở rộng nhanh hơn và giảm phụ thuộc nguồn cung nước ngoài.",
@@ -58,31 +82,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Iran nói 7 tàu dầu bốc cháy vì trúng thủy lôi ở Hormuz, nâng tổng số hai đêm lên 13 tàu, chưa được kiểm chứng độc lập"
-        },
-        {
-          "baiViet": [
-            "Chỉ vài giờ trước khi lệnh ngừng bắn dịp năm mới có hiệu lực tối 30/12, các đợt không kích của Nga đã khiến phần lớn thủ đô Kyiv mất điện. Công ty điện lực DTEK và chính quyền quân sự thành phố cho biết 7 trong 10 quận của Kyiv bị cắt điện, trong khi Tổng thống Volodymyr Zelenskiy nói hơn 420.000 gia đình trên khắp nhiều vùng vẫn chưa có ánh sáng sau đòn đánh.",
-            "Theo phía Ukraine, Nga đã dùng khoảng 55 tên lửa — gồm 15 tên lửa đạn đạo, trong đó có Kinzhal, và tới 40 tên lửa hành trình — cùng khoảng 350 drone tấn công, phần lớn là drone phản lực. Mục tiêu chính, theo ông Zelenskiy, là hạ tầng năng lượng, sưởi ấm và cấp nước; Bộ Quốc phòng Nga thì nói đã đánh các mục tiêu quân sự và năng lượng, gồm nơi lắp ráp, lưu trữ drone ở Kyiv.",
-            "Hậu quả lan rộng ngoài thủ đô: cắt điện khẩn cấp được áp dụng ở Kyiv và chín vùng khác, nước sinh hoạt ở một số nơi bị gián đoạn, và tại thành phố Kryvyi Rih, 223 thợ mỏ bị mắc kẹt dưới lòng đất khi toàn thành phố mất điện. Ở Boryspil, ngoại ô Kyiv, một người thiệt mạng và một người bị thương khi một nhà kho trúng đòn và bốc cháy; tại Kyiv, nhiều người bị thương, trong đó có một bé gái 14 tuổi.",
-            "Đòn đánh diễn ra đúng lúc hai bên bắt đầu đợt trao đổi tù binh lớn: 350 tù binh mỗi phía đã được trao trong ngày 30/12 tại Belarus, với sự trung gian của Mỹ và Các Tiểu vương quốc Ả Rập Thống nhất, và một đợt tương tự dự kiến ngày 31/12, hoàn tất tổng cộng 1.400 người trong hai ngày. Đây là đợt trao đổi lớn nhất của cuộc chiến gần năm năm, với hơn 3.400 tù binh được trao riêng trong tháng 12.",
-            "Lệnh ngừng bắn 48 giờ dịp năm mới — đợt thứ hai trong ba đợt ngừng bắn lễ hội do Mỹ làm trung gian — dự kiến bắt đầu lúc 21 giờ GMT ngày 30/12 và kéo dài tới 2/1, tiếp nối đợt ngừng bắn Giáng sinh tuần trước; một đợt nữa dự kiến từ 6 đến 8/1 dịp Giáng sinh Chính thống giáo. Song song, Điện Kremlin cho biết một vòng đàm phán hòa bình mới do Mỹ điều phối có thể diễn ra tại Abu Dhabi ngay trong tháng 1.",
-            "Hình ảnh hai mặt của ngày 30/12 — tù binh trở về nhà trong lúc lưới điện bị đánh sập — cho thấy các khoảng lặng nhân đạo vẫn chưa chạm tới logic của chiến tranh hạ tầng. Với người dân Kyiv, câu hỏi trước mắt không phải bàn đàm phán ở Abu Dhabi mà là điện và sưởi có trở lại kịp trước đêm giao thừa hay không."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/most-kyiv-without-electricity-after-russian-strikes-officials-say-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://aapnews.aap.com.au/news/russia-cuts-power-in-ukraine-ahead-of-prisoner-swap",
-              "ten": "AAP (dẫn AP)"
-            },
-            {
-              "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-              "ten": "Al Jazeera"
-            }
-          ],
-          "tieuDe": "Nga đánh hạ tầng năng lượng Ukraine trước ngừng bắn năm mới, phần lớn Kyiv mất điện, hơn 420.000 hộ không có ánh sáng"
         }
       ]
     },
@@ -90,6 +89,30 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Giới giao dịch tại Mỹ bước vào năm 2027 với kỳ vọng Cục Dự trữ Liên bang (Fed) sẽ tăng tốc chống lạm phát: ba đợt tăng lãi suất, mỗi đợt 0,25 điểm phần trăm, có khả năng diễn ra ngay trong nửa đầu năm, theo định giá trên thị trường hợp đồng tương lai ngày 31/12. Các đợt tăng được kỳ vọng vào tháng 1 và tháng 3, đợt thứ ba vào tháng 6 ngày càng khả thi — một kịch bản ngược hẳn với kỳ vọng cắt giảm lãi suất mà thị trường từng đặt ra trước khi các cuộc tấn công quân sự của Mỹ và Israel vào Iran cuối tháng 2/2026 đẩy giá năng lượng lên và làm lạm phát tăng trở lại.",
+            "Số liệu nền tảng giải thích sự cứng rắn này: chỉ số giá chi tiêu tiêu dùng cá nhân lõi — thước đo lạm phát Fed ưa dùng, loại trừ thực phẩm và năng lượng — tăng 3,4% trong 12 tháng tính tới tháng 11, vẫn xa mục tiêu 2%. Trong khi đó thất nghiệp giảm xuống 4% trong tháng 12 và số đơn xin trợ cấp thất nghiệp ở mức thấp nhất hơn 50 năm, cho thấy thị trường lao động đủ ổn định để Fed tập trung vào ổn định giá. Fed đã tăng lãi suất lần thứ hai và cuối cùng của năm 2026 trong tháng 12, đưa biên độ lãi suất điều hành lên 4,00–4,25%, và gần như mọi nhà hoạch định chính sách đều cho rằng cần ít nhất hai đợt tăng nữa trong 2027.",
+            "Biên bản cuộc họp tháng 12 công bố ngày 30/12 cho thấy đa số vững chắc các quan chức Fed thấy cần tăng thêm trong 2027, một vài người sẵn sàng tăng mạnh hơn 0,25 điểm nếu lạm phát không tiến triển thuyết phục về phía 2%. Hệ quả trên thị trường tiền tệ là rõ ràng: chỉ số đô la Mỹ khép lại 2026 với mức tăng khoảng 9%, năm mạnh nhất kể từ 2015, đồng euro mất gần 10% và đồng yên Nhật trượt qua mốc 160 yên đổi một đô la — vùng từng khiến Tokyo phải can thiệp.",
+            "Không phải ai cũng đồng tình: một số nhà kinh tế cảnh báo tăng lãi suất thêm có thể làm tổn thương tăng trưởng và buộc Fed đảo chiều, nhất là khi chi tiêu vốn cho trí tuệ nhân tạo được dự báo chậm lại và một số giá cả, kể cả năng lượng, có dấu hiệu hạ nhiệt. Khảo sát các công ty môi giới cuối năm cho thấy phần lớn dự báo ít nhất một đợt tăng trong tháng 1, nhưng vẫn có ngoại lệ như Goldman Sachs và Citigroup kỳ vọng cắt giảm vào nửa cuối năm.",
+            "Hai mốc dữ liệu đầu năm sẽ quyết định nhịp độ: báo cáo việc làm tháng 12 công bố ngày 08/01 và chỉ số giá tiêu dùng ngày 13/01, trước cuộc họp Fed cuối tháng 1. Với các nước G7 còn lại và thị trường mới nổi, một Fed tăng lãi suất ba lần đồng nghĩa đồng đô la mạnh kéo dài, chi phí vay bằng đô la cao hơn và sức ép lên các đồng tiền yếu — biến số tài chính lớn nhất của quý đầu năm 2027."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
+              "ten": "Reuters (đồng đô la)"
+            },
+            {
+              "link": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+              "ten": "Reuters (Wall Street tuần tới)"
+            }
+          ],
+          "tieuDe": "Giới giao dịch đặt cược Fed tăng lãi suất ba lần trước tháng 6/2027 khi lạm phát Mỹ vẫn ở 3,4%, đồng đô la mạnh nhất từ 2015"
+        },
         {
           "baiViet": [
             "Số người di cư vượt eo biển Manche bằng thuyền nhỏ từ châu Âu lục địa vào Anh trong năm 2026 giảm xuống mức thấp nhất trong sáu năm, chính phủ Anh công bố ngày 31/12. Dữ liệu Bộ Nội vụ Anh tính tới hết 30/12 ghi nhận 25.636 người đến bằng thuyền nhỏ trong năm, giảm mạnh so với 41.472 người năm 2025 và đỉnh 45.774 người năm 2022; chính phủ Anh nói con số năm nay thấp hơn cả năm 2021 khoảng 10% và ít hơn năm ngoái trên 15.000 người, tương đương giảm 38% chỉ trong một năm.",
@@ -137,31 +160,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Thủ tướng Đức Merz kêu gọi người dân giữ niềm tin trong thông điệp năm mới, cam kết cải cách hưu trí, y tế và tiếp tục ủng hộ Ukraine"
-        },
-        {
-          "baiViet": [
-            "Chính phủ Ý ngày 30/12 cho biết các vụ tấn công mạng ở nước này đã tăng hơn mười lần trong quý cuối năm 2026 so với cùng kỳ năm trước, với ngân hàng, công ty năng lượng và viễn thông nằm trong nhóm mục tiêu chính. Từ 1/10 đến 28/12, Ý ghi nhận 1.422 sự cố mạng có hậu quả được xác nhận, so với chỉ 137 vụ cùng kỳ năm 2025.",
-            "Riêng tuần Giáng sinh, từ 23 đến 28/12, đã có 101 sự cố được xác nhận, so với 6 vụ một năm trước — con số được công bố sau cuộc họp khẩn tại Palazzo Chigi do Thứ trưởng Alfredo Mantovano, trợ lý thân cận của Thủ tướng Giorgia Meloni phụ trách tình báo, chủ trì cùng cơ quan an ninh mạng quốc gia và các cơ quan tình báo. Cơ quan an ninh mạng Ý trước đó đã cảnh báo rủi ro tăng cao trong kỳ nghỉ lễ.",
-            "Ở một mặt trận khác, cơ quan bảo vệ dữ liệu của Ý cho biết từ đầu tháng 11 đã nhận hơn 2.500 thông báo rò rỉ dữ liệu, vượt tổng số của cả năm 2025; một số tổng hợp từ tuyên bố của cơ quan này đưa con số lên trên 2.800 vụ. Hai con số thuộc hai hệ thống đếm khác nhau — sự cố gây hậu quả và thông báo rò rỉ dữ liệu cá nhân — nên không thể cộng gộp.",
-            "Một vụ việc cụ thể cho thấy rủi ro nằm ở nhà cung cấp bên thứ ba: hàng chục công ty tài chính Ý bị ảnh hưởng bởi vụ tấn công vào Xchanging Italy, nhà cung cấp dịch vụ công nghệ thông tin dùng chung, xảy ra khoảng cuối tháng 9 đầu tháng 10 nhưng chỉ gần đây mới thông báo cho khách hàng rằng dữ liệu đã bị đánh cắp. Các đơn vị bị ảnh hưởng gồm hoạt động tại Ý của Deutsche Bank và Eurizon của Intesa Sanpaolo, theo các nguồn tin và tài liệu công ty.",
-            "Giới chức Ý bày tỏ đặc biệt quan ngại về tính chất mục tiêu: ngân hàng, bảo hiểm, năng lượng, viễn thông và nhà cung cấp công nghệ thông tin cho khu vực tài chính. Một nguồn tin tình báo nói người dân không được khuyến cáo rút tiền mặt khỏi tài khoản, trong khi các ngân hàng trên thế giới cũng đang siết chặt phòng thủ sau làn sóng tấn công dịp cuối năm; ngân hàng lớn nhất Malta, Bank of Valletta, chỉ mới khôi phục một phần dịch vụ hôm 30/12 sau một vụ tấn công bị nghi ngờ.",
-            "Với Ý — thành viên G7 — đợt tăng vọt này đặt an ninh mạng ngang hàng các rủi ro hạ tầng truyền thống: khi một nhà cung cấp dùng chung bị xuyên thủng, hậu quả lan sang hàng chục tổ chức tài chính cùng lúc. Chính phủ chưa nêu tên thủ phạm, và một số quan chức châu Âu nghi ngờ Nga đứng sau chiến dịch gây rối các nước ủng hộ Ukraine, điều Moskva bác bỏ và Ý nói chưa có bằng chứng."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
-              "ten": "Reuters (vụ Xchanging Italy)"
-            },
-            {
-              "link": "https://www.channelnewsasia.com/business/italy-cyberattacks-surge-banks-energy-it-firms-6743481",
-              "ten": "Channel NewsAsia (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Ý ghi nhận 1.422 vụ tấn công mạng gây hậu quả trong quý cuối năm, tăng hơn mười lần, ngân hàng và năng lượng là mục tiêu chính"
         }
       ]
     },
@@ -169,6 +167,30 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Xuất khẩu của Hàn Quốc trong tháng 12/2026 tăng 103,3% so với cùng kỳ năm trước, đạt mức kỷ lục 141,3 tỷ USD trong một tháng, Bộ Thương mại, Công nghiệp và Tài nguyên Hàn Quốc công bố ngày 01/01. Đây là tháng tăng trưởng thứ 19 liên tiếp kể từ tháng 6/2025 và vượt xa dự báo trung vị 87,9% của giới kinh tế. Nhập khẩu tăng 39% lên 79,72 tỷ USD, đưa thặng dư thương mại tháng 12 lên 61,58 tỷ USD — cũng là mức kỷ lục, vượt kỷ lục cũ lập ngay tháng 11 trước đó.",
+            "Động lực gần như hoàn toàn đến từ bán dẫn: xuất khẩu chip tăng 258,5% lên 74,45 tỷ USD trong tháng, mức kỷ lục cho một mặt hàng, nhờ nhu cầu đầu tư hạ tầng trí tuệ nhân tạo và việc người mua tích trữ lại hàng. Doanh số máy tính tăng 421,9% theo nhu cầu máy chủ AI, thép và máy móc cũng tăng theo xây dựng trung tâm dữ liệu, trong khi tấm nền hiển thị và thiết bị truyền thông không dây giảm vì giá chip nhớ cao đè lên nhu cầu. Theo thị trường, xuất khẩu sang Mỹ tăng 163% lên 32,44 tỷ USD, sang Trung Quốc tăng 146,7% lên 31,98 tỷ USD, sang Đông Nam Á tăng 111%.",
+            "Tính cả năm 2026, xuất khẩu Hàn Quốc tăng 68,2% lên 1.190 tỷ USD — mức tăng hằng năm lớn nhất kể từ năm 1973, sau mức tăng chỉ 3,8% của năm 2025. Đây là lần đầu tiên xuất khẩu năm của Hàn Quốc vượt mốc 1.000 tỷ USD, đưa nước này thành quốc gia thứ tư đạt cột mốc đó sau Mỹ, Trung Quốc và Đức, đồng thời nhiều khả năng là nước xuất khẩu lớn thứ tư thế giới trong năm. Thặng dư thương mại cả năm đạt 404,8 tỷ USD, gấp hơn bốn lần kỷ lục cũ 95,2 tỷ USD năm 2017; riêng thặng dư với Mỹ là 144,4 tỷ USD, hơn gấp đôi kỷ lục năm 2024.",
+            "Bộ Thương mại Hàn Quốc vẫn cảnh báo năm 2027 nhiều thách thức: chủ nghĩa bảo hộ gia tăng ở Mỹ và Liên minh châu Âu, chuỗi cung ứng toàn cầu tái sắp xếp và bất ổn địa chính trị. Bộ trưởng Công nghiệp Kim Jung-kwan nói chính phủ sẽ giữ lợi thế công nghệ bán dẫn đồng thời nuôi dưỡng động lực xuất khẩu mới như hàng tiêu dùng Hàn Quốc để giảm phụ thuộc vào một số ít mặt hàng — một thừa nhận rằng chip chiếm khoảng 45% tổng xuất khẩu là sức mạnh cũng là rủi ro tập trung.",
+            "Hàn Quốc là phong vũ biểu của thương mại toàn cầu trong G20, nên con số tháng 12 cho thấy chu kỳ đầu tư AI vẫn đang kéo thương mại thế giới đi lên bước vào 2027. Số liệu hải quan 10 ngày đầu tháng 1, công bố tuần thứ hai của tháng, sẽ là tín hiệu đầu tiên liệu nhịp kỷ lục này có giữ được sang năm mới hay chỉ là đỉnh của một chu kỳ tích trữ."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://en.yna.co.kr/view/AEN20270101001453320",
+              "ten": "Yonhap"
+            },
+            {
+              "link": "https://www.koreaherald.com/article/10985947",
+              "ten": "The Korea Herald"
+            }
+          ],
+          "tieuDe": "Xuất khẩu Hàn Quốc tháng 12/2026 tăng hơn gấp đôi lên kỷ lục 141,3 tỷ USD nhờ chip AI, cả năm vượt 1.000 tỷ USD lần đầu tiên"
+        },
         {
           "baiViet": [
             "Trung Quốc sẽ điều chỉnh trọng số các đồng tiền trong rổ CFETS của nhân dân tệ năm 2027, với euro lần đầu vượt đô la Mỹ thành đồng tiền có trọng số lớn nhất trong rổ, Hệ thống Giao dịch Ngoại hối Trung Quốc (CFETS) thông báo ngày 31/12. Từ ngày 01/01/2027, CFETS — đơn vị thuộc ngân hàng trung ương Trung Quốc — giảm trọng số của nhiều đồng tiền chủ chốt gồm đô la Mỹ, đồng thời tăng trọng số của euro, yên Nhật, won Hàn Quốc và đô la Hồng Kông.",
@@ -216,31 +238,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Xe buýt du lịch lao xuống vực ở miền đông Thổ Nhĩ Kỳ rạng sáng cuối năm, 23 người chết, 25 người bị thương"
-        },
-        {
-          "baiViet": [
-            "Ngày 30/12, Tổng thống Brazil Luiz Inacio Lula da Silva công bố thêm một nhóm bộ trưởng sẽ phục vụ trong chính phủ mới bắt đầu từ tháng 1, khi nhiệm kỳ thứ tư không liên tiếp của ông chính thức khởi động. Danh sách gồm các vị trí môi trường, nông nghiệp, công nghiệp và thương mại, quan hệ thể chế và tư pháp, trong lúc Bộ trưởng Kế hoạch Bruno Moretti được giữ lại.",
-            "Đáng chú ý nhất là ghế môi trường: ông Jorge Viana được chọn thay ông Joao Paulo Capobianco, bất chấp lời kêu gọi từ các tổ chức môi trường, người dân và nhiều nhân vật nổi tiếng muốn đưa bà Marina Silva — gương mặt khí hậu được quốc tế biết đến — trở lại vị trí này. Ông Viana, kỹ sư lâm nghiệp và chính trị gia kỳ cựu của Đảng Lao động, từng là thống đốc bang Amazon Acre giai đoạn 1999–2007 và thượng nghị sĩ từ 2011 đến 2019.",
-            "Các vị trí còn lại gồm nghị sĩ Domingos Neto làm bộ trưởng nông nghiệp thay ông Andre de Paula; nghị sĩ Aguinaldo Ribeiro phụ trách công nghiệp và thương mại thay ông Marcio Elias Rosa; nghị sĩ Isnaldo Bulhoes phụ trách quan hệ thể chế thay ông Jose Guimaraes; và ông Marco Aurelio de Carvalho làm bộ trưởng tư pháp — vai trò mới sau khi Bộ Tư pháp và An ninh Công cộng được tách ra.",
-            "Lựa chọn ông Viana được cho là quyết định cá nhân của ông Lula, đưa ra sau Giáng sinh mà không qua tranh luận nội bộ Đảng Lao động, trong lúc vai trò tương lai của bà Marina Silva trong chính phủ nhiệm kỳ bốn vẫn chưa rõ. Bối cảnh cũng không thuận lợi: dữ liệu hệ thống cảnh báo vệ tinh Deter cho thấy cảnh báo phá rừng ở vùng Amazon hợp pháp tăng 30% từ 1/8 đến 23/12/2026 so với cùng kỳ năm 2025.",
-            "Với bộ máy dự kiến tới 41 bộ — con số kỷ lục — và lễ nhậm chức dự kiến đầu tháng 1, ông Lula vẫn còn nhiều ghế chưa công bố khi năm cũ khép lại. Brazil là thành viên G20 và là chủ nhà của rừng Amazon, nên nhân sự môi trường của Brasilia luôn được theo dõi vượt ra ngoài biên giới nước này.",
-            "Phép thử đầu tiên của đội ngũ mới sẽ là liệu chính phủ nhiệm kỳ bốn có đảo ngược được đà tăng cảnh báo phá rừng hay không, đồng thời cân bằng giữa chương trình nông nghiệp, công nghiệp và cam kết khí hậu mà Brazil đã đưa ra với thế giới."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/americas/brazils-lula-unveils-additional-group-ministers-next-term-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.guardonline.com/news/world/brazil-lula-environment-minister/image_a457089a-22f9-563c-900f-17d8e5ab33fc.html?utm_medium=social&utm_source=facebook&utm_campaign=user-share",
-              "ten": "AP (qua Guard Online)"
-            },
-            {
-              "link": "https://vddbrazil.com/en/jorge-viana-environment-minister-brazil-lula/",
-              "ten": "VDD Brazil"
-            }
-          ],
-          "tieuDe": "Ông Lula công bố thêm loạt bộ trưởng cho nhiệm kỳ thứ tư ở Brazil, chọn Jorge Viana làm bộ trưởng môi trường thay vì đưa bà Marina Silva trở lại"
         }
       ]
     }
