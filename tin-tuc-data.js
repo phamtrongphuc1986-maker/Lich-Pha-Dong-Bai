@@ -5,12 +5,36 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Sáu 01/01/2027 — bản tin chiều",
+  "capNhat": "Thứ Bảy 02/01/2027 — bản tin sáng",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Iran ngày 01/01 làm mới lời cảnh báo chống lại việc Mỹ nối lại các đợt tấn công, với một quan chức cấp cao đe dọa một cuộc khủng hoảng kinh tế toàn cầu, ngay cả khi Tehran chuẩn bị đón các ngoại trưởng khu vực tới đàm phán hạ nhiệt. Tổng thống Mỹ Donald Trump hôm 31/12 nói chưa có hành động nào sắp xảy ra, nhưng cũng bày tỏ thất vọng với Iran và các quan chức an ninh quốc gia của ông đã thảo luận các phương án, theo các nguồn tin am hiểu các cuộc trao đổi.",
+            "Trên mặt biển, căng thẳng không chờ đàm phán: hai tàu dầu bị vật thể không rõ nguồn gốc đánh trúng ngoài khơi Oman trong ngày 01/01, theo Cơ quan Điều hành Thương mại Hàng hải Anh (UKMTO), trong khi quân đội Iran nói bốn tàu dầu khác phát nổ và bốc cháy sau khi trúng thủy lôi gần eo biển Hormuz, truyền hình nhà nước Iran đưa tin. UKMTO cho biết một tàu báo cáo vụ nổ do vật thể lạ ở mạn trái, cách Sohar của Oman 9 hải lý về phía bắc, không có thương vong và thiệt hại chưa rõ; một vật thể khác rơi xuống biển sát một tàu dầu cách Sohar khoảng 10 hải lý, thủy thủ đoàn an toàn và tàu không hư hại.",
+            "Tehran dự kiến đón ngoại trưởng Thổ Nhĩ Kỳ, Pakistan, Saudi Arabia, Qatar và Ai Cập vào Chủ nhật để bàn cách hạ nhiệt cuộc khủng hoảng kéo dài nhiều tháng đã làm đảo lộn khu vực. Cuộc xung đột đã sa vào bế tắc trong 10 tháng kể từ khi bắt đầu, chỉ còn những đợt giao tranh lẻ tẻ từ mùa hè, nhưng không bên nào cho thấy sẵn sàng nhượng bộ ở các vị thế cốt lõi. Cảng biển Iran vẫn bị phong tỏa, bóp nghẹt nền kinh tế vốn đã tan nát, trong khi các vụ tấn công của Iran và đồng minh vào hàng hải Trung Đông làm nguồn cung năng lượng toàn cầu co lại, đẩy lạm phát khắp thế giới.",
+            "Việc Iran đóng eo biển Hormuz ngay đầu cuộc chiến đã gây cú sốc năng lượng toàn cầu, và lưu lượng tàu qua eo biển vẫn thấp hơn khoảng 75% so với trước xung đột, với 217 lượt tàu qua lại trong bảy ngày gần nhất theo UKMTO, kèm nhiễu định vị vệ tinh quanh khu vực. Israel, nước cùng Mỹ phát động cuộc chiến ngày 28/2 bằng đòn tấn công giết chết lãnh đạo Iran, chưa nói có tham gia các đợt tấn công mới hay không; ông Trump đã điện đàm ngày 01/01 với tân Thủ tướng Israel.",
+            "Bức tranh đầu năm 2027 vì thế là hai đường ray chạy ngược nhau: một bàn đàm phán khu vực mở ra ở Tehran vào Chủ nhật, và những vật thể không rõ nguồn gốc vẫn đánh trúng tàu dầu ngoài khơi Oman. Chừng nào Hormuz còn là điểm nghẽn của năng lượng thế giới, mọi đe dọa đánh vào kinh tế toàn cầu đều không phải lời nói suông — giá dầu đã chốt năm 2026 trên 90 USD/thùng chính vì rủi ro này."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+              "ten": "Arab News"
+            },
+            {
+              "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5295765",
+              "ten": "Al Jazeera"
+            }
+          ],
+          "tieuDe": "Iran dọa đánh vào kinh tế toàn cầu nếu Mỹ tấn công lại, tàu dầu tiếp tục trúng đạn quanh eo biển Hormuz"
+        },
         {
           "baiViet": [
             "Ukraine cho biết Nga đã làm 6 dân thường thiệt mạng và 15 người bị thương kể từ khi lệnh ngừng bắn năm mới bắt đầu ngày 30/12, Bộ Tổng tham mưu Ukraine thông báo ngày 01/01. Tính tới 06h00 GMT ngày đầu năm, quân đội Ukraine ghi nhận 4.681 vụ tấn công bằng máy bay không người lái, 990 vụ pháo kích và 55 hành động tấn công trên bộ trong thời gian ngừng bắn — tổng cộng 5.726 lần vi phạm theo cách đếm của Kyiv tính tới 08h00 giờ địa phương. Lực lượng Ukraine nói họ tuân thủ ngừng bắn và chỉ đẩy lùi các đợt tấn công vào vị trí của mình.",
@@ -58,30 +82,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Mỹ áp thuế 15% lên đồng tinh luyện từ 01/01/2027, tăng gấp đôi lên 30% sau một năm, giá đồng thế giới vọt lên"
-        },
-        {
-          "baiViet": [
-            "Quân đội Iran ngày 31/12 cho biết bảy tàu chở dầu đã bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz trong đêm 30 rạng sáng 31/12, nâng tổng số tàu Iran tuyên bố bốc cháy trong khu vực suốt hai đêm lên 13 chiếc. Theo tuyên bố do hãng thông tấn Tasnim và truyền hình nhà nước Iran dẫn lại, các tàu đi vào khu vực hạn chế từ khoảng 23 giờ 30 đến 2 giờ sáng giờ địa phương mà không phối hợp với lực lượng vũ trang Iran, rồi va phải hàng rào thủy lôi và bốc cháy.",
-            "Điểm cần giữ rõ là tính kiểm chứng: Reuters nói không thể kiểm chứng độc lập báo cáo này, phía Iran không nêu tên tàu, quốc tịch hay thương vong, và quân đội Mỹ đầu tháng từng bác bỏ tuyên bố tương tự của Vệ binh Cách mạng Iran rằng năm tàu trúng thủy lôi, khẳng định các tuyến hàng hải chính đã được rà phá. Hôm 28/12, quân đội Mỹ cũng nói đã phá hủy một drone biển của Iran bị nghi đang rải thủy lôi trong eo biển.",
-            "Một phân tích của AFP về khoảng 200 vụ tấn công tàu thuyền trong khu vực cho thấy chưa ghi nhận vụ nào tàu trúng thủy lôi, bằng chứng thay vào đó hướng tới drone và tên lửa chống hạm — chi tiết khiến tuyên bố mới nhất càng cần đối chiếu với dữ liệu hàng hải độc lập, chẳng hạn báo cáo của Cơ quan Điều phối Thương mại Hàng hải Anh (UKMTO), đơn vị hôm 28/12 ghi nhận hai tàu bị vật thể lạ đánh trúng gần Oman khi qua Hormuz.",
-            "Tuyên bố của Tehran xuất hiện đúng lúc Tổng thống Mỹ Donald Trump được báo chí Mỹ đưa tin đang cân nhắc một đợt tấn công lớn mới vào Iran và đã họp với đội an ninh quốc gia tại Mar-a-Lago, trong khi Ngoại trưởng Iran Abbas Araghchi nói Tehran sẵn sàng cho chiến tranh. Thị trường dầu phản ứng ngay: Brent tăng khoảng 5% trong phiên 31/12, lên quanh 88,80 USD/thùng vào giữa buổi sáng giờ GMT.",
-            "Hormuz là yết hầu của thương mại năng lượng toàn cầu, nên ngay cả tuyên bố chưa kiểm chứng cũng đủ làm tăng phí bảo hiểm hàng hải và khiến các hãng tàu cân nhắc lại lịch trình qua Vịnh. Với các nước nhập khẩu dầu ở châu Á, rủi ro không chỉ nằm ở giá dầu giao sau mà còn ở khả năng chậm tàu, đổi tuyến và chi phí vận tải biển leo thang trong những ngày đầu năm 2027."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?update=5293503",
-              "ten": "Al Jazeera"
-            },
-            {
-              "link": "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
-              "ten": "Arab News"
-            }
-          ],
-          "tieuDe": "Iran nói 7 tàu dầu bốc cháy vì trúng thủy lôi ở Hormuz, nâng tổng số hai đêm lên 13 tàu, chưa được kiểm chứng độc lập"
         }
       ]
     },
@@ -89,6 +89,30 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Lệnh cấm bán thuốc lá cho bất kỳ ai sinh từ ngày 01/01/2009 trở đi đã có hiệu lực tại Anh từ ngày 01/01/2027, biến nước này thành quốc gia đầu tiên ở châu Âu thực thi biện pháp nhằm ngăn các thế hệ liên tiếp mua thuốc lá hợp pháp. Đạo luật Thuốc lá và Thuốc lá điện tử, được các nhà lập pháp thông qua tháng 4/2026, trên thực tế nâng tuổi mua thuốc lá hợp pháp lên một tuổi mỗi năm, bắt đầu từ những người tròn 18 tuổi đúng ngày đầu năm nay — họ sẽ không bao giờ được mua thuốc lá hợp pháp tại Anh.",
+            "Anh là nước thứ hai trên thế giới áp dụng lệnh cấm theo thế hệ, sau Maldives từ tháng 11/2025. Luật không cấm hút thuốc: người sinh ngày 31/12/2008 vẫn mua được thuốc lá hợp pháp suốt đời, còn người sinh sau đó một ngày thì không — một đường ranh thế hệ vĩnh viễn được vẽ bằng đúng một ngày sinh. Hạn chế áp dụng cả bán tại cửa hàng lẫn bán trực tuyến đối với sản phẩm thuốc lá, sản phẩm hút thảo dược và giấy cuốn thuốc lá; thuốc lá điện tử không nằm trong lệnh cấm này mà chịu quy định riêng, gồm lệnh cấm thuốc lá điện tử dùng một lần từ 2025.",
+            "Đề xuất ban đầu do Thủ tướng khi đó Rishi Sunak công bố tại đại hội đảng Bảo thủ ở Manchester tháng 10/2023, sau đó chính phủ Lao động trình dự luật mới tháng 11/2024 và được hoàng gia phê chuẩn ngày 29/4/2026. Bộ trưởng Y tế Yvette Cooper nói biện pháp nhằm ngăn tình trạng nghiện ngập ngay từ đầu. Chính phủ cam kết tới 30 triệu bảng mỗi năm tới năm tài khóa 2028/29 để trấn áp bán thuốc lá và thuốc lá điện tử bất hợp pháp, trong đó 10 triệu bảng cho thực thi ở địa phương.",
+            "Chế tài được thiết kế để đánh vào người bán chứ không phải người hút: nhà bán lẻ ở Anh và xứ Wales đối mặt phạt tại chỗ 200 bảng cho vi phạm, tăng lên tới 2.500 bảng nếu bị truy tố. Cách tiếp cận này — nâng tuổi mua theo từng năm thay vì cấm đột ngột với người đang hút — là lý do biện pháp được coi là khả thi về chính trị: không ai đang mua hợp pháp bị tước quyền, nhưng thị trường thuốc lá hợp pháp sẽ tự thu hẹp theo từng thế hệ.",
+            "Với các nước G7 còn lại, Anh trở thành phòng thí nghiệm chính sách của châu Âu: nếu lệnh cấm theo thế hệ đứng vững trước thị trường chợ đen và thách thức pháp lý, nó sẽ là khuôn mẫu cho các nước đang cân nhắc mục tiêu không khói thuốc. Câu hỏi của năm 2027 không nằm ở văn bản luật mà ở thực thi — 30 triệu bảng mỗi năm có đủ để bịt nguồn cung bất hợp pháp cho một thế hệ bị cấm mua hợp pháp hay không."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.straitstimes.com/world/europe/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+              "ten": "Reuters (qua The Straits Times)"
+            },
+            {
+              "link": "https://english.news.cn/20270101/c713000384f444e7902d491c0604410e/c.html",
+              "ten": "Xinhua"
+            },
+            {
+              "link": "https://economictimes.indiatimes.com/news/international/world-news/uk-enforces-generational-tobacco-ban-bars-cigarette-sales-to-anyone-born-after-2008/articleshow/137226112.cms",
+              "ten": "The Economic Times"
+            }
+          ],
+          "tieuDe": "Anh thành nước châu Âu đầu tiên cấm bán thuốc lá theo thế hệ: sinh từ 01/01/2009 sẽ không bao giờ mua được thuốc lá hợp pháp"
+        },
         {
           "baiViet": [
             "Giới giao dịch tại Mỹ bước vào năm 2027 với kỳ vọng Cục Dự trữ Liên bang (Fed) sẽ tăng tốc chống lạm phát: ba đợt tăng lãi suất, mỗi đợt 0,25 điểm phần trăm, có khả năng diễn ra ngay trong nửa đầu năm, theo định giá trên thị trường hợp đồng tương lai ngày 31/12. Các đợt tăng được kỳ vọng vào tháng 1 và tháng 3, đợt thứ ba vào tháng 6 ngày càng khả thi — một kịch bản ngược hẳn với kỳ vọng cắt giảm lãi suất mà thị trường từng đặt ra trước khi các cuộc tấn công quân sự của Mỹ và Israel vào Iran cuối tháng 2/2026 đẩy giá năng lượng lên và làm lạm phát tăng trở lại.",
@@ -136,30 +160,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Người vượt eo biển Manche bằng thuyền nhỏ vào Anh giảm xuống mức thấp nhất 6 năm trong 2026, còn 25.636 người"
-        },
-        {
-          "baiViet": [
-            "Thủ tướng Đức Friedrich Merz trong thông điệp đêm giao thừa 31/12 kêu gọi người dân không đánh mất niềm tin vào tương lai, khẳng định chính phủ liên minh sẽ tiếp tục cải cách và nỗ lực hướng tới hòa bình ở Ukraine. Bài phát biểu năm mới thứ hai của ông, văn bản được công bố trước một ngày và phát sóng tối 31/12, mở đầu bằng thừa nhận thẳng thắn rằng năm cũ khép lại không trọn vẹn không lo âu, cả trong nước lẫn ngoài nước.",
-            "Trọng tâm trong nước là cải cách phúc lợi: ông Merz nói chính phủ sẽ tiếp tục cải cách hưu trí, y tế, chăm sóc dài hạn và an sinh xã hội, cảnh báo nếu không hành động, nhà nước phúc lợi sẽ không còn đủ khả năng chi trả cho thế hệ sau. Ông cũng hứa giảm gánh nặng cho doanh nghiệp và các cách tích lũy hưu trí bổ sung mới từ năm 2027, nhưng nhấn mạnh mục tiêu sẽ đạt được bằng nhiều bước nhỏ chứ không phải một bước nhảy lớn, đồng thời bảo vệ đường lối trung dung cần kiên nhẫn và thỏa hiệp.",
-            "Bối cảnh chính trị không thuận lợi: chính phủ của ông Merz tụt dốc trong các cuộc thăm dò, tỷ lệ ủng hộ cá nhân xuống mức thấp kỷ lục — một số tổng hợp từ báo chí Đức đưa con số tán thành trong tháng 12 chỉ quanh 19% — tăng trưởng yếu, cảnh báo tấn công hỗn hợp và đảng cực hữu AfD giành quyền lực ở cấp bang, trong đó có thắng lợi ở Saxony-Anhalt khiến nhiều người lo ngại cho nền dân chủ. Ông Merz đáp lại bằng cam kết không để chia rẽ định hình đất nước và không dành chỗ cho cực đoan, bài ngoại hay bài Do Thái.",
-            "Về đối ngoại, ông nói việc duy trì ủng hộ mạnh mẽ cho Ukraine nằm trong lợi ích của chính nước Đức, vì người Đức đã cảm nhận tác động của cuộc chiến của Nga từ lâu, và Berlin đang làm mọi cách để cơn ác mộng này sớm kết thúc. Ông cũng gọi thông điệp quan trọng nhất là người dân vẫn sống trong an toàn bất chấp mọi mối đe dọa, điều không nên coi là đương nhiên.",
-            "Đức là nền kinh tế lớn nhất châu Âu và thành viên G7, nên thông điệp của ông Merz được đọc như tín hiệu về cả chính sách tài khóa lẫn vai trò của Berlin trong việc đỡ Ukraine năm 2027. Điều bài phát biểu chưa đưa ra là lịch trình và con số cụ thể cho các cải cách — phép thử thật sự sẽ nằm ở các dự luật hưu trí và y tế trình trong những tháng tới, khi đảng SPD trong liên minh cũng chuẩn bị bầu ban lãnh đạo mới giữa tháng 1."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/merz-urges-germans-new-year-message-have-confidence-future-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070172/",
-              "ten": "Ukrainska Pravda"
-            },
-            {
-              "link": "https://frontend.prod.blue-digital.ch/en/news/merz-calls-for-optimism-and-confidence-in-the-coalition-li.3735395",
-              "ten": "Keystone (qua Blue News)"
-            }
-          ],
-          "tieuDe": "Thủ tướng Đức Merz kêu gọi người dân giữ niềm tin trong thông điệp năm mới, cam kết cải cách hưu trí, y tế và tiếp tục ủng hộ Ukraine"
         }
       ]
     },
@@ -167,6 +167,30 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Bộ trưởng Tài chính Saudi Arabia Mohammed Al-Jadaan đã phê duyệt kế hoạch vay năm 2027 của vương quốc, với nhu cầu tài trợ khoảng 253 tỷ riyal, tương đương 67,5 tỷ USD, hãng thông tấn nhà nước đưa tin ngày 01/01. Khoản tài trợ nhằm bù thâm hụt ngân sách dự kiến khoảng 191 tỷ riyal và trả gốc nợ đáo hạn trong năm 2027 khoảng 62 tỷ riyal. Nhu cầu này tăng khoảng 17% so với ước tính ban đầu 217 tỷ riyal cho năm 2026, theo Trung tâm Quản lý Nợ Quốc gia (NDMC).",
+            "Một phần gánh nặng đã được lo trước: khoảng 54 tỷ riyal, tức 14,4 tỷ USD, đã huy động sẵn trong năm 2026, để lại khoảng 199 tỷ riyal cần vay trong năm 2027. Cơ cấu huy động dự kiến nghiêng về các kênh tư nhân — tài trợ ngoài thị trường nợ công, ưu tiên tài trợ có bảo lãnh của các cơ quan tín dụng xuất khẩu — chiếm 40–50%; thị trường nợ trong nước 25–30%; thị trường quốc tế 20–25%, chủ yếu bằng phát hành đô la. NDMC nói các tỉ trọng này chỉ mang tính định hướng và có thể thay đổi theo điều kiện thị trường.",
+            "Bối cảnh ngân sách cho thấy sức ép hai phía: Bộ Tài chính dự báo tháng 11 rằng GDP thực tế co lại 2,1% trong năm 2026 vì sản lượng dầu thấp hơn, trước khi tăng 10,9% trong năm 2027 — mức tăng nhanh nhất từ 2022 nếu thành hiện thực. Ngân sách 2027 dự kiến thu 1,2 nghìn tỷ riyal, chi 1,39 nghìn tỷ riyal, thâm hụt 190 tỷ riyal tương đương 3,6% GDP, hẹp hơn mức ước tính 4,9% của năm 2026. Chi quân sự chỉ tăng 2,2% lên 263 tỷ riyal — không phải ngân sách chiến tranh, dù xung đột với Houthi ở Yemen leo thang.",
+            "Nợ công dự kiến đạt khoảng 1,9 nghìn tỷ riyal, tương đương 35,9% GDP vào cuối năm 2027, dưới trần tự đặt 40%, nhưng chi phí tài trợ đã ngân sách 93 tỷ riyal cho năm 2027, tăng 31,1% so với ước tính 2026 — lãi vay đang ăn dần vào ngân sách. NDMC sẽ bán sukuk bằng riyal mỗi tháng, đợt đầu năm 2027 vào ngày 18/01, và trái phiếu chính phủ bằng riyal của Saudi Arabia bắt đầu được đưa dần vào chỉ số trái phiếu chính phủ thị trường mới nổi tiền tệ địa phương của J.P. Morgan từ ngày 29/01 với tỉ trọng dự kiến 2,71%.",
+            "Với nhóm G20, kế hoạch vay của Saudi Arabia là thước đo chi phí của một năm dầu mỏ bất ổn: vương quốc vẫn vay được ở quy mô lớn và nợ trên GDP còn thấp, nhưng nhu cầu tài trợ tăng 17% trong một năm cho thấy chương trình đa dạng hóa Vision 2030 đang phải trả giá đắt hơn cho tiền. Năm 2027 sẽ kiểm chứng dự báo tăng trưởng 10,9% — con số mà toàn bộ kế hoạch vay này dựa vào."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.arabnews.com/business/saudi-minister-of-finance-approves-2027-annual-borrowing-plan-3018503",
+              "ten": "Arab News"
+            },
+            {
+              "link": "https://forbesmiddleeast.com/industry/economy/saudi-arabia-puts-2027-funding-needs-at-675b-with-144b-already-secured",
+              "ten": "Forbes Middle East"
+            }
+          ],
+          "tieuDe": "Saudi Arabia duyệt kế hoạch vay 67,5 tỷ USD cho năm 2027, nhu cầu tài trợ tăng 17% khi kinh tế chịu sức ép"
+        },
         {
           "baiViet": [
             "Xuất khẩu của Hàn Quốc trong tháng 12/2026 tăng 103,3% so với cùng kỳ năm trước, đạt mức kỷ lục 141,3 tỷ USD trong một tháng, Bộ Thương mại, Công nghiệp và Tài nguyên Hàn Quốc công bố ngày 01/01. Đây là tháng tăng trưởng thứ 19 liên tiếp kể từ tháng 6/2025 và vượt xa dự báo trung vị 87,9% của giới kinh tế. Nhập khẩu tăng 39% lên 79,72 tỷ USD, đưa thặng dư thương mại tháng 12 lên 61,58 tỷ USD — cũng là mức kỷ lục, vượt kỷ lục cũ lập ngay tháng 11 trước đó.",
@@ -214,30 +238,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Euro lần đầu vượt đô la Mỹ thành đồng tiền trọng số lớn nhất trong rổ tiền tệ nhân dân tệ của Trung Quốc từ 2027"
-        },
-        {
-          "baiViet": [
-            "Một xe buýt chở khách du lịch từ miền đông Thổ Nhĩ Kỳ sang Georgia đón năm mới đã trượt khỏi đường đóng băng rạng sáng 31/12, làm 23 người thiệt mạng và 25 người bị thương, theo giới chức Thổ Nhĩ Kỳ. Bộ trưởng Nội vụ Mustafa Ciftci xác nhận con số thương vong trên mạng xã hội X, trong khi Thống đốc tỉnh Erzurum Aydin Barus cho biết tai nạn xảy ra khoảng 2 giờ 24 sáng trên tuyến Erzurum–Tortum, cách thành phố Erzurum khoảng 50 km về phía bắc.",
-            "Theo ông Barus, xe buýt đang đi từ Diyarbakir ở đông nam Thổ Nhĩ Kỳ tới thủ đô Tbilisi của Georgia với 48 người trên xe — 45 hành khách và ba nhân viên công ty du lịch — khi mất lái trên mặt đường phủ băng đen và lao xuống sườn dốc khoảng 50 mét. Ông nói xe không được lái phù hợp với điều kiện đường và thời tiết, dù nguyên nhân chính thức vẫn chờ điều tra của cảnh sát giao thông và công tố viên về mặt đường, tốc độ và khả năng lỗi kỹ thuật.",
-            "Chiếc xe là một trong đoàn bảy xe buýt của cùng công ty thực hiện chuyến du lịch Diyarbakir–Tbilisi; một số nguồn tin cho biết bốn xe rời Diyarbakir tối 30/12 trong chuyến đón năm mới do Ahura Tours tổ chức. Khoảng 250 nhân viên cứu hộ gồm cảnh sát, cấp cứu và đội ứng phó thảm họa được điều tới hiện trường; 20 người chết tại chỗ và ba người chết trong bệnh viện, những người bị thương được đưa tới Bệnh viện Thành phố Erzurum và bệnh viện Đại học Ataturk, ít nhất một người trong tình trạng nghiêm trọng.",
-            "Thổ Nhĩ Kỳ là thành viên G20 và vụ tai nạn được mô tả là một trong những vụ tai nạn đường bộ chết người nhất của nước này những năm gần đây. Thủ tướng Pakistan Shehbaz Sharif đã gửi lời chia buồn, gọi đây là mất mát của những người anh em Thổ Nhĩ Kỳ.",
-            "Vụ việc một lần nữa đặt câu hỏi về an toàn xe khách đường dài trong điều kiện băng giá mùa đông ở vùng núi phía đông Thổ Nhĩ Kỳ, nơi các đoàn xe du lịch xuyên biên giới vẫn chạy đêm để kịp lịch lễ hội. Kết luận điều tra về tốc độ, tình trạng xe và mặt đường sẽ quyết định trách nhiệm thuộc về tài xế, doanh nghiệp vận tải hay điều kiện hạ tầng."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/23-dead-more-than-two-dozen-injured-turkey-bus-accident-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://WWW.STRAITSTIMES.COM/world/europe/23-dead-as-new-year-tour-bus-plunges-off-road-in-north-east-turkey",
-              "ten": "AFP (qua The Straits Times)"
-            },
-            {
-              "link": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369",
-              "ten": "Arab News"
-            }
-          ],
-          "tieuDe": "Xe buýt du lịch lao xuống vực ở miền đông Thổ Nhĩ Kỳ rạng sáng cuối năm, 23 người chết, 25 người bị thương"
         }
       ]
     }
