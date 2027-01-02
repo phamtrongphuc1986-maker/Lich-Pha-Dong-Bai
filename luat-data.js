@@ -7,7 +7,7 @@
 // nguon: [{ten, link}] — luôn ghi nguồn + link gốc ở cuối bài.
 // Lượt cập nhật hằng ngày CHỈ cần thêm bài vào mảng "bai" của file này (giữ nguyên cấu trúc).
 window.LUAT_QUOC_TE = {
-  capNhat: "01/01/2027",
+  capNhat: "02/01/2027",
   bai: [
     {
       id: "sg-ma-tuy-tu-hinh-chung-than",
@@ -12776,6 +12776,186 @@ window.LUAT_QUOC_TE = {
         {
             "ten": "KPMG, 2026 — cải cách quốc tịch Phần Lan ba giai đoạn: 10/2024 cư trú 8 năm, 12/2025 sinh sống, 01/2027 kiến thức xã hội",
             "link": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-231.html"
+        }
+    ]
+},
+{
+    "id": "ch-cam-che-mat-noi-cong-cong-2025",
+    "nuoc": "ch",
+    "tieuDe": "Thụy Sĩ cấm che mặt nơi công cộng từ 2025: phạt tại chỗ 100 franc, tối đa 1.000 franc",
+    "tomTat": "Từ 01/01/2025, Thụy Sĩ cấm che mặt đến mức không nhận diện được ở nơi công cộng và nơi tư nhân mở cho công chúng, theo Đạo luật Liên bang về cấm che mặt (BCFA) thực thi Điều 10a Hiến pháp. Vi phạm thường bị phạt cố định 100 franc Thụy Sĩ tại chỗ, từ chối nộp thì chuyển thủ tục hình sự thông thường với mức tối đa 1.000 franc; có ngoại lệ cho thờ cúng, sức khỏe, an toàn, thời tiết và phong tục địa phương.",
+    "ngay": "02/01/2027",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeshaus_1128.jpg/960px-Bundeshaus_1128.jpg",
+    "muc": [
+        {
+            "h": "Từ trưng cầu dân ý 2021 tới luật hiệu lực 01/01/2025",
+            "p": [
+                "Lệnh cấm bắt nguồn từ sáng kiến dân gian được cử tri Thụy Sĩ thông qua sít sao trong trưng cầu dân ý năm 2021 với 51,2% phiếu thuận so với 48,8% phiếu chống, thường được gọi là lệnh cấm burqa. Quy định được đưa vào Hiến pháp Liên bang tại Điều 10a — lần đầu tiên một quy định về trang phục nằm trong hiến pháp nước này.",
+                "Để thực thi, Quốc hội Liên bang ban hành Đạo luật Liên bang về cấm che mặt (Federal Act on the Ban on Covering the Face, BCFA) ngày 29/09/2023. Hội đồng Liên bang ấn định ngày hiệu lực là 01/01/2025; từ ngày đó, việc che mặt ở nơi công cộng bị cấm trên toàn Thụy Sĩ, theo Văn phòng Tư pháp Liên bang (bj.admin.ch)."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bundeshaus_Bern_20180827-1.jpg/960px-Bundeshaus_Bern_20180827-1.jpg"
+        },
+        {
+            "h": "Cấm ở đâu, che đến mức nào thì vi phạm?",
+            "p": [
+                "Điều 2 BCFA cấm che hoặc giấu mặt mình đến mức các nét mặt không còn nhận diện được, tại nơi công cộng hoặc nơi tư nhân mở cho công chúng sử dụng, dù có trả tiền hay miễn phí. Vì vậy phạm vi không chỉ là burqa hay niqab: mặt nạ, khăn trùm kín mặt tại biểu tình hay sự kiện thể thao cũng thuộc diện cấm nếu làm khuôn mặt không nhận diện được.",
+                "Ngược lại, định nghĩa của luật nhắm vào việc che kín mặt; khăn trùm đầu để lộ khuôn mặt không tự nó rơi vào mô tả bị cấm của Điều 2. Cơ quan có thẩm quyền cũng có thể cho phép che mặt nếu an ninh, an toàn và trật tự công cộng không bị ảnh hưởng, khi việc che mặt cần cho việc bảo vệ bản thân lúc thực hiện quyền tự do biểu đạt, hội họp, hoặc khi che mặt là hình thức biểu đạt quan điểm bằng hình ảnh."
+            ]
+        },
+        {
+            "h": "Các ngoại lệ: thờ cúng, sức khỏe, an toàn, thời tiết, phong tục",
+            "p": [
+                "Luật không áp dụng cho che mặt trong nơi thờ cúng; để bảo vệ, khôi phục sức khỏe của bản thân hoặc người khác, ví dụ đeo khẩu trang phòng bệnh truyền nhiễm; để bảo đảm an toàn cá nhân, ví dụ mũ bảo hiểm trùm kín khi đi mô tô; để chống thời tiết; để giữ phong tục địa phương, ví dụ mặt nạ lễ Fasnacht; cho biểu diễn nghệ thuật, giải trí; và cho mục đích quảng cáo.",
+                "Văn phòng Tư pháp Liên bang cũng liệt kê ngoại lệ trên máy bay và trong cơ sở ngoại giao, lãnh sự. Danh sách ngoại lệ này cho thấy luật không cấm mọi vật che mặt trong mọi hoàn cảnh, mà cấm che mặt không có lý do thuộc các nhóm trên ở không gian mở cho công chúng."
+            ]
+        },
+        {
+            "h": "Mức phạt: 100 franc tại chỗ, tối đa 1.000 franc nếu theo thủ tục thường",
+            "p": [
+                "Điều 3 BCFA quy định người vi phạm lệnh cấm bị phạt tiền không quá 1.000 franc Thụy Sĩ, và các bang chịu trách nhiệm truy tố. Trong thực tế, vi phạm thường được xử lý theo thủ tục phạt cố định: mức phạt 100 franc, có thể nộp ngay tại chỗ.",
+                "Nếu người bị phạt từ chối nộp mức cố định, vụ việc chuyển sang thủ tục thông thường theo Bộ luật Tố tụng Hình sự, khi đó mức phạt có thể lên tới trần 1.000 franc — nhưng không phải cứ từ chối là tự động bị phạt mức tối đa; mức cụ thể do cơ quan có thẩm quyền quyết định theo thủ tục."
+            ]
+        },
+        {
+            "h": "Thực thi thực tế: ở Zurich, phần lớn vụ việc là cổ động viên bóng đá",
+            "p": [
+                "Sau hơn một năm thực thi, swissinfo.ch (17/07/2026) ghi nhận tại Zurich, từ đầu năm 2025 nhà chức trách đã mở 83 thủ tục vi phạm lệnh cấm che mặt; tất cả trừ một vụ liên quan tới cổ động viên bóng đá đeo mặt nạ, chỉ một vụ liên quan burqa hoặc niqab. Điều này cho thấy trên thực tế, nhóm bị xử lý nhiều nhất là người che mặt tại sự kiện thể thao, không phải phụ nữ đeo khăn che mặt tôn giáo.",
+                "Bài viết tổng hợp từ Văn phòng Tư pháp Liên bang Thụy Sĩ, toàn văn BCFA trên Fedlex và swissinfo.ch, chỉ mang tính thông tin; du khách nên kiểm tra hướng dẫn hiện hành của cơ quan Thụy Sĩ trước chuyến đi."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Văn phòng Tư pháp Liên bang Thụy Sĩ (bj.admin.ch), 01/01/2025 — BCFA hiệu lực 01/01/2025, phạt cố định 100 franc tại chỗ, tối đa 1.000 franc, các ngoại lệ",
+            "link": "https://www.bj.admin.ch/en/information-on-the-ban-on-covering-the-face-in-switzerland"
+        },
+        {
+            "ten": "Fedlex — Đạo luật Liên bang về cấm che mặt (BCFA) ngày 29/09/2023, Điều 2 phạm vi cấm và ngoại lệ, Điều 3 phạt tối đa 1.000 franc, hiệu lực 01/01/2025",
+            "link": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/620/20250101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2024-620-20250101-en-pdf-a.pdf"
+        },
+        {
+            "ten": "swissinfo.ch, 17/07/2026 — Zurich mở 83 thủ tục từ đầu 2025, trừ một vụ đều là cổ động viên bóng đá, chỉ một vụ burqa/niqab",
+            "link": "https://www.swissinfo.ch/eng/various/in-zurich-the-burqa-ban-mainly-affects-football-fans-wearing-face-coverings/91762631"
+        }
+    ]
+},
+{
+    "id": "at-cam-khan-trum-dau-truong-hoc-duoi-14-2026",
+    "nuoc": "at",
+    "tieuDe": "Áo cấm khăn trùm đầu Hồi giáo ở trường với nữ sinh dưới 14 tuổi: cha mẹ có thể bị phạt 150–800 euro",
+    "tomTat": "Quốc hội Áo ngày 11/12/2025 thông qua sửa đổi luật trường học cấm nữ sinh tới sinh nhật 14 tuổi đội khăn trùm đầu che đầu theo truyền thống Hồi giáo trong trường công và trường tư. Giai đoạn tuyên truyền từ tháng 02/2026 không phạt; chế tài áp dụng từ năm học 2026/27 (01/09/2026) theo bậc thang: gặp gỡ làm rõ, cơ quan giáo dục can thiệp, thông báo cơ quan phúc lợi trẻ em, cuối cùng phạt cha mẹ hoặc người giám hộ 150–800 euro, không nộp được có thể thay bằng tối đa hai tuần tù.",
+    "ngay": "02/01/2027",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Austria_Vienna_2022-96.jpg/960px-Austria_Vienna_2022-96.jpg",
+    "muc": [
+        {
+            "h": "Quốc hội thông qua ngày 11/12/2025, chỉ Đảng Xanh bỏ phiếu chống",
+            "p": [
+                "Ngày 11/12/2025, Hội đồng Quốc dân Áo (Nationalrat) thông qua với đa số lớn gói sửa đổi luật trường học, trong đó lệnh cấm khăn trùm đầu ở trường được ghi vào luật nhằm bảo vệ sự phát triển phù hợp lứa tuổi và tự do thể hiện của trẻ. Các đảng cầm quyền ÖVP, SPÖ và NEOS ủng hộ, đảng đối lập FPÖ cũng bỏ phiếu thuận; chỉ Đảng Xanh bỏ phiếu chống vì cho rằng quy định không hợp hiến.",
+                "Chính phủ ước tính khoảng 12.000 nữ sinh bị ảnh hưởng. Bộ trưởng Gia đình và Hội nhập Claudia Plakolm gọi đây là bước lịch sử bảo vệ trẻ em gái, trong khi các tổ chức nhân quyền và chuyên gia chỉ trích lệnh cấm là phân biệt đối xử và có thể làm sâu thêm chia rẽ xã hội, theo Al Jazeera đưa tin ngày thông qua."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Interior_of_the_National_Council_of_the_Austrian_Parliament_Building_02.jpg/960px-Interior_of_the_National_Council_of_the_Austrian_Parliament_Building_02.jpg"
+        },
+        {
+            "h": "Phạm vi cấm: dưới 14 tuổi, trong trường, không gồm hoạt động ngoài trường",
+            "p": [
+                "Theo hướng dẫn của Bộ Giáo dục Áo (Thông tư 1/2026 về thực thi Điều 43a Luật Giáo dục Trường học SchUG), từ năm học 2026/27, mọi nữ sinh chưa đủ 14 tuổi bị cấm đội khăn trùm đầu theo truyền thống Hồi giáo tại mọi trường công và trường tư ở Áo, trong thời gian ở trong trường.",
+                "Lệnh cấm không áp dụng cho giảng dạy ngoài khuôn viên trường, ví dụ học bơi ngoài trường, dã ngoại, tham quan, và các sự kiện của trường hoặc liên quan tới trường tổ chức bên ngoài. Mốc 14 tuổi gắn với độ tuổi trẻ em ở Áo được tự chọn tôn giáo theo hướng dẫn của Bộ Giáo dục."
+            ]
+        },
+        {
+            "h": "Lộ trình: tuyên truyền từ tháng 02/2026, chế tài từ 01/09/2026",
+            "p": [
+                "Các quy định về lệnh cấm có hiệu lực từ 01/09/2026, đầu năm học 2026/27. Trước đó, từ tháng 02/2026, một giai đoạn tuyên truyền có hỗ trợ khoa học được triển khai trong trường để giải thích quy định cho giáo viên, cha mẹ và học sinh, trong giai đoạn này không áp dụng hình phạt.",
+                "Giai đoạn chế tài bắt đầu từ tháng 09/2026. Cùng gói sửa đổi, khung phạt cho việc nghỉ học không lý do cũng tăng từ 110–440 euro lên 150–800 euro từ 01/09/2026, theo Quốc hội Áo."
+            ]
+        },
+        {
+            "h": "Bậc thang xử lý và mức phạt 150–800 euro",
+            "p": [
+                "Khi vi phạm lần đầu, ban giám hiệu phải lập tức tổ chức buổi gặp làm rõ với nữ sinh và cha mẹ hoặc người giám hộ. Nếu tái phạm, cơ quan trường học có thẩm quyền được thông báo và phải mời gặp lại; vi phạm thêm lần nữa thì cơ quan phúc lợi trẻ em và thanh thiếu niên phải được thông báo.",
+                "Biện pháp cuối cùng là phạt tiền từ 150 tới 800 euro đối với cha mẹ hoặc người giám hộ — bản thân nữ sinh không bị phạt tiền. Nếu khoản phạt không thu được, có thể thay bằng hình phạt tù thay thế tối đa hai tuần, theo Quốc hội Áo và thông tư của Bộ Giáo dục."
+            ]
+        },
+        {
+            "h": "Tranh cãi hiến pháp: lệnh cấm trước từng bị hủy năm 2020",
+            "p": [
+                "Áo từng ban hành lệnh cấm khăn trùm đầu ở trường tiểu học năm 2019 đối với trẻ dưới 10 tuổi, nhưng Tòa Hiến pháp đã hủy bỏ năm 2020 vì phân biệt đối xử. Lệnh cấm mới nâng mốc tuổi lên 14 và thiết kế quy trình xử lý theo bậc thang, song vẫn chỉ nêu tên khăn che đầu theo truyền thống Hồi giáo, nên tiếp tục bị thách thức pháp lý.",
+                "Theo báo chí quốc tế, Tòa Hiến pháp tháng 07/2026 đã bác các đơn kiện đầu tiên vì luật chưa có hiệu lực, chưa phán quyết về nội dung; sau khi chế tài bắt đầu tháng 09/2026, các vụ kiện mới được nộp và tòa dự kiến quyết định trong nửa đầu năm 2027. Bài viết tổng hợp từ Quốc hội Áo, Bộ Giáo dục Áo và Al Jazeera, chỉ mang tính thông tin."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "Quốc hội Áo (parlament.gv.at), PK1172 ngày 11/12/2025 — thông qua lệnh cấm tới sinh nhật 14 tuổi, hiệu lực 01/09/2026, tuyên truyền từ tháng 02/2026, bậc thang xử lý, phạt 150–800 euro, tù thay thế tối đa hai tuần",
+            "link": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1172"
+        },
+        {
+            "ten": "Bộ Giáo dục Áo, Thông tư 1/2026 (2026-0.180.147) — Điều 43a SchUG, áp dụng trường công và tư, ngoại lệ hoạt động ngoài trường, phạt hành chính 150–800 euro",
+            "link": "https://rundschreiben.bmbwf.gv.at/download/2026_01_beilage_d.pdf"
+        },
+        {
+            "ten": "Al Jazeera, 11/12/2025 — khoảng 12.000 nữ sinh bị ảnh hưởng, phạt 150–800 euro, chỉ trích phân biệt đối xử, lệnh cấm trước bị hủy",
+            "link": "https://www.aljazeera.com/news/2025/12/11/austrian-lawmakers-pass-headscarf-ban-for-under-14s-in"
+        }
+    ]
+},
+{
+    "id": "be-tro-cap-that-nghiep-toi-da-24-thang-2026",
+    "nuoc": "be",
+    "tieuDe": "Bỉ chấm dứt trợ cấp thất nghiệp không thời hạn: từ 01/03/2026 tối đa 24 tháng",
+    "tomTat": "Luật chương trình được Hạ viện Bỉ thông qua ngày 18/07/2025, công bố trên Công báo (Moniteur belge) ngày 29/07/2025, đã giới hạn thời gian hưởng trợ cấp thất nghiệp toàn phần ở tối đa 24 tháng đối với hồ sơ được chấp nhận từ 01/03/2026: 12 tháng cơ bản cộng tối đa 12 tháng theo quá trình làm việc, mỗi 104 ngày làm việc thêm một tháng. Trợ cấp hội nhập sau học tập tối đa một năm; người đang hưởng trước cải cách hết quyền theo từng đợt từ 01/01/2026 tới 01/07/2027, và Tòa Hiến pháp ngày 10/09/2026 đã hủy phần chuyển tiếp chỉ cho một số người 6–9 tháng.",
+    "ngay": "02/01/2027",
+    "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/960px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+    "muc": [
+        {
+            "h": "Luật chương trình 18/07/2025 và mốc áp dụng 01/03/2026",
+            "p": [
+                "Theo Cơ quan Việc làm Quốc gia Bỉ (ONEM/RVA), dự luật chương trình cải cách quy định thất nghiệp được Hạ viện thông qua ngày 18/07/2025 và luật được công bố trên Công báo Bỉ ngày 29/07/2025. Giai đoạn chuyển tiếp bắt đầu từ 01/07/2025 đối với người đã hưởng trợ cấp trong tháng 06/2025.",
+                "Quy định mới áp dụng cho hồ sơ có ngày được chấp nhận từ 01/03/2026. Thay đổi lớn nhất là giới hạn thời gian hưởng: quyền trợ cấp thất nghiệp toàn phần tối đa 24 tháng, trợ cấp hội nhập tối đa một năm, đồng thời điều kiện tiếp cận cả hai loại trợ cấp đều thay đổi từ 01/03/2026."
+            ],
+            "anh": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Belgique_-_Bruxelles_-_Grand-Place_-_C%C3%B4t%C3%A9_nord-est.jpg/960px-Belgique_-_Bruxelles_-_Grand-Place_-_C%C3%B4t%C3%A9_nord-est.jpg"
+        },
+        {
+            "h": "Công thức 12 + 12 tháng và điều kiện 312 ngày làm việc",
+            "p": [
+                "Quyền hưởng gồm giai đoạn cơ bản 12 tháng, cộng thêm tối đa 12 tháng tùy quá trình nghề nghiệp: mỗi khối 104 ngày làm việc trong quá trình làm việc được cộng một tháng, theo tờ thông tin T202 của ONEM/RVA được các bản tổng hợp pháp lý trích dẫn. Trần tuyệt đối là 24 tháng; hết quyền muốn mở quyền mới phải chứng minh lại đủ ngày làm việc theo điều kiện tiếp cận.",
+                "Điều kiện tiếp cận từ 01/03/2026 được thống nhất: chứng minh 312 ngày làm việc hoặc ngày được coi như làm việc trong 36 tháng trước khi nộp đơn, bất kể tuổi, theo tờ thông tin T200 của ONEM/RVA. Trợ cấp hội nhập dành cho người sau học tập bị giới hạn tối đa một năm."
+            ]
+        },
+        {
+            "h": "Người đang hưởng trước cải cách: hết quyền theo từng đợt tới 01/07/2027",
+            "p": [
+                "Người đã hưởng trợ cấp trước 01/03/2026 không mất quyền ngay một lúc mà theo từng đợt tùy giai đoạn bồi thường và quá trình làm việc, và ONEM đã gửi thư cá nhân thông báo ngày hết quyền. Đợt một hết quyền ngày 01/01/2026 gồm người hưởng trợ cấp hội nhập mở quyền chậm nhất 01/01/2025 và người ở giai đoạn bồi thường thứ ba đã tích lũy ít nhất 20 năm thất nghiệp toàn phần.",
+                "Đợt hai ngày 01/03/2026 áp cho giai đoạn thứ ba có từ 8 tới 20 năm thất nghiệp toàn phần; đợt ba ngày 01/04/2026 cho phần còn lại của giai đoạn thứ ba dưới 8 năm; đợt bốn ngày 01/07/2026 cho giai đoạn thứ hai. Người ở giai đoạn thứ nhất có quá trình làm việc dưới 5 năm hết quyền rải từ 01/07/2026 tới 01/07/2027, còn quá trình từ 5 năm trở lên hết quyền ngày 01/07/2027."
+            ]
+        },
+        {
+            "h": "Nhóm được miễn giới hạn thời gian",
+            "p": [
+                "ONEM/RVA liệt kê các nhóm không áp dụng giới hạn thời gian, gồm người hưởng trợ cấp bảo vệ, người hưởng trợ cấp lao động nghệ thuật và cựu lao động nghệ thuật thuộc lưới an toàn, công nhân cảng, ngư dân biển, công nhân bốc xếp và người phân loại cá được công nhận, người thuộc chế độ thất nghiệp có bổ sung của doanh nghiệp (RCC), và lao động khuyết tật làm việc liên tục tại xưởng được bảo trợ mà vẫn giữ quyền trợ cấp.",
+                "Người trên 55 tuổi có quá trình nghề nghiệp dài cũng được miễn: ONEM/RVA nêu quá trình trên 30 năm, yêu cầu này tăng một năm mỗi năm kể từ 2026 để đạt 35 năm vào năm 2030. Ngoài ra có duy trì tạm thời cho người bắt đầu đào tạo nghề thiếu hụt trước 01/01/2026 được miễn nghĩa vụ sẵn sàng làm việc, và người làm bán thời gian ít nhất nửa thời gian đang hưởng trợ cấp bảo đảm thu nhập."
+            ]
+        },
+        {
+            "h": "Tòa Hiến pháp 10/09/2026 hủy phần chuyển tiếp 6–9 tháng",
+            "p": [
+                "Ngày 10/09/2026, Tòa Hiến pháp Bỉ hủy một phần chế độ chuyển tiếp: một số người thất nghiệp hưởng mức khoán chỉ được hưởng 9, 8 hoặc 6 tháng, trong khi theo tòa họ về nguyên tắc phải được hưởng ít nhất 12 tháng như chế độ chung mới. Phần cốt lõi của cải cách, gồm giới hạn thời gian hưởng, vẫn đứng vững.",
+                "ONEM phải tính lại ngày hết quyền cho người bị ảnh hưởng, ngày mới muộn hơn ngày đã thông báo từ vài tháng tới tối đa sáu tháng; cơ quan tự kiểm tra hồ sơ, người dân không cần nộp đơn mới, quyết định mới được chuyển cho tổ chức chi trả trong tháng 11/2026. Nếu ngày hết quyền mới từ 01/11/2026 trở đi, người hưởng phải đăng ký lại là người tìm việc trong vòng bốn tuần kể từ quyết định của ONEM, trừ khi vẫn đăng ký liên tục. Bài viết tổng hợp từ ONEM/RVA và bản tổng hợp tờ thông tin T200/T202, chỉ mang tính thông tin."
+            ]
+        }
+    ],
+    "nguon": [
+        {
+            "ten": "ONEM/RVA (rva.be) — cải cách bảo hiểm thất nghiệp: luật thông qua 18/07/2025, Công báo 29/07/2025, chuyển tiếp từ 01/07/2025, quy định mới từ 01/03/2026, trần 24 tháng, các đợt hết quyền, nhóm miễn trừ",
+            "link": "https://www.rva.be/page/reforme-de-lassurance-chomage"
+        },
+        {
+            "ten": "ONEM/RVA (rva.be) — sau phán quyết Tòa Hiến pháp 10/09/2026: hủy phần chuyển tiếp 9/8/6 tháng, tối thiểu 12 tháng, tính lại tối đa thêm sáu tháng, đăng ký lại trong bốn tuần",
+            "link": "https://www.rva.be/page/quest-ce-qui-change-apres-larret-de-la-cour-constitutionnelle-"
+        },
+        {
+            "ten": "Decisio.be, cập nhật 12/2026, tổng hợp tờ thông tin T200/T202 của ONEM/RVA — 312 ngày trong 36 tháng, mỗi 104 ngày thêm một tháng, trần 24 tháng",
+            "link": "https://decisio.be/en/unemployment-benefits-belgium/"
         }
     ]
 }
