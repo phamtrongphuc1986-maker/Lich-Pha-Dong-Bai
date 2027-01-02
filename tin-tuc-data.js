@@ -5,12 +5,36 @@
 // các lần sau CHỈ cần viết lại file này (giữ nguyên cấu trúc).
 // baiViet: mảng các đoạn văn. nguon: mảng {ten, link}.
 window.TIN_TUC = {
-  "capNhat": "Thứ Bảy 02/01/2027 — bản tin sáng",
+  "capNhat": "Thứ Bảy 02/01/2027 — bản tin chiều",
   "nhom": [
     {
       "id": "quoc-te",
       "ten": "🌍 Tin quốc tế nổi bật",
       "tin": [
+        {
+          "baiViet": [
+            "Mỹ và Israel đã nối lại các đợt không kích lớn vào Iran trong ngày đầu năm mới, chấm dứt nhiều tháng bế tắc đàm phán trong cuộc chiến đã kéo dài 10 tháng, và Tehran lập tức bắn trả bằng tên lửa, máy bay không người lái vào các mục tiêu của Mỹ và Israel trong khu vực. Chỉ một ngày trước đó, Tổng thống Mỹ Donald Trump còn nói chưa có hành động nào sắp xảy ra, dù bày tỏ thất vọng với Iran. Cảnh sát Israel báo cáo mảnh đạn rơi quanh khu vực Tel Aviv, chưa có thương vong được ghi nhận ngay.",
+            "Ngày 02/01, Bộ Quốc phòng Saudi Arabia cho biết đã đánh chặn và phá hủy 5 tên lửa đạn đạo phóng từ Iran hướng về tỉnh Al Kharj, phía đông nam thủ đô Riyadh — nơi có căn cứ quân sự đón quân Mỹ đóng quân. Vương quốc ra hai cảnh báo nguy hiểm trong ngày trước khi thông báo mối đe dọa đã qua, đồng thời nói hành động của Iran vi phạm trắng trợn luật pháp quốc tế và Saudi Arabia giữ quyền đáp trả vào thời điểm, địa điểm thích hợp. Trước đó, Thái tử Mohammed bin Salman được cho là đã thúc giục ông Trump hoãn hành động quân sự thêm để ngoại giao và trừng phạt kinh tế có thêm thời gian phát huy tác dụng.",
+            "Washington đưa ra một loạt cáo buộc mới để biện minh cho đợt tấn công. Hai nguồn tin am hiểu báo cáo tình báo Mỹ nói với Reuters rằng Iran bắt đầu tìm cách vũ khí hóa fentanyl — phân tán chất opioid tổng hợp này từ trên không — sau khi Mỹ và Israel mở chiến dịch tháng 2, nhắm vào quân nhân Mỹ trong khu vực và có thể cả châu Âu, nhưng chưa thành công. Ngày 02/01, Giám đốc Tình báo Quốc gia Jay Clayton và Giám đốc CIA John Ratcliffe nói Iran đã tăng tốc phát triển đầu đạn chứa vũ khí hóa học từ tháng 11, hướng tới tên lửa mang chất độc hóa học trong vài tháng. Các cáo buộc này chưa được kiểm chứng độc lập; một nghị sĩ Dân chủ cấp cao nói đã xem tình báo nhưng không thấy bằng chứng mối đe dọa cận kề biện minh cho chiến dịch, và Iran phủ nhận tìm kiếm bom hạt nhân.",
+            "Hậu quả kinh tế đến ngay: dầu Brent chốt năm 2026 ở 90,33 USD/thùng và giá giao dịch ngoài giờ cuối tuần nhảy thêm trên 6% lên quanh 95–97 USD, trong khi quân đội Mỹ đình chỉ hỗ trợ an ninh cho tàu qua eo biển Hormuz và Iran cấm tàu dầu cập các cảng dầu vùng Vịnh. Cuộc đàm phán ngoại trưởng 5 nước khu vực dự kiến tại Tehran vào Chủ nhật giờ đứng trước nguy cơ đổ vỡ, còn Quốc hội Mỹ chuyển sang tay đảng Dân chủ từ Chủ nhật, làm rủi ro chính trị trong nước của ông Trump tăng lên đúng lúc chiến sự leo thang.",
+            "Năm 2027 vì thế mở màn bằng vòng xoáy quen thuộc nhưng nguy hiểm hơn: không kích, bắn trả, tên lửa bay qua cả những nước không trực tiếp tham chiến, và năng lượng toàn cầu bị giữ làm con tin. Câu hỏi của những ngày tới không phải ai thắng một đợt tấn công, mà là liệu các bên còn giữ được giới hạn nào trước khi Hormuz đóng hẳn và giá dầu vượt 100 USD."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/us/with-strikes-cuba-iran-trump-looks-past-risks-his-legacy-2027-01-02/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.reuters.com/world/middle-east/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-2027-01-02/",
+              "ten": "Reuters"
+            }
+          ],
+          "tieuDe": "Mỹ và Israel nối lại không kích lớn vào Iran ngày đầu năm, Saudi Arabia đánh chặn 5 tên lửa, Iran bắn trả khắp khu vực"
+        },
         {
           "baiViet": [
             "Iran ngày 01/01 làm mới lời cảnh báo chống lại việc Mỹ nối lại các đợt tấn công, với một quan chức cấp cao đe dọa một cuộc khủng hoảng kinh tế toàn cầu, ngay cả khi Tehran chuẩn bị đón các ngoại trưởng khu vực tới đàm phán hạ nhiệt. Tổng thống Mỹ Donald Trump hôm 31/12 nói chưa có hành động nào sắp xảy ra, nhưng cũng bày tỏ thất vọng với Iran và các quan chức an ninh quốc gia của ông đã thảo luận các phương án, theo các nguồn tin am hiểu các cuộc trao đổi.",
@@ -58,30 +82,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Ukraine nói Nga vi phạm ngừng bắn năm mới 5.726 lần, 6 dân thường thiệt mạng, lệnh ngừng bắn hết hạn tối 01/01"
-        },
-        {
-          "baiViet": [
-            "Tổng thống Mỹ Donald Trump đã ký tuyên bố áp thuế nhập khẩu 15% đối với đồng tinh luyện từ ngày 01/01/2027 và tăng lên 30% từ ngày 01/01/2028, khép lại nhiều tháng đồn đoán liệu Washington có thực thi mức thuế đã đe dọa hay không. Tuyên bố, công bố tối 30/12 theo giờ Mỹ, dựa trên Điều 232 của Đạo luật Mở rộng Thương mại 1962 về an ninh quốc gia, sau cuộc điều tra Bộ Thương mại khởi động từ tháng 2/2025; Bộ trưởng Thương mại Howard Lutnick khuyến nghị lộ trình thuế hai nấc để buộc năng lực luyện đồng trong nước mở rộng nhanh hơn và giảm phụ thuộc nguồn cung nước ngoài.",
-            "Phạm vi áp thuế gồm đồng cathode — dạng kim loại giao dịch trên các sàn lớn — cùng thanh dây, phôi và một số hợp kim đồng chưa gia công như đồng thau, đồng thanh; quặng đồng, tinh quặng và phế liệu được loại trừ. Mức thuế cộng thêm vào các khoản thuế, phí hiện hành và tuyên bố không công bố miễn trừ tự động cho bất kỳ quốc gia nào, dù Nhà Trắng cho phép đàm phán với đối tác thương mại và có thể tạm dừng hoặc sửa mức thuế với nước đạt thỏa thuận trước 01/01/2028. Đây là bước nối tiếp mức thuế 50% áp từ tháng 7/2025 lên sản phẩm đồng bán thành phẩm như ống, dây, thanh, tấm — khi đó đồng tinh luyện được chừa ra.",
-            "Thị trường phản ứng ngay trong phiên giao dịch cuối năm: giá đồng chuẩn trên Sàn Kim loại London có lúc tăng tới 9% rồi chốt quanh mức tăng 2,6% ở 12.321 USD/tấn vào giữa buổi sáng 31/12 giờ GMT, đảo ngược triển vọng giảm cả năm đầu tiên kể từ 2022 thành mức tăng hơn 3%. Cổ phiếu các hãng khai thác đồng niêm yết tại Mỹ tăng mạnh, Freeport-McMoRan nhảy gần 13%, Southern Copper tăng 6,7%, Rio Tinto và BHP cùng tăng vài phần trăm.",
-            "Giới phân tích cảnh báo thuế sẽ làm dòng chảy đồng toàn cầu méo thêm: kỳ vọng thuế từ đầu 2025 đã khiến kim loại dồn về Mỹ, làm nguồn cung ngoài Mỹ — nhất là Trung Quốc, nước tiêu thụ lớn nhất — thêm chật, trong khi tồn kho đồng tinh luyện tại Mỹ khoảng 1,7 triệu tấn, đủ cho một năm tiêu thụ, theo ước tính của CRU. Xây thêm nhà máy luyện đồng mất nhiều năm, nên trong ngắn hạn thuế chủ yếu giữ đồng ở lại Mỹ và đẩy giá nơi khác lên, thay vì tạo ngay nguồn cung nội địa mới.",
-            "Đồng là nguyên liệu lõi của xe điện, lưới điện, xây dựng và điện tử, nên cú sốc thuế này chạm tới chi phí của cả quá trình chuyển đổi năng lượng lẫn sản xuất công nghiệp năm 2027. Câu hỏi lớn là các đối tác xuất khẩu đồng lớn sẽ đàm phán miễn giảm hay trả đũa, và liệu mức 30% năm 2028 có thật sự giữ nguyên khi chi phí trong nước Mỹ tăng theo."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
-              "ten": "Channel News Asia"
-            },
-            {
-              "link": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff",
-              "ten": "The Korea Times"
-            }
-          ],
-          "tieuDe": "Mỹ áp thuế 15% lên đồng tinh luyện từ 01/01/2027, tăng gấp đôi lên 30% sau một năm, giá đồng thế giới vọt lên"
         }
       ]
     },
@@ -89,6 +89,30 @@ window.TIN_TUC = {
       "id": "g7",
       "ten": "🔷 Tin G7",
       "tin": [
+        {
+          "baiViet": [
+            "Liên minh châu Âu đã chấm dứt nhập khẩu khí tự nhiên hóa lỏng (LNG) từ Nga từ ngày 01/01/2027, khi thời gian chuyển tiếp cho các hợp đồng dài hạn ký trước đây hết hạn, khép lại một thương vụ vẫn còn rất lớn tới những tháng cuối: EU nhập khoảng 17 tỷ mét khối LNG Nga trong 11 tháng đầu năm 2026, nhiều hơn cả năm 2021. Ủy ban châu Âu xác nhận ngày 30/12 rằng lệnh cấm có hiệu lực đúng kế hoạch cuối năm, và các nước cùng doanh nghiệp năng lượng EU cho biết đã sẵn sàng ngừng hẳn khí Nga.",
+            "Ủy viên Năng lượng châu Âu Dan Jorgensen nói Nga đã vũ khí hóa năng lượng quá lâu, dùng sự phụ thuộc của châu Âu làm công cụ gây áp lực và tống tiền, và tuyên bố sẽ không nhập lại dù chỉ một phân tử từ Nga, kể cả khi có hòa bình ở Ukraine. Tỉ trọng của Nga trong nhập khẩu khí của EU đã rơi từ 45% năm 2022 xuống khoảng 12–13% năm 2026, nguồn cung lớn nhất còn lại là Mỹ; EU dự kiến mua 750 tỷ USD năng lượng từ Mỹ, riêng qua Bỉ có thể chảy khoảng 45 tỷ USD LNG Mỹ vào châu Âu.",
+            "Lệnh cấm không phải không có giá: EU bước vào mùa đông với dự trữ khí thấp kỷ lục, khoảng 54,7% vào ngày 24/12, và nhà sản xuất Novatek của Nga — cổ đông đa số của Yamal LNG, nơi EU hấp thụ 80% sản lượng 14,2 triệu tấn từ tháng 1 tới tháng 11/2026 — nói sẽ chuyển LNG từng bán cho châu Âu sang thị trường khác từ năm 2027. Pháp, Đức, Italy là ba nước G7 trong EU chịu tác động trực tiếp nhất, cùng lúc giá dầu thế giới vừa nhảy vọt vì chiến sự Iran, làm bài toán năng lượng châu Âu đầu năm 2027 khó hơn tính toán ban đầu.",
+            "Một tuyến đường cuối cùng vẫn còn mở: khí Nga qua đường ống theo hợp đồng dài hạn, chủ yếu qua TurkStream cấp cho Hungary và Slovakia, được phép tới 30/9/2027, có thể lùi tới 01/11/2027 nếu một nước có nguy cơ không nạp đủ dự trữ cho mùa đông. EU cũng đặt mục tiêu chấm dứt dùng dầu Nga vào cuối năm 2027. Lệnh cấm LNG nằm trong gói trừng phạt thứ 19 từ tháng 10/2025 và quy định REPowerEU, áp dụng cho cả 27 nước thành viên.",
+            "Với nhóm G7, ngày 01/01/2027 là mốc châu Âu chính thức trả giá để thoát phụ thuộc năng lượng Nga: an ninh nguồn cung được mua bằng giá khí cao hơn và dự trữ mỏng hơn, đúng lúc Trung Đông lại bốc cháy. Nếu mùa đông lạnh và Hormuz tắc, quyết định này sẽ bị thử thách ngay trong quý đầu tiên của năm."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect",
+              "ten": "The Straits Times"
+            },
+            {
+              "link": "https://www3.nhk.or.jp/nhkworld/news/20270102de00202/",
+              "ten": "NHK World"
+            },
+            {
+              "link": "https://www.lemonde.fr/en/economy/article/2027/01/01/eu-bans-russian-lng-posing-major-challenges-for-both-europe-and-russia_6814513_20.html",
+              "ten": "Le Monde"
+            }
+          ],
+          "tieuDe": "EU chấm dứt nhập khẩu khí hóa lỏng từ Nga từ 01/01/2027, cắt đứt một trong những mối dây năng lượng lớn nhất còn lại với Moskva"
+        },
         {
           "baiViet": [
             "Lệnh cấm bán thuốc lá cho bất kỳ ai sinh từ ngày 01/01/2009 trở đi đã có hiệu lực tại Anh từ ngày 01/01/2027, biến nước này thành quốc gia đầu tiên ở châu Âu thực thi biện pháp nhằm ngăn các thế hệ liên tiếp mua thuốc lá hợp pháp. Đạo luật Thuốc lá và Thuốc lá điện tử, được các nhà lập pháp thông qua tháng 4/2026, trên thực tế nâng tuổi mua thuốc lá hợp pháp lên một tuổi mỗi năm, bắt đầu từ những người tròn 18 tuổi đúng ngày đầu năm nay — họ sẽ không bao giờ được mua thuốc lá hợp pháp tại Anh.",
@@ -136,30 +160,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Giới giao dịch đặt cược Fed tăng lãi suất ba lần trước tháng 6/2027 khi lạm phát Mỹ vẫn ở 3,4%, đồng đô la mạnh nhất từ 2015"
-        },
-        {
-          "baiViet": [
-            "Số người di cư vượt eo biển Manche bằng thuyền nhỏ từ châu Âu lục địa vào Anh trong năm 2026 giảm xuống mức thấp nhất trong sáu năm, chính phủ Anh công bố ngày 31/12. Dữ liệu Bộ Nội vụ Anh tính tới hết 30/12 ghi nhận 25.636 người đến bằng thuyền nhỏ trong năm, giảm mạnh so với 41.472 người năm 2025 và đỉnh 45.774 người năm 2022; chính phủ Anh nói con số năm nay thấp hơn cả năm 2021 khoảng 10% và ít hơn năm ngoái trên 15.000 người, tương đương giảm 38% chỉ trong một năm.",
-            "London lập luận đà giảm không phải nhờ thời tiết xấu: phân tích của Bộ Nội vụ cho thấy ngay trong những ngày điều kiện vượt biển thuận lợi — gọi là ngày đỏ — lượng người đến trung bình cũng ở mức thấp nhất kể từ 2021 và giảm 36% so với 2025, trong khi số ngày đỏ từ tháng 1 đến tháng 11 chỉ giảm 7%. Chính phủ ghi công cho việc truy quét các băng nhóm đưa người, phối hợp với cảnh sát Pháp ngăn thuyền xuất phát và các thỏa thuận quốc tế; Thủ tướng Andy Burnham nói không ai nên lên thuyền nhỏ vượt biển trái phép, còn Bộ trưởng Nội vụ Shabana Mahmood thừa nhận bước sang 2027 vẫn còn nhiều việc phải làm.",
-            "Báo chí Anh ghi nhận thêm một thay đổi chiến thuật phía Pháp: cảnh sát Pháp sẽ triển khai đơn vị chuyên trách ngoài khơi Normandy để chặn các thuyền taxi trước khi chúng đón người dọc bờ biển, vì lo ngại băng nhóm đang dịch chuyển địa bàn hoạt động dọc bờ biển Pháp. Đơn vị mới dùng kỹ thuật can thiệp an toàn đã áp dụng từ mùa xuân để vô hiệu hóa thuyền trước khi quá tải, được tài trợ qua thỏa thuận Anh – Pháp trả tiền theo kết quả, đồng thời tăng sĩ quan Pháp ở các bãi biển phía tây trong cao điểm xuân hè.",
-            "Bức tranh rộng hơn cũng được chính phủ Anh nêu: di cư ròng giảm 92% so với đỉnh năm 2023, xuống mức thấp nhất kể từ 1997 nếu trừ giai đoạn đại dịch. Tuy vậy hơn 25.000 người vẫn vượt biển thành công trong năm, phần lớn là nam giới trẻ theo mô tả của báo chí Anh, và con số tuyệt đối này vẫn là điểm nóng chính trị trong nước Anh — thành viên G7 — nơi vấn đề thuyền nhỏ chi phối tranh luận về biên giới nhiều năm qua.",
-            "Phép thử của năm 2027 nằm ở mùa xuân hè, khi điều kiện biển thuận lợi trở lại: nếu lượng người đến trong ngày đỏ giữ được mức thấp của 2026, lập luận rằng thực thi pháp luật chứ không phải thời tiết đã kéo con số xuống sẽ vững hơn; ngược lại, các băng nhóm dịch chuyển tuyến sang Normandy hay xa hơn sẽ cho thấy áp lực chỉ đổi địa điểm."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/small-boat-migrant-arrivals-uk-fall-six-year-low-government-says-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thetimes.com/uk/politics/article/small-boat-channel-crossings-2026-drop-migrants-b7t8l0zl0",
-              "ten": "The Times"
-            },
-            {
-              "link": "https://www.straitstimes.com/world/europe/small-boat-migrant-arrivals-in-uk-fall-to-six-year-low-government-says",
-              "ten": "The Straits Times"
-            }
-          ],
-          "tieuDe": "Người vượt eo biển Manche bằng thuyền nhỏ vào Anh giảm xuống mức thấp nhất 6 năm trong 2026, còn 25.636 người"
         }
       ]
     },
@@ -167,6 +167,29 @@ window.TIN_TUC = {
       "id": "g20",
       "ten": "🟠 Tin G20",
       "tin": [
+        {
+          "baiViet": [
+            "Tổng thống Indonesia Prabowo Subianto dự kiến thăm tổ hợp lọc dầu của tỉ phú Mukesh Ambani ở miền tây Ấn Độ trong tháng 1/2027, khi nền kinh tế lớn nhất Đông Nam Á tìm cách bảo đảm nguồn cung nhiên liệu và làm sâu sắc quan hệ kinh tế với New Delhi, Bloomberg đưa tin ngày 02/01 dẫn các nguồn am hiểu vấn đề. Ông Prabowo dự kiến tới Ấn Độ nửa cuối tháng 1 dự một sự kiện đa phương và gặp Thủ tướng Narendra Modi, đồng thời có thể thăm cơ sở Jamnagar của Reliance Industries ở bang Gujarat để thăm dò thỏa thuận nhập khẩu sản phẩm dầu mỏ tinh chế.",
+            "Quy mô Jamnagar giải thích sức hút: tổ hợp gồm hai nhà máy lọc dầu với tổng công suất chế biến khoảng 1,4 triệu thùng dầu thô mỗi ngày, là tổ hợp lọc dầu một địa điểm lớn nhất thế giới, xử lý được nhiều loại dầu thô và cấp nhiên liệu cho thị trường toàn cầu. Indonesia nhập khoảng 558.000 thùng/ngày sản phẩm dầu tinh chế trong năm 2026, nhưng Jamnagar chỉ chiếm khoảng 2% lượng đó theo dữ liệu Kpler — tức dư địa mở rộng một hợp đồng cung ứng dài hạn là rất lớn nếu hai bên chốt được điều khoản.",
+            "Thời điểm chuyến thăm không phải ngẫu nhiên: chiến sự Mỹ–Israel–Iran vừa bùng lại, eo biển Hormuz bị đe dọa đóng và giá dầu nhảy trên 90 USD/thùng, khiến mọi nước nhập khẩu nhiên liệu ở châu Á phải đa dạng hóa nguồn cung ngoài vùng Vịnh. Ấn Độ, với năng lực lọc dầu xuất khẩu lớn, trở thành đối tác tự nhiên cho Indonesia; hai nước cũng đang mở rộng quan hệ quốc phòng và thương mại. Bộ Ngoại giao Ấn Độ chưa phản hồi yêu cầu bình luận, và kế hoạch chưa được công bố chính thức, chưa có khối lượng hay giá nào được báo cáo.",
+            "Với nhóm G20, câu chuyện Prabowo–Jamnagar là lát cắt của xu hướng lớn hơn đầu năm 2027: an ninh năng lượng đang được đàm phán song phương, nhà máy lọc dầu thành điểm đến ngoại giao, và các nước châu Á tự sắp xếp lại chuỗi cung ứng nhiên liệu thay vì chờ thị trường ổn định. Nếu thỏa thuận thành hình, Indonesia giảm rủi ro phụ thuộc, còn Reliance có thêm một thị trường xuất khẩu lớn ngay trong khu vực."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/india/indonesias-prabowo-plans-visit-reliance-refinery-india-bloomberg-news-reports-2027-01-02/",
+              "ten": "Reuters dẫn Bloomberg"
+            },
+            {
+              "link": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-plans-visit-to-reliance-refinery-in-india-bloomberg-news-reports",
+              "ten": "The Straits Times dẫn Bloomberg"
+            },
+            {
+              "link": "https://www.thehindubusinessline.com/markets/commodities/indonesian-president-prabowo-to-visit-ambanis-jamnagar-refinery-for-fuel-talks/article71882939.ece",
+              "ten": "The Hindu BusinessLine"
+            }
+          ],
+          "tieuDe": "Tổng thống Indonesia Prabowo dự kiến thăm tổ hợp lọc dầu Jamnagar của Ấn Độ, tìm thỏa thuận nhập nhiên liệu tinh chế"
+        },
         {
           "baiViet": [
             "Bộ trưởng Tài chính Saudi Arabia Mohammed Al-Jadaan đã phê duyệt kế hoạch vay năm 2027 của vương quốc, với nhu cầu tài trợ khoảng 253 tỷ riyal, tương đương 67,5 tỷ USD, hãng thông tấn nhà nước đưa tin ngày 01/01. Khoản tài trợ nhằm bù thâm hụt ngân sách dự kiến khoảng 191 tỷ riyal và trả gốc nợ đáo hạn trong năm 2027 khoảng 62 tỷ riyal. Nhu cầu này tăng khoảng 17% so với ước tính ban đầu 217 tỷ riyal cho năm 2026, theo Trung tâm Quản lý Nợ Quốc gia (NDMC).",
@@ -214,30 +237,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Xuất khẩu Hàn Quốc tháng 12/2026 tăng hơn gấp đôi lên kỷ lục 141,3 tỷ USD nhờ chip AI, cả năm vượt 1.000 tỷ USD lần đầu tiên"
-        },
-        {
-          "baiViet": [
-            "Trung Quốc sẽ điều chỉnh trọng số các đồng tiền trong rổ CFETS của nhân dân tệ năm 2027, với euro lần đầu vượt đô la Mỹ thành đồng tiền có trọng số lớn nhất trong rổ, Hệ thống Giao dịch Ngoại hối Trung Quốc (CFETS) thông báo ngày 31/12. Từ ngày 01/01/2027, CFETS — đơn vị thuộc ngân hàng trung ương Trung Quốc — giảm trọng số của nhiều đồng tiền chủ chốt gồm đô la Mỹ, đồng thời tăng trọng số của euro, yên Nhật, won Hàn Quốc và đô la Hồng Kông.",
-            "Con số cụ thể cho thấy bước ngoặt rõ ràng: trọng số đô la Mỹ bị cắt từ 18,307% xuống 15,946%, giảm 2,361 điểm phần trăm, trong khi euro tăng từ 17,862% lên 18,375%. Đây là năm thứ hai liên tiếp trọng số đô la bị hạ — đầu năm 2026 nó đã giảm 0,6 điểm phần trăm — nhưng lần này mức cắt đủ lớn để đảo thứ hạng vốn giữ nguyên nhiều năm trong chỉ số tỷ giá nhân dân tệ CFETS.",
-            "CFETS nói đây là đợt điều chỉnh thường niên theo phương pháp trọng số thương mại và xu hướng vận động của chỉ số phiên bản mới với phiên bản hiện tại nhìn chung nhất quán — cách diễn đạt nhằm trấn an thị trường rằng thay đổi mang tính kỹ thuật, phản ánh cơ cấu thương mại chứ không phải một quyết định chính trị đột ngột. Trọng số thương mại nghĩa là khi quan hệ buôn bán của Trung Quốc với khu vực đồng euro và châu Á tăng tương đối so với Mỹ, các đồng tiền đó tự nhiên nặng ký hơn trong rổ tham chiếu điều hành tỷ giá.",
-            "Dù vậy, thời điểm và quy mô cắt trọng số đô la vẫn được giới quan sát đọc như tín hiệu dài hạn: Bắc Kinh đang giảm dần vai trò tham chiếu của đồng bạc xanh trong điều hành nhân dân tệ, đúng lúc căng thẳng thương mại với Mỹ và Liên minh châu Âu đều là biến số lớn cho xuất khẩu Trung Quốc năm 2027. Chủ tịch Tập Cận Bình cùng ngày 31/12 nói tăng trưởng kinh tế 2026 dự kiến khoảng 4,6%, nằm trong mục tiêu 4,5–5%, nhưng triển vọng 2027 chịu sức ép từ thị trường AI và tranh chấp thương mại.",
-            "Với các nước G20, thay đổi này không làm nhân dân tệ thành đồng tiền dự trữ thay thế đô la qua một đêm, nhưng nó cho thấy trọng tâm thương mại của nền kinh tế lớn thứ hai thế giới đang dịch chuyển đo được bằng con số. Doanh nghiệp thanh toán bằng nhân dân tệ sẽ theo dõi sát hơn biến động euro – nhân dân tệ trong năm 2027, vì đồng tiền châu Âu giờ là neo tham chiếu nặng nhất của Bắc Kinh."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/china-raise-euro-weighting-above-us-dollar-2027-yuan-basket-adjustment-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
-              "ten": "The Straits Times"
-            },
-            {
-              "link": "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/",
-              "ten": "Reuters (tăng trưởng Trung Quốc 2026)"
-            }
-          ],
-          "tieuDe": "Euro lần đầu vượt đô la Mỹ thành đồng tiền trọng số lớn nhất trong rổ tiền tệ nhân dân tệ của Trung Quốc từ 2027"
         }
       ]
     }
